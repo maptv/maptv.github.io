@@ -25,7 +25,7 @@
     - [nc&sup3;](#cubicnanotaur){#nc3}: cubic nanotaur, *n*𝜏*r*&sup3;, 1 cubic decizem
 - [d](#day){#d}: day, a tenth of a decaday, a seventh of a week, a fifth of a pentaday, 10 decidays, 24 heh, 25 hours, 100 centidays, 1000 millidays, 1440 bem, 1500 minutes, 86400 SI seconds, 90000 seconds, 100000 beats, the inverse of a quotidie
     - [dox](#dayofxun){#dox}: day of xún
-    - [dop](#dayofpentaday){#dop}: day of pentaday
+    - [do⬠](#dayofpentaday){#dop}: day of pentaday
     - [dom](#dayofmonth){#dom}: day of month
     - dom~♀~: Decyther day of month, 0 to 28 in Venusian short months or 0 to 29 in Venusian long months
     - [dow](#dayofweek){#dow}: day of week
@@ -108,10 +108,10 @@
     - [ksim&sup2;](#squarekilometer){#km2}: square kilometer, 6.25 square kilozem
     - [csim&sup3;](#cubiccentimeter){#cm3}: cubic centimeter, 1 milliliter, a thousandth of a liter, 15.625 drops
 - [⬠](#pentaday){#p}: pentaday, a group of five days, half a decaday, a pent of days; symbolized by a pentagon (⬠), which has five sides
-    - [pox](#pentadayofxun){#pox}: pentaday of xún, 0 for Dox 0 to 4 and 1 for Dox 5 to 9
-    - [pob](#pentadayofbimester){#pob}: pentaday of bimester, &LeftFloor;dob &div; 5&RightFloor;, 0 to 11
-    - [pir](#pentadayinterquintilerange){#pir}: pentaday interquintile range, Dop 1 to 3, the three days between two lim
-    - [lim](#liminalinterconnectingmargin){#lim}: liminal interconnecting margin, the pair of days between two pir, Dop 4 and the following Dop 0
+    - [⬠ox](#pentadayofxun){#pox}: pentaday of xún, 0 for Dox 0 to 4 and 1 for Dox 5 to 9
+    - [⬠ob](#pentadayofbimester){#pob}: pentaday of bimester, &LeftFloor;dob &div; 5&RightFloor;, 0 to 11
+    - [⬠ir](#pentadayinterquintilerange){#pir}: pentaday interquintile range, Do⬠ 1 to 3, the three days between two lim
+    - [lim](#liminalinterconnectingmargin){#lim}: liminal interconnecting margin, the pair of days between two ⬠ir, Do⬠ 4 and the following Do⬠ 0
 - [mip](#multiplicativeinversepair){#mip}: multiplicative inverse pair, two units whose product is 1, such as b and þ, d and q, or v and ʌ
 - [n](#note){#n}: note, a specific frequency within an octave
 - [NOAA](#nationaloceanicandatmosphericadministration){#noaa}: [National Oceanic and Atmospheric Administration](https://www.noaa.gov), source of the General Solar Position Calculations document

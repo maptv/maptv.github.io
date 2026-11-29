@@ -164,14 +164,20 @@ mjx-utext[variant="normal"], mjx-utext[variant="bold"] {
 
 /* The om symbol ॐ (U+0950, Devanagari om) and the pent symbol ⬠ (U+2B20,
    white pentagon) have no glyph in Menlo, Monaco, or Consolas, so phones and
-   desktops drew them from proportional fallbacks. FreeMono-sym.woff2 is a
-   two-glyph subset of GNU FreeMono (GPL v3 with the font exception), whose
-   ॐ and ⬠ fit its 0.6 em monospace cell, like Baekil. mainfont and monofont
-   in _quarto.yml list it too. */
+   desktops drew them from proportional fallbacks. These one-glyph subsets of
+   GNU FreeMono (GPL v3 with the font exception) fit its 0.6 em monospace
+   cell, like Baekil. ⬠ comes from FreeMono Bold, whose thicker strokes match
+   the weight of the digits beside it (⬠72); the regular pentagon looked faint.
+   mainfont and monofont in _quarto.yml list the family too. */
 @font-face {
   font-family: "FreeMonoSym";
-  src: url("FreeMono-sym.woff2") format("woff2");
-  unicode-range: U+0950, U+2B20;
+  src: url("FreeMono-om.woff2") format("woff2");
+  unicode-range: U+0950;
+}
+@font-face {
+  font-family: "FreeMonoSym";
+  src: url("FreeMonoBold-pent.woff2") format("woff2");
+  unicode-range: U+2B20;
 }
 
 .mono {
