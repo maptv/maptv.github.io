@@ -107,7 +107,7 @@
     - [dsim&sup2;](#squaredecimeter){#dm2}: square decimeter, 6.25 square decizem
     - [ksim&sup2;](#squarekilometer){#km2}: square kilometer, 6.25 square kilozem
     - [csim&sup3;](#cubiccentimeter){#cm3}: cubic centimeter, 1 milliliter, a thousandth of a liter, 15.625 drops
-- [p](#pentaday){#p}: pentaday, a group of five days, half a decaday
+- [⬠](#pentaday){#p}: pentaday, a group of five days, half a decaday, a pent of days; symbolized by a pentagon (⬠), which has five sides
     - [pox](#pentadayofxun){#pox}: pentaday of xún, 0 for Dox 0 to 4 and 1 for Dox 5 to 9
     - [pob](#pentadayofbimester){#pob}: pentaday of bimester, &LeftFloor;dob &div; 5&RightFloor;, 0 to 11
     - [pir](#pentadayinterquintilerange){#pir}: pentaday interquintile range, Dop 1 to 3, the three days between two lim

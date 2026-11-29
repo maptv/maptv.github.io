@@ -162,19 +162,20 @@ mjx-utext[variant="normal"], mjx-utext[variant="bold"] {
   font-family: MJXZERO, Upsilonr, serif !important;
 }
 
-/* The om symbol ॐ (U+0950, Devanagari om) has no glyph in Menlo, Monaco, or
-   Consolas, so phones and desktops drew it from a proportional fallback.
-   FreeMono-om.woff2 is a one-glyph subset of GNU FreeMono (GPL v3 with the
-   font exception), whose ॐ fits its 0.6 em monospace cell, like Baekil.
-   mainfont and monofont in _quarto.yml list it too. */
+/* The om symbol ॐ (U+0950, Devanagari om) and the pent symbol ⬠ (U+2B20,
+   white pentagon) have no glyph in Menlo, Monaco, or Consolas, so phones and
+   desktops drew them from proportional fallbacks. FreeMono-sym.woff2 is a
+   two-glyph subset of GNU FreeMono (GPL v3 with the font exception), whose
+   ॐ and ⬠ fit its 0.6 em monospace cell, like Baekil. mainfont and monofont
+   in _quarto.yml list it too. */
 @font-face {
-  font-family: "Om";
-  src: url("FreeMono-om.woff2") format("woff2");
-  unicode-range: U+0950;
+  font-family: "FreeMonoSym";
+  src: url("FreeMono-sym.woff2") format("woff2");
+  unicode-range: U+0950, U+2B20;
 }
 
 .mono {
-  font-family: Baekil, Om, Menlo, Monaco, Consolas, monospace;
+  font-family: Baekil, FreeMonoSym, Menlo, Monaco, Consolas, monospace;
 }
 
 /* Inverse turn: [ꓕ]{.invt} shows a lowercase t turned upside down in the
