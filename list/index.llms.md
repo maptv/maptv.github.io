@@ -6,15 +6,15 @@ Author
 
 ##### Dec Measurement System
 
-49 min
+50 min
 
 Introducing Dec, a measurement system, which uses turns instead of months, weeks, hours, minutes, seconds, and degrees.
 
 |            |             |
 |------------|-------------|
-| Word Count | 9,757 words |
+| Word Count | 9,838 words |
 
-1795969514
+1795970697
 
 ![](../asset/cal16.svg)
 
