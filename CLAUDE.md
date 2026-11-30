@@ -40,6 +40,13 @@ updated as new preferences come up; don't let it grow into a changelog.
   commits outside `main` or recreates the branch with no PR.
 - The cloud container has no Quarto, R, or `_freeze` cache, so it can't render the site.
   Don't offer a full render there; check math and run small snippets instead.
+- Knitr pages (dec, dec/date, dec/time, ml/prob) are published from the markdown frozen
+  in `_freeze/<page>/execute-results/{html,md}.json`, so an edit to a page's `.qmd` or to
+  any file it includes (e.g. `asset/_glossary.qmd`, which every Dec page inlines) doesn't
+  reach the site until the freeze is updated. In a cloud session, after every source edit
+  run `python3 .github/scripts/sync_freeze.py` and commit the updated `_freeze` JSON in the
+  same commit as the source. If it reports a block it couldn't apply (usually code or its
+  output), say so in the PR: that page still needs a local render.
 - In a Remote Control session on the user's computer, work in the working tree as usual,
   but leave staging, committing, and pushing to the user, who reviews changes in
   `quarto preview` first. Nothing goes to `main` unread.
