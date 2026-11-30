@@ -31,6 +31,13 @@ updated as new preferences come up; don't let it grow into a changelog.
   open one if there is none (the Claude GitHub app is installed). Never push to `main` or
   `gh-pages`. The user reviews and merges the PR, and a push to `main` publishes the site
   via `.github/workflows/gh-pages.yml`.
+- Before every push, check the state of the branch's PR
+  (`gh api "repos/maptv/maptv.github.io/pulls?head=maptv:<branch>&state=all"`). If it is
+  merged or closed, bring the branch up to date with `origin/main` (merge it in, or restart
+  the branch from it when everything is already merged), push, and open a new PR. Never
+  assume a PR opened earlier in the session is still open: the user may merge it at any
+  time, and merged branches are deleted automatically, so a push to one either strands
+  commits outside `main` or recreates the branch with no PR.
 - The cloud container has no Quarto, R, or `_freeze` cache, so it can't render the site.
   Don't offer a full render there; check math and run small snippets instead.
 - In a Remote Control session on the user's computer, work in the working tree as usual,
