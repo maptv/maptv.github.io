@@ -81,7 +81,7 @@
 - [G](#gig){#G}: gig, gigaturn, a billion turns
 - [g](#gutta){#g}: drop (gutta in Latin) or grain (granum in Latin), 64 microliters or 64 milligrams
     - [kg](#kilograin){#kg}: kilograin or kilodrop, 64 grams or 64 milliliters
-    - [Mg](#megagrain){#Mg}: megagrain or megadrop, 64 kilograms or 64 liters
+    - [Mg](#megagrain){#Mg}: megagrain or megadrop, 64 SI kilograms or 64 liters
 - [h](#dechour){#h}: hour, a twenty-fifth of a day, 40 millidays, 60 minutes, 3600 seconds, 0.96 heh, 57.6 bem; written as one b25 digit
     - [heh](#hehour){#heh}: Hipparchian equinoctial hour, a twenty-fourth of a day, 41.[♄]{.tool data-bs-toggle="tooltip" data-bs-title="base9 digit 6"} millidays, 25/24 hours, 60 bem, 3600 SI seconds
 - [hex](#hexadecimal){#hex}: hexadecimal, base 16
@@ -136,6 +136,7 @@
     - [soy](#soiofyear){#soy}: soi of year
     - [sob](#soiofbimester){#sob}: soi of bimester
 - [SI](#internationalsystemofunits){#si}: [International System of Units](https://en.wikipedia.org/wiki/International_System_of_Units#:~:text=the%20world%27s%20most%20widely%20used%20system%20of%20measurement)
+- [sik](#sikilogram){#sik}: SI kilogram, the base unit of mass in the International System of Units, 15.625 kilograins, 15625 cubic centizem of water, 1000 grams
 - [sim](#simeter){#sim}: SI meter, the base unit of length in the International System of Units, 2.5 zem, 10 decimeters
 - [sol](#speedoflight){#sol}: speed of light, 647.55170928 kiloomegar, 299792458 meters per second
 - [sos](#speedofsound){#sos}: speed of sound at 15 degrees Celsius, 735.048 milliomegar, 326.688 meters per second, 340.3 meters per SI second
