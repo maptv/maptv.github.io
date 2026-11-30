@@ -160,8 +160,8 @@ format:
   html:
     pagetitle: Martin Laptev
     page-layout: full
-    mainfont: Baekil, Om, Pinyin, Upsilonr, Tahoma, Verdana, Palatino, Times New Roman
-    monofont: Baekil, Om, Menlo, Monaco, PT Mono, Andale Mono, Consolas, Courier New
+    mainfont: Baekil, FreeMonoSym, Pinyin, Upsilonr, Tahoma, Verdana, Palatino, Times New Roman
+    monofont: Baekil, FreeMonoSym, Menlo, Monaco, PT Mono, Andale Mono, Consolas, Courier New
     toc: true
     toc-depth: 5
     number-sections: true

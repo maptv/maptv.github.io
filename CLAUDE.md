@@ -156,8 +156,10 @@ updated as new preferences come up; don't let it grow into a changelog.
   conventional triplet.
 - Symbols: the turn is `T`. Its inverse is written `[ꓕ]{.invt}`: `.invt` (in
   `asset/style.css`) displays an upside-down lowercase t but copies as `ꓕ`. The orthodrome
-  meter (om, a decazem, 10 z = 4 sim, 1e-7 T) is `ॐ` with `.mono`, drawn from the one-glyph
-  FreeMono subset `Om`. The sim comes from a quarter orthodrome, the zem from a tenth of one. The turn submultiples
+  meter (om, a decazem, 10 z = 4 sim, 1e-7 T) is `ॐ` with `.mono`, drawn from the FreeMono
+  subset family `FreeMonoSym`, which also has the pent symbol `⬠` (U+2B20, 5 T, from
+  FreeMono Bold for thicker strokes). A pentaday is ⬠, never p, and so are its acronyms:
+  ⬠ox, ⬠ob, ⬠ir, do⬠ (ids stay `#p`, `#pox`, `#pob`, `#pir`, `#dop`). The sim comes from a quarter orthodrome, the zem from a tenth of one. The turn submultiples
   are dime `⅒`, cent `¢`, and mil `₥` (never "mill"); `₥` always gets `.mono`, and `⅒`
   gets `.iosevka` (also monospaced, and it has the glyph); `₥` is the milliturn
   everywhere, never `mt`. `m` is the Dec minute, so it is never the meter: the SI meter is
@@ -167,9 +169,10 @@ updated as new preferences come up; don't let it grow into a changelog.
 - Prefixes: Dec doesn't use every metric prefix or use them exactly as SI does. `k` is
   kilo (a thousand turns), never keg (the keg is z³). Tera is not used; a teraturn would
   be a "ter" with a lowercase `t`. Letters that SI uses for small prefixes keep their Dec
-  meanings: `p` pent, `f` foot, `a` arcbeat, `z` zem, `y` year, `r` rose, `q` quotidie,
-  not pico, femto, atto, zepto, yocto, ronto, quecto. `n` is the note for now and may
-  become the nanoturn.
+  meanings: `f` foot, `a` arcbeat, `z` zem, `y` year, `r` rose, `q` quotidie,
+  not femto, atto, zepto, yocto, ronto, quecto. `n` is the note for now and may
+  become the nanoturn. `p` is pico (the pent is `⬠`): a picotaur (pc) is a decimillizem
+  (dmz, 10^-4 z).
 - Audience: Dec articles are written for Dec users. Dec replaces much of the metric
   system and openly redefines units, so don't cater to readers of other systems or teach
   them the system they already use (no conversion cheat sheets). Redefined units take
