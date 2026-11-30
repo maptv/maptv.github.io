@@ -2156,6 +2156,27 @@ href="https://en.wikipedia.org/wiki/Micro-#:~:text=a%20factor%20of%20one%20milli
 data-bs-title="a millionth of a turn">µ</a></td>
 <td style="text-align: right;">1000000</td>
 </tr>
+<tr>
+<td><span class="tool" data-bs-toggle="tooltip"
+data-bs-title="a ten-millionth of a turn">om</span></td>
+<td><a href="#om" class="mono tool" data-bs-toggle="tooltip"
+data-bs-title="an orthodrome meter">ॐ</a></td>
+<td style="text-align: right;">10000000</td>
+</tr>
+<tr>
+<td><span class="tool" data-bs-toggle="tooltip"
+data-bs-title="a hundred-millionth of a turn">zem</span></td>
+<td><a href="#z" class="mono tool" data-bs-toggle="tooltip"
+data-bs-title="zone equatorial meter">z</a></td>
+<td style="text-align: right;">100000000</td>
+</tr>
+<tr>
+<td><a
+href="https://en.wikipedia.org/wiki/Nano-#:~:text=unit%20prefix%20meaning-,one%20billionth,-.%20Used%20primarily%20with">nan</a></td>
+<td><a href="#n" class="mono tool" data-bs-toggle="tooltip"
+data-bs-title="a billionth of a turn">n</a></td>
+<td style="text-align: right;">1000000000</td>
+</tr>
 </tbody>
 </table>
 
@@ -2186,19 +2207,7 @@ data-bs-title="milliwěi">mw</a>,
 <a href="#mj" class="tool" data-bs-toggle="tooltip"
 data-bs-title="millijīng">mj</a>, or
 <a href="#mr" class="tool" data-bs-toggle="tooltip"
-data-bs-title="milliroses">mr</a>. A mil is a thousandth of a turn, not
-a [milliradian](https://en.wikipedia.org/wiki/Milliradian) or a
-thousandth of an inch: 1
-<a href="#mt" class="mono tool" data-bs-toggle="tooltip"
-data-bs-title="milliturn">₥</a> is exactly 6.4 [NATO
-mils](https://en.wikipedia.org/wiki/Milliradian#:~:text=6400%20mils),
-which divide a turn into 6400 parts, and a
-[gradian](https://en.wikipedia.org/wiki/Gradian#:~:text=one%20four%2Dhundredth%20of%20a%20turn),
-a 400th of a turn used in surveying, is 2.5
-<a href="#mt" class="mono tool" data-bs-toggle="tooltip"
-data-bs-title="milliturns">₥</a> or a quarter
-<a href="#ct" class="mono tool" data-bs-toggle="tooltip"
-data-bs-title="cent">¢</a>.
+data-bs-title="milliroses">mr</a>.
 
 ## Hour minute second
 
@@ -2267,14 +2276,7 @@ as <a href="#h" class="tool" data-bs-toggle="tooltip"
 data-bs-title="hour">h</a>+<a href="#m" class="tool" data-bs-toggle="tooltip"
 data-bs-title="minutes">m</a>+<a href="#s" class="tool" data-bs-toggle="tooltip"
 data-bs-title="seconds">s</a>:
-${decTimeP0h25Hsl}+${decTimeP0m60Hsl}+${decTimeP0s60Hsl}. The [Declock
-article](../dec/time#sec-b25) shows how to write
-<a href="#h" class="tool" data-bs-toggle="tooltip"
-data-bs-title="hours">h</a>,
-<a href="#m" class="tool" data-bs-toggle="tooltip"
-data-bs-title="minutes">m</a>, and
-<a href="#s" class="tool" data-bs-toggle="tooltip"
-data-bs-title="seconds">s</a> with Ogham letters and counting rods.
+${decTimeP0h25Hsl}+${decTimeP0m60Hsl}+${decTimeP0s60Hsl}.
 
 <a href="#tbl-mul" class="quarto-xref">Table 4</a> below shows the
 names, symbols, and <a href="#T" class="tool" data-bs-toggle="tooltip"

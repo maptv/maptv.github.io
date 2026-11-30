@@ -162,39 +162,8 @@ mjx-utext[variant="normal"], mjx-utext[variant="bold"] {
   font-family: MJXZERO, Upsilonr, serif !important;
 }
 
-/* The om symbol ॐ (U+0950, Devanagari om) has no glyph in Menlo, Monaco, or
-   Consolas, so phones and desktops drew it from a proportional fallback.
-   FreeMono-om.woff2 is a one-glyph subset of GNU FreeMono (GPL v3 with the
-   font exception), whose ॐ fits its 0.6 em monospace cell, like Baekil.
-   mainfont and monofont in _quarto.yml list it too. */
-@font-face {
-  font-family: "Om";
-  src: url("FreeMono-om.woff2") format("woff2");
-  unicode-range: U+0950;
-}
-
 .mono {
-  font-family: Baekil, Om, Menlo, Monaco, Consolas, monospace;
-}
-
-/* Inverse turn: [ꓕ]{.invt} shows a lowercase t turned upside down in the
-   surrounding font, but copies as ꓕ (U+A4D5). The ::before t is generated
-   content, which isn't selected or copied; the real ꓕ sits in a zero-width
-   second grid column, transparent and clipped, so it takes no space but
-   is still in the text. Rotating the t about the middle of its line box
-   leaves it on the baseline, like ꓕ. clip, unlike hidden, keeps the
-   grid's baseline aligned with the text. */
-.invt {
-  display: inline-grid;
-  grid-template-columns: auto 0;
-  overflow: clip;
-  -webkit-text-fill-color: transparent;
-}
-.invt::before {
-  content: "t";
-  display: inline-block;
-  transform: rotate(180deg);
-  -webkit-text-fill-color: currentColor;
+  font-family: Baekil, Menlo, Monaco, Consolas, monospace;
 }
 
 .floatright {
