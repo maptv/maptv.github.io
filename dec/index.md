@@ -910,14 +910,7 @@ and depend on the [axial
 tilt](https://en.wikipedia.org/wiki/Axial_tilt#Earth:~:text=the%20angle%20between%20the%20ecliptic%20and%20the%20celestial%20equator%20on%20the%20celestial%20sphere)
 of the Earth🌏:
 <span class="color065">65</span><a href="#mt" class="mono tool" data-bs-toggle="tooltip"
-data-bs-title="milliturns">₥</a>. In the Northern Hemisphere, the height
-of
-[Polaris](https://en.wikipedia.org/wiki/Polaris#:~:text=the%20North%20Star)
-above the horizon is close to our latitude: if the North Star⭐is 111
-<a href="#mt" class="mono tool" data-bs-toggle="tooltip"
-data-bs-title="milliturns">₥</a> up, we are near 111
-<a href="#mj" class="tool" data-bs-toggle="tooltip"
-data-bs-title="millijīng">mj</a>.
+data-bs-title="milliturns">₥</a>.
 
 # Dec time zones
 
@@ -1062,10 +1055,15 @@ data-bs-title="approximately ten million">~10<sup>7</sup></span>) zem
 data-bs-toggle="tooltip" data-bs-title="zem">z</a>). Similarly, the
 distance from the Equator to one of the Poles is <span class="tool"
 data-bs-toggle="tooltip"
-data-bs-title="approximately ten million">~10<sup>7</sup></span> [SI
-meters](https://en.wikipedia.org/wiki/Metre#Definition:~:text=the%20base%20unit%20of%20length%20in%20the%20International%20System%20of%20Units)
+data-bs-title="approximately ten million">~10<sup>7</sup></span>
+[International System of
+Units](https://en.wikipedia.org/wiki/International_System_of_Units#:~:text=the%20world%27s%20most%20widely%20used%20system%20of%20measurement)
+(<a href="#si" id="internationalsystemofunits" class="tool"
+data-bs-toggle="tooltip"
+data-bs-title="International System of Units">SI</a>)
+[meters](https://en.wikipedia.org/wiki/Metre#Definition:~:text=the%20base%20unit%20of%20length%20in%20the%20International%20System%20of%20Units)
 (<a href="#sim" id="simeter" class="tool" data-bs-toggle="tooltip"
-data-bs-title="SI meters">sim</a>). In other words, a <span class="tool"
+data-bs-title="SI meters">sim</a>). A <span class="tool"
 data-bs-toggle="tooltip"
 data-bs-title="a tenth of a jīng">decijīng</span>
 (<a href="#dj" id="decijing" class="tool" data-bs-toggle="tooltip"
@@ -1078,20 +1076,7 @@ meridian](https://en.wikipedia.org/wiki/Meridian_arc#Full_meridian_(polar_perime
 is <span class="tool" data-bs-toggle="tooltip"
 data-bs-title="approximately ten million">~10<sup>7</sup></span>
 <a href="#sim" class="tool" data-bs-toggle="tooltip"
-data-bs-title="SI meters">sim</a> long: 1
-<a href="#z" class="tool" data-bs-toggle="tooltip"
-data-bs-title="zem">z</a> = 0.4
-<a href="#sim" class="tool" data-bs-toggle="tooltip"
-data-bs-title="SI meters">sim</a>. The [nautical
-mile](https://en.wikipedia.org/wiki/Nautical_mile#:~:text=one%20minute%20of%20latitude)
-was also derived from the size of the Earth: it was defined as a
-sixtieth of a degree of latitude, about 46.3
-<a href="#uc" class="tool" data-bs-toggle="tooltip"
-data-bs-title="millionths of a taur">µc</a>. Dec uses decimal fractions
-instead, so 1 <a href="#mj" class="tool" data-bs-toggle="tooltip"
-data-bs-title="millijīng">mj</a> of latitude is about 1
-<a href="#mc" class="tool" data-bs-toggle="tooltip"
-data-bs-title="millitaur">mc</a>.
+data-bs-title="SI meters">sim</a> long.
 
 <div id="zemhands" class="column-margin hand" data-fig-align="center"
 style="text-align:center;">
@@ -1523,10 +1508,6 @@ data-bs-title="omegar">v</a>. If we could indefinitely maintain this
 speed while flying West in an airplane✈️towards the setting sun️, we
 would be able to perpetually fly [into the
 sunset](https://tvtropes.org/pmwiki/pmwiki.php/Main/RidingIntoTheSunset)🌅.
-In other words, the yellow🟡dot on the [map](#fig-distmap), where the
-Sun is directly overhead, moves West along the Equator at about 1
-<a href="#v" class="tool" data-bs-toggle="tooltip"
-data-bs-title="omegar">v</a>.
 
 # Airplane cruising speed
 
@@ -1603,7 +1584,7 @@ data-bs-title="zem">z</a>. The kilo prefix means a thousand
 data-bs-title="a thousand">10<sup>3</sup></span>). By changing prefixes
 and units, we can adapt
 <a href="#mv" class="tool" data-bs-toggle="tooltip"
-data-bs-title="milliomegars">mv</a> for different
+data-bs-title="milliomegar">mv</a> for different
 [magnitudes](https://en.wikipedia.org/wiki/Magnitude_%28mathematics%29#:~:text=a%20property%20which%20determines%20whether%20the%20object%20is%20larger%20or%20smaller%20than%20other%20objects%20of%20the%20same%20kind):
 <a href="#mv" class="tool" data-bs-toggle="tooltip"
 data-bs-title="milliomegar">mv</a> =
@@ -1642,31 +1623,51 @@ data-bs-title="beats">b</a> per
 <a href="#kz" class="tool" data-bs-toggle="tooltip"
 data-bs-title="a thousand zem">kz</a> and our mean speed would be
 roughly 12.0482 <a href="#mv" class="tool" data-bs-toggle="tooltip"
-data-bs-title="milliomegars">mv</a>.
+data-bs-title="milliomegar">mv</a>.
 
 A standard [running
 track](https://en.wikipedia.org/wiki/Running_track#:~:text=400%C2%A0metres)
 is 1 <a href="#kz" class="tool" data-bs-toggle="tooltip"
-data-bs-title="a thousand zem">kz</a> long, so a mile is 4 laps, and the
-[1600 meters](https://en.wikipedia.org/wiki/1600_meters) race run in US
-high schools is exactly 1 mile. The [400 meters world
-record](https://en.wikipedia.org/wiki/400_metres) of 43.03 SI seconds
-corresponds to a mean slowness of about 49.8
+data-bs-title="a thousand zem">kz</a>, 400
+<a href="#sim" class="tool" data-bs-toggle="tooltip"
+data-bs-title="SI meters">sim</a>, or a quarter mile long. The world
+record running times are about 11
+<a href="#b" class="tool" data-bs-toggle="tooltip"
+data-bs-title="beats">b</a> for
+[250](https://en.wikipedia.org/wiki/100_metres#:~:text=world%20record%20is-,9.58%C2%A0seconds,-%2C%20set%20by%20Jamaica%27s)
+<a href="#z" class="tool" data-bs-toggle="tooltip"
+data-bs-title="zem">z</a>, roughly 50
+<a href="#b" class="tool" data-bs-toggle="tooltip"
+data-bs-title="beats">b</a> for
+[1](https://en.wikipedia.org/wiki/400_metres)
+<a href="#kz" class="tool" data-bs-toggle="tooltip"
+data-bs-title="a thousand zem">kz</a>, and approximately 256
+<a href="#b" class="tool" data-bs-toggle="tooltip"
+data-bs-title="beats">b</a> for
+[4](https://en.wikipedia.org/wiki/1600_meters)
+<a href="#kz" class="tool" data-bs-toggle="tooltip"
+data-bs-title="a thousand zem">kz</a>. A mean slowness of 50
 <a href="#b" class="tool" data-bs-toggle="tooltip"
 data-bs-title="beats">b</a> per
 <a href="#kz" class="tool" data-bs-toggle="tooltip"
-data-bs-title="a thousand zem">kz</a>.
+data-bs-title="a thousand zem">kz</a> corresponds to a mean speed of 20
+<a href="#mv" class="tool" data-bs-toggle="tooltip"
+data-bs-title="milliomegar">mv</a>, whereas a mean slowness of 64
+<a href="#b" class="tool" data-bs-toggle="tooltip"
+data-bs-title="beats">b</a> per
+<a href="#kz" class="tool" data-bs-toggle="tooltip"
+data-bs-title="a thousand zem">kz</a> is associated with a mean speed of
+15.625 <a href="#mv" class="tool" data-bs-toggle="tooltip"
+data-bs-title="milliomegar">mv</a>.
 
-A brisk walk🚶is about four times slower than a world record marathon.
 If we walk at 3 <a href="#mv" class="tool" data-bs-toggle="tooltip"
-data-bs-title="milliomegars">mv</a>, or 4.8 kilometers per hour, and
-each of our steps is 2
+data-bs-title="milliomegar">mv</a>, and each of our steps is 2
 <a href="#z" class="tool" data-bs-toggle="tooltip"
 data-bs-title="zem">z</a> long, we take 1.5 steps per
 <a href="#b" class="tool" data-bs-toggle="tooltip"
-data-bs-title="beat">b</a> or 100 steps per minute, a typical walking
-[cadence](https://en.wikipedia.org/wiki/Cadence_(gait)). Our mean
-slowness would be about 333
+data-bs-title="beat">b</a> or 100 steps per minute, which is a typical
+walking [cadence](https://en.wikipedia.org/wiki/Cadence_(gait)). Our
+mean slowness would be about 333
 <a href="#b" class="tool" data-bs-toggle="tooltip"
 data-bs-title="beats">b</a> per
 <a href="#kz" class="tool" data-bs-toggle="tooltip"
@@ -2007,8 +2008,9 @@ data-bs-title="quotidie">q</a> and
 <a href="#ur" class="tool" data-bs-toggle="tooltip"
 data-bs-title="upsilonr">ʌ</a> are inverse turns
 (<a href="#inverset" id="inverseturn" class="big tool"
-data-bs-toggle="tooltip" data-bs-title="inverse turn">ꓕ</a>). The
-frequency of a <a href="#cd" class="tool" data-bs-toggle="tooltip"
+data-bs-toggle="tooltip" data-bs-title="inverse turn"><span
+class="invt">ꓕ</span></a>). The frequency of a
+<a href="#cd" class="tool" data-bs-toggle="tooltip"
 data-bs-title="centidays">cd</a> is 100
 <a href="#q" class="tool" data-bs-toggle="tooltip"
 data-bs-title="quotidie">q</a> or 0.001
@@ -2042,7 +2044,8 @@ $$\style{display:inline-block;transform:rotate(180deg)}{\text{T}} = \text{T}^{\t
 <a href="#tbl-sub" class="quarto-xref">Table 3</a> below lists the
 names, symbols, and
 <a href="#inverset" class="big tool" data-bs-toggle="tooltip"
-data-bs-title="inverse turn">ꓕ</a> values of Dec turn
+data-bs-title="inverse turn"><span class="invt">ꓕ</span></a> values of
+Dec turn
 [submultiples](https://en.wikipedia.org/wiki/Multiple_%28mathematics%29#:~:text=of%20%22a%20being-,a%20unit%20fraction,-of%20b%22%20%28a).
 Outside of Dec,
 [minutes](https://en.wikipedia.org/wiki/Minute#:~:text=a%20unit%20of%20time%20defined%20as%20equal%20to%2060%20seconds)
@@ -2089,7 +2092,8 @@ data-bs-title="beats">b</a>.
 <th>name</th>
 <th>symbol</th>
 <th style="text-align: right;"><a href="#inverset" class="big tool"
-data-bs-toggle="tooltip" data-bs-title="inverse turn">ꓕ</a></th>
+data-bs-toggle="tooltip" data-bs-title="inverse turn"><span
+class="invt">ꓕ</span></a></th>
 </tr>
 </thead>
 <tbody>
@@ -2156,6 +2160,27 @@ href="https://en.wikipedia.org/wiki/Micro-#:~:text=a%20factor%20of%20one%20milli
 data-bs-title="a millionth of a turn">µ</a></td>
 <td style="text-align: right;">1000000</td>
 </tr>
+<tr>
+<td><span class="tool" data-bs-toggle="tooltip"
+data-bs-title="a ten-millionth of a turn">om</span></td>
+<td><a href="#om" class="mono tool" data-bs-toggle="tooltip"
+data-bs-title="an orthodrome meter">ॐ</a></td>
+<td style="text-align: right;">10000000</td>
+</tr>
+<tr>
+<td><span class="tool" data-bs-toggle="tooltip"
+data-bs-title="a hundred-millionth of a turn">zem</span></td>
+<td><a href="#z" class="mono tool" data-bs-toggle="tooltip"
+data-bs-title="zone equatorial meter">z</a></td>
+<td style="text-align: right;">100000000</td>
+</tr>
+<tr>
+<td><a
+href="https://en.wikipedia.org/wiki/Nano-#:~:text=unit%20prefix%20meaning-,one%20billionth,-.%20Used%20primarily%20with">nan</a></td>
+<td><a href="#n" class="mono tool" data-bs-toggle="tooltip"
+data-bs-title="a billionth of a turn">n</a></td>
+<td style="text-align: right;">1000000000</td>
+</tr>
 </tbody>
 </table>
 
@@ -2186,19 +2211,7 @@ data-bs-title="milliwěi">mw</a>,
 <a href="#mj" class="tool" data-bs-toggle="tooltip"
 data-bs-title="millijīng">mj</a>, or
 <a href="#mr" class="tool" data-bs-toggle="tooltip"
-data-bs-title="milliroses">mr</a>. A mil is a thousandth of a turn, not
-a [milliradian](https://en.wikipedia.org/wiki/Milliradian) or a
-thousandth of an inch: 1
-<a href="#mt" class="mono tool" data-bs-toggle="tooltip"
-data-bs-title="milliturn">₥</a> is exactly 6.4 [NATO
-mils](https://en.wikipedia.org/wiki/Milliradian#:~:text=6400%20mils),
-which divide a turn into 6400 parts, and a
-[gradian](https://en.wikipedia.org/wiki/Gradian#:~:text=one%20four%2Dhundredth%20of%20a%20turn),
-a 400th of a turn used in surveying, is 2.5
-<a href="#mt" class="mono tool" data-bs-toggle="tooltip"
-data-bs-title="milliturns">₥</a> or a quarter
-<a href="#ct" class="mono tool" data-bs-toggle="tooltip"
-data-bs-title="cent">¢</a>.
+data-bs-title="milliroses">mr</a>.
 
 ## Hour minute second
 
@@ -2267,14 +2280,7 @@ as <a href="#h" class="tool" data-bs-toggle="tooltip"
 data-bs-title="hour">h</a>+<a href="#m" class="tool" data-bs-toggle="tooltip"
 data-bs-title="minutes">m</a>+<a href="#s" class="tool" data-bs-toggle="tooltip"
 data-bs-title="seconds">s</a>:
-${decTimeP0h25Hsl}+${decTimeP0m60Hsl}+${decTimeP0s60Hsl}. The [Declock
-article](../dec/time#sec-b25) shows how to write
-<a href="#h" class="tool" data-bs-toggle="tooltip"
-data-bs-title="hours">h</a>,
-<a href="#m" class="tool" data-bs-toggle="tooltip"
-data-bs-title="minutes">m</a>, and
-<a href="#s" class="tool" data-bs-toggle="tooltip"
-data-bs-title="seconds">s</a> with Ogham letters and counting rods.
+${decTimeP0h25Hsl}+${decTimeP0m60Hsl}+${decTimeP0s60Hsl}.
 
 <a href="#tbl-mul" class="quarto-xref">Table 4</a> below shows the
 names, symbols, and <a href="#T" class="tool" data-bs-toggle="tooltip"
@@ -2373,7 +2379,7 @@ data-bs-title="ten turns">x</a></td>
 <td><a
 href="https://en.wikipedia.org/wiki/Numeral_prefix#Table_of_number_prefixes_in_English:~:text=%5B18%5D-,penta,-%2D">pent</a></td>
 <td><a href="#p" id="pent" class="mono tool" data-bs-toggle="tooltip"
-data-bs-title="five turns">p</a></td>
+data-bs-title="five turns">⬠</a></td>
 <td style="text-align: right;">5</td>
 </tr>
 </tbody>
@@ -3883,7 +3889,7 @@ videos](https://observablehq.com/resource-center#videos).
   centidays, 1000 millidays, 1440 bem, 1500 minutes, 86400 SI seconds,
   90000 seconds, 100000 beats, the inverse of a quotidie
   - <a href="#dayofxun" id="dox">dox</a>: day of xún
-  - <a href="#dayofpentaday" id="dop">dop</a>: day of pentaday
+  - <a href="#dayofpentaday" id="dop">do⬠</a>: day of pentaday
   - <a href="#dayofmonth" id="dom">dom</a>: day of month
   - dom<sub>♀</sub>: Decyther day of month, 0 to 28 in Venusian short
     months or 0 to 29 in Venusian long months
@@ -4072,17 +4078,18 @@ videos](https://observablehq.com/resource-center#videos).
     6.25 square kilozem
   - <a href="#cubiccentimeter" id="cm3">csim³</a>: cubic centimeter, 1
     milliliter, a thousandth of a liter, 15.625 drops
-- <a href="#pentaday" id="p">p</a>: pentaday, a group of five days, half
-  a decaday
-  - <a href="#pentadayofxun" id="pox">pox</a>: pentaday of xún, 0 for
+- <a href="#pentaday" id="p">⬠</a>: pentaday, a group of five days, half
+  a decaday, a pent of days; symbolized by a pentagon (⬠), which has
+  five sides
+  - <a href="#pentadayofxun" id="pox">⬠ox</a>: pentaday of xún, 0 for
     Dox 0 to 4 and 1 for Dox 5 to 9
-  - <a href="#pentadayofbimester" id="pob">pob</a>: pentaday of
+  - <a href="#pentadayofbimester" id="pob">⬠ob</a>: pentaday of
     bimester, ⌊dob ÷ 5⌋, 0 to 11
-  - <a href="#pentadayinterquintilerange" id="pir">pir</a>: pentaday
-    interquintile range, Dop 1 to 3, the three days between two lim
+  - <a href="#pentadayinterquintilerange" id="pir">⬠ir</a>: pentaday
+    interquintile range, Do⬠ 1 to 3, the three days between two lim
   - <a href="#liminalinterconnectingmargin" id="lim">lim</a>: liminal
-    interconnecting margin, the pair of days between two pir, Dop 4 and
-    the following Dop 0
+    interconnecting margin, the pair of days between two ⬠ir, Do⬠ 4 and
+    the following Do⬠ 0
 - <a href="#multiplicativeinversepair" id="mip">mip</a>: multiplicative
   inverse pair, two units whose product is 1, such as b and þ, d and q,
   or v and ʌ
@@ -4095,6 +4102,9 @@ videos](https://observablehq.com/resource-center#videos).
 - <a href="#octave" id="o">o</a>: octave, a two fold change in frequency
   - <a href="#decioctave" id="do">do</a>: decioctave, a tenth of a two
     fold change in frequency
+- <a href="#orthodromemeter" id="om" class="mono">ॐ</a>: om, orthodrome
+  meter, decazem, 10 zem, 4 SI meters, about a ten-millionth of an
+  orthodrome
 - <a href="#perbeat" id="per">þ</a>: perbeat, the inverse of a beat,
   1/beat, once per beat, every beat, 100000 q; symbolized by thorn (þ),
   which looks like a combination of the letters “p” and “b”
@@ -4203,9 +4213,9 @@ videos](https://observablehq.com/resource-center#videos).
 - <a href="#turn" id="T">T</a>: turn, 360 degrees, 𝜏 or 2𝜋 radians; as a
   dimension, shared by quantities measured in turns, such as days (d)
   and omegar (v)
-  - <a href="#inverseturn" id="inverset" class="big">ꓕ</a>: inverse
-    turn, 1/T, a T turned upside down, the dimension shared by quotidie,
-    perbeat, and upsilonr
+  - <a href="#inverseturn" id="inverset" class="big"><span
+    class="invt">ꓕ</span></a>: inverse turn, 1/T, a lowercase t turned
+    upside down, the dimension shared by quotidie, perbeat, and upsilonr
   - <a href="#centiturn" id="ct" class="mono">¢</a>: cent, centiturn, a
     hundredth of a turn, 3.6 degrees, 𝜏/100 or 𝜋/50 radians
   - <a href="#deciturn" id="dt" class="iosevka">⅒</a>: dime, deciturn, a

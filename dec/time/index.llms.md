@@ -971,7 +971,7 @@ When provided with [`nature.csl`](https://github.com/citation-style-language/sty
   - [nc³](#cubicnanotaur): cubic nanotaur, *n*𝜏*r*³, 1 cubic decizem
 - [d](#day): day, a tenth of a decaday, a seventh of a week, a fifth of a pentaday, 10 decidays, 24 heh, 25 hours, 100 centidays, 1000 millidays, 1440 bem, 1500 minutes, 86400 SI seconds, 90000 seconds, 100000 beats, the inverse of a quotidie
   - [dox](#dayofxun): day of xún
-  - [dop](#dayofpentaday): day of pentaday
+  - [do⬠](#dayofpentaday): day of pentaday
   - [dom](#dayofmonth): day of month
   - dom_(♀): Decyther day of month, 0 to 28 in Venusian short months or 0 to 29 in Venusian long months
   - [dow](#dayofweek): day of week
@@ -1053,16 +1053,17 @@ When provided with [`nature.csl`](https://github.com/citation-style-language/sty
   - [dsim²](#squaredecimeter): square decimeter, 6.25 square decizem
   - [ksim²](#squarekilometer): square kilometer, 6.25 square kilozem
   - [csim³](#cubiccentimeter): cubic centimeter, 1 milliliter, a thousandth of a liter, 15.625 drops
-- [p](#pentaday): pentaday, a group of five days, half a decaday
-  - [pox](#pentadayofxun): pentaday of xún, 0 for Dox 0 to 4 and 1 for Dox 5 to 9
-  - [pob](#pentadayofbimester): pentaday of bimester, ⌊dob ÷ 5⌋, 0 to 11
-  - [pir](#pentadayinterquintilerange): pentaday interquintile range, Dop 1 to 3, the three days between two lim
-  - [lim](#liminalinterconnectingmargin): liminal interconnecting margin, the pair of days between two pir, Dop 4 and the following Dop 0
+- [⬠](#pentaday): pentaday, a group of five days, half a decaday, a pent of days; symbolized by a pentagon (⬠), which has five sides
+  - [⬠ox](#pentadayofxun): pentaday of xún, 0 for Dox 0 to 4 and 1 for Dox 5 to 9
+  - [⬠ob](#pentadayofbimester): pentaday of bimester, ⌊dob ÷ 5⌋, 0 to 11
+  - [⬠ir](#pentadayinterquintilerange): pentaday interquintile range, Do⬠ 1 to 3, the three days between two lim
+  - [lim](#liminalinterconnectingmargin): liminal interconnecting margin, the pair of days between two ⬠ir, Do⬠ 4 and the following Do⬠ 0
 - [mip](#multiplicativeinversepair): multiplicative inverse pair, two units whose product is 1, such as b and þ, d and q, or v and ʌ
 - [n](#note): note, a specific frequency within an octave
 - [NOAA](#nationaloceanicandatmosphericadministration): [National Oceanic and Atmospheric Administration](https://www.noaa.gov), source of the General Solar Position Calculations document
 - [o](#octave): octave, a two fold change in frequency
   - [do](#decioctave): decioctave, a tenth of a two fold change in frequency
+- [ॐ](#orthodromemeter): om, orthodrome meter, decazem, 10 zem, 4 SI meters, about a ten-millionth of an orthodrome
 - [þ](#perbeat): perbeat, the inverse of a beat, 1/beat, once per beat, every beat, 100000 q; symbolized by thorn (þ), which looks like a combination of the letters “p” and “b”
   - [‰](#permilliday): per milliday, the inverse of a milliday, once per milliday, 1000 q, a hundredth of a perbeat
 - [parmic](#parallaxmicroturn): parallax microturn, the distance at which 1 astronomical unit spans a microturn, 3.74 gigataur ÷ 𝜏, about 595.239 megataur or 2.51667 light years
@@ -1111,7 +1112,7 @@ When provided with [`nature.csl`](https://github.com/citation-style-language/sty
   - [naw](#nightarcwhole): night arc whole, the time from sunset to sunrise, 1 − law
   - [nah](#nightarchalf): night arc half, naw/2, the time from sunset to solar midnight or from solar midnight to sunrise
 - [T](#turn): turn, 360 degrees, 𝜏 or 2𝜋 radians; as a dimension, shared by quantities measured in turns, such as days (d) and omegar (v)
-  - [ꓕ](#inverseturn): inverse turn, 1/T, a T turned upside down, the dimension shared by quotidie, perbeat, and upsilonr
+  - [ꓕ](#inverseturn): inverse turn, 1/T, a lowercase t turned upside down, the dimension shared by quotidie, perbeat, and upsilonr
   - [¢](#centiturn): cent, centiturn, a hundredth of a turn, 3.6 degrees, 𝜏/100 or 𝜋/50 radians
   - [⅒](#deciturn): dime, deciturn, a tenth of a turn, 36 degrees, 𝜏/10 or 𝜋/5 radians
   - [₥](#milliturn): mil, milliturn, a thousandth of a turn, 0.36 degrees, 𝜏/1000 or 𝜋/500 radians

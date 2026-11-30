@@ -4771,7 +4771,7 @@ additional files or configuration. A Quarto output file can have both a
   centidays, 1000 millidays, 1440 bem, 1500 minutes, 86400 SI seconds,
   90000 seconds, 100000 beats, the inverse of a quotidie
   - <a href="#dayofxun" id="dox">dox</a>: day of xún
-  - <a href="#dayofpentaday" id="dop">dop</a>: day of pentaday
+  - <a href="#dayofpentaday" id="dop">do⬠</a>: day of pentaday
   - <a href="#dayofmonth" id="dom">dom</a>: day of month
   - dom<sub>♀</sub>: Decyther day of month, 0 to 28 in Venusian short
     months or 0 to 29 in Venusian long months
@@ -4960,17 +4960,18 @@ additional files or configuration. A Quarto output file can have both a
     6.25 square kilozem
   - <a href="#cubiccentimeter" id="cm3">csim³</a>: cubic centimeter, 1
     milliliter, a thousandth of a liter, 15.625 drops
-- <a href="#pentaday" id="p">p</a>: pentaday, a group of five days, half
-  a decaday
-  - <a href="#pentadayofxun" id="pox">pox</a>: pentaday of xún, 0 for
+- <a href="#pentaday" id="p">⬠</a>: pentaday, a group of five days, half
+  a decaday, a pent of days; symbolized by a pentagon (⬠), which has
+  five sides
+  - <a href="#pentadayofxun" id="pox">⬠ox</a>: pentaday of xún, 0 for
     Dox 0 to 4 and 1 for Dox 5 to 9
-  - <a href="#pentadayofbimester" id="pob">pob</a>: pentaday of
+  - <a href="#pentadayofbimester" id="pob">⬠ob</a>: pentaday of
     bimester, ⌊dob ÷ 5⌋, 0 to 11
-  - <a href="#pentadayinterquintilerange" id="pir">pir</a>: pentaday
-    interquintile range, Dop 1 to 3, the three days between two lim
+  - <a href="#pentadayinterquintilerange" id="pir">⬠ir</a>: pentaday
+    interquintile range, Do⬠ 1 to 3, the three days between two lim
   - <a href="#liminalinterconnectingmargin" id="lim">lim</a>: liminal
-    interconnecting margin, the pair of days between two pir, Dop 4 and
-    the following Dop 0
+    interconnecting margin, the pair of days between two ⬠ir, Do⬠ 4 and
+    the following Do⬠ 0
 - <a href="#multiplicativeinversepair" id="mip">mip</a>: multiplicative
   inverse pair, two units whose product is 1, such as b and þ, d and q,
   or v and ʌ
@@ -4983,6 +4984,9 @@ additional files or configuration. A Quarto output file can have both a
 - <a href="#octave" id="o">o</a>: octave, a two fold change in frequency
   - <a href="#decioctave" id="do">do</a>: decioctave, a tenth of a two
     fold change in frequency
+- <a href="#orthodromemeter" id="om" class="mono">ॐ</a>: om, orthodrome
+  meter, decazem, 10 zem, 4 SI meters, about a ten-millionth of an
+  orthodrome
 - <a href="#perbeat" id="per">þ</a>: perbeat, the inverse of a beat,
   1/beat, once per beat, every beat, 100000 q; symbolized by thorn (þ),
   which looks like a combination of the letters “p” and “b”
@@ -5091,9 +5095,9 @@ additional files or configuration. A Quarto output file can have both a
 - <a href="#turn" id="T">T</a>: turn, 360 degrees, 𝜏 or 2𝜋 radians; as a
   dimension, shared by quantities measured in turns, such as days (d)
   and omegar (v)
-  - <a href="#inverseturn" id="inverset" class="big">ꓕ</a>: inverse
-    turn, 1/T, a T turned upside down, the dimension shared by quotidie,
-    perbeat, and upsilonr
+  - <a href="#inverseturn" id="inverset" class="big"><span
+    class="invt">ꓕ</span></a>: inverse turn, 1/T, a lowercase t turned
+    upside down, the dimension shared by quotidie, perbeat, and upsilonr
   - <a href="#centiturn" id="ct" class="mono">¢</a>: cent, centiturn, a
     hundredth of a turn, 3.6 degrees, 𝜏/100 or 𝜋/50 radians
   - <a href="#deciturn" id="dt" class="iosevka">⅒</a>: dime, deciturn, a

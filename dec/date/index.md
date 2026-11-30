@@ -11,8 +11,8 @@ Martin Laptev
     <span class="color9">9</span>)](#schedule-l-dox-0-to-9)
   - [Schedule <span class="color14by32 tool" data-bs-toggle="tooltip"
     data-bs-title="duotrigesimal L is decimal 14 or binary 01110">L</span>
-    (p<span class="color360by365">72</span> and
-    p<span class="color0">0</span>)](#schedule-l-p72-and-p0)
+    (⬠<span class="color360by365">72</span> and
+    ⬠<span class="color0">0</span>)](#schedule-l-72-and-0)
   - [Schedule <span class="color14by32 tool" data-bs-toggle="tooltip"
     data-bs-title="duotrigesimal L is decimal 14 or binary 01110">L</span>
     (<span class="tool" data-bs-toggle="tooltip"
@@ -989,18 +989,18 @@ As opposed to a week, an
 data-bs-title="group of ten days">x</a> can be split evenly into either
 5 pairs of days or 2 equal halves called “pentadays of xún”
 (<a href="#pox" id="pentadayofxun" class="tool" data-bs-toggle="tooltip"
-data-bs-title="pentadays of xún">pox</a>). Likewise, a common year can
+data-bs-title="pentadays of xún">⬠ox</a>). Likewise, a common year can
 be divided evenly into 73 groups of 5 days called “pentadays”
 (<a href="#p" id="pentaday" class="tool" data-bs-toggle="tooltip"
-data-bs-title="pentadays">p</a>):
+data-bs-title="pentadays">⬠</a>):
 <a href="#p" class="tool" data-bs-toggle="tooltip"
-data-bs-title="pentadays">p</a><span class="color0">0</span> to
+data-bs-title="pentadays">⬠</a><span class="color0">0</span> to
 <a href="#p" class="tool" data-bs-toggle="tooltip"
-data-bs-title="pentadays">p</a><span class="color360by365">72</span>.
+data-bs-title="pentadays">⬠</a><span class="color360by365">72</span>.
 The last <a href="#p" class="tool" data-bs-toggle="tooltip"
-data-bs-title="pentaday">p</a> of a leap year,
+data-bs-title="pentaday">⬠</a> of a leap year,
 <a href="#p" class="tool" data-bs-toggle="tooltip"
-data-bs-title="pentaday">p</a><span class="color365by366">73</span>,
+data-bs-title="pentaday">⬠</a><span class="color365by366">73</span>,
 consists of the final day of the leap year,
 <a href="#d" class="tool" data-bs-toggle="tooltip"
 data-bs-title="day">d</a><span class="color365by366">365</span>, and the
@@ -1012,12 +1012,12 @@ data-bs-title="day">d</a><span class="color003">3</span>.
 
 In the context of a common year,
 <a href="#p" class="tool" data-bs-toggle="tooltip"
-data-bs-title="pentaday">p</a><span class="color0">73</span> is
+data-bs-title="pentaday">⬠</a><span class="color0">73</span> is
 synonymous with <a href="#p" class="tool" data-bs-toggle="tooltip"
-data-bs-title="pentaday">p</a><span class="color0">0</span> of the
+data-bs-title="pentaday">⬠</a><span class="color0">0</span> of the
 succeeding year. To obtain the current
 <a href="#p" class="tool" data-bs-toggle="tooltip"
-data-bs-title="pentaday">p</a>, we divide the current
+data-bs-title="pentaday">⬠</a>, we divide the current
 <a href="#pid" class="tool" data-bs-toggle="tooltip"
 data-bs-title="positive integer days of year">pid</a> by 5 and then use
 the [floor
@@ -1036,7 +1036,7 @@ data-bs-title="positive integer day of year">pid</a> or a
 data-bs-title="days of xún">dox</a> by 5, the remainder will be its
 corresponding “day of pentaday”
 (<a href="#dop" id="dayofpentaday" class="tool" data-bs-toggle="tooltip"
-data-bs-title="days of pentaday">dop</a>): ${decDotpColor} =
+data-bs-title="days of pentaday">do⬠</a>): ${decDotpColor} =
 ${decDotyColor()}
 [<span class="hyphen">−⌊</span>](https://en.wikipedia.org/wiki/Modulo#:~:text=returns%20the%20remainder)
 5.
@@ -1048,18 +1048,18 @@ $$\text{x} = \left\lfloor\dfrac{\text{pid}}{10}\right\rfloor \qquad(7)$$
 </span> <span id="eq-dox">
 $$\text{dox} = \text{pid} \href{https://en.wikipedia.org/wiki/Modulo#:~:text=returns%20the%20remainder%20or%20signed%20remainder%20of%20a%20division}{\mathbin{-\mkern-3.5mu\raise{0.073em}{\scriptstyle\lfloor}}} 10 \qquad(8)$$
 </span> <span id="eq-pox">
-$$\text{pox} = \href{https://en.wikipedia.org/wiki/Iverson_bracket#:~:text=is%20defined%20to%20take%20the%20value%201%20for%20the%20values%20of%20the%20variables%20for%20which%20the%20statement%20is%20true%2C%20and%20takes%20the%20value%200%20otherwise}{\[}\text{dox} \> 4\href{https://en.wikipedia.org/wiki/Iverson_bracket#:~:text=is%20defined%20to%20take%20the%20value%201%20for%20the%20values%20of%20the%20variables%20for%20which%20the%20statement%20is%20true%2C%20and%20takes%20the%20value%200%20otherwise}{\]} \qquad(9)$$
+$$\text{⬠ox} = \href{https://en.wikipedia.org/wiki/Iverson_bracket#:~:text=is%20defined%20to%20take%20the%20value%201%20for%20the%20values%20of%20the%20variables%20for%20which%20the%20statement%20is%20true%2C%20and%20takes%20the%20value%200%20otherwise}{\[}\text{dox} \> 4\href{https://en.wikipedia.org/wiki/Iverson_bracket#:~:text=is%20defined%20to%20take%20the%20value%201%20for%20the%20values%20of%20the%20variables%20for%20which%20the%20statement%20is%20true%2C%20and%20takes%20the%20value%200%20otherwise}{\]} \qquad(9)$$
 </span> <span id="eq-poy">
-$$\text{p} = \left\lfloor\dfrac{\text{pid}}{5}\right\rfloor \qquad(10)$$
+$$\text{⬠} = \left\lfloor\dfrac{\text{pid}}{5}\right\rfloor \qquad(10)$$
 </span> <span id="eq-dop">
-$$\text{dop = dox} \href{https://en.wikipedia.org/wiki/Modulo#:~:text=returns%20the%20remainder%20or%20signed%20remainder%20of%20a%20division}{\mathbin{-\mkern-3.5mu\raise{0.073em}{\scriptstyle\lfloor}}} 5 \qquad(11)$$
+$$\text{do⬠ = dox} \href{https://en.wikipedia.org/wiki/Modulo#:~:text=returns%20the%20remainder%20or%20signed%20remainder%20of%20a%20division}{\mathbin{-\mkern-3.5mu\raise{0.073em}{\scriptstyle\lfloor}}} 5 \qquad(11)$$
 </span>
 
 </div>
 
 In <a href="#fig-zero" class="quarto-xref">Diagram 1</a> below, each row
 is a <a href="#pox" class="tool" data-bs-toggle="tooltip"
-data-bs-title="pentaday of xún">pox</a> and each square node is a
+data-bs-title="pentaday of xún">⬠ox</a> and each square node is a
 <a href="#dox" class="tool" data-bs-toggle="tooltip"
 data-bs-title="days of xún">dox</a>.
 <a href="#fig-zero" class="quarto-xref">Diagram 1</a> visualizes
@@ -1094,13 +1094,13 @@ style="width:8.3in;height:4.41in" loading="lazy" />
 
 Dec identifies groups of days between
 <a href="#dop" class="tool" data-bs-toggle="tooltip"
-data-bs-title="day of pentaday">Dop</a> <span class="color0">0</span>
+data-bs-title="day of pentaday">Do⬠</a> <span class="color0">0</span>
 and <span class="color8">4</span> as “pentaday interquintile ranges”
 (<a href="#pir" id="pentadayinterquintilerange" class="tool"
 data-bs-toggle="tooltip"
-data-bs-title="pentaday interquintile ranges">pir</a>):
+data-bs-title="pentaday interquintile ranges">⬠ir</a>):
 <a href="#dop" class="tool" data-bs-toggle="tooltip"
-data-bs-title="day of pentaday">Dop</a> <span class="color2">1</span>,
+data-bs-title="day of pentaday">Do⬠</a> <span class="color2">1</span>,
 <span class="color4">2</span>, and <span class="color6">3</span>.
 Similarly, the days betwixt
 <a href="#dox" class="tool" data-bs-toggle="tooltip"
@@ -1109,7 +1109,7 @@ data-bs-title="days of xún">Dox</a> <span class="color0">0</span> and
 (<a href="#xir" id="xuninterdecilerange" class="tool"
 data-bs-toggle="tooltip" data-bs-title="xún interdecile ranges">xir</a>).
 The names for <a href="#pir" class="tool" data-bs-toggle="tooltip"
-data-bs-title="pentaday interquintile range">pir</a> and
+data-bs-title="pentaday interquintile range">⬠ir</a> and
 <a href="#xir" class="tool" data-bs-toggle="tooltip"
 data-bs-title="xún interdecile range">xir</a> are inspired by the terms
 [quintile](https://en.wiktionary.org/wiki/quintile#:~:text=quantiles%20which%20divide%20an%20ordered%20sample%20population%20into%20five%20equally%20numerous%20subsets),
@@ -1120,17 +1120,17 @@ If we follow Schedule <span class="color14by32 tool"
 data-bs-toggle="tooltip"
 data-bs-title="duotrigesimal L is decimal 14 or binary 01110">L</span>,
 a <a href="#pir" class="tool" data-bs-toggle="tooltip"
-data-bs-title="pentaday interquintile range">pir</a> is to a
+data-bs-title="pentaday interquintile range">⬠ir</a> is to a
 [workweek](https://en.wikipedia.org/wiki/Workweek_and_weekend#:~:text=the%20part%20of%20the%20seven%2Dday%20week%20devoted%20to%20working)
 as a <a href="#p" class="tool" data-bs-toggle="tooltip"
-data-bs-title="pentaday">p</a> is to a week and as an
+data-bs-title="pentaday">⬠</a> is to a week and as an
 <a href="#x" class="tool" data-bs-toggle="tooltip"
 data-bs-title="group of ten days">x</a> is to a
 [fortnight](https://en.wikipedia.org/wiki/Fortnight#:~:text=a%20unit%20of%20time%20equal%20to%2014%20days).
 
 The pair of days between two
 <a href="#pir" class="tool" data-bs-toggle="tooltip"
-data-bs-title="pentaday interquintile ranges">pir</a> is called a
+data-bs-title="pentaday interquintile ranges">⬠ir</a> is called a
 “[liminal](https://en.wikipedia.org/wiki/Liminality#:~:text=the%20quality%20of%20ambiguity%20or%20disorientation%20that%20occurs%20in%20the%20middle%20stage%20of%20a%20rite%20of%20passage)
 interconnecting margin”
 (<a href="#lim" id="liminalinterconnectingmargin" class="tool"
@@ -1179,7 +1179,7 @@ data-bs-title="liminal interconnecting margin">Lim</a>
 <a href="#lim" class="tool" data-bs-toggle="tooltip"
 data-bs-title="liminal interconnecting margin">lim</a> is flanked by the
 two <a href="#pir" class="tool" data-bs-toggle="tooltip"
-data-bs-title="pentaday interquintile ranges">pir</a> within each
+data-bs-title="pentaday interquintile ranges">⬠ir</a> within each
 <a href="#xir" class="tool" data-bs-toggle="tooltip"
 data-bs-title="xún interdecile range">xir</a>.
 <a href="#fig-zerocomm" class="quarto-xref">Diagram 2</a> below shows
@@ -1192,13 +1192,13 @@ include the last day of
 data-bs-title="liminal interconnecting margin">Lim</a>
 <span class="color359by365">72</span>,
 <a href="#pir" class="tool" data-bs-toggle="tooltip"
-data-bs-title="pentaday interquintile range">Pir</a>
+data-bs-title="pentaday interquintile range">⬠ir</a>
 <span class="color361by365">72</span>,
 <a href="#lim" class="tool" data-bs-toggle="tooltip"
 data-bs-title="liminal interconnecting margin">Lim</a>
 <span class="color364by365">0</span>,
 <a href="#pir" class="tool" data-bs-toggle="tooltip"
-data-bs-title="pentaday interquintile range">Pir</a>
+data-bs-title="pentaday interquintile range">⬠ir</a>
 <span class="color001">0</span>, and the first day of
 <a href="#lim" class="tool" data-bs-toggle="tooltip"
 data-bs-title="liminal interconnecting margin">Lim</a>
@@ -1207,8 +1207,8 @@ data-bs-title="liminal interconnecting margin">Lim</a>
 <div class="centered">
 
 ### Schedule <span class="color14by32 tool" data-bs-toggle="tooltip" data-bs-title="duotrigesimal L is decimal 14 or binary 01110">L</span> (<a href="#p" class="tool" data-bs-toggle="tooltip"
-data-bs-title="pentaday">p</a><span class="color360by365">72</span> and <a href="#p" class="tool" data-bs-toggle="tooltip"
-data-bs-title="pentaday">p</a><span class="color0">0</span>)
+data-bs-title="pentaday">⬠</a><span class="color360by365">72</span> and <a href="#p" class="tool" data-bs-toggle="tooltip"
+data-bs-title="pentaday">⬠</a><span class="color0">0</span>)
 
 </div>
 
@@ -1220,7 +1220,7 @@ preserves the alternating pattern of two-day
 <a href="#lim" class="tool" data-bs-toggle="tooltip"
 data-bs-title="liminal interconnecting margin">lim</a> and three-day
 <a href="#pir" class="tool" data-bs-toggle="tooltip"
-data-bs-title="pentaday interquintile ranges">pir</a>. After 4 or 8
+data-bs-title="pentaday interquintile ranges">⬠ir</a>. After 4 or 8
 years, this pattern is interrupted by
 <a href="#lim" class="tool" data-bs-toggle="tooltip"
 data-bs-title="liminal interconnecting margin">Lim</a>
@@ -1253,7 +1253,7 @@ According to Schedule <span class="color14by32 tool"
 data-bs-toggle="tooltip"
 data-bs-title="duotrigesimal L is decimal 14 or binary 01110">L</span>,
 <a href="#pir" class="tool" data-bs-toggle="tooltip"
-data-bs-title="pentaday interquintile ranges">pir</a> only contain work
+data-bs-title="pentaday interquintile ranges">⬠ir</a> only contain work
 days and <a href="#lim" class="tool" data-bs-toggle="tooltip"
 data-bs-title="liminal interconnecting margins">lim</a> are solely made
 up of rest days. When we follow Schedule <span class="color14by32 tool"
@@ -1315,7 +1315,7 @@ Schedule <span class="color28by32 tool" data-bs-toggle="tooltip"
 data-bs-title="duotrigesimal X is decimal 28 or binary 11100">X</span>
 groups rest days at the end of each
 <a href="#p" class="tool" data-bs-toggle="tooltip"
-data-bs-title="pentaday">p</a>.
+data-bs-title="pentaday">⬠</a>.
 
 <div class="centered">
 
@@ -2473,7 +2473,7 @@ data-bs-title="duotrigesimal L is decimal 14 or binary 01110">L</span>
 rule for categorization of work and rest days can be summarized as <a
 href="https://en.wikipedia.org/wiki/Iverson_bracket#:~:text=is%20defined%20to%20take%20the%20value%201%20for%20the%20values%20of%20the%20variables%20for%20which%20the%20statement%20is%20true%2C%20and%20takes%20the%20value%200%20otherwise"
 class="nounder">[</a><a href="#dop" class="tool" data-bs-toggle="tooltip"
-data-bs-title="day of pentaday">dop</a> ∈
+data-bs-title="day of pentaday">do⬠</a> ∈
 {<span class="color2">1</span>,<span class="color4">2</span>,<span class="color6">3</span>}<a
 href="https://en.wikipedia.org/wiki/Iverson_bracket#:~:text=is%20defined%20to%20take%20the%20value%201%20for%20the%20values%20of%20the%20variables%20for%20which%20the%20statement%20is%20true%2C%20and%20takes%20the%20value%200%20otherwise"
 class="nounder">]</a>, where ∈ means “is an element of” and
@@ -2484,7 +2484,7 @@ a
 [set](https://en.wikipedia.org/wiki/Set_(mathematics)#:~:text=a%20set%20is-,a%20collection%20of%20different%20things,-%5B1%5D)
 which contains all of the
 <a href="#dop" class="tool" data-bs-toggle="tooltip"
-data-bs-title="days of pentaday">dop</a> that are Schedule
+data-bs-title="days of pentaday">do⬠</a> that are Schedule
 <span class="color14by32 tool" data-bs-toggle="tooltip"
 data-bs-title="duotrigesimal L is decimal 14 or binary 01110">L</span>
 work days. The Schedule <span class="color14by32 tool"
@@ -2866,11 +2866,11 @@ data-bs-title="ten-bit">10b</span>) schedule by following Schedule
 <span class="color14by32 tool" data-bs-toggle="tooltip"
 data-bs-title="duotrigesimal L is decimal 14 or binary 01110">L</span>
 on even-numbered <a href="#p" class="tool" data-bs-toggle="tooltip"
-data-bs-title="pentadays">p</a> and Schedule
+data-bs-title="pentadays">⬠</a> and Schedule
 <span class="color15by32 tool" data-bs-toggle="tooltip"
 data-bs-title="duotrigesimal M is decimal 15 or binary 01111">M</span>
 on odd-numbered <a href="#p" class="tool" data-bs-toggle="tooltip"
-data-bs-title="pentadays">p</a>. Schedule <span class="color14by32 tool"
+data-bs-title="pentadays">⬠</a>. Schedule <span class="color14by32 tool"
 data-bs-toggle="tooltip"
 data-bs-title="duotrigesimal L is decimal 14 or binary 01110">L</span><span class="color15by32 tool"
 data-bs-toggle="tooltip"
@@ -2944,7 +2944,7 @@ data-bs-title="days">d</a>, a five-day workweek provides an average of
 260.8875 work days per year. If we round 260.8875 to 261 and then
 subtract the 11 US Federal holidays, we get an annual total of 250 work
 days, which is 1 <a href="#p" class="tool" data-bs-toggle="tooltip"
-data-bs-title="pentaday">p</a> less than the total work days provided
+data-bs-title="pentaday">⬠</a> less than the total work days provided
 annually by Schedule <span class="color14by32 tool"
 data-bs-toggle="tooltip"
 data-bs-title="duotrigesimal L is decimal 14 or binary 01110">L</span><span class="color15by32 tool"
@@ -3043,7 +3043,7 @@ data-bs-title="group of one hundred days">ﾲ</a>, 10
 <a href="#x" class="tool" data-bs-toggle="tooltip"
 data-bs-title="groups of ten days">x</a>, 20
 <a href="#p" class="tool" data-bs-toggle="tooltip"
-data-bs-title="pentadays">p</a>, or 100
+data-bs-title="pentadays">⬠</a>, or 100
 <a href="#d" class="tool" data-bs-toggle="tooltip"
 data-bs-title="days">d</a> in Decalendar.
 
@@ -5770,7 +5770,7 @@ weeks and would be very close to aligning with a year: 364 = 13 × 28. A
 <span class="tool" data-bs-toggle="tooltip"
 data-bs-title="days in month">dim</span> of 35 would align months with
 both weeks and <a href="#p" class="tool" data-bs-toggle="tooltip"
-data-bs-title="pentadays">p</a>: 35 = 7 × 5. Sadly, the Gregorian
+data-bs-title="pentadays">⬠</a>: 35 = 7 × 5. Sadly, the Gregorian
 calendar avoids all aligned alternatives, slams shut the perennial
 paradise pearly gates, and condemns its users to
 [Sisyphean](https://en.wikipedia.org/wiki/Sisyphus#:~:text=tasks%20that%20are%20laborious%2C%20futile%2C%20and%20never%2Dending%20are%20therefore%20often%20described%20as%20Sisyphean)
@@ -6639,59 +6639,59 @@ data-bs-title="days of hectoday">doﾲ</a>, or classify days as work or
 rest days using <a href="#dox" class="tool" data-bs-toggle="tooltip"
 data-bs-title="days of xún">dox</a>. Just as we can split a solar common
 year into 73 <a href="#p" class="tool" data-bs-toggle="tooltip"
-data-bs-title="pentadays">p</a>, we can also divide a bimester into 12
+data-bs-title="pentadays">⬠</a>, we can also divide a bimester into 12
 “pentadays of bimester”
 (<a href="#pob" id="pentadayofbimester" class="tool"
-data-bs-toggle="tooltip" data-bs-title="pentadays of bimester">pob</a>).
+data-bs-toggle="tooltip" data-bs-title="pentadays of bimester">⬠ob</a>).
 
 <div id="equationgroup21" class="equationgroup">
 
 <span id="eq-pob">
-$$\text{pob} = \left\lfloor\dfrac{\text{dob}}{5}\right\rfloor \qquad(48)$$
+$$\text{⬠ob} = \left\lfloor\dfrac{\text{dob}}{5}\right\rfloor \qquad(48)$$
 </span>
 
 </div>
 
 In general, the moon goes from new moon to waxing crescent in
 <a href="#pob" class="tool" data-bs-toggle="tooltip"
-data-bs-title="pentaday of bimester">Pob</a>
+data-bs-title="pentaday of bimester">⬠ob</a>
 <span class="color0">0</span> and <span class="color30by59">6</span>,
 from waxing crescent to waxing gibbous in
 <a href="#pob" class="tool" data-bs-toggle="tooltip"
-data-bs-title="pentaday of bimester">Pob</a>
+data-bs-title="pentaday of bimester">⬠ob</a>
 <span class="color05by59">1</span> and
 <span class="color35by59">7</span>, from waxing gibbous to full moon in
 <a href="#pob" class="tool" data-bs-toggle="tooltip"
-data-bs-title="pentaday of bimester">Pob</a>
+data-bs-title="pentaday of bimester">⬠ob</a>
 <span class="color10by59">2</span> and
 <span class="color40by59">8</span>, from full moon to waning gibbous in
 <a href="#pob" class="tool" data-bs-toggle="tooltip"
-data-bs-title="pentaday of bimester">Pob</a>
+data-bs-title="pentaday of bimester">⬠ob</a>
 <span class="color15by59">3</span> and
 <span class="color45by59">9</span>, from waning gibbous to waning
 crescent in <a href="#pob" class="tool" data-bs-toggle="tooltip"
-data-bs-title="pentaday of bimester">Pob</a>
+data-bs-title="pentaday of bimester">⬠ob</a>
 <span class="color20by59">4</span> and
 <span class="color50by59">10</span>, and finally from waning crescent to
 new moon in <a href="#pob" class="tool" data-bs-toggle="tooltip"
-data-bs-title="pentaday of bimester">Pob</a>
+data-bs-title="pentaday of bimester">⬠ob</a>
 <span class="color25by59">5</span> and
 <span class="color55by59">11</span>.
 
 The first quarter moon occurs around the middle of
 <a href="#pob" class="tool" data-bs-toggle="tooltip"
-data-bs-title="pentaday of bimester">Pob</a>
+data-bs-title="pentaday of bimester">⬠ob</a>
 <span class="color05by59">1</span> and
 <span class="color35by59">7</span>, while the last quarter moon appears
 near the center of <a href="#pob" class="tool" data-bs-toggle="tooltip"
-data-bs-title="pentaday of bimester">Pob</a>
+data-bs-title="pentaday of bimester">⬠ob</a>
 <span class="color20by59">4</span> and
 <span class="color50by59">10</span>. Solar common years, lunar leap
 years, lunar long months, and <span class="tool"
 data-bs-toggle="tooltip" data-bs-title="groups of ten days">x</span> can
 be divided evenly into
 <a href="#p" class="tool" data-bs-toggle="tooltip"
-data-bs-title="pentadays">p</a>. Solar leap years, lunar common years,
+data-bs-title="pentadays">⬠</a>. Solar leap years, lunar common years,
 lunar short months, and common bimesters are all only 1 day off from
 being evenly divisible by 5.
 
@@ -7856,7 +7856,7 @@ additional files or configuration. A Quarto output file can have both a
   centidays, 1000 millidays, 1440 bem, 1500 minutes, 86400 SI seconds,
   90000 seconds, 100000 beats, the inverse of a quotidie
   - <a href="#dayofxun" id="dox">dox</a>: day of xún
-  - <a href="#dayofpentaday" id="dop">dop</a>: day of pentaday
+  - <a href="#dayofpentaday" id="dop">do⬠</a>: day of pentaday
   - <a href="#dayofmonth" id="dom">dom</a>: day of month
   - dom<sub>♀</sub>: Decyther day of month, 0 to 28 in Venusian short
     months or 0 to 29 in Venusian long months
@@ -8045,17 +8045,18 @@ additional files or configuration. A Quarto output file can have both a
     6.25 square kilozem
   - <a href="#cubiccentimeter" id="cm3">csim³</a>: cubic centimeter, 1
     milliliter, a thousandth of a liter, 15.625 drops
-- <a href="#pentaday" id="p">p</a>: pentaday, a group of five days, half
-  a decaday
-  - <a href="#pentadayofxun" id="pox">pox</a>: pentaday of xún, 0 for
+- <a href="#pentaday" id="p">⬠</a>: pentaday, a group of five days, half
+  a decaday, a pent of days; symbolized by a pentagon (⬠), which has
+  five sides
+  - <a href="#pentadayofxun" id="pox">⬠ox</a>: pentaday of xún, 0 for
     Dox 0 to 4 and 1 for Dox 5 to 9
-  - <a href="#pentadayofbimester" id="pob">pob</a>: pentaday of
+  - <a href="#pentadayofbimester" id="pob">⬠ob</a>: pentaday of
     bimester, ⌊dob ÷ 5⌋, 0 to 11
-  - <a href="#pentadayinterquintilerange" id="pir">pir</a>: pentaday
-    interquintile range, Dop 1 to 3, the three days between two lim
+  - <a href="#pentadayinterquintilerange" id="pir">⬠ir</a>: pentaday
+    interquintile range, Do⬠ 1 to 3, the three days between two lim
   - <a href="#liminalinterconnectingmargin" id="lim">lim</a>: liminal
-    interconnecting margin, the pair of days between two pir, Dop 4 and
-    the following Dop 0
+    interconnecting margin, the pair of days between two ⬠ir, Do⬠ 4 and
+    the following Do⬠ 0
 - <a href="#multiplicativeinversepair" id="mip">mip</a>: multiplicative
   inverse pair, two units whose product is 1, such as b and þ, d and q,
   or v and ʌ
@@ -8068,6 +8069,9 @@ additional files or configuration. A Quarto output file can have both a
 - <a href="#octave" id="o">o</a>: octave, a two fold change in frequency
   - <a href="#decioctave" id="do">do</a>: decioctave, a tenth of a two
     fold change in frequency
+- <a href="#orthodromemeter" id="om" class="mono">ॐ</a>: om, orthodrome
+  meter, decazem, 10 zem, 4 SI meters, about a ten-millionth of an
+  orthodrome
 - <a href="#perbeat" id="per">þ</a>: perbeat, the inverse of a beat,
   1/beat, once per beat, every beat, 100000 q; symbolized by thorn (þ),
   which looks like a combination of the letters “p” and “b”
@@ -8176,9 +8180,9 @@ additional files or configuration. A Quarto output file can have both a
 - <a href="#turn" id="T">T</a>: turn, 360 degrees, 𝜏 or 2𝜋 radians; as a
   dimension, shared by quantities measured in turns, such as days (d)
   and omegar (v)
-  - <a href="#inverseturn" id="inverset" class="big">ꓕ</a>: inverse
-    turn, 1/T, a T turned upside down, the dimension shared by quotidie,
-    perbeat, and upsilonr
+  - <a href="#inverseturn" id="inverset" class="big"><span
+    class="invt">ꓕ</span></a>: inverse turn, 1/T, a lowercase t turned
+    upside down, the dimension shared by quotidie, perbeat, and upsilonr
   - <a href="#centiturn" id="ct" class="mono">¢</a>: cent, centiturn, a
     hundredth of a turn, 3.6 degrees, 𝜏/100 or 𝜋/50 radians
   - <a href="#deciturn" id="dt" class="iosevka">⅒</a>: dime, deciturn, a

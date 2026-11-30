@@ -291,7 +291,7 @@ In Dec, bǎi means [hecto](https://en.wikipedia.org/wiki/Hecto-#:~:text=a%20fact
 | [kilo](https://en.wikipedia.org/wiki/Kilo-#:~:text=multiplication%20by%20one%20thousand) | [k](#k) | 1000 |
 | [bǎi](https://en.wikipedia.org/wiki/Korean_birthday_celebrations#Baek_Il_%28%EB%B0%B1%EC%9D%BC%29:~:text=day%20celebration%29.%20The-,100th%20day%20celebration,-originates%20from%20a) | [ﾲ](#baekil) | 100 |
 | [xún](https://en.wikipedia.org/wiki/Chinese_calendar#:~:text=into%20nine%2D%20or-,ten%2Dday%20weeks,-known%20as%20x%C3%BAn) | [x](#x) | 10 |
-| [pent](https://en.wikipedia.org/wiki/Numeral_prefix#Table_of_number_prefixes_in_English:~:text=%5B18%5D-,penta,-%2D) | [p](#p) | 5 |
+| [pent](https://en.wikipedia.org/wiki/Numeral_prefix#Table_of_number_prefixes_in_English:~:text=%5B18%5D-,penta,-%2D) | [⬠](#p) | 5 |
 
 Table 4
 
@@ -545,7 +545,7 @@ In alphabetical order below, you will find a list of the [Observable](http://obs
   - [nc³](#cubicnanotaur): cubic nanotaur, *n*𝜏*r*³, 1 cubic decizem
 - [d](#day): day, a tenth of a decaday, a seventh of a week, a fifth of a pentaday, 10 decidays, 24 heh, 25 hours, 100 centidays, 1000 millidays, 1440 bem, 1500 minutes, 86400 SI seconds, 90000 seconds, 100000 beats, the inverse of a quotidie
   - [dox](#dayofxun): day of xún
-  - [dop](#dayofpentaday): day of pentaday
+  - [do⬠](#dayofpentaday): day of pentaday
   - [dom](#dayofmonth): day of month
   - dom_(♀): Decyther day of month, 0 to 28 in Venusian short months or 0 to 29 in Venusian long months
   - [dow](#dayofweek): day of week
@@ -627,11 +627,11 @@ In alphabetical order below, you will find a list of the [Observable](http://obs
   - [dsim²](#squaredecimeter): square decimeter, 6.25 square decizem
   - [ksim²](#squarekilometer): square kilometer, 6.25 square kilozem
   - [csim³](#cubiccentimeter): cubic centimeter, 1 milliliter, a thousandth of a liter, 15.625 drops
-- [p](#pentaday): pentaday, a group of five days, half a decaday
-  - [pox](#pentadayofxun): pentaday of xún, 0 for Dox 0 to 4 and 1 for Dox 5 to 9
-  - [pob](#pentadayofbimester): pentaday of bimester, ⌊dob ÷ 5⌋, 0 to 11
-  - [pir](#pentadayinterquintilerange): pentaday interquintile range, Dop 1 to 3, the three days between two lim
-  - [lim](#liminalinterconnectingmargin): liminal interconnecting margin, the pair of days between two pir, Dop 4 and the following Dop 0
+- [⬠](#pentaday): pentaday, a group of five days, half a decaday, a pent of days; symbolized by a pentagon (⬠), which has five sides
+  - [⬠ox](#pentadayofxun): pentaday of xún, 0 for Dox 0 to 4 and 1 for Dox 5 to 9
+  - [⬠ob](#pentadayofbimester): pentaday of bimester, ⌊dob ÷ 5⌋, 0 to 11
+  - [⬠ir](#pentadayinterquintilerange): pentaday interquintile range, Do⬠ 1 to 3, the three days between two lim
+  - [lim](#liminalinterconnectingmargin): liminal interconnecting margin, the pair of days between two ⬠ir, Do⬠ 4 and the following Do⬠ 0
 - [mip](#multiplicativeinversepair): multiplicative inverse pair, two units whose product is 1, such as b and þ, d and q, or v and ʌ
 - [n](#note): note, a specific frequency within an octave
 - [NOAA](#nationaloceanicandatmosphericadministration): [National Oceanic and Atmospheric Administration](https://www.noaa.gov), source of the General Solar Position Calculations document
