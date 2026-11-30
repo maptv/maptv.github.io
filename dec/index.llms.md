@@ -295,7 +295,7 @@ In Dec, bǎi means [hecto](https://en.wikipedia.org/wiki/Hecto-#:~:text=a%20fact
 
 Table 4
 
-The names in Tables [3](#tbl-sub) and [4](#tbl-mul) can be used on their own, just as kilo could refer to a [kilogram](https://en.wikipedia.org/wiki/Kilogram#:~:text=the%20base%20unit%20of%20mass%20in%20the%20International%20System%20of%20Units) outside of Dec. A kilogram is 1000 grams and a kebigram is 1024 grams, but Dec splits a kilogram into 15625 cubic [cz](#cz) ([cz³](#cz3)) and a kebigram into 16000 [cz³](#cz3). In [cz³](#cz3), a kilogram cannot be evenly halved and a kebigram can be evenly halved seven times: 16000 = 125 × 2⁷.
+The names in Tables [3](#tbl-sub) and [4](#tbl-mul) can be used on their own, just as kilo could refer to a [kilogram](https://en.wikipedia.org/wiki/Kilogram#:~:text=the%20base%20unit%20of%20mass%20in%20the%20International%20System%20of%20Units) ([sik](#sik)) outside of Dec. A [sik](#sik) is 1000 [grams](https://en.wikipedia.org/wiki/Gram#:~:text=a%20unit%20of%20mass%20in%20the%20International%20System%20of%20Units) ([sig](#sig)) and a kebigram is 1024 [sig](#sig), but Dec splits a [sik](#sik) into 15625 cubic [cz](#cz) ([cz³](#cz3)) and a kebigram into 16000 [cz³](#cz3). In [cz³](#cz3), a [sik](#sik) cannot be evenly halved and a kebigram can be evenly halved seven times: 16000 = 125 × 2⁷.
 
 In Dec, 1 [astronomical unit](https://en.wikipedia.org/wiki/Astronomical_unit#:~:text=length%20defined%20as-,149597870700%C2%A0m,-.%5B1) (AU) is 3.74 kilotaur ([kc](#kc)). For astronomy, Dec defines a new unit called a “parallax microturn” ([parmic](#parmic)) as 3.74 gigataur / 𝜏. A parmic is roughly equal to 2.51667 light years, 919.22 light days, or 595.239 megataur. A light beat is about 6.4755 [c](#c), which means that light can go around the Earth roughly 6.5 times per [b](#b).
 
@@ -395,9 +395,9 @@ Table 8
 
 #### 23 Grain pound ton
 
-Dec and [SI](#si) measurements of mass are based on volumes of water🌊. A [dz³](#dz3) of water weighs $1\over7$ pounds, 64 grams, or 1000 grains ([g](#g)). One [u](#u) of water weighs $1\over14$ pounds, 500 Dec [g](#g), or 32 grams. In Dec, [g](#g) is short for [*granum*](https://en.wiktionary.org/wiki/granum) and [*gutta*](https://en.wiktionary.org/wiki/gutta), the Latin words for grain and drop, respectively. Similarly, [u](#u) originates from [*uncia*](https://en.wiktionary.org/wiki/uncia), the Latin word for “a twelfth”. A pound and a US customary [avoirdupois pound](https://en.wikipedia.org/wiki/Avoirdupois#:~:text=7%2C000%20grains) are both 7000 grains. Dec keeps the count but shrinks the grain from 64.79891 to 64 milligrams, so its pound is about 1.23% lighter, just as Dec keeps 60 minutes in an hour but makes the hour a twenty-fifth of a day.
+Dec and [SI](#si) measurements of mass are based on volumes of water🌊. A [dz³](#dz3) of water weighs $1\over7$ pounds, 64 [sig](#sig), or 1000 grains ([g](#g)). One [u](#u) of water weighs $1\over14$ pounds, 500 Dec [g](#g), or 32 [sig](#sig). In Dec, [g](#g) is short for [*granum*](https://en.wiktionary.org/wiki/granum) and [*gutta*](https://en.wiktionary.org/wiki/gutta), the Latin words for grain and drop, respectively. Similarly, [u](#u) originates from [*uncia*](https://en.wiktionary.org/wiki/uncia), the Latin word for “a twelfth”. A pound and a US customary [avoirdupois pound](https://en.wikipedia.org/wiki/Avoirdupois#:~:text=7%2C000%20grains) are both 7000 grains. Dec keeps the count but shrinks the grain from 64.79891 to 64 milligrams ([msig](#msig)), so its pound is about 1.23% lighter, just as Dec keeps 60 minutes in an hour but makes the hour a twenty-fifth of a day.
 
-| [US](#us) mass unit | grain | gram |
+| [US](#us) mass unit | grain | [sig](#sig) |
 |----|----|----|
 | 0.9877 [grains](https://en.wikipedia.org/wiki/Grain_(unit)) | 1 | 0.064 |
 | 0.96 [carats](https://en.wikipedia.org/wiki/Carat_(mass)) | 3 | 0.192 |
@@ -409,11 +409,11 @@ Table 9
 
 #### 24 Body mass index (bmi)
 
-A [z³](#z3) is 1 keg. A keg of water weighs 64 kilograms or 1000 kilograins ([kg](#kg)). If [Leonardo da Vinci](https://en.wikipedia.org/wiki/Leonardo_da_Vinci#:~:text=an%20Italian%20polymath%20of%20the%20High%20Renaissance)’s [Vitruvian Man](https://en.wikipedia.org/wiki/Vitruvian_Man#:~:text=a%20drawing%20by%20the%20Italian%20Renaissance%20artist%20and%20scientist%20Leonardo%20da%20Vinci) were 4 [z](#z) tall, we could measure 1 [z](#z) from his knees to his feet or from his elbows to his fingertips. If he also weighed 1000 [kg](#kg), his [body mass index](https://en.wikipedia.org/wiki/Body_mass_index#:~:text=the%20body%20mass%20divided%20by%20the%20square%20of%20the%20body%20height) ([BMI](#bmi)) would be 62.5 [kg](#kg) per [z²](#z2) ($\text {kg}\over\text z^2$) or 25 kilograms per [sim²](#m2) ($\text {kilogram}\over\text{sim}^2$).
+A [z³](#z3) is 1 keg. A keg of water weighs 64 [sik](#sik) or 1000 kilograins ([kg](#kg)). If [Leonardo da Vinci](https://en.wikipedia.org/wiki/Leonardo_da_Vinci#:~:text=an%20Italian%20polymath%20of%20the%20High%20Renaissance)’s [Vitruvian Man](https://en.wikipedia.org/wiki/Vitruvian_Man#:~:text=a%20drawing%20by%20the%20Italian%20Renaissance%20artist%20and%20scientist%20Leonardo%20da%20Vinci) were 4 [z](#z) tall, we could measure 1 [z](#z) from his knees to his feet or from his elbows to his fingertips. If he also weighed 1000 [kg](#kg), his [body mass index](https://en.wikipedia.org/wiki/Body_mass_index#:~:text=the%20body%20mass%20divided%20by%20the%20square%20of%20the%20body%20height) ([BMI](#bmi)) would be 62.5 [kg](#kg) per [z²](#z2) ($\text {kg}\over\text z^2$) or 25 [sik](#sik) per [sim²](#m2) ($\text {sik}\over\text{sim}^2$).
 
 ![](../asset/vitruvianMan.svg) [Wikimedia](https://commons.wikimedia.org/wiki/File:Da_Vinci_Vitruve_Luc_Viatour_2.svg)
 
-A normal [BMI](#bmi) ranges from 46.25 to 62.5 $\text {kg}\over\text z^2$ or 18.5 to 25 $\text {kg}\over\text{sim}^2$. An obese person has a [BMI](#bmi) above 75 $\text {kg}\over\text z^2$ or 30 $\text {kg}\over\text{sim}^2$. Severe or morbid obesity is defined as a [BMI](#bmi) above 100 $\text {kg}\over\text z^2$ or 40 $\text {kg}\over\text{sim}^2$. A person with the weight and height selected by the range inputs below would be considered : [kg](#kg) ÷ [z²](#z2) = $\text {kg}\over\text z^2$ = kilograms ÷ [sim²](#m2) = $\text {kilograms}\over\text{sim}^2$.
+A normal [BMI](#bmi) ranges from 46.25 to 62.5 $\text {kg}\over\text z^2$ or 18.5 to 25 $\text {sik}\over\text{sim}^2$. An obese person has a [BMI](#bmi) above 75 $\text {kg}\over\text z^2$ or 30 $\text {sik}\over\text{sim}^2$. Severe or morbid obesity is defined as a [BMI](#bmi) above 100 $\text {kg}\over\text z^2$ or 40 $\text {sik}\over\text{sim}^2$. A person with the weight and height selected by the range inputs below would be considered : [kg](#kg) ÷ [z²](#z2) = $\text {kg}\over\text z^2$ = [sik](#sik) ÷ [sim²](#m2) = $\text {sik}\over\text{sim}^2$.
 
 #### 25 Centizem centimeter inch
 
@@ -594,14 +594,14 @@ In alphabetical order below, you will find a list of the [Observable](http://obs
   - [c°](#compassdegree): compass degree
   - [g°](#greenwichdegrees): Greenwich degree, a longitude in degrees East (positive) or West (negative) of the Greenwich meridian, -180 to 180
   - [h°](#huedegree): hue degree
-- [e](#egg): egg, 1000 grains, 2 ounces, 64 grams
+- [e](#egg): egg, 1000 grains, 2 ounces, 64 SI grams
 - [eot](#equationoftime): equation of time, ast − mst as a function of toy, about -9.8 to 11.4 millidays
 - [ℓ](#cubit): ell, cubit, 10/9 zem
 - [f](#foot): foot, 75 centizem, 0.75 zem, 300 millimeters
 - [G](#gig): gig, gigaturn, a billion turns
-- [g](#gutta): drop (gutta in Latin) or grain (granum in Latin), 64 microliters or 64 milligrams
-  - [kg](#kilograin): kilograin or kilodrop, 64 grams or 64 milliliters
-  - [Mg](#megagrain): megagrain or megadrop, 64 kilograms or 64 liters
+- [g](#gutta): drop (gutta in Latin) or grain (granum in Latin), 64 microliters or 64 SI milligrams
+  - [kg](#kilograin): kilograin or kilodrop, 64 SI grams or 64 milliliters
+  - [Mg](#megagrain): megagrain or megadrop, 64 SI kilograms or 64 liters
 - [h](#dechour): hour, a twenty-fifth of a day, 40 millidays, 60 minutes, 3600 seconds, 0.96 heh, 57.6 bem; written as one b25 digit
   - [heh](#hehour): Hipparchian equinoctial hour, a twenty-fourth of a day, 41.♄ millidays, 25/24 hours, 60 bem, 3600 SI seconds
 - [hex](#hexadecimal): hexadecimal, base 16
@@ -656,6 +656,9 @@ In alphabetical order below, you will find a list of the [Observable](http://obs
   - [soy](#soiofyear): soi of year
   - [sob](#soiofbimester): soi of bimester
 - [SI](#internationalsystemofunits): [International System of Units](https://en.wikipedia.org/wiki/International_System_of_Units#:~:text=the%20world%27s%20most%20widely%20used%20system%20of%20measurement)
+- [sig](#sigram): SI gram, a thousandth of an SI kilogram, 15.625 grains, 15.625 cubic centizem of water, 1000 SI milligrams
+  - [msig](#similligram): SI milligram, a thousandth of an SI gram, 1/64 grain
+- [sik](#sikilogram): SI kilogram, the base unit of mass in the International System of Units, 15.625 kilograins, 15625 cubic centizem of water, 1000 SI grams
 - [sim](#simeter): SI meter, the base unit of length in the International System of Units, 2.5 zem, 10 decimeters
 - [sol](#speedoflight): speed of light, 647.55170928 kiloomegar, 299792458 meters per second
 - [sos](#speedofsound): speed of sound at 15 degrees Celsius, 735.048 milliomegar, 326.688 meters per second, 340.3 meters per SI second
@@ -691,7 +694,7 @@ In alphabetical order below, you will find a list of the [Observable](http://obs
   - [⅒](#deciturn): dime, deciturn, a tenth of a turn, 36 degrees, 𝜏/10 or 𝜋/5 radians
   - [₥](#milliturn): mil, milliturn, a thousandth of a turn, 0.36 degrees, 𝜏/1000 or 𝜋/500 radians
 - [tzo](#timezoneoffset): time zone offset
-- [u](#ounce): ounce (uncia in Latin), 500 grains, 32 grams, 500 drops, 32 milliliters
+- [u](#ounce): ounce (uncia in Latin), 500 grains, 32 SI grams, 500 drops, 32 milliliters
 - [uto](#universaltimeoffset): universal time offset, the offset in decidays that turns a Zone 0 tod into Universal Time; a tzo is an integer uto
   - [sto](#solartimeoffset): solar time offset, any offset added to a Zone 0 tod, written after the tod as tod-offset; represents a single longitude, whereas a tzo is one of the 10 single-digit offsets of the Dec time zones
 - [UTC](#coordinateduniversaltime): [Coordinated Universal Time](https://en.wikipedia.org/wiki/Coordinated_Universal_Time#:~:text=the%20primary%20time%20standard%20globally%20used%20to%20regulate%20clocks%20and%20time)

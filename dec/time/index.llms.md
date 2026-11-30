@@ -1020,14 +1020,14 @@ When provided with [`nature.csl`](https://github.com/citation-style-language/sty
   - [c°](#compassdegree): compass degree
   - [g°](#greenwichdegrees): Greenwich degree, a longitude in degrees East (positive) or West (negative) of the Greenwich meridian, -180 to 180
   - [h°](#huedegree): hue degree
-- [e](#egg): egg, 1000 grains, 2 ounces, 64 grams
+- [e](#egg): egg, 1000 grains, 2 ounces, 64 SI grams
 - [eot](#equationoftime): equation of time, ast − mst as a function of toy, about -9.8 to 11.4 millidays
 - [ℓ](#cubit): ell, cubit, 10/9 zem
 - [f](#foot): foot, 75 centizem, 0.75 zem, 300 millimeters
 - [G](#gig): gig, gigaturn, a billion turns
-- [g](#gutta): drop (gutta in Latin) or grain (granum in Latin), 64 microliters or 64 milligrams
-  - [kg](#kilograin): kilograin or kilodrop, 64 grams or 64 milliliters
-  - [Mg](#megagrain): megagrain or megadrop, 64 kilograms or 64 liters
+- [g](#gutta): drop (gutta in Latin) or grain (granum in Latin), 64 microliters or 64 SI milligrams
+  - [kg](#kilograin): kilograin or kilodrop, 64 SI grams or 64 milliliters
+  - [Mg](#megagrain): megagrain or megadrop, 64 SI kilograms or 64 liters
 - [h](#dechour): hour, a twenty-fifth of a day, 40 millidays, 60 minutes, 3600 seconds, 0.96 heh, 57.6 bem; written as one b25 digit
   - [heh](#hehour): Hipparchian equinoctial hour, a twenty-fourth of a day, 41.♄ millidays, 25/24 hours, 60 bem, 3600 SI seconds
 - [hex](#hexadecimal): hexadecimal, base 16
@@ -1082,6 +1082,9 @@ When provided with [`nature.csl`](https://github.com/citation-style-language/sty
   - [soy](#soiofyear): soi of year
   - [sob](#soiofbimester): soi of bimester
 - [SI](#internationalsystemofunits): [International System of Units](https://en.wikipedia.org/wiki/International_System_of_Units#:~:text=the%20world%27s%20most%20widely%20used%20system%20of%20measurement)
+- [sig](#sigram): SI gram, a thousandth of an SI kilogram, 15.625 grains, 15.625 cubic centizem of water, 1000 SI milligrams
+  - [msig](#similligram): SI milligram, a thousandth of an SI gram, 1/64 grain
+- [sik](#sikilogram): SI kilogram, the base unit of mass in the International System of Units, 15.625 kilograins, 15625 cubic centizem of water, 1000 SI grams
 - [sim](#simeter): SI meter, the base unit of length in the International System of Units, 2.5 zem, 10 decimeters
 - [sol](#speedoflight): speed of light, 647.55170928 kiloomegar, 299792458 meters per second
 - [sos](#speedofsound): speed of sound at 15 degrees Celsius, 735.048 milliomegar, 326.688 meters per second, 340.3 meters per SI second
@@ -1117,7 +1120,7 @@ When provided with [`nature.csl`](https://github.com/citation-style-language/sty
   - [⅒](#deciturn): dime, deciturn, a tenth of a turn, 36 degrees, 𝜏/10 or 𝜋/5 radians
   - [₥](#milliturn): mil, milliturn, a thousandth of a turn, 0.36 degrees, 𝜏/1000 or 𝜋/500 radians
 - [tzo](#timezoneoffset): time zone offset
-- [u](#ounce): ounce (uncia in Latin), 500 grains, 32 grams, 500 drops, 32 milliliters
+- [u](#ounce): ounce (uncia in Latin), 500 grains, 32 SI grams, 500 drops, 32 milliliters
 - [uto](#universaltimeoffset): universal time offset, the offset in decidays that turns a Zone 0 tod into Universal Time; a tzo is an integer uto
   - [sto](#solartimeoffset): solar time offset, any offset added to a Zone 0 tod, written after the tod as tod-offset; represents a single longitude, whereas a tzo is one of the 10 single-digit offsets of the Dec time zones
 - [UTC](#coordinateduniversaltime): [Coordinated Universal Time](https://en.wikipedia.org/wiki/Coordinated_Universal_Time#:~:text=the%20primary%20time%20standard%20globally%20used%20to%20regulate%20clocks%20and%20time)

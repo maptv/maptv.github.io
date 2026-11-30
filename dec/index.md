@@ -2389,8 +2389,17 @@ The names in Tables <a href="#tbl-sub" class="quarto-xref">3</a> and
 <a href="#tbl-mul" class="quarto-xref">4</a> can be used on their own,
 just as kilo could refer to a
 [kilogram](https://en.wikipedia.org/wiki/Kilogram#:~:text=the%20base%20unit%20of%20mass%20in%20the%20International%20System%20of%20Units)
-outside of Dec. A kilogram is 1000 grams and a kebigram is 1024 grams,
-but Dec splits a kilogram into 15625 cubic
+(<a href="#sik" id="sikilogram" class="tool" data-bs-toggle="tooltip"
+data-bs-title="SI kilogram">sik</a>) outside of Dec. A
+<a href="#sik" class="tool" data-bs-toggle="tooltip"
+data-bs-title="SI kilogram">sik</a> is 1000
+[grams](https://en.wikipedia.org/wiki/Gram#:~:text=a%20unit%20of%20mass%20in%20the%20International%20System%20of%20Units)
+(<a href="#sig" id="sigram" class="tool" data-bs-toggle="tooltip"
+data-bs-title="SI grams">sig</a>) and a kebigram is 1024
+<a href="#sig" class="tool" data-bs-toggle="tooltip"
+data-bs-title="SI grams">sig</a>, but Dec splits a
+<a href="#sik" class="tool" data-bs-toggle="tooltip"
+data-bs-title="SI kilogram">sik</a> into 15625 cubic
 <a href="#cz" class="tool" data-bs-toggle="tooltip"
 data-bs-title="centizem">cz</a>
 (<a href="#cz3" id="cubiccentizem" class="tool" data-bs-toggle="tooltip"
@@ -2398,9 +2407,10 @@ data-bs-title="cubic centizem">cz<sup>3</sup></a>) and a kebigram into
 16000 <a href="#cz3" class="tool" data-bs-toggle="tooltip"
 data-bs-title="cubic centizem">cz<sup>3</sup></a>. In
 <a href="#cz3" class="tool" data-bs-toggle="tooltip"
-data-bs-title="cubic centizem">cz<sup>3</sup></a>, a kilogram cannot be
-evenly halved and a kebigram can be evenly halved seven times: 16000 =
-125 × 2<sup>7</sup>.
+data-bs-title="cubic centizem">cz<sup>3</sup></a>, a
+<a href="#sik" class="tool" data-bs-toggle="tooltip"
+data-bs-title="SI kilogram">sik</a> cannot be evenly halved and a
+kebigram can be evenly halved seven times: 16000 = 125 × 2<sup>7</sup>.
 
 In Dec, 1 [astronomical
 unit](https://en.wikipedia.org/wiki/Astronomical_unit#:~:text=length%20defined%20as-,149597870700%C2%A0m,-.%5B1)
@@ -3057,13 +3067,16 @@ data-bs-title="International System of Units">SI</a> measurements of
 mass are based on volumes of water🌊. A
 <a href="#dz3" class="tool" data-bs-toggle="tooltip"
 data-bs-title="cubic decizem">dz³</a> of water weighs $1\over7$ pounds,
-64 grams, or 1000 grains
+64 <a href="#sig" class="tool" data-bs-toggle="tooltip"
+data-bs-title="SI grams">sig</a>, or 1000 grains
 (<a href="#g" id="grain" class="tool" data-bs-toggle="tooltip"
 data-bs-title="grain">g</a>). One
 <a href="#u" class="tool" data-bs-toggle="tooltip"
 data-bs-title="ounce">u</a> of water weighs $1\over14$ pounds, 500 Dec
 <a href="#g" class="tool" data-bs-toggle="tooltip"
-data-bs-title="grains">g</a>, or 32 grams. In Dec,
+data-bs-title="grains">g</a>, or 32
+<a href="#sig" class="tool" data-bs-toggle="tooltip"
+data-bs-title="SI grams">sig</a>. In Dec,
 <a href="#g" class="tool" data-bs-toggle="tooltip"
 data-bs-title="grains">g</a> is short for
 [*granum*](https://en.wiktionary.org/wiki/granum) and
@@ -3075,9 +3088,12 @@ data-bs-title="ounce">u</a> originates from
 twelfth”. A pound and a US customary [avoirdupois
 pound](https://en.wikipedia.org/wiki/Avoirdupois#:~:text=7%2C000%20grains)
 are both 7000 grains. Dec keeps the count but shrinks the grain from
-64.79891 to 64 milligrams, so its pound is about 1.23% lighter, just as
-Dec keeps 60 minutes in an hour but makes the hour a twenty-fifth of a
-day.
+64.79891 to 64 <span class="tool" data-bs-toggle="tooltip"
+data-bs-title="thousandths of an SI gram">milligrams</span>
+(<a href="#msig" id="similligram" class="tool" data-bs-toggle="tooltip"
+data-bs-title="SI milligrams">msig</a>), so its pound is about 1.23%
+lighter, just as Dec keeps 60 minutes in an hour but makes the hour a
+twenty-fifth of a day.
 
 <table>
 <colgroup>
@@ -3090,7 +3106,8 @@ day.
 <th><a href="#us" class="bold tool" data-bs-toggle="tooltip"
 data-bs-title="United States">US</a> mass unit</th>
 <th>grain</th>
-<th>gram</th>
+<th><a href="#sig" class="bold tool" data-bs-toggle="tooltip"
+data-bs-title="SI grams">sig</a></th>
 </tr>
 </thead>
 <tbody>
@@ -3131,9 +3148,9 @@ href="https://en.wikipedia.org/wiki/Short_ton">tons</a></td>
 
 A <a href="#z3" class="tool" data-bs-toggle="tooltip"
 data-bs-title="cubic zem">z³</a> is 1 keg. A keg of water weighs 64
-<span class="tool" data-bs-toggle="tooltip"
-data-bs-title="thousands of grams">kilograms</span> or 1000
-<span class="tool" data-bs-toggle="tooltip"
+<a href="#sik" class="tool" data-bs-toggle="tooltip"
+data-bs-title="SI kilograms">sik</a> or 1000 <span class="tool"
+data-bs-toggle="tooltip"
 data-bs-title="thousands of grains">kilograins</span>
 (<a href="#kg" id="kilograin" class="tool" data-bs-toggle="tooltip"
 data-bs-title="kilograins">kg</a>). If [Leonardo da
@@ -3154,10 +3171,10 @@ data-bs-title="body mass index">BMI</a>) would be 62.5
 data-bs-title="kilograins">kg</a> per
 <a href="#z2" class="tool" data-bs-toggle="tooltip"
 data-bs-title="square zem">z²</a> ($\text {kg}\over\text z^2$) or 25
-kilograms per
+<a href="#sik" class="tool" data-bs-toggle="tooltip"
+data-bs-title="SI kilograms">sik</a> per
 <a href="#m2" id="squaremeter" class="tool" data-bs-toggle="tooltip"
-data-bs-title="square meters">sim²</a>
-($\text {kilogram}\over\text{sim}^2$).
+data-bs-title="square meters">sim²</a> ($\text {sik}\over\text{sim}^2$).
 
 <div class="column-margin" data-fig-align="center"
 style="text-align:center;">
@@ -3169,25 +3186,26 @@ style="text-align:center;">
 
 A normal <a href="#bmi" class="tool" data-bs-toggle="tooltip"
 data-bs-title="body mass index">BMI</a> ranges from 46.25 to 62.5
-$\text {kg}\over\text z^2$ or 18.5 to 25 $\text {kg}\over\text{sim}^2$.
+$\text {kg}\over\text z^2$ or 18.5 to 25 $\text {sik}\over\text{sim}^2$.
 An obese person has a
 <a href="#bmi" class="tool" data-bs-toggle="tooltip"
 data-bs-title="body mass index">BMI</a> above 75
-$\text {kg}\over\text z^2$ or 30 $\text {kg}\over\text{sim}^2$. Severe
+$\text {kg}\over\text z^2$ or 30 $\text {sik}\over\text{sim}^2$. Severe
 or morbid obesity is defined as a
 <a href="#bmi" class="tool" data-bs-toggle="tooltip"
 data-bs-title="body mass index">BMI</a> above 100
-$\text {kg}\over\text z^2$ or 40 $\text {kg}\over\text{sim}^2$. A person
-with the weight and height selected by the range inputs below would be
-considered ${bmiStr}: ${kgrains}
+$\text {kg}\over\text z^2$ or 40 $\text {sik}\over\text{sim}^2$. A
+person with the weight and height selected by the range inputs below
+would be considered ${bmiStr}: ${kgrains}
 <a href="#kg" class="tool" data-bs-toggle="tooltip"
 data-bs-title="kilograins">kg</a> ÷ ${zem2}
 <a href="#z2" class="tool" data-bs-toggle="tooltip"
 data-bs-title="square zem">z²</a> = ${bmi} $\text {kg}\over\text z^2$ =
-${kgrams} kilograms ÷ ${meter2}
+${kgrams} <a href="#sik" class="tool" data-bs-toggle="tooltip"
+data-bs-title="SI kilograms">sik</a> ÷ ${meter2}
 <a href="#m2" class="tool" data-bs-toggle="tooltip"
 data-bs-title="square meters">sim²</a> = ${bmim2}
-$\text {kilograms}\over\text{sim}^2$.
+$\text {sik}\over\text{sim}^2$.
 
 ``` {ojs}
 //| echo: false
@@ -4000,7 +4018,7 @@ videos](https://observablehq.com/resource-center#videos).
     longitude in degrees East (positive) or West (negative) of the
     Greenwich meridian, -180 to 180
   - <a href="#huedegree" id="hdeg">h°</a>: hue degree
-- <a href="#egg" id="e">e</a>: egg, 1000 grains, 2 ounces, 64 grams
+- <a href="#egg" id="e">e</a>: egg, 1000 grains, 2 ounces, 64 SI grams
 - <a href="#equationoftime" id="eot">eot</a>: equation of time, ast −
   mst as a function of toy, about -9.8 to 11.4 millidays
 - <a href="#cubit" id="ell">ℓ</a>: ell, cubit, 10/9 zem
@@ -4008,10 +4026,10 @@ videos](https://observablehq.com/resource-center#videos).
   millimeters
 - <a href="#gig" id="G">G</a>: gig, gigaturn, a billion turns
 - <a href="#gutta" id="g">g</a>: drop (gutta in Latin) or grain (granum
-  in Latin), 64 microliters or 64 milligrams
-  - <a href="#kilograin" id="kg">kg</a>: kilograin or kilodrop, 64 grams
-    or 64 milliliters
-  - <a href="#megagrain" id="Mg">Mg</a>: megagrain or megadrop, 64
+  in Latin), 64 microliters or 64 SI milligrams
+  - <a href="#kilograin" id="kg">kg</a>: kilograin or kilodrop, 64 SI
+    grams or 64 milliliters
+  - <a href="#megagrain" id="Mg">Mg</a>: megagrain or megadrop, 64 SI
     kilograms or 64 liters
 - <a href="#dechour" id="h">h</a>: hour, a twenty-fifth of a day, 40
   millidays, 60 minutes, 3600 seconds, 0.96 heh, 57.6 bem; written as
@@ -4145,6 +4163,14 @@ videos](https://observablehq.com/resource-center#videos).
 - <a href="#internationalsystemofunits" id="si">SI</a>: [International
   System of
   Units](https://en.wikipedia.org/wiki/International_System_of_Units#:~:text=the%20world%27s%20most%20widely%20used%20system%20of%20measurement)
+- <a href="#sigram" id="sig">sig</a>: SI gram, a thousandth of an SI
+  kilogram, 15.625 grains, 15.625 cubic centizem of water, 1000 SI
+  milligrams
+  - <a href="#similligram" id="msig">msig</a>: SI milligram, a
+    thousandth of an SI gram, 1/64 grain
+- <a href="#sikilogram" id="sik">sik</a>: SI kilogram, the base unit of
+  mass in the International System of Units, 15.625 kilograins, 15625
+  cubic centizem of water, 1000 SI grams
 - <a href="#simeter" id="sim">sim</a>: SI meter, the base unit of length
   in the International System of Units, 2.5 zem, 10 decimeters
 - <a href="#speedoflight" id="sol">sol</a>: speed of light, 647.55170928
@@ -4224,7 +4250,7 @@ videos](https://observablehq.com/resource-center#videos).
     thousandth of a turn, 0.36 degrees, 𝜏/1000 or 𝜋/500 radians
 - <a href="#timezoneoffset" id="tzo">tzo</a>: time zone offset
 - <a href="#ounce" id="u">u</a>: ounce (uncia in Latin), 500 grains, 32
-  grams, 500 drops, 32 milliliters
+  SI grams, 500 drops, 32 milliliters
 - <a href="#universaltimeoffset" id="uto">uto</a>: universal time
   offset, the offset in decidays that turns a Zone 0 tod into Universal
   Time; a tzo is an integer uto

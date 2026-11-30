@@ -12,9 +12,9 @@ Introducing Dec, a measurement system, which uses turns instead of months, weeks
 
 |            |             |
 |------------|-------------|
-| Word Count | 9,686 words |
+| Word Count | 9,730 words |
 
-1796019884
+1796075234
 
 ![](../asset/cal16.svg)
 

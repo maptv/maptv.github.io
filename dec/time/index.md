@@ -4882,7 +4882,7 @@ additional files or configuration. A Quarto output file can have both a
     longitude in degrees East (positive) or West (negative) of the
     Greenwich meridian, -180 to 180
   - <a href="#huedegree" id="hdeg">h°</a>: hue degree
-- <a href="#egg" id="e">e</a>: egg, 1000 grains, 2 ounces, 64 grams
+- <a href="#egg" id="e">e</a>: egg, 1000 grains, 2 ounces, 64 SI grams
 - <a href="#equationoftime" id="eot">eot</a>: equation of time, ast −
   mst as a function of toy, about -9.8 to 11.4 millidays
 - <a href="#cubit" id="ell">ℓ</a>: ell, cubit, 10/9 zem
@@ -4890,10 +4890,10 @@ additional files or configuration. A Quarto output file can have both a
   millimeters
 - <a href="#gig" id="G">G</a>: gig, gigaturn, a billion turns
 - <a href="#gutta" id="g">g</a>: drop (gutta in Latin) or grain (granum
-  in Latin), 64 microliters or 64 milligrams
-  - <a href="#kilograin" id="kg">kg</a>: kilograin or kilodrop, 64 grams
-    or 64 milliliters
-  - <a href="#megagrain" id="Mg">Mg</a>: megagrain or megadrop, 64
+  in Latin), 64 microliters or 64 SI milligrams
+  - <a href="#kilograin" id="kg">kg</a>: kilograin or kilodrop, 64 SI
+    grams or 64 milliliters
+  - <a href="#megagrain" id="Mg">Mg</a>: megagrain or megadrop, 64 SI
     kilograms or 64 liters
 - <a href="#dechour" id="h">h</a>: hour, a twenty-fifth of a day, 40
   millidays, 60 minutes, 3600 seconds, 0.96 heh, 57.6 bem; written as
@@ -5027,6 +5027,14 @@ additional files or configuration. A Quarto output file can have both a
 - <a href="#internationalsystemofunits" id="si">SI</a>: [International
   System of
   Units](https://en.wikipedia.org/wiki/International_System_of_Units#:~:text=the%20world%27s%20most%20widely%20used%20system%20of%20measurement)
+- <a href="#sigram" id="sig">sig</a>: SI gram, a thousandth of an SI
+  kilogram, 15.625 grains, 15.625 cubic centizem of water, 1000 SI
+  milligrams
+  - <a href="#similligram" id="msig">msig</a>: SI milligram, a
+    thousandth of an SI gram, 1/64 grain
+- <a href="#sikilogram" id="sik">sik</a>: SI kilogram, the base unit of
+  mass in the International System of Units, 15.625 kilograins, 15625
+  cubic centizem of water, 1000 SI grams
 - <a href="#simeter" id="sim">sim</a>: SI meter, the base unit of length
   in the International System of Units, 2.5 zem, 10 decimeters
 - <a href="#speedoflight" id="sol">sol</a>: speed of light, 647.55170928
@@ -5106,7 +5114,7 @@ additional files or configuration. A Quarto output file can have both a
     thousandth of a turn, 0.36 degrees, 𝜏/1000 or 𝜋/500 radians
 - <a href="#timezoneoffset" id="tzo">tzo</a>: time zone offset
 - <a href="#ounce" id="u">u</a>: ounce (uncia in Latin), 500 grains, 32
-  grams, 500 drops, 32 milliliters
+  SI grams, 500 drops, 32 milliliters
 - <a href="#universaltimeoffset" id="uto">uto</a>: universal time
   offset, the offset in decidays that turns a Zone 0 tod into Universal
   Time; a tzo is an integer uto
