@@ -168,7 +168,7 @@ updated as new preferences come up; don't let it grow into a changelog.
   second (1/90000 d). Don't use `bes`, and don't distinguish seconds with and without leap
   seconds: Dec handles leap seconds with offsets. `hms`, `hod`, `moh` still mean the
   conventional triplet.
-- Symbols: the turn is lowercase `t` (link text `[t](#T)`; the anchor stays `#T`). Its
+- Symbols: the turn is lowercase `t` (`[t](#t)`, anchor `#t`). Its
   inverse is written `[ꓕ]{.invt}`: `.invt` (in `asset/style.css`) displays a lowercase t
   flipped upside down with `scale: 1 -1` (not rotated) but copies as `ꓕ`. The orthodrome
   meter (om, a decazem, 10 z = 4 sim, 1e-7 t) is `ॐ` with `.mono`, drawn from the FreeMono

@@ -169,7 +169,7 @@
     - [lah](#lightarchalf){#lah}: light arc half, law/2, the time from sunrise to solar noon or from solar noon to sunset
     - [naw](#nightarcwhole){#naw}: night arc whole, the time from sunset to sunrise, 1 &minus; law
     - [nah](#nightarchalf){#nah}: night arc half, naw/2, the time from sunset to solar midnight or from solar midnight to sunrise
-- [t](#turn){#T}: turn, 360 degrees, 𝜏 or 2𝜋 radians; as a dimension, shared by quantities measured in turns, such as days (d) and omegar (v)
+- [t](#turn){#t}: turn, 360 degrees, 𝜏 or 2𝜋 radians; as a dimension, shared by quantities measured in turns, such as days (d) and omegar (v)
     - [[ꓕ]{.invt}](#inverseturn){#inverset .big}: inverse turn, 1/t, a lowercase t flipped upside down, the dimension shared by quotidie, perbeat, and upsilonr
     - [&cent;](#centiturn){#ct .mono}: cent, centiturn, a hundredth of a turn, 3.6 degrees, 𝜏/100 or 𝜋/50 radians
     - [⅒](#deciturn){#dt .iosevka}: dime, deciturn, a tenth of a turn, 36 degrees, 𝜏/10 or 𝜋/5 radians
