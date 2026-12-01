@@ -188,7 +188,8 @@ mjx-utext[variant="normal"], mjx-utext[variant="bold"] {
    surrounding font, but copies as ꓕ (U+A4D5). The ::before t is generated
    content, which isn't selected or copied; the real ꓕ sits in a zero-width
    second grid column, transparent and clipped, so it takes no space but
-   is still in the text. Rotating the t about the middle of its line box
+   is still in the text. Flipping the t vertically (scale: 1 -1) about the
+   middle of its line box inverts it without mirroring it left to right and
    leaves it on the baseline, like ꓕ. clip, unlike hidden, keeps the
    grid's baseline aligned with the text. */
 .invt {
@@ -200,7 +201,7 @@ mjx-utext[variant="normal"], mjx-utext[variant="bold"] {
 .invt::before {
   content: "t";
   display: inline-block;
-  transform: rotate(180deg);
+  scale: 1 -1;
   -webkit-text-fill-color: currentColor;
 }
 

@@ -168,10 +168,11 @@ updated as new preferences come up; don't let it grow into a changelog.
   second (1/90000 d). Don't use `bes`, and don't distinguish seconds with and without leap
   seconds: Dec handles leap seconds with offsets. `hms`, `hod`, `moh` still mean the
   conventional triplet.
-- Symbols: the turn is `T`. Its inverse is written `[ꓕ]{.invt}`: `.invt` (in
-  `asset/style.css`) displays an upside-down lowercase t but copies as `ꓕ`. The orthodrome
-  meter (om, a decazem, 10 z = 4 sim, 1e-7 T) is `ॐ` with `.mono`, drawn from the FreeMono
-  subset family `FreeMonoSym`, which also has the pent symbol `⬠` (U+2B20, 5 T, from
+- Symbols: the turn is lowercase `t` (`[t](#t)`, anchor `#t`). Its
+  inverse is written `[ꓕ]{.invt}`: `.invt` (in `asset/style.css`) displays a lowercase t
+  flipped upside down with `scale: 1 -1` (not rotated) but copies as `ꓕ`. The orthodrome
+  meter (om, a decazem, 10 z = 4 sim, 1e-7 t) is `ॐ` with `.mono`, drawn from the FreeMono
+  subset family `FreeMonoSym`, which also has the pent symbol `⬠` (U+2B20, 5 t, from
   FreeMono Bold for thicker strokes). A pentaday is ⬠, never p, and so are its acronyms:
   ⬠ox, ⬠ob, ⬠ir, do⬠ (ids stay `#p`, `#pox`, `#pob`, `#pir`, `#dop`). The sim comes from a quarter orthodrome, the zem from a tenth of one. The turn submultiples
   are dime `⅒`, cent `¢`, and mil `₥` (never "mill"); `₥` always gets `.mono`, and `⅒`
