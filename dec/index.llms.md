@@ -120,7 +120,7 @@ In [Slovak](https://sk.wikipedia.org/wiki/Zem)🇸🇰, [zem](#z) means Earth. T
 
 #### 9 Airplane cruising speed
 
-To travel fast enough for a perpetual sunset, we would need to be able to [sustain](https://en.wikipedia.org/wiki/Supercruise#:~:text=sustained%20supersonic%20flight) [supersonic](https://en.wikipedia.org/wiki/Supersonic_speed#:~:text=the%20speed%20of%20an%20object%20that%20exceeds%20the%20speed%20of%20sound) flight. The [speed of sound](https://en.wikipedia.org/wiki/Speed_of_sound#:~:text=the%20distance%20travelled%20per%20unit%20of%20time%20by%20a%20sound%20wave)🔊([sos](#sos)) at 15[°](#deg) [Celsius](https://en.wikipedia.org/wiki/Celsius#:~:text=the%20unit%20of%20temperature%20on%20the%20Celsius%20temperature%20scale) and 1 [standard atmosphere](https://en.wikipedia.org/wiki/Standard_atmosphere_(unit)#:~:text=a%20unit%20of%20pressure%20defined%20as%20101325%20Pa) is roughly 0.735048 [v](#v) or Mach 1. [Mach numbers](https://en.wikipedia.org/wiki/Mach_number) are relative to the [sos](#sos), which varies greatly by air temperature and pressure. The [cruising](https://en.wikipedia.org/wiki/Cruise_%28aeronautics%29#:~:text=phase%20of%20aircraft%20flight%20from%20when%20the%20aircraft%20levels%20off%20after%20a%20climb) speed of a [Boeing 747](https://en.wikipedia.org/wiki/Boeing_747#:~:text=sweep%2C%20allowing%20a-,Mach%C2%A00.85,-%28490%C2%A0kn;%20900) is about 0.54 [v](#v) or roughly Mach 0.85.
+To travel fast enough for a perpetual sunset, we would need to be able to [sustain](https://en.wikipedia.org/wiki/Supercruise#:~:text=sustained%20supersonic%20flight) [supersonic](https://en.wikipedia.org/wiki/Supersonic_speed#:~:text=the%20speed%20of%20an%20object%20that%20exceeds%20the%20speed%20of%20sound) flight. The [speed of sound](https://en.wikipedia.org/wiki/Speed_of_sound#:~:text=the%20distance%20travelled%20per%20unit%20of%20time%20by%20a%20sound%20wave)🔊([sos](#sos)) at 15 [degrees Celsius](https://en.wikipedia.org/wiki/Celsius#:~:text=the%20unit%20of%20temperature%20on%20the%20Celsius%20temperature%20scale) ([°C](#degc)) and 1 [standard atmosphere](https://en.wikipedia.org/wiki/Standard_atmosphere_(unit)#:~:text=a%20unit%20of%20pressure%20defined%20as%20101325%20Pa) is roughly 0.735048 [v](#v) or Mach 1. [Mach numbers](https://en.wikipedia.org/wiki/Mach_number) are relative to the [sos](#sos), which varies greatly by air temperature and pressure. The [cruising](https://en.wikipedia.org/wiki/Cruise_%28aeronautics%29#:~:text=phase%20of%20aircraft%20flight%20from%20when%20the%20aircraft%20levels%20off%20after%20a%20climb) speed of a [Boeing 747](https://en.wikipedia.org/wiki/Boeing_747#:~:text=sweep%2C%20allowing%20a-,Mach%C2%A00.85,-%28490%C2%A0kn;%20900) is about 0.54 [v](#v) or roughly Mach 0.85.
 
 The highway🛣️speed of a car🚗is approximately tenfold slower than the cruising speed of an airplane️. If we are driving on a highway at a speed of 50 [mv](#mv) and our exit is 1000 [z](#z) away, we will have 20 centimillidays ([cmd](#cmd)) until we have to exit the highway️. To ensure we do not miss our exit, we can periodically check a countdown of the remaining [z](#z): .
 
@@ -291,15 +291,15 @@ In Dec, bǎi means [hecto](https://en.wikipedia.org/wiki/Hecto-#:~:text=a%20fact
 | [kilo](https://en.wikipedia.org/wiki/Kilo-#:~:text=multiplication%20by%20one%20thousand) | [k](#k) | 1000 |
 | [bǎi](https://en.wikipedia.org/wiki/Korean_birthday_celebrations#Baek_Il_%28%EB%B0%B1%EC%9D%BC%29:~:text=day%20celebration%29.%20The-,100th%20day%20celebration,-originates%20from%20a) | [ﾲ](#baekil) | 100 |
 | [xún](https://en.wikipedia.org/wiki/Chinese_calendar#:~:text=into%20nine%2D%20or-,ten%2Dday%20weeks,-known%20as%20x%C3%BAn) | [x](#x) | 10 |
-| [pent](https://en.wikipedia.org/wiki/Numeral_prefix#Table_of_number_prefixes_in_English:~:text=%5B18%5D-,penta,-%2D) | [p](#p) | 5 |
+| [pent](https://en.wikipedia.org/wiki/Numeral_prefix#Table_of_number_prefixes_in_English:~:text=%5B18%5D-,penta,-%2D) | [⬠](#p) | 5 |
 
 Table 4
 
-The names in Tables [3](#tbl-sub) and [4](#tbl-mul) can be used on their own, just as kilo could refer to a [kilogram](https://en.wikipedia.org/wiki/Kilogram#:~:text=the%20base%20unit%20of%20mass%20in%20the%20International%20System%20of%20Units) outside of Dec. A kilogram is 1000 grams and a kebigram is 1024 grams, but Dec splits a kilogram into 15625 cubic [cz](#cz) ([cz³](#cz3)) and a kebigram into 16000 [cz³](#cz3). In [cz³](#cz3), a kilogram cannot be evenly halved and a kebigram can be evenly halved seven times: 16000 = 125 × 2⁷.
+The names in Tables [3](#tbl-sub) and [4](#tbl-mul) can be used on their own, just as kilo could refer to a [kilogram](https://en.wikipedia.org/wiki/Kilogram#:~:text=the%20base%20unit%20of%20mass%20in%20the%20International%20System%20of%20Units) ([sik](#sik)) outside of Dec. A [sik](#sik) is 1000 [grams](https://en.wikipedia.org/wiki/Gram#:~:text=a%20unit%20of%20mass%20in%20the%20International%20System%20of%20Units) ([sig](#sig)) and a kebigram is 1024 [sig](#sig), but Dec splits a [sik](#sik) into 15625 cubic [cz](#cz) ([cz³](#cz3)) and a kebigram into 16000 [cz³](#cz3). In [cz³](#cz3), a [sik](#sik) cannot be evenly halved and a kebigram can be evenly halved seven times: 16000 = 125 × 2⁷.
 
-In Dec, 1 [astronomical unit](https://en.wikipedia.org/wiki/Astronomical_unit#:~:text=length%20defined%20as-,149597870700%C2%A0m,-.%5B1) (AU) is 3.74 kilotaur ([kc](#kc)). For astronomy, Dec defines a new unit called a “parallax microturn” ([parmic](#parmic)) as 3.74 gigataur / 𝜏. A parmic is roughly equal to 2.51667 light years, 919.22 light days, or 595.239 megataur. A light beat is about 6.4755 [c](#c), which means that light can go around the Earth roughly 6.5 times per [b](#b).
+In Dec, 1 [astronomical unit](https://en.wikipedia.org/wiki/Astronomical_unit#:~:text=length%20defined%20as-,149597870700%C2%A0m,-.%5B1) is 3.74 kilotaur ([kc](#kc)). For astronomy, Dec defines a new unit called a “parallax microturn” ([parmic](#parmic)) as 3.74 [gc](#gc) / 𝜏. A parmic is roughly equal to 2.51667 light years, 919.22 light days, or 595.239 megataur. A light beat is about 6.4755 [c](#c), which means that light can go around the Earth roughly 6.5 times per [b](#b).
 
-The average distance from the Earth to the Moon is about 9.6 [c](#c). Light can travel twice that distance in roughly 3 [b](#b), but would need about 3 [md](#md) for the shortest possible round trip between Earth and Venus. The approximate distance from Earth to [Proxima Centauri b](https://en.wikipedia.org/wiki/Proxima_Centauri_b#:~:text=an%20exoplanet%20orbiting%20within%20the%20habitable%20zone%20of%20the%20red%20dwarf%20star%20Proxima%20Centauri%20in%20the%20constellation%20Centaurus), the nearest potentially [habitable planet](https://en.wikipedia.org/wiki/Planetary_habitability#:~:text=potential%20to%20develop%20and%20sustain%20an%20environment%20hospitable%20to%20life), is 1 gigataur, 1.68 [parmic](#parmic), or 4.228 light years.
+The average distance from the Earth to the Moon is about 9.6 [c](#c). Light can travel twice that distance in roughly 3 [b](#b), but would need about 3 [md](#md) for the shortest possible round trip between Earth and Venus. The approximate distance from Earth to [Proxima Centauri b](https://en.wikipedia.org/wiki/Proxima_Centauri_b#:~:text=an%20exoplanet%20orbiting%20within%20the%20habitable%20zone%20of%20the%20red%20dwarf%20star%20Proxima%20Centauri%20in%20the%20constellation%20Centaurus), the nearest potentially [habitable planet](https://en.wikipedia.org/wiki/Planetary_habitability#:~:text=potential%20to%20develop%20and%20sustain%20an%20environment%20hospitable%20to%20life), is 1 [gc](#gc), 1.68 [parmic](#parmic), or 4.228 light years.
 
 The [angular diameter](https://en.wikipedia.org/wiki/Angular_diameter#:~:text=how%20large%20a%20sphere%20or%20a%20circle%20appears) of an object is how wide it appears from a distance. In turns, it is about the diameter of the object divided by 𝜏 times its distance, as shown in [Equation 12](#eq-angdiam). The Sun is roughly 400 times wider than the Moon, 34.8 [c](#c) versus 86.9 [mc](#mc), but also roughly 400 times farther away, 3.74 [kc](#kc) versus 9.6 [c](#c). As a result, the Sun☀️and the Moon🌕appear almost the same size in the sky: on average, about 1.48 [₥](#mt) for the Sun and 1.44 [₥](#mt) for the Moon, about 50 times the angular resolution of the human eye👁️, which is roughly 30 [µ](#ud). Over a year, the Sun ranges from 1.46 to 1.51 [₥](#mt), whereas the Moon ranges from 1.36 to 1.55 [₥](#mt) as its distance from the Earth changes. A [solar eclipse](https://en.wikipedia.org/wiki/Solar_eclipse#:~:text=Types) is total when the Moon appears larger than the Sun and annular when it appears smaller.
 
@@ -372,7 +372,7 @@ Table 7
 
 #### 22 Drop wineglass keg
 
-[US](#us) tridimensional (3D) volume units tend to scale by [powers of two](https://en.wikipedia.org/wiki/Power_of_two#:~:text=a%20number%20of%20the%20form%202n%20where%20n%20is%20an%20integer). A cubic (cu.) decizem ([dz³](#dz3)) is like a double shot, either of espresso☕️or of liquor🥃, and is equal to 1 cu. nanotaur ([nc³](#nc3)), 1 wineglass (🍷glass), 2 ounces ([u](#u)), 4 tablespoons (table🥄), 64 cu. centimeters ([csim³](#cm3)), 64 milliliters ([mL](#mL)), 1000 drops ([g](#g)), or 1000 cu. centizem ([cz³](#cz3)).
+[US](#us) tridimensional (3D) volume units tend to scale by [powers of two](https://en.wikipedia.org/wiki/Power_of_two#:~:text=a%20number%20of%20the%20form%202n%20where%20n%20is%20an%20integer). A cubic (cu.) decizem ([dz³](#dz3)) is like a double shot, either of espresso☕️or of liquor🥃, and is equal to 1 cu. nanotaur ([nc³](#nc3)), 1 wineglass (🍷glass), 2 ounces ([u](#u)), 4 tablespoons (table🥄), 64 cu. centimeters ([csim³](#cm3)), 64 milliliters ([msil](#msil)), 1000 drops ([g](#g)), or 1000 cu. centizem ([cz³](#cz3)).
 
 | US 3D unit | [cz³](#cz3) | [csim³](#cm3) |
 |----|----|----|
@@ -395,9 +395,9 @@ Table 8
 
 #### 23 Grain pound ton
 
-Dec and [SI](#si) measurements of mass are based on volumes of water🌊. A [dz³](#dz3) of water weighs $1\over7$ pounds, 64 grams, or 1000 grains ([g](#g)). One [u](#u) of water weighs $1\over14$ pounds, 500 Dec [g](#g), or 32 grams. In Dec, [g](#g) is short for [*granum*](https://en.wiktionary.org/wiki/granum) and [*gutta*](https://en.wiktionary.org/wiki/gutta), the Latin words for grain and drop, respectively. Similarly, [u](#u) originates from [*uncia*](https://en.wiktionary.org/wiki/uncia), the Latin word for “a twelfth”. A pound and a US customary [avoirdupois pound](https://en.wikipedia.org/wiki/Avoirdupois#:~:text=7%2C000%20grains) are both 7000 grains. Dec keeps the count but shrinks the grain from 64.79891 to 64 milligrams, so its pound is about 1.23% lighter, just as Dec keeps 60 minutes in an hour but makes the hour a twenty-fifth of a day.
+Dec and [SI](#si) measurements of mass are based on volumes of water🌊. A [dz³](#dz3) of water weighs $1\over7$ pounds, 64 [sig](#sig), or 1000 grains ([g](#g)). One [u](#u) of water weighs $1\over14$ pounds, 500 Dec [g](#g), or 32 [sig](#sig). In Dec, [g](#g) is short for [*granum*](https://en.wiktionary.org/wiki/granum) and [*gutta*](https://en.wiktionary.org/wiki/gutta), the Latin words for grain and drop, respectively. Similarly, [u](#u) originates from [*uncia*](https://en.wiktionary.org/wiki/uncia), the Latin word for “a twelfth”. A pound and a US customary [avoirdupois pound](https://en.wikipedia.org/wiki/Avoirdupois#:~:text=7%2C000%20grains) are both 7000 grains. Dec keeps the count but shrinks the grain from 64.79891 to 64 milligrams ([msig](#msig)), so its pound is about 1.23% lighter, just as Dec keeps 60 minutes in an hour but makes the hour a twenty-fifth of a day.
 
-| [US](#us) mass unit | grain | gram |
+| [US](#us) mass unit | grain | [sig](#sig) |
 |----|----|----|
 | 0.9877 [grains](https://en.wikipedia.org/wiki/Grain_(unit)) | 1 | 0.064 |
 | 0.96 [carats](https://en.wikipedia.org/wiki/Carat_(mass)) | 3 | 0.192 |
@@ -409,11 +409,11 @@ Table 9
 
 #### 24 Body mass index (bmi)
 
-A [z³](#z3) is 1 keg. A keg of water weighs 64 kilograms or 1000 kilograins ([kg](#kg)). If [Leonardo da Vinci](https://en.wikipedia.org/wiki/Leonardo_da_Vinci#:~:text=an%20Italian%20polymath%20of%20the%20High%20Renaissance)’s [Vitruvian Man](https://en.wikipedia.org/wiki/Vitruvian_Man#:~:text=a%20drawing%20by%20the%20Italian%20Renaissance%20artist%20and%20scientist%20Leonardo%20da%20Vinci) were 4 [z](#z) tall, we could measure 1 [z](#z) from his knees to his feet or from his elbows to his fingertips. If he also weighed 1000 [kg](#kg), his [body mass index](https://en.wikipedia.org/wiki/Body_mass_index#:~:text=the%20body%20mass%20divided%20by%20the%20square%20of%20the%20body%20height) ([BMI](#bmi)) would be 62.5 [kg](#kg) per [z²](#z2) ($\text {kg}\over\text z^2$) or 25 kilograms per [sim²](#m2) ($\text {kilogram}\over\text{sim}^2$).
+A [z³](#z3) is 1 keg. A keg of water weighs 64 [sik](#sik) or 1000 kilograins ([kg](#kg)). If [Leonardo da Vinci](https://en.wikipedia.org/wiki/Leonardo_da_Vinci#:~:text=an%20Italian%20polymath%20of%20the%20High%20Renaissance)’s [Vitruvian Man](https://en.wikipedia.org/wiki/Vitruvian_Man#:~:text=a%20drawing%20by%20the%20Italian%20Renaissance%20artist%20and%20scientist%20Leonardo%20da%20Vinci) were 4 [z](#z) tall, we could measure 1 [z](#z) from his knees to his feet or from his elbows to his fingertips. If he also weighed 1000 [kg](#kg), his [body mass index](https://en.wikipedia.org/wiki/Body_mass_index#:~:text=the%20body%20mass%20divided%20by%20the%20square%20of%20the%20body%20height) ([BMI](#bmi)) would be 62.5 [kg](#kg) per [z²](#z2) ($\text {kg}\over\text z^2$) or 25 [sik](#sik) per [sim²](#m2) ($\text {sik}\over\text{sim}^2$).
 
 ![](../asset/vitruvianMan.svg) [Wikimedia](https://commons.wikimedia.org/wiki/File:Da_Vinci_Vitruve_Luc_Viatour_2.svg)
 
-A normal [BMI](#bmi) ranges from 46.25 to 62.5 $\text {kg}\over\text z^2$ or 18.5 to 25 $\text {kg}\over\text{sim}^2$. An obese person has a [BMI](#bmi) above 75 $\text {kg}\over\text z^2$ or 30 $\text {kg}\over\text{sim}^2$. Severe or morbid obesity is defined as a [BMI](#bmi) above 100 $\text {kg}\over\text z^2$ or 40 $\text {kg}\over\text{sim}^2$. A person with the weight and height selected by the range inputs below would be considered : [kg](#kg) ÷ [z²](#z2) = $\text {kg}\over\text z^2$ = kilograms ÷ [sim²](#m2) = $\text {kilograms}\over\text{sim}^2$.
+A normal [BMI](#bmi) ranges from 46.25 to 62.5 $\text {kg}\over\text z^2$ or 18.5 to 25 $\text {sik}\over\text{sim}^2$. An obese person has a [BMI](#bmi) above 75 $\text {kg}\over\text z^2$ or 30 $\text {sik}\over\text{sim}^2$. Severe or morbid obesity is defined as a [BMI](#bmi) above 100 $\text {kg}\over\text z^2$ or 40 $\text {sik}\over\text{sim}^2$. A person with the weight and height selected by the range inputs below would be considered : [kg](#kg) ÷ [z²](#z2) = $\text {kg}\over\text z^2$ = [sik](#sik) ÷ [sim²](#m2) = $\text {sik}\over\text{sim}^2$.
 
 #### 25 Centizem centimeter inch
 
@@ -437,7 +437,7 @@ A Dec [doy](#doy) such as 299 can also stand on its own as a single number witho
 
 A location’s [tzo](#tzo) is just the whole number of deciwěi ([dw](#dw)) in its longitude, a single digit that is never negative. Because longitude and time of day are both measured in turns, they share the same numbers: moving 1 [dw](#dw) East makes solar time 1 [dd](#dd) later, and moving 1 [mw](#mw) East makes it 1 [md](#md) later. Many Dec units also match human scales: a [z](#z) is about the width of two hands laid side by side, and a [b](#b) is about as long as a heartbeat❤️.
 
-Dec attempts to bridge the gap, improve interoperability, and facilitate conversion between the [US](#us) customary and [SI](#si) measurement systems by redefining certain units. Redefinition of [US](#us) customary units makes most human-based length units ~1.58% shorter and surveying distance units ~0.58% shorter. Dec also redefines [SI](#si) seconds ([sis](#sis)) to be 4% shorter. Dec does not redefine temperature, which it measures in degrees Celsius.
+Dec attempts to bridge the gap, improve interoperability, and facilitate conversion between the [US](#us) customary and [SI](#si) measurement systems by redefining certain units. Redefinition of [US](#us) customary units makes most human-based length units ~1.58% shorter and surveying distance units ~0.58% shorter. Dec also redefines [SI](#si) seconds ([sis](#sis)) to be 4% shorter. Dec does not redefine temperature, which it measures in [°C](#degc).
 
 Dec color labels can convey an impression of a value at a glance👀. Dec sound labels allow us to quickly estimate a value without even having to look at it🙈. Both types of labels can help avoid confusion when [decimal separators](https://en.wikipedia.org/wiki/Decimal_separator#:~:text=In%20English%2Dspeaking%20countries%2C%20the%20decimal%20point%20is%20usually%20a%20small%20dot%20%28.%29%20placed%20either%20on%20the%20baseline) appear, disappear, or move due to a measurement unit change such as the addition, removal, or replacement of a metric prefix.
 
@@ -522,30 +522,47 @@ In alphabetical order below, you will find a list of the [Observable](http://obs
 #### Glossary
 
 - [a](#arcbeat): arcbeat, a hundred thousandth of a circle, 0.0036 degrees, 0.216 arcminutes, 12.96 arcseconds
+
   - [ma](#milliarcbeats): milliarcbeat, a thousandth of an arcbeat, a hundred millionth of a circle, 12.96 milliarcseconds
+
 - [b](#beat): beat, centimilliday, a hundred thousandth of a day, 864 milliseconds
+
   - [mb](#millibeat): millibeat, centimicroday, a thousandth of a beat, a hundred millionth of a day, 864 microseconds
+
 - [bpc](#beatpercentiday): a musical or heart beat per centiday, a tenth of a beat per milliday, 0.069♂ beats per minute, 100 beats per day
+
 - [bpm](#beatpermilliday): a musical or heart beat per milliday, ten beats per centiday, 0.69♂ beats per minute, 1000 beats per day
+
 - [BMI](#bodymassindex): body mass index, kilograins of body mass divided by height in zem squared (kg/z²)
+
 - [b6](#base6): base6, senary, 6 digits written as counting rods, 𝍠 𝍮 𝍯 𝍰 𝍱 𝍭, whose number of horizontal strokes is the value of the digit; the first digit of a minute or second counts tens of minutes or seconds
+
 - [b9](#base9): base9, nonary, 9 digits written as the astronomical symbols of the Sun and the eight planets, ☉ ☿ ♀ ♁ ♂ ♃ ♄ ♅ ♆; the first digit after a tod with seconds appended counts tens of seconds
+
 - [b10](#base10): base10, decimal, the digits 0 to 9
+
 - [b24](#base24): base24, 24 digits written as the lowercase Greek letters α to ω; counts sid after a number of seconds or heh after a UTC offset
+
 - [b25](#base25): base25, pentavigesimal, 25 digits written as Ogham letters; zero-based digits run from the Ogham space mark ( ) for 0 through ᚁ (Beith) for 1 to ᚘ (Ifin) for 24, and one-based digits put ᚙ (Eamhancholl) for 25 in place of the space mark; counts hours
+
 - [ﾲ](#hectoday): bǎi, a hundred turns; as a duration, a Dec season, 1 hectoday, 10 decadays, or one hundred days; ﾲ, the halfwidth Hangul letter pieup (U+FFB2), looks like a capital H with a line at the bottom; the inspiration for ﾲ is Baek-il (백일), the Korean celebration of the first 100 days of a baby’s life, whose first letter is pieup (ㅂ), and 百日宴 (bǎi rì yàn), the Chinese banquet for the same occasion
+
   - [piﾲ](#positiveintegerhectoday): positive integer hectoday, ⌊pid ÷ 100⌋, 0 to 3
   - [niﾲ](#negativeintegerhectoday): negative integer hectoday, ⌊nid ÷ 100⌋, -4 to -1
+
 - [c](#taur): taur, 𝜏*r*, 100000 kilozem, 40000 kilometers, nearly the circumference of the Earth, roughly the product of 𝜏 and the radius of the Earth, approximately the dividend of the surface area and the diameter of the Earth
+
   - [gc](#gigataur): gigataur, a billion taur
   - [kc](#kilotaur): kilotaur, a thousand taur, 10⁸ kilozem
   - [mc](#millitaur): millitaur, *m*𝜏*r*, a thousandth of a taur, 100 kilozem, 40 kilometers
   - [µc](#microtaur): microtaur, *µ*𝜏*r*, a millionth of a taur, 100 zem, 40 meters
   - [nc](#nanotaur): nanotaur, *n*𝜏*r*, a billionth of a taur, 100 millizem, 1 decizem, 4 centimeters
   - [nc³](#cubicnanotaur): cubic nanotaur, *n*𝜏*r*³, 1 cubic decizem
+
 - [d](#day): day, a tenth of a decaday, a seventh of a week, a fifth of a pentaday, 10 decidays, 24 heh, 25 hours, 100 centidays, 1000 millidays, 1440 bem, 1500 minutes, 86400 SI seconds, 90000 seconds, 100000 beats, the inverse of a quotidie
+
   - [dox](#dayofxun): day of xún
-  - [dop](#dayofpentaday): day of pentaday
+  - [do⬠](#dayofpentaday): day of pentaday
   - [dom](#dayofmonth): day of month
   - dom_(♀): Decyther day of month, 0 to 28 in Venusian short months or 0 to 29 in Venusian long months
   - [dow](#dayofweek): day of week
@@ -590,81 +607,147 @@ In alphabetical order below, you will find a list of the [Observable](http://obs
   - [cmd](#centimilliday): centimilliday, a hundred thousandth of a day, 1 beat, 864 milliseconds
   - [µd](#microday): microday, a millionth of a day, 86.4 milliseconds
   - [nd](#nanoday): nanoday, a billionth of a day, 86.4 microseconds
+
 - [°](#degree): degree, 1/360 turns, 180/𝜋 or 360/𝜏 radians
+
   - [c°](#compassdegree): compass degree
   - [g°](#greenwichdegrees): Greenwich degree, a longitude in degrees East (positive) or West (negative) of the Greenwich meridian, -180 to 180
   - [h°](#huedegree): hue degree
-- [e](#egg): egg, 1000 grains, 2 ounces, 64 grams
+  - [°C](#degreecelsius): degree Celsius, the unit of temperature on the Celsius scale, which Dec does not redefine
+
+- [e](#egg): egg, 1000 grains, 2 ounces, 64 SI grams
+
 - [eot](#equationoftime): equation of time, ast − mst as a function of toy, about -9.8 to 11.4 millidays
+
 - [ℓ](#cubit): ell, cubit, 10/9 zem
+
 - [f](#foot): foot, 75 centizem, 0.75 zem, 300 millimeters
+
 - [G](#gig): gig, gigaturn, a billion turns
-- [g](#gutta): drop (gutta in Latin) or grain (granum in Latin), 64 microliters or 64 milligrams
-  - [kg](#kilograin): kilograin or kilodrop, 64 grams or 64 milliliters
-  - [Mg](#megagrain): megagrain or megadrop, 64 kilograms or 64 liters
+
+- [g](#gutta): drop (gutta in Latin) or grain (granum in Latin), 64 SI microliters or 64 SI milligrams
+
+  - [kg](#kilograin): kilograin or kilodrop, 64 SI grams or 64 SI milliliters
+  - [Mg](#megagrain): megagrain or megadrop, 64 SI kilograms or 64 SI liters
+
 - [h](#dechour): hour, a twenty-fifth of a day, 40 millidays, 60 minutes, 3600 seconds, 0.96 heh, 57.6 bem; written as one b25 digit
+
   - [heh](#hehour): Hipparchian equinoctial hour, a twenty-fourth of a day, 41.♄ millidays, 25/24 hours, 60 bem, 3600 SI seconds
+
 - [hex](#hexadecimal): hexadecimal, base 16
+
 - [HSL](#huesaturationlightness): hue saturation lightness
+
 - [HSV](#huesaturationvalue): hue saturation value
+
 - [i](#inch): inch, a sixteenth of a zem, 25 millimeters
+
 - [ISO](#internationalorganizationforstandardization): [International Organization for Standardization](https://en.wikipedia.org/wiki/International_Organization_for_Standardization), the body behind ISO 8601 dates such as 1970-01-01 (ISO month date) and 1970-W01-4 (ISO week date)
+
 - [j](#jing): jīng (经), a full circle around the Earth moving North or South through both Poles, a measure of latitude; short for 经圈 (jīngquān), “meridian circle,” to emphasize a full circle rather than a meridian, which can be a half circle; an uppercase “J” without a serif is a vertical line drawn from top to bottom, like a jīng running from the North Pole to the South Pole, with a curve at the bottom where the jīng turns to come back up the other side of the Earth; although not the same as the jīng in Běijīng (北京) and Nánjīng (南京), jīng (经) is related to North (Běi) and South (Nán); on a loom, 经 is the warp, the threads that run lengthwise
+
   - [dj](#decijing): decijīng, a tenth of a jīng (经)
   - [mj](#millijing): millijīng, a thousandth of a jīng (经)
+
 - [k](#kilo): kilo, a thousand turns
+
 - [ksim](#kilometer): kilometer, kilo SI meter, 1000 meters, 2500 zem, 2.5 kilozem
+
 - [ksim/h](#kilometersperhour): kilometers per hour, 1 ksim/h = 0.625 mv
+
 - [l](#line): line, a ten-thousandth of a turn, a tenth of a mil; as a duration, 1 decimilliday
-- [L](#liter): liter, 15625 drops, a cubic decimeter
-  - [mL](#milliliter): milliliter, a cubic centimeter, a thousandth of a liter, 15.625 drops
-  - [µL](#microliter): microliter, a cubic millimeter, a millionth of a liter, 0.015625 drops
+
 - [M](#meg): meg, megaturn, a million turns
+
 - [m](#decminute): minute, a fifteen-hundredth of a day, a sixtieth of a hour, 60 seconds, 0.♄ millidays, 0.96 bem, 57.6 SI seconds; written as one b6 digit followed by one b10 digit
+
   - [bem](#birunianequinoctialminute): Birunian equinoctial minute, a sixtieth of a heh, a fourteen-hundred-fortieth of a day, 0.♄η millidays, 25/24 minutes, 60 SI seconds
+
 - [sim²](#squaremeter): square meter, 6.25 square zem
+
   - [csim²](#squarecentimeter): square centimeter, 6.25 square centizem
   - [dsim²](#squaredecimeter): square decimeter, 6.25 square decizem
   - [ksim²](#squarekilometer): square kilometer, 6.25 square kilozem
-  - [csim³](#cubiccentimeter): cubic centimeter, 1 milliliter, a thousandth of a liter, 15.625 drops
-- [p](#pentaday): pentaday, a group of five days, half a decaday
-  - [pox](#pentadayofxun): pentaday of xún, 0 for Dox 0 to 4 and 1 for Dox 5 to 9
-  - [pob](#pentadayofbimester): pentaday of bimester, ⌊dob ÷ 5⌋, 0 to 11
-  - [pir](#pentadayinterquintilerange): pentaday interquintile range, Dop 1 to 3, the three days between two lim
-  - [lim](#liminalinterconnectingmargin): liminal interconnecting margin, the pair of days between two pir, Dop 4 and the following Dop 0
+  - [csim³](#cubiccentimeter): cubic centimeter, 1 SI milliliter, a thousandth of an SI liter, 15.625 drops
+
+- [⬠](#pentaday): pentaday, a group of five days, half a decaday, a pent of days; symbolized by a pentagon (⬠), which has five sides
+
+  - [⬠ox](#pentadayofxun): pentaday of xún, 0 for Dox 0 to 4 and 1 for Dox 5 to 9
+  - [⬠ob](#pentadayofbimester): pentaday of bimester, ⌊dob ÷ 5⌋, 0 to 11
+  - [⬠ir](#pentadayinterquintilerange): pentaday interquintile range, Do⬠ 1 to 3, the three days between two lim
+  - [lim](#liminalinterconnectingmargin): liminal interconnecting margin, the pair of days between two ⬠ir, Do⬠ 4 and the following Do⬠ 0
+
 - [mip](#multiplicativeinversepair): multiplicative inverse pair, two units whose product is 1, such as b and þ, d and q, or v and ʌ
+
 - [n](#note): note, a specific frequency within an octave
+
 - [NOAA](#nationaloceanicandatmosphericadministration): [National Oceanic and Atmospheric Administration](https://www.noaa.gov), source of the General Solar Position Calculations document
+
 - [o](#octave): octave, a two fold change in frequency
+
   - [do](#decioctave): decioctave, a tenth of a two fold change in frequency
+
 - [ॐ](#orthodromemeter): om, orthodrome meter, decazem, 10 zem, 4 SI meters, about a ten-millionth of an orthodrome
+
 - [þ](#perbeat): perbeat, the inverse of a beat, 1/beat, once per beat, every beat, 100000 q; symbolized by thorn (þ), which looks like a combination of the letters “p” and “b”
+
   - [‰](#permilliday): per milliday, the inverse of a milliday, once per milliday, 1000 q, a hundredth of a perbeat
+
 - [parmic](#parallaxmicroturn): parallax microturn, the distance at which 1 astronomical unit spans a microturn, 3.74 gigataur ÷ 𝜏, about 595.239 megataur or 2.51667 light years
+
 - [q](#quotidie): quotidie, the inverse of a day, a hundred thousandth of a perbeat; the letter “q” in quotidie can be flipped vertically to produce the letter “d” in day
+
 - [r](#rose): compass rose, a full *r*otation along the horizon, 360 compass degrees
+
   - [saa](#solarazimuthangle): solar azimuth angle, the direction of the Sun along the horizon measured clockwise from North
   - [mr](#millirose): compass millirose, a thousandth of a *r*otation along the horizon, 0.36 compass degrees
+
 - [rad](#radian): radian, 1/𝜏 turns, 360/𝜏 degrees, 1/𝜋 turns, 180/𝜋 degrees
+
 - [RGB](#redgreenblue): red green blue
+
 - [s](#second): second, a sixtieth of a minute, 1/90 millidays, 10/9 beats, 1 second = 0.96 SI seconds
+
   - [Ds](#decasecond): decasecond, ten seconds, 1/9 millidays, 9.6 SI seconds
   - [ds](#decisecond): decisecond, a tenth of a second, 1/900 millidays, 1/9 beats, 96 milliseconds
   - [sid](#secondintervaldifference): second interval difference, 1 SI second − 1 second, 1/24 second, 1/25 SI second, 40 milliseconds
   - [sis](#sisecond): SI second, a sixtieth of a bem, 25/24 seconds, 1/86.4 millidays, 1/86400 days
+
 - [soi](#spinorbitinterval): spin orbit interval, a lunar day, 1.03505 days
+
   - [soy](#soiofyear): soi of year
   - [sob](#soiofbimester): soi of bimester
+
 - [SI](#internationalsystemofunits): [International System of Units](https://en.wikipedia.org/wiki/International_System_of_Units#:~:text=the%20world%27s%20most%20widely%20used%20system%20of%20measurement)
+
+- [sig](#sigram): SI gram, a thousandth of an SI kilogram, 15.625 grains, 15.625 cubic centizem of water, 1000 SI milligrams
+
+  - [msig](#similligram): SI milligram, a thousandth of an SI gram, 1/64 grain
+
+- [sik](#sikilogram): SI kilogram, the base unit of mass in the International System of Units, 15.625 kilograins, 15625 cubic centizem of water, 1000 SI grams
+
+- [sil](#siliter): SI liter, a cubic decimeter, 15625 drops
+
+  - [msil](#similliliter): SI milliliter, a cubic centimeter, a thousandth of an SI liter, 15.625 drops
+  - [µsil](#simicroliter): SI microliter, a cubic millimeter, a millionth of an SI liter, 0.015625 drops
+
 - [sim](#simeter): SI meter, the base unit of length in the International System of Units, 2.5 zem, 10 decimeters
-- [sol](#speedoflight): speed of light, 647.55170928 kiloomegar, 299792458 meters per second
+
+- [sol](#speedoflight): speed of light, 647551709.28 mv, 299792458 sim per sis
+
 - [sos](#speedofsound): speed of sound at 15 degrees Celsius, 735.048 milliomegar, 326.688 meters per second, 340.3 meters per SI second
+
 - [sda](#solardeclinationangle): solar declination angle, the latitude at which the Sun is directly overhead
+
 - [sea](#solarelevationangle): solar elevation angle, the angle of the Sun above the horizon, negative when the Sun is below the horizon
+
 - [𝜏](#tau): 2𝜋 or approximately 6.2831853
+
   - [𝜋](#taudividedby2): pi, 𝜏/2 or approximately 3.1415927
   - [ϡ](#taudividedby900): sampi, the Greek numeral for 900, 𝜏/900 or approximately 0.0069813 radians, 0.4 degrees
+
 - [tod](#timeofday): time of day
+
   - [bod](#beginningofday): beginning of day, midnight at the start of the day, Tod 0
   - [eod](#endofday): end of day, midnight at the end of the day, 1 day or 10⁵ beats after the bod
   - [pit](#positiveintervaltod): positive interval tod, the time since the start of the current day (previous midnight), equal to the tod
@@ -685,32 +768,50 @@ In alphabetical order below, you will find a list of the [Observable](http://obs
   - [lah](#lightarchalf): light arc half, law/2, the time from sunrise to solar noon or from solar noon to sunset
   - [naw](#nightarcwhole): night arc whole, the time from sunset to sunrise, 1 − law
   - [nah](#nightarchalf): night arc half, naw/2, the time from sunset to solar midnight or from solar midnight to sunrise
+
 - [T](#turn): turn, 360 degrees, 𝜏 or 2𝜋 radians; as a dimension, shared by quantities measured in turns, such as days (d) and omegar (v)
+
   - [ꓕ](#inverseturn): inverse turn, 1/T, a lowercase t turned upside down, the dimension shared by quotidie, perbeat, and upsilonr
   - [¢](#centiturn): cent, centiturn, a hundredth of a turn, 3.6 degrees, 𝜏/100 or 𝜋/50 radians
   - [⅒](#deciturn): dime, deciturn, a tenth of a turn, 36 degrees, 𝜏/10 or 𝜋/5 radians
   - [₥](#milliturn): mil, milliturn, a thousandth of a turn, 0.36 degrees, 𝜏/1000 or 𝜋/500 radians
+
 - [tzo](#timezoneoffset): time zone offset
-- [u](#ounce): ounce (uncia in Latin), 500 grains, 32 grams, 500 drops, 32 milliliters
+
+- [u](#ounce): ounce (uncia in Latin), 500 grains, 32 SI grams, 500 drops, 32 SI milliliters
+
 - [uto](#universaltimeoffset): universal time offset, the offset in decidays that turns a Zone 0 tod into Universal Time; a tzo is an integer uto
+
   - [sto](#solartimeoffset): solar time offset, any offset added to a Zone 0 tod, written after the tod as tod-offset; represents a single longitude, whereas a tzo is one of the 10 single-digit offsets of the Dec time zones
+
 - [UTC](#coordinateduniversaltime): [Coordinated Universal Time](https://en.wikipedia.org/wiki/Coordinated_Universal_Time#:~:text=the%20primary%20time%20standard%20globally%20used%20to%20regulate%20clocks%20and%20time)
+
 - [US](#unitedstates): [United States](https://en.wikipedia.org/wiki/Imperial_and_US_customary_measurement_systems)
+
 - [UT](#universaltime): [Universal Time](https://en.wikipedia.org/wiki/Universal_Time#:~:text=a%20time%20standard%20based%20on%20Earth%27s%20rotation), a time standard based on the rotation of the Earth
+
 - [v](#omegar): omegar, ωr, 1000 mph, 1000 miles per hour, 1.6 megameters per hour, 0.♂ kilometers per second, roughly 1.36 times the speed of sound
+
   - [kv](#kiloomegar): kiloomegar, kωr, 1.♄ gigameters per hour, 0.4♃♄ megameters per second, approximately 0.1544% of the speed of light
   - [mv](#milliomegar): milliomegar, mωr, 1 mph, 1 mile per hour, 1.6 kilometers per hour, 0.♂ meters per second, 1 zem per beat, approximately 0.136% of the speed of sound
+
 - [ʌ](#upsilonr): upsilonr, the inverse of an omegar, 1/v, d/c, b/kz, a unit of slowness; symbolized by a turned v (ʌ)
+
 - [w](#wei): wěi (纬), parallel, a full circle around the Earth moving East or West at the same latitude, a measure of longitude; short for 纬圈 (wěiquān), “latitude circle”; can be thought of as a measure of the **w**idth of a jīng on **E**arth; “w” is written from left to right, like a wěi running from **W**est to **E**ast across a map, starts the word “width,” as in the width of a map, and is one of the widest letters in proportional fonts; on a loom, 纬 is the weft, the threads that run crosswise
+
   - [dw](#deciwei): deciwěi, a tenth of a wěi (纬), a tenth of a parallel
   - [mw](#milliwei): milliwěi, a thousandth of a wěi (纬), a thousandth of a parallel
   - [µw](#microwei): microwěi, a millionth of a wěi (纬), a millionth of a parallel
+
 - [x](#xun): xún (旬), decaday, a group of ten days, 2 pentadays, represented by x like the Roman numeral X
+
   - [pix](#positiveintegerxun): positive integer xún, ⌊pid ÷ 10⌋, 0 to 36
   - [nix](#negativeintegerxun): negative integer xún, ⌊nid ÷ 10⌋, -37 to -1
   - [mix](#mixedintegerxun): mixed integer xún, the first two digits of an niﾲ mid: a negative niﾲ digit under a vinculum followed by the xún elapsed in that hectoday, which together equal an nix, e.g. 2̄3 = -20 + 3 = -17
   - [xir](#xuninterdecilerange): xún interdecile range, Dox 1 to 8, the days between Dox 0 and 9
+
 - [y](#year): year
+
   - [my](#milliyear): milliyear, a thousandth of a year
   - [yoe](#yearofera): year of era, integer years since the Dec epoch
   - [eya](#epochalyearaggregate): epochal year aggregate, yoe + toy, years since the Dec epoch including the fraction of the current year
@@ -725,16 +826,18 @@ In alphabetical order below, you will find a list of the [Observable](http://obs
   - [moy](#monthofyear): month of year, zero-based, Moy 0 is March
   - [woy](#weekofyear): week of year, (boydow + bow) ÷ 7, 0 to 53, where boydow (beginning of year day of week) is the dow of Day 0
   - [wom](#weekofmonth): week of month
+
 - [z](#zoneequatorialmeter): zem, zone equatorial meter, 4 decimeters, 16 inches
+
   - [kz²](#squarekilozem): square kilozem, a million square zem, megahexamilliare, Mx, hexakilare, 16 hectares, 1600 ares, 40 acres, 0.16 square kilometers, 0.0625 square miles
   - [ﾲz](#baizem): bǎizem, a hundred zem, 1 microtaur, 40 meters
   - [kz](#kilozem): kilozem, 1000 zem, 400 meters, a quarter mile
   - [z²](#squarezem): square zem, hexamilliare, 16 square decimeters, 1.♅ square feet, 256 square inches
   - [cz²](#squarecentizem): square centizem, a ten-thousandth of a square zem, 16 square millimeters
   - [Dz²](#squaredecazem): square decazem, 1 hexadeciare, 16 square meters, 19.75 square yards, 100 square zem
-  - [z³](#cubiczem): cubic zem, 1 keg, 64 liters, 1000 wine glasses, a million drops, half a barrel
-  - [dz³](#cubicdecizem): cubic decizem, 1000 drops, 64 milliliters, 2 ounces, 1 wine glass
-  - [cz³](#cubiccentizem): cubic centizem, 1 drop, 64 microliters
+  - [z³](#cubiczem): cubic zem, 1 keg, 64 SI liters, 1000 wine glasses, a million drops, half a barrel
+  - [dz³](#cubicdecizem): cubic decizem, 1000 drops, 64 SI milliliters, 2 ounces, 1 wine glass
+  - [cz³](#cubiccentizem): cubic centizem, 1 drop, 64 SI microliters
   - [dz](#decizem): decizem, a tenth of a zem, 4 centimeters
   - [cz](#centizem): centizem, a hundredth of a zem, 4 millimeters
   - [mz](#millizem): millizem, a thousandth of a zem, 0.4 millimeters

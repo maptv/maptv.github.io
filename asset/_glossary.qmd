@@ -74,14 +74,15 @@
     - [c°](#compassdegree){#cdeg}: compass degree
     - [g°](#greenwichdegrees){#gdeg}: Greenwich degree, a longitude in degrees East (positive) or West (negative) of the Greenwich meridian, -180 to 180
     - [h°](#huedegree){#hdeg}: hue degree
+    - [°C](#degreecelsius){#degc}: degree Celsius, the unit of temperature on the Celsius scale, which Dec does not redefine
 - [e](#egg){#e}: egg, 1000 grains, 2 ounces, 64 SI grams
 - [eot](#equationoftime){#eot}: equation of time, ast &minus; mst as a function of toy, about -9.8 to 11.4 millidays
 - [ℓ](#cubit){#ell}: ell, cubit, 10/9 zem
 - [f](#foot){#f}: foot, 75 centizem, 0.75 zem, 300 millimeters
 - [G](#gig){#G}: gig, gigaturn, a billion turns
-- [g](#gutta){#g}: drop (gutta in Latin) or grain (granum in Latin), 64 microliters or 64 SI milligrams
-    - [kg](#kilograin){#kg}: kilograin or kilodrop, 64 SI grams or 64 milliliters
-    - [Mg](#megagrain){#Mg}: megagrain or megadrop, 64 SI kilograms or 64 liters
+- [g](#gutta){#g}: drop (gutta in Latin) or grain (granum in Latin), 64 SI microliters or 64 SI milligrams
+    - [kg](#kilograin){#kg}: kilograin or kilodrop, 64 SI grams or 64 SI milliliters
+    - [Mg](#megagrain){#Mg}: megagrain or megadrop, 64 SI kilograms or 64 SI liters
 - [h](#dechour){#h}: hour, a twenty-fifth of a day, 40 millidays, 60 minutes, 3600 seconds, 0.96 heh, 57.6 bem; written as one b25 digit
     - [heh](#hehour){#heh}: Hipparchian equinoctial hour, a twenty-fourth of a day, 41.[♄]{.tool data-bs-toggle="tooltip" data-bs-title="base9 digit 6"} millidays, 25/24 hours, 60 bem, 3600 SI seconds
 - [hex](#hexadecimal){#hex}: hexadecimal, base 16
@@ -96,9 +97,6 @@
 - [ksim](#kilometer){#km}: kilometer, kilo SI meter, 1000 meters, 2500 zem, 2.5 kilozem
 - [ksim/h](#kilometersperhour){#kmph}: kilometers per hour, 1 ksim/h = 0.625 mv
 - [l](#line){#l}: line, a ten-thousandth of a turn, a tenth of a mil; as a duration, 1 decimilliday
-- [L](#liter){#L}: liter, 15625 drops, a cubic decimeter
-    - [mL](#milliliter){#mL}: milliliter, a cubic centimeter, a thousandth of a liter, 15.625 drops
-    - [µL](#microliter){#uL}: microliter, a cubic millimeter, a millionth of a liter, 0.015625 drops
 - [M](#meg){#M}: meg, megaturn, a million turns
 - [m](#decminute){#m}: minute, a fifteen-hundredth of a day, a sixtieth of a hour, 60 seconds, 0.[♄]{.tool data-bs-toggle="tooltip" data-bs-title="base9 digit 6"} millidays, 0.96 bem, 57.6 SI seconds; written as one b6 digit followed by one b10 digit
     - [bem](#birunianequinoctialminute){#bem}: Birunian equinoctial minute, a sixtieth of a heh, a fourteen-hundred-fortieth of a day, 0.[♄]{.tool data-bs-toggle="tooltip" data-bs-title="base9 digit 6"}[η]{.tool data-bs-toggle="tooltip" data-bs-title="base24 digit 6"} millidays, 25/24 minutes, 60 SI seconds
@@ -106,7 +104,7 @@
     - [csim&sup2;](#squarecentimeter){#cm2}: square centimeter, 6.25 square centizem
     - [dsim&sup2;](#squaredecimeter){#dm2}: square decimeter, 6.25 square decizem
     - [ksim&sup2;](#squarekilometer){#km2}: square kilometer, 6.25 square kilozem
-    - [csim&sup3;](#cubiccentimeter){#cm3}: cubic centimeter, 1 milliliter, a thousandth of a liter, 15.625 drops
+    - [csim&sup3;](#cubiccentimeter){#cm3}: cubic centimeter, 1 SI milliliter, a thousandth of an SI liter, 15.625 drops
 - [⬠](#pentaday){#p}: pentaday, a group of five days, half a decaday, a pent of days; symbolized by a pentagon (⬠), which has five sides
     - [⬠ox](#pentadayofxun){#pox}: pentaday of xún, 0 for Dox 0 to 4 and 1 for Dox 5 to 9
     - [⬠ob](#pentadayofbimester){#pob}: pentaday of bimester, &LeftFloor;dob &div; 5&RightFloor;, 0 to 11
@@ -139,8 +137,11 @@
 - [sig](#sigram){#sig}: SI gram, a thousandth of an SI kilogram, 15.625 grains, 15.625 cubic centizem of water, 1000 SI milligrams
     - [msig](#similligram){#msig}: SI milligram, a thousandth of an SI gram, 1/64 grain
 - [sik](#sikilogram){#sik}: SI kilogram, the base unit of mass in the International System of Units, 15.625 kilograins, 15625 cubic centizem of water, 1000 SI grams
+- [sil](#siliter){#sil}: SI liter, a cubic decimeter, 15625 drops
+    - [msil](#similliliter){#msil}: SI milliliter, a cubic centimeter, a thousandth of an SI liter, 15.625 drops
+    - [µsil](#simicroliter){#usil}: SI microliter, a cubic millimeter, a millionth of an SI liter, 0.015625 drops
 - [sim](#simeter){#sim}: SI meter, the base unit of length in the International System of Units, 2.5 zem, 10 decimeters
-- [sol](#speedoflight){#sol}: speed of light, 647.55170928 kiloomegar, 299792458 meters per second
+- [sol](#speedoflight){#sol}: speed of light, 647551709.28 mv, 299792458 sim per sis
 - [sos](#speedofsound){#sos}: speed of sound at 15 degrees Celsius, 735.048 milliomegar, 326.688 meters per second, 340.3 meters per SI second
 - [sda](#solardeclinationangle){#sda}: solar declination angle, the latitude at which the Sun is directly overhead
 - [sea](#solarelevationangle){#sea}: solar elevation angle, the angle of the Sun above the horizon, negative when the Sun is below the horizon
@@ -174,7 +175,7 @@
     - [⅒](#deciturn){#dt .iosevka}: dime, deciturn, a tenth of a turn, 36 degrees, 𝜏/10 or 𝜋/5 radians
     - [₥](#milliturn){#mt .mono}: mil, milliturn, a thousandth of a turn, 0.36 degrees, 𝜏/1000 or 𝜋/500 radians
 - [tzo](#timezoneoffset){#tzo}: time zone offset
-- [u](#ounce){#u}: ounce (uncia in Latin), 500 grains, 32 SI grams, 500 drops, 32 milliliters
+- [u](#ounce){#u}: ounce (uncia in Latin), 500 grains, 32 SI grams, 500 drops, 32 SI milliliters
 - [uto](#universaltimeoffset){#uto}: universal time offset, the offset in decidays that turns a Zone 0 tod into Universal Time; a tzo is an integer uto
     - [sto](#solartimeoffset){#sto}: solar time offset, any offset added to a Zone 0 tod, written after the tod as tod-offset; represents a single longitude, whereas a tzo is one of the 10 single-digit offsets of the Dec time zones
 - [UTC](#coordinateduniversaltime){#utc}: [Coordinated Universal Time](https://en.wikipedia.org/wiki/Coordinated_Universal_Time#:~:text=the%20primary%20time%20standard%20globally%20used%20to%20regulate%20clocks%20and%20time)
@@ -215,9 +216,9 @@
     - [z&sup2;](#squarezem){#z2}: square zem, hexamilliare, 16 square decimeters, 1.[♅]{.tool data-bs-toggle="tooltip" data-bs-title="base9 digit 7"} square feet, 256 square inches
     - [cz&sup2;](#squarecentizem){#cz2}: square centizem, a ten-thousandth of a square zem, 16 square millimeters
     - [Dz&sup2;](#squaredecazem){#Dz2}: square decazem, 1 hexadeciare, 16 square meters, 19.75 square yards, 100 square zem
-    - [z&sup3;](#cubiczem){#z3}: cubic zem, 1 keg, 64 liters, 1000 wine glasses, a million drops, half a barrel
-    - [dz&sup3;](#cubicdecizem){#dz3}: cubic decizem, 1000 drops, 64 milliliters, 2 ounces, 1 wine glass
-    - [cz&sup3;](#cubiccentizem){#cz3}: cubic centizem, 1 drop, 64 microliters
+    - [z&sup3;](#cubiczem){#z3}: cubic zem, 1 keg, 64 SI liters, 1000 wine glasses, a million drops, half a barrel
+    - [dz&sup3;](#cubicdecizem){#dz3}: cubic decizem, 1000 drops, 64 SI milliliters, 2 ounces, 1 wine glass
+    - [cz&sup3;](#cubiccentizem){#cz3}: cubic centizem, 1 drop, 64 SI microliters
     - [dz](#decizem){#dz}: decizem, a tenth of a zem, 4 centimeters
     - [cz](#centizem){#cz}: centizem, a hundredth of a zem, 4 millimeters
     - [mz](#millizem){#mz}: millizem, a thousandth of a zem, 0.4 millimeters
