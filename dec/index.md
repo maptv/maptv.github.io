@@ -2000,8 +2000,8 @@ data-bs-title="upsilonr">ʌ</a>). Whereas
 data-bs-title="days">d</a> and
 <a href="#v" class="tool" data-bs-toggle="tooltip"
 data-bs-title="omegar">v</a> are turns
-(<a href="#T" id="turn" class="tool" data-bs-toggle="tooltip"
-data-bs-title="turns">T</a>),
+(<a href="#t" id="turn" class="tool" data-bs-toggle="tooltip"
+data-bs-title="turns">t</a>),
 <a href="#q" class="tool" data-bs-toggle="tooltip"
 data-bs-title="quotidie">q</a> and
 <a href="#ur" class="tool" data-bs-toggle="tooltip"
@@ -2035,7 +2035,7 @@ $$\textsf{ʌ} = \textsf{v}^{\text{-1}} = \dfrac{1}{\textsf{v}} = \dfrac{\textsf{
 </span>
 
 <span id="eq-t">
-$$\style{display:inline-block;transform:rotate(180deg)}{\text{T}} = \text{T}^{\text{-1}} = \dfrac{1}{\text{T}} \qquad(11)$$
+$$\style{display:inline-block;scale:1 -1}{\text{t}} = \text{t}^{\text{-1}} = \dfrac{1}{\text{t}} \qquad(11)$$
 </span>
 
 # Multiples and submultiples
@@ -2282,8 +2282,8 @@ data-bs-title="seconds">s</a>:
 ${decTimeP0h25Hsl}+${decTimeP0m60Hsl}+${decTimeP0s60Hsl}.
 
 <a href="#tbl-mul" class="quarto-xref">Table 4</a> below shows the
-names, symbols, and <a href="#T" class="tool" data-bs-toggle="tooltip"
-data-bs-title="turns">T</a> values of Dec turn
+names, symbols, and <a href="#t" class="tool" data-bs-toggle="tooltip"
+data-bs-title="turns">t</a> values of Dec turn
 [multiples](https://en.wikipedia.org/wiki/Multiple_%28mathematics%29#:~:text=the%20product%20of%20any%20quantity%20and%20an%20integer).
 Tables <a href="#tbl-sub" class="quarto-xref">3</a> and
 <a href="#tbl-mul" class="quarto-xref">4</a> are like [mirror
@@ -2334,8 +2334,8 @@ width of all of the other symbols in
 <tr>
 <th>name</th>
 <th>symbol</th>
-<th style="text-align: right;"><a href="#T" class="tool"
-data-bs-toggle="tooltip" data-bs-title="turns">T</a></th>
+<th style="text-align: right;"><a href="#t" class="tool"
+data-bs-toggle="tooltip" data-bs-title="turns">t</a></th>
 </tr>
 </thead>
 <tbody>
@@ -4320,12 +4320,12 @@ videos](https://observablehq.com/resource-center#videos).
   - <a href="#nightarchalf" id="nah">nah</a>: night arc half, naw/2, the
     time from sunset to solar midnight or from solar midnight to sunrise
 
-- <a href="#turn" id="T">T</a>: turn, 360 degrees, 𝜏 or 2𝜋 radians; as a
+- <a href="#turn" id="t">t</a>: turn, 360 degrees, 𝜏 or 2𝜋 radians; as a
   dimension, shared by quantities measured in turns, such as days (d)
   and omegar (v)
 
   - <a href="#inverseturn" id="inverset" class="big"><span
-    class="invt">ꓕ</span></a>: inverse turn, 1/T, a lowercase t turned
+    class="invt">ꓕ</span></a>: inverse turn, 1/t, a lowercase t flipped
     upside down, the dimension shared by quotidie, perbeat, and upsilonr
   - <a href="#centiturn" id="ct" class="mono">¢</a>: cent, centiturn, a
     hundredth of a turn, 3.6 degrees, 𝜏/100 or 𝜋/50 radians

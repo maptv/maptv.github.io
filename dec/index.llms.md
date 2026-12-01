@@ -241,7 +241,7 @@ The lollipops🍭in the chart below represent the ten Dec notes in Octave 4. The
 
 #### 15 Multiplicative inverse pair (mip)
 
-Dec classifies [b](#b) and [þ](#per) as a “[multiplicative inverse](https://en.wikipedia.org/wiki/Multiplicative_inverse#:~:text=denoted%20by,x%E2%88%921) pair” ([mip](#mip)). We can measure period in [b](#b) or [d](#d), frequency in [þ](#per) or inverse days called quotidie ([q](#q)), speed in [v](#v), and slowness in inverse [v](#v) called upsilonr ([ʌ](#ur)). Whereas [d](#d) and [v](#v) are turns ([T](#T)), [q](#q) and [ʌ](#ur) are inverse turns ([ꓕ](#inverset)). The frequency of a [cd](#cd) is 100 [q](#q) or 0.001 [þ](#per). A speed of 10 [mv](#mv) or 0.01 [v](#v) corresponds with a slowness of 100 [ʌ](#ur).
+Dec classifies [b](#b) and [þ](#per) as a “[multiplicative inverse](https://en.wikipedia.org/wiki/Multiplicative_inverse#:~:text=denoted%20by,x%E2%88%921) pair” ([mip](#mip)). We can measure period in [b](#b) or [d](#d), frequency in [þ](#per) or inverse days called quotidie ([q](#q)), speed in [v](#v), and slowness in inverse [v](#v) called upsilonr ([ʌ](#ur)). Whereas [d](#d) and [v](#v) are turns ([t](#t)), [q](#q) and [ʌ](#ur) are inverse turns ([ꓕ](#inverset)). The frequency of a [cd](#cd) is 100 [q](#q) or 0.001 [þ](#per). A speed of 10 [mv](#mv) or 0.01 [v](#v) corresponds with a slowness of 100 [ʌ](#ur).
 
 $$\textsf{þ} = \textsf{b}^{\text{-1}} = \dfrac{1}{\textsf{b}} \tag{8}$$
 
@@ -249,7 +249,7 @@ $$\textsf{q} = \textsf{d}^{\text{-1}} = \dfrac{1}{\textsf{d}} \tag{9}$$
 
 $$\textsf{ʌ} = \textsf{v}^{\text{-1}} = \dfrac{1}{\textsf{v}} = \dfrac{\textsf{d}}{\textsf{c}} = \dfrac{\textsf{b}}{\textsf{kz}} \tag{10}$$
 
-$$\style{display:inline-block;transform:rotate(180deg)}{\text{T}} = \text{T}^{\text{-1}} = \dfrac{1}{\text{T}} \tag{11}$$
+$$\style{display:inline-block;scale:1 -1}{\text{t}} = \text{t}^{\text{-1}} = \dfrac{1}{\text{t}} \tag{11}$$
 
 #### 16 Multiples and submultiples
 
@@ -278,13 +278,13 @@ Apart from [h](#h), [m](#m), and [s](#s), [Table 3](#tbl-sub) also contains thr
 
 In Dec, it is easy to convert [hours](#h) to [cents](#ct): 1 [h](#h) = 4 [¢](#ct), [cents](#ct) to [min](#m) or [mil](#mt): 1 [¢](#ct) = 15 [m](#m) = 10 [₥](#mt), minutes to seconds: [m](#m) = 60 [s](#s), and [mil](#mt) to seconds: [₥](#mt) = 90 [s](#s). Comparing [¢](#ct) with [h](#h) or [₥](#mt) with [m](#m) is intuitive because 1 [¢](#ct) is a [quarter-hour](https://en.wiktionary.org/wiki/quarter-hour#:~:text=quarter%20of%20an%20hour%3B%20period%20of%20time%20equal%20to%2015%20minutes) and 1 [₥](#mt) is 1.5 [m](#m). We can express the current Zone 0 “time of day” ([tod](#tod)) in [b](#b): , as [₥](#mt)+[s](#s): , or as [h](#h)+[m](#m)+[s](#s): .
 
-[Table 4](#tbl-mul) below shows the names, symbols, and [T](#T) values of Dec turn [multiples](https://en.wikipedia.org/wiki/Multiple_%28mathematics%29#:~:text=the%20product%20of%20any%20quantity%20and%20an%20integer). Tables [3](#tbl-sub) and [4](#tbl-mul) are like [mirror images](https://en.wikipedia.org/wiki/Mirror_image#:~:text=a%20reflected%20duplication%20of%20an%20object%20that%20appears%20almost%20identical). The names in [Table 4](#tbl-mul) are all derived from Greek except for [bǎi](https://en.wiktionary.org/wiki/b%C7%8Ei#:~:text=Hanyu%20Pinyin%20reading%20of%20%E7%99%BE) and [xún](https://en.wiktionary.org/wiki/x%C3%BAn#:~:text=Hanyu%20Pinyin%20reading%20of%20%E6%97%AC), which are the [Pinyin](https://en.wikipedia.org/wiki/Pinyin#:~:text=the%20most%20common%20romanization%20system%20for%20Standard%20Chinese) forms of the Chinese characters 百 and 旬, respectively. In Chinese, [百 means 100](https://en.wiktionary.org/wiki/百) and the historical meaning of [旬 is a period of ten days](https://en.wiktionary.org/wiki/旬).
+[Table 4](#tbl-mul) below shows the names, symbols, and [t](#t) values of Dec turn [multiples](https://en.wikipedia.org/wiki/Multiple_%28mathematics%29#:~:text=the%20product%20of%20any%20quantity%20and%20an%20integer). Tables [3](#tbl-sub) and [4](#tbl-mul) are like [mirror images](https://en.wikipedia.org/wiki/Mirror_image#:~:text=a%20reflected%20duplication%20of%20an%20object%20that%20appears%20almost%20identical). The names in [Table 4](#tbl-mul) are all derived from Greek except for [bǎi](https://en.wiktionary.org/wiki/b%C7%8Ei#:~:text=Hanyu%20Pinyin%20reading%20of%20%E7%99%BE) and [xún](https://en.wiktionary.org/wiki/x%C3%BAn#:~:text=Hanyu%20Pinyin%20reading%20of%20%E6%97%AC), which are the [Pinyin](https://en.wikipedia.org/wiki/Pinyin#:~:text=the%20most%20common%20romanization%20system%20for%20Standard%20Chinese) forms of the Chinese characters 百 and 旬, respectively. In Chinese, [百 means 100](https://en.wiktionary.org/wiki/百) and the historical meaning of [旬 is a period of ten days](https://en.wiktionary.org/wiki/旬).
 
 ##### Bǎi and xún
 
 In Dec, bǎi means [hecto](https://en.wikipedia.org/wiki/Hecto-#:~:text=a%20factor%20of%20one%20hundred)turn and xún means [deca](https://en.wikipedia.org/wiki/Deca-#:~:text=%28SI%29%20denoting-,a%20factor%20of%20ten,-%2C%20with%20symbol%20da)turn. In Korean, [100](https://en.wikipedia.org/wiki/Korean_numerals#Substitution_for_disambiguation:~:text=hundred,%E7%99%BE) can be written as [백](https://en.wiktionary.org/wiki/백) using [Hangul](https://en.wikipedia.org/wiki/Hangul#:~:text=the%20modern%20writing%20system%20for%20the%20Korean%20language) or as 百 using [Hanja](https://en.wikipedia.org/wiki/Hanja#:~:text=Chinese%20characters%20used%20to%20write%20the%20Korean%20language). Whereas the symbol for xún ([x](#x)) is derived from Pinyin, the symbol for bǎi ([ﾲ](#baekil)) is from Hangul. Dec uses [ﾲ](#baekil), the first [letter](https://en.wikipedia.org/wiki/Hangul#Letters:~:text=Letters%20in%20the%20Korean%20alphabet%20are%20called%20jamo) in 백, as the symbol for bǎi, because it can, unlike 백 or 百, match the width of all of the other symbols in [Table 4](#tbl-mul).
 
-| name | symbol | [T](#T) |
+| name | symbol | [t](#t) |
 |----|----|---:|
 | [gig](https://en.wikipedia.org/wiki/Giga-#:~:text=a%20factor%20of%20a%20short%2Dscale%20billion%20or%20long%2Dscale%20milliard) | [G](#G) | 1000000000 |
 | [meg](https://en.wikipedia.org/wiki/Mega-#:~:text=a%20factor%20of%20one%20million) | [M](#M) | 1000000 |
@@ -769,9 +769,9 @@ In alphabetical order below, you will find a list of the [Observable](http://obs
   - [naw](#nightarcwhole): night arc whole, the time from sunset to sunrise, 1 − law
   - [nah](#nightarchalf): night arc half, naw/2, the time from sunset to solar midnight or from solar midnight to sunrise
 
-- [T](#turn): turn, 360 degrees, 𝜏 or 2𝜋 radians; as a dimension, shared by quantities measured in turns, such as days (d) and omegar (v)
+- [t](#turn): turn, 360 degrees, 𝜏 or 2𝜋 radians; as a dimension, shared by quantities measured in turns, such as days (d) and omegar (v)
 
-  - [ꓕ](#inverseturn): inverse turn, 1/T, a lowercase t turned upside down, the dimension shared by quotidie, perbeat, and upsilonr
+  - [ꓕ](#inverseturn): inverse turn, 1/t, a lowercase t flipped upside down, the dimension shared by quotidie, perbeat, and upsilonr
   - [¢](#centiturn): cent, centiturn, a hundredth of a turn, 3.6 degrees, 𝜏/100 or 𝜋/50 radians
   - [⅒](#deciturn): dime, deciturn, a tenth of a turn, 36 degrees, 𝜏/10 or 𝜋/5 radians
   - [₥](#milliturn): mil, milliturn, a thousandth of a turn, 0.36 degrees, 𝜏/1000 or 𝜋/500 radians

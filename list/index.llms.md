@@ -12,9 +12,9 @@ Introducing Dec, a measurement system, which uses turns instead of months, weeks
 
 |            |             |
 |------------|-------------|
-| Word Count | 9,736 words |
+| Word Count | 9,737 words |
 
-1796090701
+1796163943
 
 ![](../asset/cal16.svg)
 
@@ -42,7 +42,7 @@ Introducing Declock, a timekeeping system that displays time in decimal days and
 |------------|--------------|
 | Word Count | 10,637 words |
 
-1795546125
+1796163943
 
 ![](../asset/1939ww2europe.svg)
 

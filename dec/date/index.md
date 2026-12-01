@@ -8272,12 +8272,12 @@ additional files or configuration. A Quarto output file can have both a
   - <a href="#nightarchalf" id="nah">nah</a>: night arc half, naw/2, the
     time from sunset to solar midnight or from solar midnight to sunrise
 
-- <a href="#turn" id="T">T</a>: turn, 360 degrees, 𝜏 or 2𝜋 radians; as a
+- <a href="#turn" id="t">t</a>: turn, 360 degrees, 𝜏 or 2𝜋 radians; as a
   dimension, shared by quantities measured in turns, such as days (d)
   and omegar (v)
 
   - <a href="#inverseturn" id="inverset" class="big"><span
-    class="invt">ꓕ</span></a>: inverse turn, 1/T, a lowercase t turned
+    class="invt">ꓕ</span></a>: inverse turn, 1/t, a lowercase t flipped
     upside down, the dimension shared by quotidie, perbeat, and upsilonr
   - <a href="#centiturn" id="ct" class="mono">¢</a>: cent, centiturn, a
     hundredth of a turn, 3.6 degrees, 𝜏/100 or 𝜋/50 radians

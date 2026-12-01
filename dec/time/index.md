@@ -2870,8 +2870,8 @@ data-bs-title="equation of time">eot</a> function in
 <a href="#eq-eot" class="quarto-xref">Equation 23</a> without first
 multiplying it by 2𝜋 or 𝜏 to convert it from
 [turns](https://en.wikipedia.org/wiki/Turn_%28angle%29#:~:text=a%20unit%20of%20plane%20angle%20measurement%20equal%20to%202%CF%80%C2%A0radians%2C%20360%C2%A0degrees)
-(<a href="#T" id="turn" class="tool" data-bs-toggle="tooltip"
-data-bs-title="turns">T</a>) to
+(<a href="#t" id="turn" class="tool" data-bs-toggle="tooltip"
+data-bs-title="turns">t</a>) to
 [radians](https://en.wikipedia.org/wiki/Radian#:~:text=the%20unit%20of%20angle%20in%20the%20International%20System%20of%20Units)
 (<a href="#rad" id="radian" class="tool" data-bs-toggle="tooltip"
 data-bs-title="radians">rad</a>) because the
@@ -2881,8 +2881,8 @@ and
 [trigonometric
 functions](https://en.wikipedia.org/wiki/Trigonometric_functions#:~:text=functions%20which%20relate%20an%20angle%20of%20a%20right%2Dangled%20triangle%20to%20ratios%20of%20two%20side%20lengths)
 used by Dec are designed for
-<a href="#T" class="tool" data-bs-toggle="tooltip"
-data-bs-title="turns">T</a> instead of
+<a href="#t" class="tool" data-bs-toggle="tooltip"
+data-bs-title="turns">t</a> instead of
 <a href="#rad" class="tool" data-bs-toggle="tooltip"
 data-bs-title="radians">rad</a>.
 
@@ -2914,14 +2914,14 @@ $$\begin{split}
 
 By comparing the `sincost` and `sincos` functions, the code below
 demonstrates that using
-<a href="#T" class="tool" data-bs-toggle="tooltip"
-data-bs-title="turns">T</a> rather than
+<a href="#t" class="tool" data-bs-toggle="tooltip"
+data-bs-title="turns">t</a> rather than
 <a href="#rad" class="tool" data-bs-toggle="tooltip"
 data-bs-title="radians">rad</a> can [yield more accurate
 results](https://en.wikipedia.org/wiki/Sine_and_cosine#:~:text=Representing%20angles%20in%20turns%20or%20half%2Dturns%20has%20accuracy%20advantages).
 Whereas `sincost` expects to receive
-<a href="#T" class="tool" data-bs-toggle="tooltip"
-data-bs-title="turns">T</a> and is always correct, `sincos` assumes that
+<a href="#t" class="tool" data-bs-toggle="tooltip"
+data-bs-title="turns">t</a> and is always correct, `sincos` assumes that
 it will get <a href="#rad" class="tool" data-bs-toggle="tooltip"
 data-bs-title="radians">rad</a> and generates the slightly incorrect [E
 notation](https://en.wikipedia.org/wiki/Scientific_notation#E_notation)
@@ -3590,15 +3590,15 @@ During an
 at the Equator, the Sun goes from East to West directly overhead, the
 <a href="#saa" class="tool" data-bs-toggle="tooltip"
 data-bs-title="solar azimuth angle">saa</a> flips like a switch from
-0.25 <a href="#T" class="tool" data-bs-toggle="tooltip"
-data-bs-title="turns">T</a> to 0.75
-<a href="#T" class="tool" data-bs-toggle="tooltip"
-data-bs-title="turns">T</a> at solar noon, the “[solar elevation
+0.25 <a href="#t" class="tool" data-bs-toggle="tooltip"
+data-bs-title="turns">t</a> to 0.75
+<a href="#t" class="tool" data-bs-toggle="tooltip"
+data-bs-title="turns">t</a> at solar noon, the “[solar elevation
 angle](https://en.wikipedia.org/wiki/Solar_zenith_angle#Summary_of_special_angles:~:text=For%20example%2C%20the-,solar,-elevation%20angle%20is)”
 (<a href="#sea" id="solarelevationangle" class="tool"
 data-bs-toggle="tooltip" data-bs-title="solar elevation angle">sea</a>)
-peaks at 0.25 <a href="#T" class="tool" data-bs-toggle="tooltip"
-data-bs-title="turns">T</a>, and
+peaks at 0.25 <a href="#t" class="tool" data-bs-toggle="tooltip"
+data-bs-title="turns">t</a>, and
 <a href="#ast" class="tool" data-bs-toggle="tooltip"
 data-bs-title="apparent solar time">ast</a> is 0.5 −
 sin(<a href="#saa" class="tool" data-bs-toggle="tooltip"
@@ -3629,8 +3629,8 @@ data-bs-title="jīng">j</a>). In Dec, [inverse
 trigonometric](https://en.wikipedia.org/wiki/Inverse_trigonometric_functions#:~:text=obtain%20an%20angle%20from%20any%20of%20the%20angle%27s%20trigonometric%20ratios)
 functions like
 [atan2](https://en.wikipedia.org/wiki/Atan2#:~:text=function%20atan2%20is-,the%202%2Dargument%20arctangent,-.%20By%20definition%2C)
-yield <a href="#T" class="tool" data-bs-toggle="tooltip"
-data-bs-title="turns">T</a> as opposed to
+yield <a href="#t" class="tool" data-bs-toggle="tooltip"
+data-bs-title="turns">t</a> as opposed to
 <a href="#rad" class="tool" data-bs-toggle="tooltip"
 data-bs-title="radians">rad</a>. At the Equator
 (<a href="#j" class="tool" data-bs-toggle="tooltip"
@@ -3919,14 +3919,14 @@ data-bs-title="jīng">j</a>) and the
 <a href="#sda" class="tool" data-bs-toggle="tooltip"
 data-bs-title="solar declination angle">sda</a>. At sunrise and sunset,
 the center of the Sun is about 0.002314
-<a href="#T" class="tool" data-bs-toggle="tooltip"
-data-bs-title="turns">T</a> (0.833 degrees) below the horizon, because
+<a href="#t" class="tool" data-bs-toggle="tooltip"
+data-bs-title="turns">t</a> (0.833 degrees) below the horizon, because
 the atmosphere bends sunlight and the top edge of the Sun appears before
 its center, so <a href="#eq-lah" class="quarto-xref">Equation 41</a>
 puts a <a href="#sea" class="tool" data-bs-toggle="tooltip"
 data-bs-title="solar elevation angle">sea</a> of -0.002314
-<a href="#T" class="tool" data-bs-toggle="tooltip"
-data-bs-title="turns">T</a> into the arccos part of
+<a href="#t" class="tool" data-bs-toggle="tooltip"
+data-bs-title="turns">t</a> into the arccos part of
 <a href="#eq-astsha" class="quarto-xref">Equation 38</a>. Limiting the
 fraction to the range from -1 to 1 makes the
 <a href="#lah" class="tool" data-bs-toggle="tooltip"
@@ -5183,12 +5183,12 @@ additional files or configuration. A Quarto output file can have both a
   - <a href="#nightarchalf" id="nah">nah</a>: night arc half, naw/2, the
     time from sunset to solar midnight or from solar midnight to sunrise
 
-- <a href="#turn" id="T">T</a>: turn, 360 degrees, 𝜏 or 2𝜋 radians; as a
+- <a href="#turn" id="t">t</a>: turn, 360 degrees, 𝜏 or 2𝜋 radians; as a
   dimension, shared by quantities measured in turns, such as days (d)
   and omegar (v)
 
   - <a href="#inverseturn" id="inverset" class="big"><span
-    class="invt">ꓕ</span></a>: inverse turn, 1/T, a lowercase t turned
+    class="invt">ꓕ</span></a>: inverse turn, 1/t, a lowercase t flipped
     upside down, the dimension shared by quotidie, perbeat, and upsilonr
   - <a href="#centiturn" id="ct" class="mono">¢</a>: cent, centiturn, a
     hundredth of a turn, 3.6 degrees, 𝜏/100 or 𝜋/50 radians
