@@ -245,15 +245,15 @@ The lollipops🍭in the chart below represent the ten Dec notes in Octave 4. The
 
 #### 15 Multiplicative inverse pair (mip)
 
-Dec classifies [b](#b) and [p](#per) as a “[multiplicative inverse](https://en.wikipedia.org/wiki/Multiplicative_inverse#:~:text=denoted%20by,x%E2%88%921) pair” ([mip](#mip)). We can measure period in [b](#b) or [d](#d), frequency in [p](#per) or [q](#q), speed in [v](#v), and slowness in [ʌ](#ur). Whereas [d](#d) and [v](#v) are turns ([t](#t)), [q](#q) and [ʌ](#ur) are inverse turns ([f](#f)). The symbol for inverse turns is the letter “[f](#f)”, because it looks like an upside-down letter “t”: [f](#inverset).
+We can measure period in [b](#b) or [d](#d), frequency in [p](#per) or [q](#q), speed in [v](#v), and slowness in [ʌ](#ur). Whereas [d](#d) and [v](#v) are turns ([t](#t)), [q](#q) and [ʌ](#ur) are inverse turns ([ꊰ](#f)). The symbol for inverse turns can either be the [Yi syllable](https://en.wikipedia.org/wiki/Yi_Syllables#Syllables:~:text=the%20Liangshan%20Standard%20Yi%20script%20for%20writing%20the%20Nuosu%20%28or%20Northern%20Yi%2C%20Sichuan%20Yi%29%20language) [ꊰ](#f) or the letter [f](#f), both of which resemble an upside-down letter t.
 
-$$\textsf{f} = \text{t}^{\text{-1}} = \dfrac{1}{\text{t}} \tag{10}$$
+$${\large\textsf{ꊰ}} = \text{t}^{\text{-1}} = \dfrac{1}{\text{t}} \tag{10}$$
 
 #### 16 Multiples and submultiples
 
-[Table 3](#tbl-sub) below lists the names, symbols, and [f](#f) values of Dec turn [submultiples](https://en.wikipedia.org/wiki/Multiple_%28mathematics%29#:~:text=of%20%22a%20being-,a%20unit%20fraction,-of%20b%22%20%28a). Outside of Dec, [minutes](https://en.wikipedia.org/wiki/Minute#:~:text=a%20unit%20of%20time%20defined%20as%20equal%20to%2060%20seconds) ([m](#m)) and [seconds](https://en.wikipedia.org/wiki/Second#:~:text=a%20unit%20of%20time%20derived%20from%20the%20division%20of%20the%20day) ([s](#s)) are parts of a day or a degree and are used for both angular and time measurement. Dec extends this flexibility to [hours](https://en.wikipedia.org/wiki/Hour#:~:text=contemporarily%20as%20exactly-,3%2C600%20seconds,-.%20There%20are%2060) ([h](#h)) by redefining [h](#h), [m](#m), and [s](#s) as turn submultiples. In Dec, 1 [h](#h) is 4 centiturns ([¢](#ct)), 1 [m](#m) is 2/3 [₥](#mt), and 1 [s](#s) is 10/9 [b](#b).
+[Table 3](#tbl-sub) below lists the names, symbols, and [ꊰ](#f) values of Dec turn [submultiples](https://en.wikipedia.org/wiki/Multiple_%28mathematics%29#:~:text=of%20%22a%20being-,a%20unit%20fraction,-of%20b%22%20%28a). Outside of Dec, [minutes](https://en.wikipedia.org/wiki/Minute#:~:text=a%20unit%20of%20time%20defined%20as%20equal%20to%2060%20seconds) ([m](#m)) and [seconds](https://en.wikipedia.org/wiki/Second#:~:text=a%20unit%20of%20time%20derived%20from%20the%20division%20of%20the%20day) ([s](#s)) are parts of a day or a degree and are used for both angular and time measurement. Dec extends this flexibility to [hours](https://en.wikipedia.org/wiki/Hour#:~:text=contemporarily%20as%20exactly-,3%2C600%20seconds,-.%20There%20are%2060) ([h](#h)) by redefining [h](#h), [m](#m), and [s](#s) as turn submultiples. In Dec, 1 [h](#h) is 4 centiturns ([¢](#ct)), 1 [m](#m) is 2/3 [₥](#mt), and 1 [s](#s) is 10/9 [b](#b).
 
-| name | symbol | [f](#f) |
+| name | symbol | [ꊰ](#f) |
 |----|----|---:|
 | [dime](https://en.wikipedia.org/wiki/Deci-#:~:text=a%20factor%20of%20one%20tenth) | [⅒](#dt) | 10 |
 | [hour](https://en.wikipedia.org/wiki/Hour#:~:text=defined%20contemporarily%20as%20exactly%203%2C600%20seconds) | [h](#h) | 25 |
