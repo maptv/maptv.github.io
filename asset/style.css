@@ -713,9 +713,19 @@ a.uri {
 
 .lower {
   position: relative;
-  top: 0.15em; /* Adjust this value to raise it higher or lower */
+  top: 0.1em; /* Adjust this value to raise it higher or lower */
 }
 
 .big {
   font-size: 1.1em;
+}
+
+.xflip {
+  transform: scaleX(-1);
+  display: inline-block;
+}
+
+.yflip {
+  transform: scaleY(-1);
+  display: inline-block;
 }
