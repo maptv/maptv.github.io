@@ -5,7 +5,7 @@ hmsFrac = {
   const frac = (num, den) => htl.html`<span class="alcfrac"><span>${num}</span><span>${den}</span></span>`;
   const sup = (base, exp) => htl.html`${base}<sup>${exp}</sup>`;
   return htl.html`<div class="alc">${slot("day")} = ${
-    frac(slot("cmd"), sup("10", "5"))} = ${
+    frac(slot("cmd"), sup("10", "5"))} &asymp; ${
     frac(slot("mil"), sup("10", "3"))} + ${frac(slot("s90"), sup("9×10", "4"))} = ${
     frac(slot("h25"), "25")} + ${frac(slot("m60"), "1500")} + ${frac(slot("s60"), sup("9×10", "4"))}</div>`;
 }
