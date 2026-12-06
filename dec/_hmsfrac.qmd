@@ -3,10 +3,11 @@
 hmsFrac = {
   const slot = k => htl.html`<span class="alcslot" data-k=${k}></span>`;
   const frac = (num, den) => htl.html`<span class="alcfrac"><span>${num}</span><span>${den}</span></span>`;
+  const sup = (base, exp) => htl.html`${base}<sup>${exp}</sup>`;
   return htl.html`<div class="alc">${slot("day")} = ${
-    frac(slot("cmd"), "100000")} = ${
-    frac(htl.html`${slot("mil")} + ${frac(slot("s90"), "90")}`, "1000")} = ${
-    frac(htl.html`${slot("h25")} + ${frac(slot("m60"), "60")} + ${frac(slot("s60"), "3600")}`, "25")}</div>`;
+    frac(slot("cmd"), sup("10", "5"))} = ${
+    frac(slot("mil"), sup("10", "3"))} + ${frac(slot("s90"), sup("9×10", "4"))} = ${
+    frac(slot("h25"), "25")} + ${frac(slot("m60"), "1500")} + ${frac(slot("s60"), sup("9×10", "4"))}</div>`;
 }
 ```
 
