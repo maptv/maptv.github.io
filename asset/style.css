@@ -68,6 +68,32 @@ div[data-code-copy="false"] button.code-copy-button {
   vertical-align: middle; /* Aligns the fraction with the surrounding text */
   font-size: 60%; /* Makes the numbers smaller for a better look */
 }
+.alc {
+  overflow-x: auto;
+  white-space: nowrap;
+  text-align: center;
+  font-variant-numeric: tabular-nums;
+  margin: 1em 0;
+}
+.alcfrac {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: stretch;
+  text-align: center;
+  vertical-align: middle;
+}
+.alcfrac > span:last-child {
+  border-top: 1px solid currentColor;
+}
+.alcfrac > span {
+  padding: 0.1em 0.2em;
+}
+.alcfrac sup {
+  line-height: 0;
+}
+.alcfrac > span:last-child {
+  padding-top: 0.3em;
+}
 .numerator {
   position: relative;
   top: .4em;
