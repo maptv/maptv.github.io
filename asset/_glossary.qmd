@@ -78,8 +78,8 @@
 - [e](#egg){#e}: egg, 1000 grains, 2 ounces, 64 SI grams
 - [eot](#equationoftime){#eot}: equation of time, ast &minus; mst as a function of toy, about -9.8 to 11.4 millidays
 - [ℓ](#cubit){#ell}: ell, cubit, 10/9 zem
-- [f](#foot){#f}: foot, 75 centizem, 0.75 zem, 300 millimeters
 - [G](#gig){#G}: gig, gigaturn, a billion turns
+    - [㎇](#gibi){#gib}: gibi, gibiturn, 1024 mebi, 1073741824 turns
 - [g](#gutta){#g}: drop (gutta in Latin) or grain (granum in Latin), 64 SI microliters or 64 SI milligrams
     - [kg](#kilograin){#kg}: kilograin or kilodrop, 64 SI grams or 64 SI milliliters
     - [Mg](#megagrain){#Mg}: megagrain or megadrop, 64 SI kilograms or 64 SI liters
@@ -94,10 +94,12 @@
     - [dj](#decijing){#dj}: decijīng, a tenth of a jīng (经)
     - [mj](#millijing){#mj}: millijīng, a thousandth of a jīng (经)
 - [k](#kilo){#k}: kilo, a thousand turns
+    - [㎅](#kibi){#kib}: kibi, kibiturn, 1024 turns
 - [ksim](#kilometer){#km}: kilometer, kilo SI meter, 1000 meters, 2500 zem, 2.5 kilozem
 - [ksim/h](#kilometersperhour){#kmph}: kilometers per hour, 1 ksim/h = 0.625 mv
 - [l](#line){#l}: line, a ten-thousandth of a turn, a tenth of a mil; as a duration, 1 decimilliday
 - [M](#meg){#M}: meg, megaturn, a million turns
+    - [㎆](#mebi){#mib}: mebi, mebiturn, 1024 kibi, 1048576 turns
 - [m](#decminute){#m}: minute, a fifteen-hundredth of a day, a sixtieth of a hour, 60 seconds, 0.[♄]{.tool data-bs-toggle="tooltip" data-bs-title="base9 digit 6"} millidays, 0.96 bem, 57.6 SI seconds; written as one b6 digit followed by one b10 digit
     - [bem](#birunianequinoctialminute){#bem}: Birunian equinoctial minute, a sixtieth of a heh, a fourteen-hundred-fortieth of a day, 0.[♄]{.tool data-bs-toggle="tooltip" data-bs-title="base9 digit 6"}[η]{.tool data-bs-toggle="tooltip" data-bs-title="base24 digit 6"} millidays, 25/24 minutes, 60 SI seconds
 - [sim&sup2;](#squaremeter){#m2}: square meter, 6.25 square zem
@@ -110,16 +112,16 @@
     - [⬠ob](#pentadayofbimester){#pob}: pentaday of bimester, &LeftFloor;dob &div; 5&RightFloor;, 0 to 11
     - [⬠ir](#pentadayinterquintilerange){#pir}: pentaday interquintile range, Do⬠ 1 to 3, the three days between two lim
     - [lim](#liminalinterconnectingmargin){#lim}: liminal interconnecting margin, the pair of days between two ⬠ir, Do⬠ 4 and the following Do⬠ 0
-- [mip](#multiplicativeinversepair){#mip}: multiplicative inverse pair, two units whose product is 1, such as b and þ, d and q, or v and ʌ
-- [n](#note){#n}: note, a specific frequency within an octave
+- [mip](#multiplicativeinversepair){#mip}: multiplicative inverse pair, two units whose product is 1, such as b and p, d and q, or v and ʌ
 - [NOAA](#nationaloceanicandatmosphericadministration){#noaa}: [National Oceanic and Atmospheric Administration](https://www.noaa.gov), source of the General Solar Position Calculations document
 - [o](#octave){#o}: octave, a two fold change in frequency
   - [do](#decioctave){#do}: decioctave, a tenth of a two fold change in frequency
 - [ॐ](#orthodromemeter){#om .mono}: om, orthodrome meter, decazem, 10 zem, 4 SI meters, about a ten-millionth of an orthodrome
-- [þ](#perbeat){#per}: perbeat, the inverse of a beat, 1/beat, once per beat, every beat, 100000 quotidie; symbolized by thorn (þ), which looks like a combination of the letters "p" and "b"
+- [p](#perbeat){#per}: perbeat, the inverse of a beat, 1/beat, once per beat, every beat, 100000 quotidie
     - [‰](#permilliday){#permil}: per milliday, the inverse of a milliday, once per milliday, 1000 quotidie, a hundredth of a perbeat
 - [parmic](#parallaxmicroturn){#parmic}: parallax microturn, the distance at which 1 astronomical unit spans a microturn, 3.74 gigataur &div; 𝜏, about 595.239 megataur or 2.51667 light years
 - [q](#quotidie){#q}: quotidie, the inverse of a day, a hundred thousandth of a perbeat; the letter "q" in quotidie can be flipped vertically to produce the letter "d" in day
+    - [kq](#kiloquotidie){#kq}: kiloquotidie, a thousand quotidie, once per milliday, a hundredth of a perbeat
 - [r](#rose){#r}: compass rose, a full **r**otation along the horizon, 360 compass degrees
     - [saa](#solarazimuthangle){#saa}: solar azimuth angle, the direction of the Sun along the horizon measured clockwise from North
     - [mr](#millirose){#mr}: compass millirose, a thousandth of a **r**otation along the horizon, 0.36 compass degrees
@@ -169,11 +171,14 @@
     - [lah](#lightarchalf){#lah}: light arc half, law/2, the time from sunrise to solar noon or from solar noon to sunset
     - [naw](#nightarcwhole){#naw}: night arc whole, the time from sunset to sunrise, 1 &minus; law
     - [nah](#nightarchalf){#nah}: night arc half, naw/2, the time from sunset to solar midnight or from solar midnight to sunrise
+- [T](#ter){#T}: ter, teraturn, a trillion turns
 - [t](#turn){#t}: turn, 360 degrees, 𝜏 or 2𝜋 radians; as a dimension, shared by quantities measured in turns, such as days (d) and omegar (v)
-    - [[ꓕ]{.invt}](#inverseturn){#inverset .big}: inverse turn, 1/t, a lowercase t flipped upside down, the dimension shared by quotidie, perbeat, and upsilonr
+    - [ꊰ](#inverseturn){#f .big}: inverse turn, 1/t, also written f; ꊰ is a Yi syllable; the dimension shared by quotidie, perbeat, and upsilonr
     - [&cent;](#centiturn){#ct .mono}: cent, centiturn, a hundredth of a turn, 3.6 degrees, 𝜏/100 or 𝜋/50 radians
-    - [⅒](#deciturn){#dt .iosevka}: dime, deciturn, a tenth of a turn, 36 degrees, 𝜏/10 or 𝜋/5 radians
+    - [&eth;](#deciturn){#dt .mono}: dime, deciturn, a tenth of a turn, 36 degrees, 𝜏/10 or 𝜋/5 radians
     - [₥](#milliturn){#mt .mono}: mil, milliturn, a thousandth of a turn, 0.36 degrees, 𝜏/1000 or 𝜋/500 radians
+    - [&micro;](#microturn){#mic .mono}: mic, microturn, a millionth of a turn
+    - [n](#nanoturn){#n .mono}: nan, nanoturn, a billionth of a turn
 - [tzo](#timezoneoffset){#tzo}: time zone offset
 - [u](#ounce){#u}: ounce (uncia in Latin), 500 grains, 32 SI grams, 500 drops, 32 SI milliliters
 - [uto](#universaltimeoffset){#uto}: universal time offset, the offset in decidays that turns a Zone 0 tod into Universal Time; a tzo is an integer uto

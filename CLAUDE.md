@@ -153,8 +153,8 @@ updated as new preferences come up; don't let it grow into a changelog.
   jīng (`j`, `dj`, `mj`), not meridians (`m`, `mm`) or φ, but geographic terms like "prime
   meridian" and "quarter meridian" stay; "parallel" is fine for explaining what a wěi is,
   but avoid "lines of longitude/latitude", since Dec measures longitude with lines of
-  latitude and vice versa; days in the year is `syl`, not `n` (the glossary's `n` is
-  a musical note); the inverse of a beat is perbeat (`þ`), not `iob`; the 400-year period
+  latitude and vice versa; days in the year is `syl`, not `n` (`n` is the nanoturn); the inverse of a beat is
+  perbeat (`p`, formerly `þ`), not `iob`; the 400-year period
   is a quadricentennial (`qoe`, `yoq`, `doq`), not a cycle (`coe`, `yoc`, `doc`), because
   Hinnant calls it an era; the 467-day Decyther period is a hexadecimester (`doh♀`, `qoh`,
   `moh♀`, `boh`), not a cycle. A Venusian term whose acronym clashes with an Earth one
@@ -169,29 +169,30 @@ updated as new preferences come up; don't let it grow into a changelog.
   seconds: Dec handles leap seconds with offsets. `hms`, `hod`, `moh` still mean the
   conventional triplet.
 - Symbols: the turn is lowercase `t` (`[t](#t)`, anchor `#t`). Its
-  inverse is written `[ꓕ]{.invt}`: `.invt` (in `asset/style.css`) displays a lowercase t
-  flipped upside down with `scale: 1 -1` (not rotated) but copies as `ꓕ`. The orthodrome
+  inverse, the inverse turn, is the Yi syllable `ꊰ` (with `.big`) or the letter `f`, both
+  linked to `#f`; `[ꓕ]{.invt}` (a flipped t) is retired, though `.invt` stays in
+  `asset/style.css`. The orthodrome
   meter (om, a decazem, 10 z = 4 sim, 1e-7 t) is `ॐ` with `.mono`, drawn from the FreeMono
   subset family `FreeMonoSym`, which also has the pent symbol `⬠` (U+2B20, 5 t, from
   FreeMono Bold for thicker strokes). A pentaday is ⬠, never p, and so are its acronyms:
   ⬠ox, ⬠ob, ⬠ir, do⬠ (ids stay `#p`, `#pox`, `#pob`, `#pir`, `#dop`). The sim comes from a quarter orthodrome, the zem from a tenth of one. The turn submultiples
-  are dime `⅒`, cent `¢`, and mil `₥` (never "mill"); `₥` always gets `.mono`, and `⅒`
-  gets `.iosevka` (also monospaced, and it has the glyph); `₥` is the milliturn
-  everywhere, never `mt`. `m` is the Dec minute, so it is never the meter: the SI meter is
+  are dime `ð` (`&eth;`, formerly `⅒`), cent `¢`, mil `₥` (never "mill"), mic `µ`
+  (glossary `#mic`, since `#ut` is UT), and nan `n`; ð, ¢, ₥, and n get `.mono`; `₥` is the
+  milliturn everywhere, never `mt`. `m` is the Dec minute, so it is never the meter: the SI meter is
   `sim`, with prefixes and powers built on it (`ksim`, `dsim²`, `csim³`, `ksim/h` for
   kilometers per Dec hour). The micro prefix is the micro sign `µ` (U+00B5, `&micro;`);
   the Greek letter `μ` (U+03BC) is reserved for the base24 digit 11.
 - Prefixes: Dec doesn't use every metric prefix or use them exactly as SI does. `k` is
-  kilo (a thousand turns), never keg (the keg is z³). Tera is not used; a teraturn would
-  be a "ter" with a lowercase `t`. Letters that SI uses for small prefixes keep their Dec
-  meanings: `f` foot, `a` arcbeat, `z` zem, `y` year, `r` rose, `q` quotidie,
-  not femto, atto, zepto, yocto, ronto, quecto. `n` is the note for now and may
-  become the nanoturn. `p` is pico (the pent is `⬠`): a picotaur (pc) is a decimillizem
-  (dmz, 10^-4 z).
+  kilo (a thousand turns), never keg (the keg is z³). Ter is `T` (`#T`; lowercase `t` is the turn). The binary
+  prefixes kibi `㎅`, mebi `㎆`, gibi `㎇` (`#kib`, `#mib`, `#gib`) come from the Baekil
+  font subset in `asset/style.css`; there is no TB character, so nothing comes after ter. Letters that SI uses for small prefixes keep their Dec
+  meanings: `f` inverse turn, `a` arcbeat, `z` zem, `y` year, `r` rose, `q` quotidie,
+  not femto, atto, zepto, yocto, ronto, quecto. `n` is the nanoturn. `p` alone is the
+  perbeat (the pent is `⬠`); a picotaur (pc) is a decimillizem (dmz, 10^-4 z).
 - Audience: Dec articles are written for Dec users. Dec replaces much of the metric
   system and openly redefines units, so don't cater to readers of other systems or teach
   them the system they already use (no conversion cheat sheets). Redefined units take
-  their plain names without "Dec": mile, inch, foot, pound, ounce, grain, hour, minute,
+  their plain names without "Dec": mile, inch, pound, ounce, grain, hour, minute,
   second, and so on (1 mph, a mile per hour, = 1 mv). The conventional time units are
   heh, bem, and sis. Only when a non-Dec unit must be named, call it US customary, e.g.
   US customary mile (ucm).
