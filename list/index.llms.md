@@ -6,15 +6,15 @@ Author
 
 ##### Dec Measurement System
 
-51 min
+55 min
 
 Introducing Dec, a measurement system that combines metric prefixes with units based on turns instead of radians or degrees.
 
 |            |              |
 |------------|--------------|
-| Word Count | 10,146 words |
+| Word Count | 10,851 words |
 
-1796532284
+1796534526
 
 ![](../asset/cal16.svg)
 

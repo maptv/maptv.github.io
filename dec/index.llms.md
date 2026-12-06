@@ -138,7 +138,7 @@ Whereas an [mc](#mc) is a marathon, a [kz](#kz) is a [lap](https://en.wiktionary
 
 #### 11 Heart rate tempo
 
-Equations [2](#eq-q), [3](#eq-kq), and [4](#eq-p) below show that a quotidie ([q](#q)) is once per [d](#d), a [kq](#kq) is once per [md](#md) or 1000 [q](#q), and a perbeat ([p](#p)) is once per [b](#b), 100 [kq](#kq), or 10⁵ [q](#q). A [normal resting heart rate](https://en.wikipedia.org/wiki/Heart_rate#:~:text=heart%20rate%20is-,60%E2%80%93100%20bpm,-.%20An%20ultra%2Dtrained) is between 86.4 and 144 [kq](#kq). I used the [`librosa`](https://librosa.org) [Python](https://www.python.org) [library](https://en.wikipedia.org/wiki/Library_%28computing%29#:~:text=a%20collection%20of%20resources%20that%20can%20be%20used%20during%20software%20development) to estimate that the 1976 song “[Turn the beat around](https://en.wikipedia.org/wiki/Turn_the_Beat_Around#:~:text=a%20disco%20song%20written%20by%20Gerald%20Jackson%20and%20Peter%20Jackson%2C%20and%20performed%20by%20American%20actress%20and%20singer%20Vicki%20Sue%20Robinson%20in%201976)”, which is the unofficial anthem of Dec, has a [tempo](https://en.wikipedia.org/wiki/Tempo#:~:text=pace%20of%20a%20given%20composition) of about 186 [kq](#kq).
+Equations [2](#eq-q), [3](#eq-kq), and [4](#eq-p) below show that a quotidie ([q](#q)) is once per [d](#d), a [kq](#kq) is once per [md](#md) or 1000 [q](#q), and a perbeat ([p](#per)) is once per [b](#b), 100 [kq](#kq), or 10⁵ [q](#q). A [normal resting heart rate](https://en.wikipedia.org/wiki/Heart_rate#:~:text=heart%20rate%20is-,60%E2%80%93100%20bpm,-.%20An%20ultra%2Dtrained) is between 86.4 and 144 [kq](#kq). I used the [`librosa`](https://librosa.org) [Python](https://www.python.org) [library](https://en.wikipedia.org/wiki/Library_%28computing%29#:~:text=a%20collection%20of%20resources%20that%20can%20be%20used%20during%20software%20development) to estimate that the 1976 song “[Turn the beat around](https://en.wikipedia.org/wiki/Turn_the_Beat_Around#:~:text=a%20disco%20song%20written%20by%20Gerald%20Jackson%20and%20Peter%20Jackson%2C%20and%20performed%20by%20American%20actress%20and%20singer%20Vicki%20Sue%20Robinson%20in%201976)”, which is the unofficial anthem of Dec, has a [tempo](https://en.wikipedia.org/wiki/Tempo#:~:text=pace%20of%20a%20given%20composition) of about 186 [kq](#kq).
 
 $$\textsf{q} = \dfrac{1}{\textsf{d}} \tag{2}$$
 
@@ -263,14 +263,14 @@ $${\large\textsf{ꊰ}} = \text{t}^{\text{-1}} = \dfrac{1}{\text{t}} \tag{10}$$
 | [line](https://en.wikipedia.org/wiki/Line#Music:~:text=a%20linear%20succession%20of%20musical%20tones) | [l](#l) | 10000 |
 | [sec](https://en.wikipedia.org/wiki/Second#Etymology:~:text=minuta%20secunda%2C%20%27-,second%20small%20part,-%27%2C%20dividing%20again%20into) | [s](#s) | 90000 |
 | [beat](https://en.wikipedia.org/wiki/Beat#Other_uses_in_music:~:text=the%20basic%20time%20in%20music) | [b](#b) | 100000 |
-| [mic](https://en.wikipedia.org/wiki/Micro-#:~:text=a%20factor%20of%20one%20millionth) | [µ](#ut) | 1000000 |
+| [mic](https://en.wikipedia.org/wiki/Micro-#:~:text=a%20factor%20of%20one%20millionth) | [µ](#mic) | 1000000 |
 | om | [ॐ](#om) | 10000000 |
 | zem | [z](#z) | 100000000 |
 | [nan](https://en.wikipedia.org/wiki/Nano-#:~:text=unit%20prefix%20meaning-,one%20billionth,-.%20Used%20primarily%20with) | [n](#n) | 1000000000 |
 
 Table 3
 
-Apart from [h](#h), [m](#m), [s](#s), [l](#l), [b](#b), [ॐ](#om), and [z](#z), [Table 3](#tbl-sub) also contains three units with [currency](https://en.wikipedia.org/wiki/Currency#:~:text=a%20standardized%20form%20of%20money%20used%20as%20a%20medium%20of%20exchange) names: dime ([⅒](#dt)), cent ([¢](#ct)), and mil ([₥](#mt)), and two units with names that are metric prefix abbreviations: mic ([µ](#ud)) and nan ([n](#n)). The names in [Table 3](#tbl-sub) can replace more specific unit names. For example, mil can stand for **mil**liwěi, **mil**lijīng, **mil**liroses, **mil**litaur, **mil**lidays, or **mil**liomegar.
+Apart from [h](#h), [m](#m), [s](#s), [l](#l), [b](#b), [ॐ](#om), and [z](#z), [Table 3](#tbl-sub) also contains three units with [currency](https://en.wikipedia.org/wiki/Currency#:~:text=a%20standardized%20form%20of%20money%20used%20as%20a%20medium%20of%20exchange) names: dime ([ð](#dt)), cent ([¢](#ct)), and mil ([₥](#mt)), and two units with names that are metric prefix abbreviations: mic ([µ](#mic)) and nan ([n](#n)). The names in [Table 3](#tbl-sub) can replace more specific unit names. For example, mil can stand for **mil**liwěi, **mil**lijīng, **mil**liroses, **mil**litaur, **mil**lidays, or **mil**liomegar.
 
 In Dec, it is easy to convert dimes to [hours](#h): 1 [ð](#dt) = 2.5 [h](#h), [hours](#h) to [cents](#ct), [mil](#mt), or [min](#m): 1 [h](#h) = 4 [¢](#ct) = 40 [₥](#mt) = 60 [m](#m), [cents](#ct) to [hours](#h), [mil](#mt), or [min](#m): 1 [¢](#ct) = [0.25](https://en.wiktionary.org/wiki/quarter-hour#:~:text=quarter%20of%20an%20hour%3B%20period%20of%20time%20equal%20to%2015%20minutes) [h](#h) = 15 [m](#m) = 10 [₥](#mt), [mil](#mt) to [min](#m), sec, or beats: [₥](#mt) = 1.5 [m](#m) = 90 [s](#s) = 100 [b](#b), min to sec: [m](#m) = 60 [s](#s), and sec to beats: [s](#s) = 10/9 [b](#b). To convert to [t](#t), we divide a [t](#d) submultiple by its [ꊰ](#f) value in [Table 3](#tbl-sub): [₥](#mt) / 10³ = 0. [t](#d).
 
@@ -286,8 +286,12 @@ In Dec, bǎi means [hecto](https://en.wikipedia.org/wiki/Hecto-#:~:text=a%20fact
 
 | name | symbol | [t](#t) |
 |----|----|---:|
+| [ter](https://en.wikipedia.org/wiki/Tera-#:~:text=1012%20or%201000000000000) | [T](#T) | 1000000000000 |
+| [gibi](https://en.wikipedia.org/wiki/Binary_prefix#gibi:~:text=gibi,-Gi) | [㎇](#gib) | 1073741824 |
 | [gig](https://en.wikipedia.org/wiki/Giga-#:~:text=a%20factor%20of%20a%20short%2Dscale%20billion%20or%20long%2Dscale%20milliard) | [G](#G) | 1000000000 |
+| [mebi](https://en.wikipedia.org/wiki/Binary_prefix#mebi:~:text=mebi,-Mi) | [㎆](#mib) | 1048576 |
 | [meg](https://en.wikipedia.org/wiki/Mega-#:~:text=a%20factor%20of%20one%20million) | [M](#M) | 1000000 |
+| [kibi](https://en.wikipedia.org/wiki/Binary_prefix#kibi:~:text=10%20scientific%20notation-,kibi,-Ki) | [㎅](#kib) | 1024 |
 | [kilo](https://en.wikipedia.org/wiki/Kilo-#:~:text=multiplication%20by%20one%20thousand) | [k](#k) | 1000 |
 | [bǎi](https://en.wikipedia.org/wiki/Korean_birthday_celebrations#Baek_Il_%28%EB%B0%B1%EC%9D%BC%29:~:text=day%20celebration%29.%20The-,100th%20day%20celebration,-originates%20from%20a) | [ﾲ](#baekil) | 100 |
 | [xún](https://en.wikipedia.org/wiki/Chinese_calendar#:~:text=into%20nine%2D%20or-,ten%2Dday%20weeks,-known%20as%20x%C3%BAn) | [x](#x) | 10 |
@@ -301,11 +305,11 @@ In Dec, 1 [astronomical unit](https://en.wikipedia.org/wiki/Astronomical_unit#:~
 
 The average distance from the Earth to the Moon is about 9.6 [c](#c). Light can travel twice that distance in roughly 3 [b](#b), but would need about 3 [md](#md) for the shortest possible round trip between Earth and Venus. The approximate distance from Earth to [Proxima Centauri b](https://en.wikipedia.org/wiki/Proxima_Centauri_b#:~:text=an%20exoplanet%20orbiting%20within%20the%20habitable%20zone%20of%20the%20red%20dwarf%20star%20Proxima%20Centauri%20in%20the%20constellation%20Centaurus), the nearest potentially [habitable planet](https://en.wikipedia.org/wiki/Planetary_habitability#:~:text=potential%20to%20develop%20and%20sustain%20an%20environment%20hospitable%20to%20life), is 1 [gc](#gc), 1.68 [parmic](#parmic), or 4.228 light years.
 
-The [angular diameter](https://en.wikipedia.org/wiki/Angular_diameter#:~:text=how%20large%20a%20sphere%20or%20a%20circle%20appears) of an object is how wide it appears from a distance. In turns, it is about the diameter of the object divided by 𝜏 times its distance, as shown in [Equation 11](#eq-angdiam). The Sun is roughly 400 times wider than the Moon, 34.8 [c](#c) versus 86.9 [mc](#mc), but also roughly 400 times farther away, 3.74 [kc](#kc) versus 9.6 [c](#c). As a result, the Sun☀️and the Moon🌕appear almost the same size in the sky: on average, about 1.48 [₥](#mt) for the Sun and 1.44 [₥](#mt) for the Moon, about 50 times the angular resolution of the human eye👁️, which is roughly 30 [µ](#ud). Over a year, the Sun ranges from 1.46 to 1.51 [₥](#mt), whereas the Moon ranges from 1.36 to 1.55 [₥](#mt) as its distance from the Earth changes. A [solar eclipse](https://en.wikipedia.org/wiki/Solar_eclipse#:~:text=Types) is total when the Moon appears larger than the Sun and annular when it appears smaller.
+The [angular diameter](https://en.wikipedia.org/wiki/Angular_diameter#:~:text=how%20large%20a%20sphere%20or%20a%20circle%20appears) of an object is how wide it appears from a distance. In turns, it is about the diameter of the object divided by 𝜏 times its distance, as shown in [Equation 11](#eq-angdiam). The Sun is roughly 400 times wider than the Moon, 34.8 [c](#c) versus 86.9 [mc](#mc), but also roughly 400 times farther away, 3.74 [kc](#kc) versus 9.6 [c](#c). As a result, the Sun☀️and the Moon🌕appear almost the same size in the sky: on average, about 1.48 [₥](#mt) for the Sun and 1.44 [₥](#mt) for the Moon, about 50 times the angular resolution of the human eye👁️, which is roughly 30 [µ](#mic). Over a year, the Sun ranges from 1.46 to 1.51 [₥](#mt), whereas the Moon ranges from 1.36 to 1.55 [₥](#mt) as its distance from the Earth changes. A [solar eclipse](https://en.wikipedia.org/wiki/Solar_eclipse#:~:text=Types) is total when the Moon appears larger than the Sun and annular when it appears smaller.
 
 $$\text{angular diameter} \approx \dfrac{\text{diameter}}{\tau \times \text{distance}} \tag{11}$$
 
-Because the sky appears to make one full turn per day, it moves 1 [₥](#mt) per [md](#md), so an angle in the sky measured in [₥](#mt) is also a time measured in [md](#md). At the Equator, where the Sun sets straight down, a sunset🌅lasts about 1.5 [md](#md) from the moment the Sun touches the horizon until it disappears. Against the background stars, the Moon makes one full turn about every 27.3 [d](#d), or about 36.6 [₥](#mt) per day, so it moves its own width in about 39 [md](#md), almost exactly 1 [h](#h). To estimate angles in the sky, we can hold out a hand✋at arm’s length: a pinky is about 2.8 [₥](#mt) wide, roughly the width of two Suns, and a fist✊is about 28 [₥](#mt), almost 3 [¢](#ct). A circle with a radius of 10/𝜏 ≈ 1.6 [z](#z), about the distance from your eye to your fingertips with your arm outstretched, has a circumference of 10 [z](#z). At arm’s length, the [z](#z) hand measures above therefore double as angle measures: two spread hands🤲 (1 [z](#z)) span about 1 [⅒](#dt), one spread hand✋ (0.5 [z](#z)) about 5 [¢](#ct), and each of its five fingers accounts for about 1 [¢](#ct) of that span.
+Because the sky appears to make one full turn per day, it moves 1 [₥](#mt) per [md](#md), so an angle in the sky measured in [₥](#mt) is also a time measured in [md](#md). At the Equator, where the Sun sets straight down, a sunset🌅lasts about 1.5 [md](#md) from the moment the Sun touches the horizon until it disappears. Against the background stars, the Moon makes one full turn about every 27.3 [d](#d), or about 36.6 [₥](#mt) per day, so it moves its own width in about 39 [md](#md), almost exactly 1 [h](#h). To estimate angles in the sky, we can hold out a hand✋at arm’s length: a pinky is about 2.8 [₥](#mt) wide, roughly the width of two Suns, and a fist✊is about 28 [₥](#mt), almost 3 [¢](#ct). A circle with a radius of 10/𝜏 ≈ 1.6 [z](#z), about the distance from your eye to your fingertips with your arm outstretched, has a circumference of 10 [z](#z). At arm’s length, the [z](#z) hand measures above therefore double as angle measures: two spread hands🤲 (1 [z](#z)) span about 1 [ð](#dt), one spread hand✋ (0.5 [z](#z)) about 5 [¢](#ct), and each of its five fingers accounts for about 1 [¢](#ct) of that span.
 
 #### 17 Système international d’unités
 
@@ -598,8 +602,8 @@ In alphabetical order below, you will find a list of the [Observable](http://obs
 - [e](#egg): egg, 1000 grains, 2 ounces, 64 SI grams
 - [eot](#equationoftime): equation of time, ast − mst as a function of toy, about -9.8 to 11.4 millidays
 - [ℓ](#cubit): ell, cubit, 10/9 zem
-- [f](#foot): foot, 75 centizem, 0.75 zem, 300 millimeters
 - [G](#gig): gig, gigaturn, a billion turns
+  - [㎇](#gibi): gibi, gibiturn, 1024 mebi, 1073741824 turns
 - [g](#gutta): drop (gutta in Latin) or grain (granum in Latin), 64 SI microliters or 64 SI milligrams
   - [kg](#kilograin): kilograin or kilodrop, 64 SI grams or 64 SI milliliters
   - [Mg](#megagrain): megagrain or megadrop, 64 SI kilograms or 64 SI liters
@@ -614,10 +618,12 @@ In alphabetical order below, you will find a list of the [Observable](http://obs
   - [dj](#decijing): decijīng, a tenth of a jīng (经)
   - [mj](#millijing): millijīng, a thousandth of a jīng (经)
 - [k](#kilo): kilo, a thousand turns
+  - [㎅](#kibi): kibi, kibiturn, 1024 turns
 - [ksim](#kilometer): kilometer, kilo SI meter, 1000 meters, 2500 zem, 2.5 kilozem
 - [ksim/h](#kilometersperhour): kilometers per hour, 1 ksim/h = 0.625 mv
 - [l](#line): line, a ten-thousandth of a turn, a tenth of a mil; as a duration, 1 decimilliday
 - [M](#meg): meg, megaturn, a million turns
+  - [㎆](#mebi): mebi, mebiturn, 1024 kibi, 1048576 turns
 - [m](#decminute): minute, a fifteen-hundredth of a day, a sixtieth of a hour, 60 seconds, 0.♄ millidays, 0.96 bem, 57.6 SI seconds; written as one b6 digit followed by one b10 digit
   - [bem](#birunianequinoctialminute): Birunian equinoctial minute, a sixtieth of a heh, a fourteen-hundred-fortieth of a day, 0.♄η millidays, 25/24 minutes, 60 SI seconds
 - [sim²](#squaremeter): square meter, 6.25 square zem
@@ -630,16 +636,16 @@ In alphabetical order below, you will find a list of the [Observable](http://obs
   - [⬠ob](#pentadayofbimester): pentaday of bimester, ⌊dob ÷ 5⌋, 0 to 11
   - [⬠ir](#pentadayinterquintilerange): pentaday interquintile range, Do⬠ 1 to 3, the three days between two lim
   - [lim](#liminalinterconnectingmargin): liminal interconnecting margin, the pair of days between two ⬠ir, Do⬠ 4 and the following Do⬠ 0
-- [mip](#multiplicativeinversepair): multiplicative inverse pair, two units whose product is 1, such as b and þ, d and q, or v and ʌ
-- [n](#note): note, a specific frequency within an octave
+- [mip](#multiplicativeinversepair): multiplicative inverse pair, two units whose product is 1, such as b and p, d and q, or v and ʌ
 - [NOAA](#nationaloceanicandatmosphericadministration): [National Oceanic and Atmospheric Administration](https://www.noaa.gov), source of the General Solar Position Calculations document
 - [o](#octave): octave, a two fold change in frequency
   - [do](#decioctave): decioctave, a tenth of a two fold change in frequency
 - [ॐ](#orthodromemeter): om, orthodrome meter, decazem, 10 zem, 4 SI meters, about a ten-millionth of an orthodrome
-- [þ](#perbeat): perbeat, the inverse of a beat, 1/beat, once per beat, every beat, 100000 quotidie; symbolized by thorn (þ), which looks like a combination of the letters “p” and “b”
+- [p](#perbeat): perbeat, the inverse of a beat, 1/beat, once per beat, every beat, 100000 quotidie
   - [‰](#permilliday): per milliday, the inverse of a milliday, once per milliday, 1000 quotidie, a hundredth of a perbeat
 - [parmic](#parallaxmicroturn): parallax microturn, the distance at which 1 astronomical unit spans a microturn, 3.74 gigataur ÷ 𝜏, about 595.239 megataur or 2.51667 light years
 - [q](#quotidie): quotidie, the inverse of a day, a hundred thousandth of a perbeat; the letter “q” in quotidie can be flipped vertically to produce the letter “d” in day
+  - [kq](#kiloquotidie): kiloquotidie, a thousand quotidie, once per milliday, a hundredth of a perbeat
 - [r](#rose): compass rose, a full **r**otation along the horizon, 360 compass degrees
   - [saa](#solarazimuthangle): solar azimuth angle, the direction of the Sun along the horizon measured clockwise from North
   - [mr](#millirose): compass millirose, a thousandth of a **r**otation along the horizon, 0.36 compass degrees
@@ -689,11 +695,14 @@ In alphabetical order below, you will find a list of the [Observable](http://obs
   - [lah](#lightarchalf): light arc half, law/2, the time from sunrise to solar noon or from solar noon to sunset
   - [naw](#nightarcwhole): night arc whole, the time from sunset to sunrise, 1 − law
   - [nah](#nightarchalf): night arc half, naw/2, the time from sunset to solar midnight or from solar midnight to sunrise
+- [T](#ter): ter, teraturn, a trillion turns
 - [t](#turn): turn, 360 degrees, 𝜏 or 2𝜋 radians; as a dimension, shared by quantities measured in turns, such as days (d) and omegar (v)
-  - [ꓕ](#inverseturn): inverse turn, 1/t, a lowercase t flipped upside down, the dimension shared by quotidie, perbeat, and upsilonr
+  - [ꊰ](#inverseturn): inverse turn, 1/t, also written f; ꊰ is a Yi syllable; the dimension shared by quotidie, perbeat, and upsilonr
   - [¢](#centiturn): cent, centiturn, a hundredth of a turn, 3.6 degrees, 𝜏/100 or 𝜋/50 radians
-  - [⅒](#deciturn): dime, deciturn, a tenth of a turn, 36 degrees, 𝜏/10 or 𝜋/5 radians
+  - [ð](#deciturn): dime, deciturn, a tenth of a turn, 36 degrees, 𝜏/10 or 𝜋/5 radians
   - [₥](#milliturn): mil, milliturn, a thousandth of a turn, 0.36 degrees, 𝜏/1000 or 𝜋/500 radians
+  - [µ](#microturn): mic, microturn, a millionth of a turn
+  - [n](#nanoturn): nan, nanoturn, a billionth of a turn
 - [tzo](#timezoneoffset): time zone offset
 - [u](#ounce): ounce (uncia in Latin), 500 grains, 32 SI grams, 500 drops, 32 SI milliliters
 - [uto](#universaltimeoffset): universal time offset, the offset in decidays that turns a Zone 0 tod into Universal Time; a tzo is an integer uto
