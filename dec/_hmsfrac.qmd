@@ -1,0 +1,34 @@
+```{ojs}
+//| echo: false
+hmsFrac = {
+  const slot = k => htl.html`<span class="alcslot" data-k=${k}></span>`;
+  const frac = (num, den) => htl.html`<span class="alcfrac"><span>${num}</span><span>${den}</span></span>`;
+  return htl.html`<div class="alc">${slot("day")} = ${
+    frac(slot("cmd"), "100000")} = ${
+    frac(htl.html`${slot("mil")} + ${frac(slot("s90"), "90")}`, "1000")} = ${
+    frac(htl.html`${slot("h25")} + ${frac(slot("m60"), "60")} + ${frac(slot("s60"), "3600")}`, "25")}</div>`;
+}
+```
+
+```{ojs}
+//| echo: false
+hmsFracTick = {
+  const cmd = String(decTimecmd).padStart(5, "0");
+  const parts = {
+    day: ["0." + cmd, () => textcolor("0." + cmd, `hsl(${d3.hsl(piecewiseColor(decTime)).h}` + slStr)],
+    cmd: [cmd, decTimecmdHsl],
+    mil: [decTimemil, decTimemilHsl],
+    s90: [Math.floor(decTime * 9e4) % 90, decTimes90Hsl],
+    h25: [decTimeh25, decTimeh25Hsl],
+    m60: [decTimem60, decTimem60Hsl],
+    s60: [decTimes60, decTimes60Hsl],
+  };
+  for (const el of hmsFrac.querySelectorAll("[data-k]")) {
+    const [value, render] = parts[el.dataset.k];
+    if (el.dataset.v !== String(value)) {
+      el.dataset.v = value;
+      el.replaceChildren(render());
+    }
+  }
+}
+```
