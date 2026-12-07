@@ -1998,7 +1998,8 @@ augmentGraphToPlayTones = (
       .on(`mousedown.${eventSource}`, () => {
         interruptAllEventsFor(target);
         getTonesFrom(datum).forEach(tone => {
-          synth.triggerAttack((tone.freq ?? tone.frequency.valueOf()));
+          const freq = tone.freq ?? tone.frequency.valueOf();
+          synth.get().then(s => s.triggerAttack(freq));
           notesBeingPlayed.push({
             datum: datum,
             target: target,
@@ -2013,7 +2014,8 @@ augmentGraphToPlayTones = (
   svg.on(`mouseup.${eventSource}`, () => {
     const fn = (note) => {
       interruptAllEventsFor(note.target);
-      synth.triggerRelease((note.tone.freq ?? note.tone.frequency.valueOf()));
+      const freq = note.tone.freq ?? note.tone.frequency.valueOf();
+      synth.get().then(s => s.triggerRelease(freq));
       onMouseUp(note.target, note.datum, note.element);
     };
     notesBeingPlayed.forEach(note => {
@@ -2065,18 +2067,27 @@ primeNumbersUpTo = (limit) => {
   }, []);
   return [1].concat(primes);
 }
-synth = new Tone.PolySynth(16, Tone.Synth, {
-  oscillator: {
-    type: "sine",
-    volume: -20
-  },
-  envelope: {
-    attack: 0.05,
-    decay: 0,
-    sustain: 1,
-    release: 1.2
-  }
-}).toMaster()
+// Tone.js creates its AudioContext as soon as it loads, and browsers block
+// audio until a user gesture, so load it on the first tap of a tone point.
+synth = {
+  let promise, instance;
+  return {
+    get: () => promise || (promise = require("tone@0.12.80").then(Tone =>
+      instance = new Tone.PolySynth(16, Tone.Synth, {
+        oscillator: {
+          type: "sine",
+          volume: -20
+        },
+        envelope: {
+          attack: 0.05,
+          decay: 0,
+          sustain: 1,
+          release: 1.2
+        }
+      }).toMaster())),
+    releaseAll: () => instance?.releaseAll()
+  };
+}
 origin = Fraction(originFrequency)
 lollimargin = ({top: 36, right: width < 450 ? 10 : width < 500 ? 11 : width < 550 ? 12 : width < 600 ? 13 : width < 650 ? 14 : width < 700 ? 15 : 16, bottom: 28, left: width < 450 ? 10 : width < 500 ? 11 : width < 550 ? 12 : width < 600 ? 13 : width < 650 ? 14 : width < 700 ? 15 : 16})
 numberOfColors = 10
@@ -2124,6 +2135,7 @@ addPointLabelsTo = (svg, tones, config) => {
   const colors = colorsFor(tones);
   svg
     .append("g")
+    .attr("pointer-events", "none")
     .selectAll("text")
       .data(tones)
       .enter().append("text")
@@ -2165,7 +2177,8 @@ addYAxisTo = (svg, tones, config) => {
       .attr("font-size", config.axisFontSize ?? "16px");
 }
 addXAxisTo = (svg, tones, config) => {    
-  svg.append("g").call(g => {
+  // The axis and its title are drawn over the points; let taps pass through.
+  svg.append("g").attr("pointer-events", "none").call(g => {
     const height = calculateGraphHeight(tones);
     const axis = d3.axisBottom(mapToXFor(tones, config)).tickSizeOuter(0);
     if (config.xAxis != null && config.xAxis.ticks) {
@@ -2185,6 +2198,7 @@ addXAxisTo = (svg, tones, config) => {
   });
   svg.append("text")
     .attr("class", "unselectable")
+    .attr("pointer-events", "none")
     .attr("x", (width - lollimargin.left - lollimargin.right) / 2 + lollimargin.left)
     .attr("y", calculateGraphHeight(tones) + (width < 600 ? 20 : width < 650 ? 22 : width < 700 ? 24 : width < 750 ? 26 : width < 800 ? 28 : width < 850 ? 30 : width < 900 ? 32 : width < 950 ? 34 : 36))
     .attr("text-anchor", "middle")
@@ -2344,7 +2358,6 @@ calculateGraphHeight = tones => {
 }
 lod = require("lodash@4.17.0")
 G = require("generatorics@1.1.0")
-Tone = require("tone@0.12.80")
 Fraction = require("fraction.js@4.0.8")
 colors = [...Array(10).keys()].map(x => x / 10).map(piecewiseColor).map(d3.color).map(x => x.hex())
 hertz = origs.map(x => x / .864)

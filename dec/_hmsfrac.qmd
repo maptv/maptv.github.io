@@ -1,0 +1,70 @@
+```{ojs}
+//| echo: false
+hmsFrac = {
+  const slot = k => htl.html`<span class="alcslot" data-k=${k}></span>`;
+  const frac = (num, den) => htl.html`<span class="alcfrac"><span>${num}</span><span>${den}</span></span>`;
+  const sup = (base, exp) => htl.html`${base}<sup>${exp}</sup>`;
+  const rel = r => htl.html`<span class="alcrel">${r}</span>`;
+  const row = (...parts) => htl.html`<span class="alcrow">${parts}</span>`;
+  const body = htl.html`<span class="alcbody">${
+    row(slot("day"), " ", rel("="), " ", frac(slot("cmd"), sup("10", "5")))} ${
+    row(rel("≈"), " ", frac(slot("mil"), sup("10", "3")), " + ", frac(slot("s90"), sup("9×10", "4")))} ${
+    row(rel("="), " ", frac(slot("h25"), "25"), " + ", frac(slot("m60"), "1500"), " + ", frac(slot("s60"), sup("9×10", "4")))}</span>`;
+  const div = htl.html`<div class="alc" role="math">${body}</div>`;
+  // When rows wrap onto new lines, line up each wrapped row's leading
+  // relation sign under the first row's "=", then shrink the body to fit
+  // so the whole equation stays centered.
+  div.alignRels = () => {
+    const rows = [...body.querySelectorAll(".alcrow")];
+    body.style.width = "";
+    for (const r of rows) r.style.marginLeft = "";
+    const left = body.getBoundingClientRect().left;
+    const x0 = rows[0].querySelector(".alcrel").getBoundingClientRect().left;
+    let wrapped = false;
+    rows.forEach((r, i) => {
+      if (i === 0 || r.offsetTop <= rows[i - 1].offsetTop) return;
+      wrapped = true;
+      const shift = x0 - r.querySelector(".alcrel").getBoundingClientRect().left;
+      r.style.marginLeft = `${shift}px`;
+    });
+    if (wrapped) {
+      const right = Math.max(...rows.map(r => r.getBoundingClientRect().right));
+      body.style.width = `${Math.ceil(right - left) + 1}px`;
+    }
+  };
+  const ro = new ResizeObserver(() => div.alignRels());
+  ro.observe(div);
+  invalidation.then(() => ro.disconnect());
+  return div;
+}
+```
+
+```{ojs}
+//| echo: false
+hmsFracTick = {
+  const hue = x => `hsl(${d3.hsl(piecewiseColor(x)).h}` + slStr;
+  const s90 = Math.floor(decTime * 9e4) % 90;
+  const parts = {
+    day: [decTimecmd, () => htl.html`0.${decTimecmdHsl()}`],
+    cmd: [decTimecmd, () => textcolor(decTimecmd, hue(decTime))],
+    mil: [decTimemil, decTimeintHsl],
+    s90: [s90, () => textcolor(s90, hue(decTime * 1e3 % 1))],
+    h25: [decTimeh25, () => textcolor(decTimeh25, hue(decTime))],
+    m60: [decTimem60, () => textcolor(decTimem60, hue(decTime * 25 % 1))],
+    s60: [decTimes60, () => textcolor(decTimes60, hue(decTime * 1500 % 1))],
+  };
+  let changed = false;
+  for (const el of hmsFrac.querySelectorAll("[data-k]")) {
+    const [value, render] = parts[el.dataset.k];
+    if (el.dataset.v !== String(value)) {
+      el.dataset.v = value;
+      el.replaceChildren(render());
+      changed = true;
+    }
+  }
+  if (changed) hmsFrac.alignRels();
+  hmsFrac.setAttribute("aria-label",
+    `0.${String(decTimecmd).padStart(5, "0")} = ${decTimecmd}/10^5 ≈ ${decTimemil}/10^3 + ${s90}/90000 = ` +
+    `${decTimeh25}/25 + ${decTimem60}/1500 + ${decTimes60}/90000`);
+}
+```

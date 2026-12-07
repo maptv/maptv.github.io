@@ -68,6 +68,42 @@ div[data-code-copy="false"] button.code-copy-button {
   vertical-align: middle; /* Aligns the fraction with the surrounding text */
   font-size: 60%; /* Makes the numbers smaller for a better look */
 }
+/* Live HTML equations (e.g. dec/_hmsfrac.qmd), styled like display math.
+   Each .alcrow stays on one line; rows wrap at their leading = or ≈ on
+   narrow screens (dec/_hmsfrac.qmd lines up a wrapped row's sign under
+   the first "="), and overflow-x scrolls the equation only as a fallback. */
+.alc {
+  overflow-x: auto;
+  text-align: center;
+  font-variant-numeric: tabular-nums;
+  margin: 0px;
+}
+.alcbody {
+  display: inline-block;
+  text-align: left;
+}
+.alcrow {
+  display: inline-block;
+  white-space: nowrap;
+  margin: 0.25em 0;
+}
+.alcfrac {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: stretch;
+  text-align: center;
+  vertical-align: middle;
+}
+.alcfrac > span {
+  padding: 0.1em 0.2em;
+}
+.alcfrac > span:last-child {
+  border-top: 1px solid currentColor;
+  padding-top: 0.3em;
+}
+.alcfrac sup {
+  line-height: 0;
+}
 .numerator {
   position: relative;
   top: .4em;
