@@ -874,7 +874,7 @@ using Dates
 hms = now(UTC)
 ```
 
-    2026-11-27T06:04:23.876
+    2026-10-30T14:47:39.205
 
 ``` julia
 hour(hms) / 24 +
@@ -883,13 +883,13 @@ second(hms) / 86400 +
 millisecond(hms) / 864e5
 ```
 
-    0.2530541203703704
+    0.6164259837962963
 
 ``` julia
 datetime2unix(hms) / 86400 % 1
 ```
 
-    0.253054120370507
+    0.6164259837969439
 
 ### Observable JavaScript
 
@@ -913,13 +913,13 @@ hms.second / 86400 + \
 hms.microsecond / 864e8
 ```
 
-    0.25306386063657405
+    0.6164336705439815
 
 ``` python
 hms.timestamp() / 86400 % 1
 ```
 
-    0.25306386063675745
+    0.616433670544211
 
 ### R
 
@@ -930,13 +930,13 @@ hms$min / 1440 +
 hms$sec / 86400
 ```
 
-    [1] 0.2530641
+    [1] 0.6164338
 
 ``` r
 (as.numeric(as.POSIXct(hms)) / 86400) %% 1
 ```
 
-    [1] 0.2530641
+    [1] 0.6164338
 
 </div>
 
@@ -1002,19 +1002,19 @@ using Dates
 dsisa = datetime2unix(now(UTC)) / 86400 % 1 * 86400
 ```
 
-    21864.812000014354
+    14490.509000164457
 
 ``` julia
 hsisa = dsisa % 3600
 ```
 
-    264.81200001435354
+    90.50900016445667
 
 ``` julia
 map(x -> floor(Int, x), (dsisa / 3600, hsisa / 60, hsisa % 60))
 ```
 
-    (6, 4, 24)
+    (4, 1, 30)
 
 ### Observable JavaScript
 
@@ -1033,7 +1033,7 @@ hsisa = dsisa % 3600
 tuple(map(int, [dsisa // 3600, hsisa // 60, hsisa % 60 // 1]))
 ```
 
-    (6, 4, 25)
+    (4, 1, 30)
 
 ### R
 
@@ -1043,7 +1043,7 @@ hsisa <- dsisa %% 3600
 sapply(c(dsisa %/% 3600, hsisa %/% 60, hsisa %% 60), as.integer)
 ```
 
-    [1]  6  4 25
+    [1]  4  1 30
 
 </div>
 
@@ -4706,52 +4706,40 @@ additional files or configuration. A Quarto output file can have both a
 
 - <a href="#arcbeat" id="a">a</a>: arcbeat, a hundred thousandth of a
   circle, 0.0036 degrees, 0.216 arcminutes, 12.96 arcseconds
-
   - <a href="#milliarcbeats" id="ma">ma</a>: milliarcbeat, a thousandth
     of an arcbeat, a hundred millionth of a circle, 12.96
     milliarcseconds
-
 - <a href="#beat" id="b">b</a>: beat, centimilliday, a hundred
   thousandth of a day, 864 milliseconds
-
   - <a href="#millibeat" id="mb">mb</a>: millibeat, centimicroday, a
     thousandth of a beat, a hundred millionth of a day, 864 microseconds
-
 - <a href="#beatpercentiday" id="bpc">bpc</a>: a musical or heart beat
   per centiday, a tenth of a beat per milliday, 0.069<span class="tool"
   data-bs-toggle="tooltip" data-bs-title="base9 digit 4">♂</span> beats
   per minute, 100 beats per day
-
 - <a href="#beatpermilliday" id="bpm">bpm</a>: a musical or heart beat
   per milliday, ten beats per centiday, 0.69<span class="tool"
   data-bs-toggle="tooltip" data-bs-title="base9 digit 4">♂</span> beats
   per minute, 1000 beats per day
-
 - <a href="#bodymassindex" id="bmi">BMI</a>: body mass index, kilograins
   of body mass divided by height in zem squared (kg/z²)
-
 - <a href="#base6" id="b6">b6</a>: base6, senary, 6 digits written as
   counting rods, 𝍠 𝍮 𝍯 𝍰 𝍱 𝍭, whose number of horizontal strokes is the
   value of the digit; the first digit of a minute or second counts tens
   of minutes or seconds
-
 - <a href="#base9" id="b9">b9</a>: base9, nonary, 9 digits written as
   the astronomical symbols of the Sun and the eight planets, ☉ ☿ ♀ ♁ ♂ ♃
   ♄ ♅ ♆; the first digit after a tod with seconds appended counts tens
   of seconds
-
 - <a href="#base10" id="b10">b10</a>: base10, decimal, the digits 0 to 9
-
 - <a href="#base24" id="b24">b24</a>: base24, 24 digits written as the
   lowercase Greek letters α to ω; counts sid after a number of seconds
   or heh after a UTC offset
-
 - <a href="#base25" id="b25">b25</a>: base25, pentavigesimal, 25 digits
   written as Ogham letters; zero-based digits run from the Ogham space
   mark (<span class="ogham"> </span>) for 0 through ᚁ (Beith) for 1 to ᚘ
   (Ifin) for 24, and one-based digits put ᚙ (Eamhancholl) for 25 in
   place of the space mark; counts hours
-
 - <a href="#hectoday" id="baekil">ﾲ</a>: bǎi, a hundred turns; as a
   duration, a Dec season, 1 hectoday, 10 decadays, or one hundred days;
   ﾲ, the halfwidth Hangul letter pieup (U+FFB2), looks like a capital H
@@ -4759,17 +4747,14 @@ additional files or configuration. A Quarto output file can have both a
   the Korean celebration of the first 100 days of a baby’s life, whose
   first letter is pieup (ㅂ), and 百日宴 (bǎi rì yàn), the Chinese
   banquet for the same occasion
-
   - <a href="#positiveintegerhectoday" id="pibaekil">piﾲ</a>: positive
     integer hectoday, ⌊pid ÷ 100⌋, 0 to 3
   - <a href="#negativeintegerhectoday" id="nibaekil">niﾲ</a>: negative
     integer hectoday, ⌊nid ÷ 100⌋, -4 to -1
-
 - <a href="#taur" id="c">c</a>: taur, 𝜏*r*, 100000 kilozem, 40000
   kilometers, nearly the circumference of the Earth, roughly the product
   of 𝜏 and the radius of the Earth, approximately the dividend of the
   surface area and the diameter of the Earth
-
   - <a href="#gigataur" id="gc">gc</a>: gigataur, a billion taur
   - <a href="#kilotaur" id="kc">kc</a>: kilotaur, a thousand taur,
     10<sup>8</sup> kilozem
@@ -4781,12 +4766,10 @@ additional files or configuration. A Quarto output file can have both a
     of a taur, 100 millizem, 1 decizem, 4 centimeters
   - <a href="#cubicnanotaur" id="nc3">nc³</a>: cubic nanotaur, *n*𝜏*r*³,
     1 cubic decizem
-
 - <a href="#day" id="d">d</a>: day, a tenth of a decaday, a seventh of a
   week, a fifth of a pentaday, 10 decidays, 24 heh, 25 hours, 100
   centidays, 1000 millidays, 1440 bem, 1500 minutes, 86400 SI seconds,
   90000 seconds, 100000 beats, the inverse of a quotidie
-
   - <a href="#dayofxun" id="dox">dox</a>: day of xún
   - <a href="#dayofpentaday" id="dop">do⬠</a>: day of pentaday
   - <a href="#dayofmonth" id="dom">dom</a>: day of month
@@ -4892,10 +4875,8 @@ additional files or configuration. A Quarto output file can have both a
     86.4 milliseconds
   - <a href="#nanoday" id="nd">nd</a>: nanoday, a billionth of a day,
     86.4 microseconds
-
 - <a href="#degree" id="deg">°</a>: degree, 1/360 turns, 180/𝜋 or 360/𝜏
   radians
-
   - <a href="#compassdegree" id="cdeg">c°</a>: compass degree
   - <a href="#greenwichdegrees" id="gdeg">g°</a>: Greenwich degree, a
     longitude in degrees East (positive) or West (negative) of the
@@ -4903,52 +4884,37 @@ additional files or configuration. A Quarto output file can have both a
   - <a href="#huedegree" id="hdeg">h°</a>: hue degree
   - <a href="#degreecelsius" id="degc">°C</a>: degree Celsius, the unit
     of temperature on the Celsius scale, which Dec does not redefine
-
 - <a href="#egg" id="e">e</a>: egg, 1000 grains, 2 ounces, 64 SI grams
-
 - <a href="#equationoftime" id="eot">eot</a>: equation of time, ast −
   mst as a function of toy, about -9.8 to 11.4 millidays
-
 - <a href="#cubit" id="ell">ℓ</a>: ell, cubit, 10/9 zem
-
-- <a href="#foot" id="f">f</a>: foot, 75 centizem, 0.75 zem, 300
-  millimeters
-
 - <a href="#gig" id="G">G</a>: gig, gigaturn, a billion turns
-
+  - <a href="#gibi" id="gib">㎇</a>: gibi, gibiturn, 1024 mebi,
+    1073741824 turns
 - <a href="#gutta" id="g">g</a>: drop (gutta in Latin) or grain (granum
   in Latin), 64 SI microliters or 64 SI milligrams
-
   - <a href="#kilograin" id="kg">kg</a>: kilograin or kilodrop, 64 SI
     grams or 64 SI milliliters
   - <a href="#megagrain" id="Mg">Mg</a>: megagrain or megadrop, 64 SI
     kilograms or 64 SI liters
-
 - <a href="#dechour" id="h">h</a>: hour, a twenty-fifth of a day, 40
   millidays, 60 minutes, 3600 seconds, 0.96 heh, 57.6 bem; written as
   one b25 digit
-
   - <a href="#hehour" id="heh">heh</a>: Hipparchian equinoctial hour, a
     twenty-fourth of a day, 41.<span class="tool"
     data-bs-toggle="tooltip" data-bs-title="base9 digit 6">♄</span>
     millidays, 25/24 hours, 60 bem, 3600 SI seconds
-
 - <a href="#hexadecimal" id="hex">hex</a>: hexadecimal, base 16
-
 - <a href="#huesaturationlightness" id="hsl">HSL</a>: hue saturation
   lightness
-
 - <a href="#huesaturationvalue" id="hsv">HSV</a>: hue saturation value
-
 - <a href="#inch" id="i">i</a>: inch, a sixteenth of a zem, 25
   millimeters
-
 - <a href="#internationalorganizationforstandardization" id="iso">ISO</a>:
   [International Organization for
   Standardization](https://en.wikipedia.org/wiki/International_Organization_for_Standardization),
   the body behind ISO 8601 dates such as 1970-01-01 (ISO month date) and
   1970-W01-4 (ISO week date)
-
 - <a href="#jing" id="j">j</a>: jīng (经), a full circle around the
   Earth moving North or South through both Poles, a measure of latitude;
   short for 经圈 (jīngquān), “meridian circle,” to emphasize a full
@@ -4960,39 +4926,32 @@ additional files or configuration. A Quarto output file can have both a
   (北京) and Nánjīng (南京), jīng (经) is related to North (Běi) and
   South (Nán); on a loom, 经 is the warp, the threads that run
   lengthwise
-
   - <a href="#decijing" id="dj">dj</a>: decijīng, a tenth of a jīng (经)
   - <a href="#millijing" id="mj">mj</a>: millijīng, a thousandth of a
     jīng (经)
-
 - <a href="#kilo" id="k">k</a>: kilo, a thousand turns
-
+  - <a href="#kibi" id="kib">㎅</a>: kibi, kibiturn, 1024 turns
 - <a href="#kilometer" id="km">ksim</a>: kilometer, kilo SI meter, 1000
   meters, 2500 zem, 2.5 kilozem
-
 - <a href="#kilometersperhour" id="kmph">ksim/h</a>: kilometers per
   hour, 1 ksim/h = 0.625 mv
-
 - <a href="#line" id="l">l</a>: line, a ten-thousandth of a turn, a
   tenth of a mil; as a duration, 1 decimilliday
-
 - <a href="#meg" id="M">M</a>: meg, megaturn, a million turns
-
+  - <a href="#mebi" id="mib">㎆</a>: mebi, mebiturn, 1024 kibi, 1048576
+    turns
 - <a href="#decminute" id="m">m</a>: minute, a fifteen-hundredth of a
   day, a sixtieth of a hour, 60 seconds, 0.<span class="tool"
   data-bs-toggle="tooltip" data-bs-title="base9 digit 6">♄</span>
   millidays, 0.96 bem, 57.6 SI seconds; written as one b6 digit followed
   by one b10 digit
-
   - <a href="#birunianequinoctialminute" id="bem">bem</a>: Birunian
     equinoctial minute, a sixtieth of a heh, a fourteen-hundred-fortieth
     of a day, 0.<span class="tool" data-bs-toggle="tooltip"
     data-bs-title="base9 digit 6">♄</span><span class="tool"
     data-bs-toggle="tooltip" data-bs-title="base24 digit 6">η</span>
     millidays, 25/24 minutes, 60 SI seconds
-
 - <a href="#squaremeter" id="m2">sim²</a>: square meter, 6.25 square zem
-
   - <a href="#squarecentimeter" id="cm2">csim²</a>: square centimeter,
     6.25 square centizem
   - <a href="#squaredecimeter" id="dm2">dsim²</a>: square decimeter,
@@ -5001,11 +4960,9 @@ additional files or configuration. A Quarto output file can have both a
     6.25 square kilozem
   - <a href="#cubiccentimeter" id="cm3">csim³</a>: cubic centimeter, 1
     SI milliliter, a thousandth of an SI liter, 15.625 drops
-
 - <a href="#pentaday" id="p">⬠</a>: pentaday, a group of five days, half
   a decaday, a pent of days; symbolized by a pentagon (⬠), which has
   five sides
-
   - <a href="#pentadayofxun" id="pox">⬠ox</a>: pentaday of xún, 0 for
     Dox 0 to 4 and 1 for Dox 5 to 9
   - <a href="#pentadayofbimester" id="pob">⬠ob</a>: pentaday of
@@ -5015,61 +4972,45 @@ additional files or configuration. A Quarto output file can have both a
   - <a href="#liminalinterconnectingmargin" id="lim">lim</a>: liminal
     interconnecting margin, the pair of days between two ⬠ir, Do⬠ 4 and
     the following Do⬠ 0
-
 - <a href="#multiplicativeinversepair" id="mip">mip</a>: multiplicative
-  inverse pair, two units whose product is 1, such as b and þ, d and q,
+  inverse pair, two units whose product is 1, such as b and p, d and q,
   or v and ʌ
-
-- <a href="#note" id="n">n</a>: note, a specific frequency within an
-  octave
-
 - <a href="#nationaloceanicandatmosphericadministration"
   id="noaa">NOAA</a>: [National Oceanic and Atmospheric
   Administration](https://www.noaa.gov), source of the General Solar
   Position Calculations document
-
 - <a href="#octave" id="o">o</a>: octave, a two fold change in frequency
-
   - <a href="#decioctave" id="do">do</a>: decioctave, a tenth of a two
     fold change in frequency
-
 - <a href="#orthodromemeter" id="om" class="mono">ॐ</a>: om, orthodrome
   meter, decazem, 10 zem, 4 SI meters, about a ten-millionth of an
   orthodrome
-
-- <a href="#perbeat" id="per">þ</a>: perbeat, the inverse of a beat,
-  1/beat, once per beat, every beat, 100000 q; symbolized by thorn (þ),
-  which looks like a combination of the letters “p” and “b”
-
+- <a href="#perbeat" id="per">p</a>: perbeat, the inverse of a beat,
+  1/beat, once per beat, every beat, 100000 quotidie
   - <a href="#permilliday" id="permil">‰</a>: per milliday, the inverse
-    of a milliday, once per milliday, 1000 q, a hundredth of a perbeat
-
+    of a milliday, once per milliday, 1000 quotidie, a hundredth of a
+    perbeat
 - <a href="#parallaxmicroturn" id="parmic">parmic</a>: parallax
   microturn, the distance at which 1 astronomical unit spans a
   microturn, 3.74 gigataur ÷ 𝜏, about 595.239 megataur or 2.51667 light
   years
-
 - <a href="#quotidie" id="q">q</a>: quotidie, the inverse of a day, a
   hundred thousandth of a perbeat; the letter “q” in quotidie can be
   flipped vertically to produce the letter “d” in day
-
-- <a href="#rose" id="r">r</a>: compass rose, a full *r*otation along
+  - <a href="#kiloquotidie" id="kq">kq</a>: kiloquotidie, a thousand
+    quotidie, once per milliday, a hundredth of a perbeat
+- <a href="#rose" id="r">r</a>: compass rose, a full **r**otation along
   the horizon, 360 compass degrees
-
   - <a href="#solarazimuthangle" id="saa">saa</a>: solar azimuth angle,
     the direction of the Sun along the horizon measured clockwise from
     North
   - <a href="#millirose" id="mr">mr</a>: compass millirose, a thousandth
-    of a *r*otation along the horizon, 0.36 compass degrees
-
+    of a **r**otation along the horizon, 0.36 compass degrees
 - <a href="#radian" id="rad">rad</a>: radian, 1/𝜏 turns, 360/𝜏 degrees,
   1/𝜋 turns, 180/𝜋 degrees
-
 - <a href="#redgreenblue" id="rgb">RGB</a>: red green blue
-
 - <a href="#second" id="s">s</a>: second, a sixtieth of a minute, 1/90
   millidays, 10/9 beats, 1 second = 0.96 SI seconds
-
   - <a href="#decasecond" id="decasec">Ds</a>: decasecond, ten seconds,
     1/9 millidays, 9.6 SI seconds
   - <a href="#decisecond" id="ds">ds</a>: decisecond, a tenth of a
@@ -5079,63 +5020,46 @@ additional files or configuration. A Quarto output file can have both a
     second, 40 milliseconds
   - <a href="#sisecond" id="sis">sis</a>: SI second, a sixtieth of a
     bem, 25/24 seconds, 1/86.4 millidays, 1/86400 days
-
 - <a href="#spinorbitinterval" id="soi">soi</a>: spin orbit interval, a
   lunar day, 1.03505 days
-
   - <a href="#soiofyear" id="soy">soy</a>: soi of year
   - <a href="#soiofbimester" id="sob">sob</a>: soi of bimester
-
 - <a href="#internationalsystemofunits" id="si">SI</a>: [International
   System of
   Units](https://en.wikipedia.org/wiki/International_System_of_Units#:~:text=the%20world%27s%20most%20widely%20used%20system%20of%20measurement)
-
 - <a href="#sigram" id="sig">sig</a>: SI gram, a thousandth of an SI
   kilogram, 15.625 grains, 15.625 cubic centizem of water, 1000 SI
   milligrams
-
   - <a href="#similligram" id="msig">msig</a>: SI milligram, a
     thousandth of an SI gram, 1/64 grain
-
 - <a href="#sikilogram" id="sik">sik</a>: SI kilogram, the base unit of
   mass in the International System of Units, 15.625 kilograins, 15625
   cubic centizem of water, 1000 SI grams
-
 - <a href="#siliter" id="sil">sil</a>: SI liter, a cubic decimeter,
   15625 drops
-
   - <a href="#similliliter" id="msil">msil</a>: SI milliliter, a cubic
     centimeter, a thousandth of an SI liter, 15.625 drops
   - <a href="#simicroliter" id="usil">µsil</a>: SI microliter, a cubic
     millimeter, a millionth of an SI liter, 0.015625 drops
-
 - <a href="#simeter" id="sim">sim</a>: SI meter, the base unit of length
   in the International System of Units, 2.5 zem, 10 decimeters
-
 - <a href="#speedoflight" id="sol">sol</a>: speed of light, 647551709.28
   mv, 299792458 sim per sis
-
 - <a href="#speedofsound" id="sos">sos</a>: speed of sound at 15 degrees
   Celsius, 735.048 milliomegar, 326.688 meters per second, 340.3 meters
   per SI second
-
 - <a href="#solardeclinationangle" id="sda">sda</a>: solar declination
   angle, the latitude at which the Sun is directly overhead
-
 - <a href="#solarelevationangle" id="sea">sea</a>: solar elevation
   angle, the angle of the Sun above the horizon, negative when the Sun
   is below the horizon
-
 - <a href="#tau" id="2pi">𝜏</a>: 2𝜋 or approximately 6.2831853
-
   - <a href="#taudividedby2" id="pi">𝜋</a>: pi, 𝜏/2 or approximately
     3.1415927
   - <a href="#taudividedby900" id="sampi">ϡ</a>: sampi, the Greek
     numeral for 900, 𝜏/900 or approximately 0.0069813 radians, 0.4
     degrees
-
 - <a href="#timeofday" id="tod">tod</a>: time of day
-
   - <a href="#beginningofday" id="bod">bod</a>: beginning of day,
     midnight at the start of the day, Tod 0
   - <a href="#endofday" id="eod">eod</a>: end of day, midnight at the
@@ -5182,51 +5106,45 @@ additional files or configuration. A Quarto output file can have both a
     from sunset to sunrise, 1 − law
   - <a href="#nightarchalf" id="nah">nah</a>: night arc half, naw/2, the
     time from sunset to solar midnight or from solar midnight to sunrise
-
+- <a href="#ter" id="T">T</a>: ter, teraturn, a trillion turns
 - <a href="#turn" id="t">t</a>: turn, 360 degrees, 𝜏 or 2𝜋 radians; as a
   dimension, shared by quantities measured in turns, such as days (d)
   and omegar (v)
-
-  - <a href="#inverseturn" id="inverset" class="big"><span
-    class="invt">ꓕ</span></a>: inverse turn, 1/t, a lowercase t flipped
-    upside down, the dimension shared by quotidie, perbeat, and upsilonr
+  - <a href="#inverseturn" id="f" class="big">ꊰ</a>: inverse turn, 1/t,
+    also written f; ꊰ is a Yi syllable; the dimension shared by
+    quotidie, perbeat, and upsilonr
   - <a href="#centiturn" id="ct" class="mono">¢</a>: cent, centiturn, a
     hundredth of a turn, 3.6 degrees, 𝜏/100 or 𝜋/50 radians
-  - <a href="#deciturn" id="dt" class="iosevka">⅒</a>: dime, deciturn, a
+  - <a href="#deciturn" id="dt" class="mono">ð</a>: dime, deciturn, a
     tenth of a turn, 36 degrees, 𝜏/10 or 𝜋/5 radians
   - <a href="#milliturn" id="mt" class="mono">₥</a>: mil, milliturn, a
     thousandth of a turn, 0.36 degrees, 𝜏/1000 or 𝜋/500 radians
-
+  - <a href="#microturn" id="mic" class="mono">µ</a>: mic, microturn, a
+    millionth of a turn
+  - <a href="#nanoturn" id="n" class="mono">n</a>: nan, nanoturn, a
+    billionth of a turn
 - <a href="#timezoneoffset" id="tzo">tzo</a>: time zone offset
-
 - <a href="#ounce" id="u">u</a>: ounce (uncia in Latin), 500 grains, 32
   SI grams, 500 drops, 32 SI milliliters
-
 - <a href="#universaltimeoffset" id="uto">uto</a>: universal time
   offset, the offset in decidays that turns a Zone 0 tod into Universal
   Time; a tzo is an integer uto
-
   - <a href="#solartimeoffset" id="sto">sto</a>: solar time offset, any
-    offset added to a Zone 0 tod, written after the tod as tod-offset;
-    represents a single longitude, whereas a tzo is one of the 10
-    single-digit offsets of the Dec time zones
-
+    offset added to a Zone 0 tod, can be combined with a tod to make a
+    tod−sto Dec time; represents a single longitude, whereas a tzo is
+    one of the ten single-digit offsets of the Dec time zones
 - <a href="#coordinateduniversaltime" id="utc">UTC</a>: [Coordinated
   Universal
   Time](https://en.wikipedia.org/wiki/Coordinated_Universal_Time#:~:text=the%20primary%20time%20standard%20globally%20used%20to%20regulate%20clocks%20and%20time)
-
 - <a href="#unitedstates" id="us">US</a>: [United
   States](https://en.wikipedia.org/wiki/Imperial_and_US_customary_measurement_systems)
-
 - <a href="#universaltime" id="ut">UT</a>: [Universal
   Time](https://en.wikipedia.org/wiki/Universal_Time#:~:text=a%20time%20standard%20based%20on%20Earth%27s%20rotation),
   a time standard based on the rotation of the Earth
-
 - <a href="#omegar" id="v">v</a>: omegar, ωr, 1000 mph, 1000 miles per
   hour, 1.6 megameters per hour, 0.<span class="tool"
   data-bs-toggle="tooltip" data-bs-title="base9 digit 4">♂</span>
   kilometers per second, roughly 1.36 times the speed of sound
-
   - <a href="#kiloomegar" id="kv">kv</a>: kiloomegar, kωr,
     1.<span class="tool" data-bs-toggle="tooltip"
     data-bs-title="base9 digit 6">♄</span> gigameters per hour,
@@ -5238,10 +5156,16 @@ additional files or configuration. A Quarto output file can have both a
     data-bs-toggle="tooltip" data-bs-title="base9 digit 4">♂</span>
     meters per second, 1 zem per beat, approximately 0.136% of the speed
     of sound
-
 - <a href="#upsilonr" id="ur">ʌ</a>: upsilonr, the inverse of an omegar,
-  1/v, d/c, b/kz, a unit of slowness; symbolized by a turned v (ʌ)
-
+  1/v, d/c, b/kz, a unit of slowness; **upsi**lonr is symbolized by an
+  **upsi**de-down v (ʌ); the letter ʊ is called [Latin
+  upsilon](https://en.wikipedia.org/wiki/Latin_upsilon#:~:text=called%20Latin%20upsilon%20or%20sometimes%20inverted%20omega)
+  or [**upsi**de-down
+  omega](https://en.wiktionary.org/wiki/%E2%84%A7#:~:text=An-,upside%2Ddown%20omega,-or%20ohm%20sign);
+  using the International Phonetic Alphabet, the English pronounciation
+  of
+  “[up](https://en.wiktionary.org/wiki/up#Pronunciation:~:29%3A%20/-,%CA%8Cp,-/%2C%20%5B%CA%8Cp%CC%9A%5D&text=%29%3A%20/-,%CA%8Cp,-/%2C%20%5B%CA%8C%CA%94p)”
+  can be written as ʌp
 - <a href="#wei" id="w">w</a>: wěi (纬), parallel, a full circle around
   the Earth moving East or West at the same latitude, a measure of
   longitude; short for 纬圈 (wěiquān), “latitude circle”; can be thought
@@ -5250,17 +5174,14 @@ additional files or configuration. A Quarto output file can have both a
   **E**ast across a map, starts the word “width,” as in the width of a
   map, and is one of the widest letters in proportional fonts; on a
   loom, 纬 is the weft, the threads that run crosswise
-
   - <a href="#deciwei" id="dw">dw</a>: deciwěi, a tenth of a wěi (纬), a
     tenth of a parallel
   - <a href="#milliwei" id="mw">mw</a>: milliwěi, a thousandth of a wěi
     (纬), a thousandth of a parallel
   - <a href="#microwei" id="uw">µw</a>: microwěi, a millionth of a wěi
     (纬), a millionth of a parallel
-
 - <a href="#xun" id="x">x</a>: xún (旬), decaday, a group of ten days, 2
   pentadays, represented by x like the Roman numeral X
-
   - <a href="#positiveintegerxun" id="pix">pix</a>: positive integer
     xún, ⌊pid ÷ 10⌋, 0 to 36
   - <a href="#negativeintegerxun" id="nix">nix</a>: negative integer
@@ -5271,9 +5192,7 @@ additional files or configuration. A Quarto output file can have both a
     together equal an nix, e.g. 2̄3 = -20 + 3 = -17
   - <a href="#xuninterdecilerange" id="xir">xir</a>: xún interdecile
     range, Dox 1 to 8, the days between Dox 0 and 9
-
 - <a href="#year" id="y">y</a>: year
-
   - <a href="#milliyear" id="my">my</a>: milliyear, a thousandth of a
     year
   - <a href="#yearofera" id="yoe">yoe</a>: year of era, integer years
@@ -5306,15 +5225,14 @@ additional files or configuration. A Quarto output file can have both a
     ÷ 7, 0 to 53, where boydow (beginning of year day of week) is the
     dow of Day 0
   - <a href="#weekofmonth" id="wom">wom</a>: week of month
-
 - <a href="#zoneequatorialmeter" id="z">z</a>: zem, zone equatorial
   meter, 4 decimeters, 16 inches
-
   - <a href="#squarekilozem" id="kz2">kz²</a>: square kilozem, a million
     square zem, megahexamilliare, Mx, hexakilare, 16 hectares, 1600
     ares, 40 acres, 0.16 square kilometers, 0.0625 square miles
-  - <a href="#baizem" id="bzem" class="mono">ﾲz</a>: bǎizem, a hundred
-    zem, 1 microtaur, 40 meters
+  - <a href="#baizem" id="bzem" class="mono"><span
+    class="lower">ﾲ</span>z</a>: bǎizem, a hundred zem, 1 microtaur, 40
+    meters
   - <a href="#kilozem" id="kz">kz</a>: kilozem, 1000 zem, 400 meters, a
     quarter mile
   - <a href="#squarezem" id="z2">z²</a>: square zem, hexamilliare, 16

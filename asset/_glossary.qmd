@@ -216,7 +216,7 @@
     - [wom](#weekofmonth){#wom}: week of month
 - [z](#zoneequatorialmeter){#z}: zem, zone equatorial meter, 4 decimeters, 16 inches
     - [kz&sup2;](#squarekilozem){#kz2}: square kilozem, a million square zem, megahexamilliare, Mx, hexakilare, 16 hectares, 1600 ares, 40 acres, 0.16 square kilometers, 0.0625 square miles
-    - [ﾲz](#baizem){#bzem .mono}: bǎizem, a hundred zem, 1 microtaur, 40 meters
+    - [[ﾲ]{.lower}z](#baizem){#bzem .mono}: bǎizem, a hundred zem, 1 microtaur, 40 meters
     - [kz](#kilozem){#kz}: kilozem, 1000 zem, 400 meters, a quarter mile
     - [z&sup2;](#squarezem){#z2}: square zem, hexamilliare, 16 square decimeters, 1.[♅]{.tool data-bs-toggle="tooltip" data-bs-title="base9 digit 7"} square feet, 256 square inches
     - [cz&sup2;](#squarecentizem){#cz2}: square centizem, a ten-thousandth of a square zem, 16 square millimeters

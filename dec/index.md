@@ -185,7 +185,7 @@ in
 data-bs-title="wěi">w</a>),
 [latitude](https://en.wikipedia.org/wiki/Latitude#:~:text=denoted%20by%20the%20Greek%20lower%2Dcase%20letter%20phi)
 in
-[jīng](https://en.wikipedia.org/wiki/Meridian_arc#Full_meridian_(polar_perimeter):~:text=The%20polar%20Earth%27s%20circumference%20is%20simply%20four%20times%20quarter%20meridian)
+[jīng](https://en.wikipedia.org/wiki/Meridian_arc#Full_meridian_%28polar_perimeter%29:~:text=The%20polar%20Earth%27s%20circumference%20is%20simply%20four%20times%20quarter%20meridian)
 (<a href="#j" id="jing" class="tool" data-bs-toggle="tooltip"
 data-bs-title="jīng">j</a>), and
 [compass](https://en.wikipedia.org/wiki/Compass#:~:text=a%20device%20that%20shows%20the%20cardinal%20directions%20used%20for%20navigation%20and%20geographic%20orientation)🧭directions
@@ -332,17 +332,17 @@ data-bs-title="millitaur">mc</a> or ${distance_cHsl()}
 data-bs-title="taur">c</a> and the current travel time between the two
 points is ${distance_mcHsl()}
 <a href="#mc" class="tool" data-bs-toggle="tooltip"
-data-bs-title="millitaur">mc</a> ÷ ${velocity_vHsl()}
+data-bs-title="millitaur">mc</a> / ${velocity_vHsl()}
 <a href="#v" class="tool" data-bs-toggle="tooltip"
 data-bs-title="omegar">v</a> = ${traveltimeHsl0}
 <a href="#md" class="tool" data-bs-toggle="tooltip"
-data-bs-title="millidays">md</a> = ${distance_cHsl()}
+data-bs-title="millidays">md</a> or ${distance_cHsl()}
 <a href="#c" class="tool" data-bs-toggle="tooltip"
-data-bs-title="taur">c</a> ÷ ${velocity_vHsl()}
+data-bs-title="taur">c</a> / ${velocity_vHsl()}
 <a href="#v" class="tool" data-bs-toggle="tooltip"
 data-bs-title="omegar">v</a> = ${distance_mcHsl()}
 <a href="#mc" class="tool" data-bs-toggle="tooltip"
-data-bs-title="millitaur">mc</a> ÷ ${velocity_mvHsl}
+data-bs-title="millitaur">mc</a> / ${velocity_mvHsl}
 <a href="#mv" class="tool" data-bs-toggle="tooltip"
 data-bs-title="milliomegar">mv</a> = ${traveltimeHsl1}
 <a href="#d" class="tool" data-bs-toggle="tooltip"
@@ -803,7 +803,7 @@ degrees](https://en.wikipedia.org/wiki/Compass#:~:text=north%20corresponds%20to%
 data-bs-title="compass degrees">c°</a>): 25
 <a href="#mt" class="mono tool" data-bs-toggle="tooltip"
 data-bs-title="milliturns">₥</a> =
-9<a href="#deg" class="tool" data-bs-toggle="tooltip"
+9<a href="#deg" id="degree" class="tool" data-bs-toggle="tooltip"
 data-bs-title="degrees">°</a>, but the conversion of
 <a href="#mt" class="mono tool" data-bs-toggle="tooltip"
 data-bs-title="milliturns">₥</a> to [hue
@@ -1072,7 +1072,7 @@ data-bs-toggle="tooltip"
 data-bs-title="approximately ten million">~10<sup>7</sup></span>
 <a href="#z" class="tool" data-bs-toggle="tooltip"
 data-bs-title="zem">z</a> long and a [quarter
-meridian](https://en.wikipedia.org/wiki/Meridian_arc#Full_meridian_(polar_perimeter):~:text=The%20distance%20from%20the%20equator%20to%20the%20pole)
+meridian](https://en.wikipedia.org/wiki/Meridian_arc#Full_meridian_%28polar_perimeter%29:~:text=The%20distance%20from%20the%20equator%20to%20the%20pole)
 is <span class="tool" data-bs-toggle="tooltip"
 data-bs-title="approximately ten million">~10<sup>7</sup></span>
 <a href="#sim" class="tool" data-bs-toggle="tooltip"
@@ -1154,8 +1154,11 @@ data-bs-title="square zem">z²</a> to be a square pillow that fits in
 between your knees and feet🦶when you are sitting or lying on a
 couch🛋️or a bed🛏️. Each side of the pillow is 1
 <a href="#z" class="tool" data-bs-toggle="tooltip"
-data-bs-title="zem">z</a>, 4 <span class="tool" data-bs-toggle="tooltip"
-data-bs-title="tenths of a meter">decimeters</span>, or 16 inches
+data-bs-title="zem">z</a>, 4
+<a href="#si" class="tool" data-bs-toggle="tooltip"
+data-bs-title="International System of Units">SI</a> <span class="tool"
+data-bs-toggle="tooltip"
+data-bs-title="tenths of a meter">decimeters</span>, or 16 Dec inches
 (<a href="#i" id="inch" class="tool" data-bs-toggle="tooltip"
 data-bs-title="inches">i</a>) apart, which is probably about the width
 of your hips or shoulders, and will likely extend from your knees to
@@ -1511,8 +1514,7 @@ sunset](https://tvtropes.org/pmwiki/pmwiki.php/Main/RidingIntoTheSunset)🌅.
 
 # Airplane cruising speed
 
-To travel fast enough for a perpetual sunset, we would need to be able
-to
+To travel fast enough for a perpetual sunset, we would need to
 [sustain](https://en.wikipedia.org/wiki/Supercruise#:~:text=sustained%20supersonic%20flight)
 [supersonic](https://en.wikipedia.org/wiki/Supersonic_speed#:~:text=the%20speed%20of%20an%20object%20that%20exceeds%20the%20speed%20of%20sound)
 flight. The [speed of
@@ -1522,17 +1524,18 @@ Celsius](https://en.wikipedia.org/wiki/Celsius#:~:text=the%20unit%20of%20tempera
 (<a href="#degc" id="degreecelsius" class="tool" data-bs-toggle="tooltip"
 data-bs-title="degrees Celsius">°C</a>) and 1 [standard
 atmosphere](https://en.wikipedia.org/wiki/Standard_atmosphere_(unit)#:~:text=a%20unit%20of%20pressure%20defined%20as%20101325%20Pa)
-is roughly 0.735048 <a href="#v" class="tool" data-bs-toggle="tooltip"
-data-bs-title="omegar">v</a> or Mach 1. [Mach
+is Mach 1 or roughly 735
+<a href="#mv" class="tool" data-bs-toggle="tooltip"
+data-bs-title="milliomegar">mv</a>. [Mach
 numbers](https://en.wikipedia.org/wiki/Mach_number) are relative to the
 <a href="#sos" class="tool" data-bs-toggle="tooltip"
 data-bs-title="speed of sound">sos</a>, which varies greatly by air
-temperature and pressure. The
+temperature and pressure. The approximate
 [cruising](https://en.wikipedia.org/wiki/Cruise_%28aeronautics%29#:~:text=phase%20of%20aircraft%20flight%20from%20when%20the%20aircraft%20levels%20off%20after%20a%20climb)
 speed of a [Boeing
 747](https://en.wikipedia.org/wiki/Boeing_747#:~:text=sweep%2C%20allowing%20a-,Mach%C2%A00.85,-%28490%C2%A0kn;%20900)
-is about 0.54 <a href="#v" class="tool" data-bs-toggle="tooltip"
-data-bs-title="omegar">v</a> or roughly Mach 0.85.
+is 540 <a href="#mv" class="tool" data-bs-toggle="tooltip"
+data-bs-title="milliomegar">mv</a> or Mach 0.85.
 
 The highway🛣️speed of a car🚗is approximately tenfold slower than the
 cruising speed of an airplane️. If we are driving on a highway at a speed
@@ -1600,11 +1603,11 @@ data-bs-title="beats">b</a>.
 Since <span class="color24by100">1924</span>, the distance of an Olympic
 marathon has been 1.054875
 <a href="#mc" class="tool" data-bs-toggle="tooltip"
-data-bs-title="millitaur">mc</a>. Dec defines a marathon to be 1
+data-bs-title="millitaur">mc</a>. In Dec, a marathon is 1
 <a href="#mc" class="tool" data-bs-toggle="tooltip"
-data-bs-title="millitaur">mc</a>, which is the [original
-definition](https://en.wikipedia.org/wiki/Marathon#Distance:~:text=Games%20were%20about-,40%20kilometres,-%2824.9%C2%A0mi)
-of a marathon from the [first modern Olympic
+data-bs-title="millitaur">mc</a>, as [originally
+defined](https://en.wikipedia.org/wiki/Marathon#Distance:~:text=Games%20were%20about-,40%20kilometres,-%2824.9%C2%A0mi)
+for the [first modern Olympic
 games](https://en.wikipedia.org/wiki/1896_Summer_Olympics#:~:text=the%20first%20international%20Olympic%20Games%20held%20in%20modern%20history)
 in <span class="color96by100">1896</span>. The
 <span class="color26by100">2026</span> [world record marathon
@@ -1615,103 +1618,156 @@ data-bs-title="millidays">md</a>. If we ran 1
 <a href="#mc" class="tool" data-bs-toggle="tooltip"
 data-bs-title="millitaur">mc</a> in <span class="color083">83</span>
 <a href="#md" class="tool" data-bs-toggle="tooltip"
-data-bs-title="millidays">md</a>, our mean
+data-bs-title="millidays">md</a>, our approximate mean speed would be
+12.0482 <a href="#mv" class="tool" data-bs-toggle="tooltip"
+data-bs-title="milliomegar">mv</a> and our approximate mean
 [slowness](https://en.wiktionary.org/wiki/slowness#Noun:~:text=the%20reciprocal%20of%20velocity%2C%20that%20delineates%20the%20amount%20of%20time%20required%20for%20an%20object%20to%20travel%20a%20given%20distance)
-would be 83 <a href="#b" class="tool" data-bs-toggle="tooltip"
-data-bs-title="beats">b</a> per
-<a href="#kz" class="tool" data-bs-toggle="tooltip"
-data-bs-title="a thousand zem">kz</a> and our mean speed would be
-roughly 12.0482 <a href="#mv" class="tool" data-bs-toggle="tooltip"
-data-bs-title="milliomegar">mv</a>.
+would be 83 <span class="tool" data-bs-toggle="tooltip"
+data-bs-title="inverse of omegar">upsilonr</span>
+(<a href="#ur" id="upsilonr" class="tool" data-bs-toggle="tooltip"
+data-bs-title="upsilonr">ʌ</a>).
 
-A standard [running
-track](https://en.wikipedia.org/wiki/Running_track#:~:text=400%C2%A0metres)
-is 1 <a href="#kz" class="tool" data-bs-toggle="tooltip"
-data-bs-title="a thousand zem">kz</a>, 400
-<a href="#sim" class="tool" data-bs-toggle="tooltip"
-data-bs-title="SI meters">sim</a>, or a quarter mile long. The world
-record running times are about 11
-<a href="#b" class="tool" data-bs-toggle="tooltip"
-data-bs-title="beats">b</a> for
-[0.25](https://en.wikipedia.org/wiki/100_metres#:~:text=world%20record%20is-,9.58%C2%A0seconds,-%2C%20set%20by%20Jamaica%27s)
-<a href="#kz" class="tool" data-bs-toggle="tooltip"
-data-bs-title="a thousand zem">kz</a>, roughly 50
-<a href="#b" class="tool" data-bs-toggle="tooltip"
-data-bs-title="beats">b</a> for
-[1](https://en.wikipedia.org/wiki/400_metres)
-<a href="#kz" class="tool" data-bs-toggle="tooltip"
-data-bs-title="a thousand zem">kz</a>, and approximately 256
-<a href="#b" class="tool" data-bs-toggle="tooltip"
-data-bs-title="beats">b</a> for
-[4](https://en.wikipedia.org/wiki/1600_meters)
-<a href="#kz" class="tool" data-bs-toggle="tooltip"
-data-bs-title="a thousand zem">kz</a>. A mean slowness of 50
-<a href="#b" class="tool" data-bs-toggle="tooltip"
-data-bs-title="beats">b</a> per
-<a href="#kz" class="tool" data-bs-toggle="tooltip"
-data-bs-title="a thousand zem">kz</a> corresponds to a mean speed of 20
-<a href="#mv" class="tool" data-bs-toggle="tooltip"
-data-bs-title="milliomegar">mv</a>, whereas a mean slowness of 64
-<a href="#b" class="tool" data-bs-toggle="tooltip"
-data-bs-title="beats">b</a> per
-<a href="#kz" class="tool" data-bs-toggle="tooltip"
-data-bs-title="a thousand zem">kz</a> is associated with a mean speed of
-15.625 <a href="#mv" class="tool" data-bs-toggle="tooltip"
-data-bs-title="milliomegar">mv</a>.
+<span id="eq-v">
+$$\textsf{ʌ} = \textsf{v}^{\text{-1}} = \dfrac{1}{\textsf{v}} = \dfrac{\textsf{d}}{\textsf{c}} = \dfrac{\textsf{md}}{\textsf{mc}} = \dfrac{\textsf{b}}{\textsf{kz}} \qquad(1)$$
+</span>
 
-If we walk at 3 <a href="#mv" class="tool" data-bs-toggle="tooltip"
-data-bs-title="milliomegar">mv</a>, and each of our steps is 2
-<a href="#z" class="tool" data-bs-toggle="tooltip"
-data-bs-title="zem">z</a> long, we take 1.5 steps per
-<a href="#b" class="tool" data-bs-toggle="tooltip"
-data-bs-title="beat">b</a> or 100 steps per minute, which is a typical
-walking [cadence](https://en.wikipedia.org/wiki/Cadence_(gait)). Our
-mean slowness would be about 333
-<a href="#b" class="tool" data-bs-toggle="tooltip"
-data-bs-title="beats">b</a> per
-<a href="#kz" class="tool" data-bs-toggle="tooltip"
-data-bs-title="a thousand zem">kz</a>, each <span class="tool"
-data-bs-toggle="tooltip" data-bs-title="4 kilozem">mile</span> would
-take 2000 steps and 20 minutes, and the popular daily goal of 10000
-steps would cover 5 <span class="tool" data-bs-toggle="tooltip"
-data-bs-title="4 kilozem each">miles</span> in 100 minutes or about 67
+As shown in <a href="#eq-v" class="quarto-xref">Equation 1</a> above,
+<a href="#ur" class="tool" data-bs-toggle="tooltip"
+data-bs-title="upsilonr">ʌ</a> is the inverse of
+<a href="#v" class="tool" data-bs-toggle="tooltip"
+data-bs-title="omegar">v</a> and is equivalent to
+<a href="#d" class="tool" data-bs-toggle="tooltip"
+data-bs-title="day">d</a> per
+<a href="#c" class="tool" data-bs-toggle="tooltip"
+data-bs-title="taur">c</a>,
 <a href="#md" class="tool" data-bs-toggle="tooltip"
-data-bs-title="millidays">md</a>.
+data-bs-title="milliday">md</a> per
+<a href="#mc" class="tool" data-bs-toggle="tooltip"
+data-bs-title="millitaur">mc</a>, or
+<a href="#b" class="tool" data-bs-toggle="tooltip"
+data-bs-title="beats">b</a> per
+<a href="#kz" class="tool" data-bs-toggle="tooltip"
+data-bs-title="a thousand zem">kz</a>. To summarize world records in
+running, we can either divide distance by time to get mean speed, such
+as
+[1000](https://en.wikipedia.org/wiki/400_metres#:~:text=a%20sprint%20event%20in%20track%20and%20field%20competitions)
+<a href="#z" class="tool" data-bs-toggle="tooltip"
+data-bs-title="zem">z</a> / 50
+<a href="#b" class="tool" data-bs-toggle="tooltip"
+data-bs-title="beats">b</a> = 20
+<a href="#mv" class="tool" data-bs-toggle="tooltip"
+data-bs-title="milliomegar">mv</a> and
+[4000](https://en.wikipedia.org/wiki/1600_meters#:~:text=a%20middle%20distance%20track%20and%20field%20running%20event)
+<a href="#z" class="tool" data-bs-toggle="tooltip"
+data-bs-title="zem">z</a> / 256
+<a href="#b" class="tool" data-bs-toggle="tooltip"
+data-bs-title="beats">b</a> = 15.625
+<a href="#mv" class="tool" data-bs-toggle="tooltip"
+data-bs-title="milliomegar">mv</a>, or divide time by distance to get
+mean slowness, such as 50
+<a href="#b" class="tool" data-bs-toggle="tooltip"
+data-bs-title="beats">b</a> /
+[1](https://en.wikipedia.org/wiki/400_metres#:~:text=a%20sprint%20event%20in%20track%20and%20field%20competitions)
+<a href="#kz" class="tool" data-bs-toggle="tooltip"
+data-bs-title="thousand zem">kz</a> = 50
+<a href="#ur" class="tool" data-bs-toggle="tooltip"
+data-bs-title="upsilonr">ʌ</a> and 256
+<a href="#b" class="tool" data-bs-toggle="tooltip"
+data-bs-title="beats">b</a> /
+[4](https://en.wikipedia.org/wiki/1600_meters#:~:text=a%20middle%20distance%20track%20and%20field%20running%20event)
+<a href="#kz" class="tool" data-bs-toggle="tooltip"
+data-bs-title="thousand zem">kz</a> = 64
+<a href="#ur" class="tool" data-bs-toggle="tooltip"
+data-bs-title="upsilonr">ʌ</a>.
+
+Whereas an <a href="#mc" class="tool" data-bs-toggle="tooltip"
+data-bs-title="millitaur">mc</a> is a marathon, a
+<a href="#kz" class="tool" data-bs-toggle="tooltip"
+data-bs-title="thousand zem">kz</a> is a
+[lap](https://en.wiktionary.org/wiki/lap#Noun_2:~:text=One%20circuit%20around%20a%20race%20track)
+around a standard [running
+track](https://en.wikipedia.org/wiki/Running_track#Measurement_of_a_track:~:text=running%20track%20is-,400%C2%A0m,-%281%2C312.3%C2%A0ft)
+using its [innermost
+lane](https://en.wikipedia.org/wiki/Running_track#Lane_measurement:~:text=Delta%20%28800m%29-,1,400.000%20m,-36.80%20m).
+Humans usually [transition from walking to
+running](https://en.wikipedia.org/wiki/Transition_from_walking_to_running#Preferred_transition_speed:~:text=typically%20occurs%20around-,2.0%C2%A0m/s,-%287.2%C2%A0km)
+at a speed of around 4.5
+<a href="#mv" class="tool" data-bs-toggle="tooltip"
+data-bs-title="milliomegar">mv</a>. The approximate range of [preferred
+walking speeds](https://en.wikipedia.org/wiki/Preferred_walking_speed)
+for humans is
+[2.5](https://en.wikipedia.org/wiki/Preferred_walking_speed#:~:text=%C2%A0km/h%3B-,2.5%C2%A0mph,-%3B%203.6%C2%A0ft)
+to
+[3.7](https://en.wikipedia.org/wiki/Preferred_walking_speed#:~:text=%C2%A0km/h%3B-,3.7%C2%A0mph,-%3B%205.4%C2%A0ft)
+<a href="#mv" class="tool" data-bs-toggle="tooltip"
+data-bs-title="milliomegar">mv</a>. A walking speed of 3
+<a href="#mv" class="tool" data-bs-toggle="tooltip"
+data-bs-title="milliomegar">mv</a> and a step length of 2
+<a href="#z" class="tool" data-bs-toggle="tooltip"
+data-bs-title="zem">z</a> correspond to a
+[cadence](https://en.wikipedia.org/wiki/Gait_%28human%29#:~:text=rate%20at%20which%20someone%20walks%20that%20is%20measured%20in%20steps%20per%20minute)
+of 150 <span class="tool" data-bs-toggle="tooltip"
+data-bs-title="thousand per day">kiloquotidie</span>
+(<a href="#kq" id="kiloquotidie" class="tool" data-bs-toggle="tooltip"
+data-bs-title="kiloquotidie">kq</a>).
 
 # Heart rate tempo
 
-A [normal resting heart
-rate](https://en.wikipedia.org/wiki/Heart_rate#:~:text=heart%20rate%20is-,60–100%20bpm,-.%20An%20ultra%2Dtrained)
-is between 86.4 and 144 per
+Equations <a href="#eq-q" class="quarto-xref">2</a>,
+<a href="#eq-kq" class="quarto-xref">3</a>, and
+<a href="#eq-p" class="quarto-xref">4</a> below show that a
+<span class="tool" data-bs-toggle="tooltip"
+data-bs-title="per day">quotidie</span>
+(<a href="#q" id="quotidie" class="tool" data-bs-toggle="tooltip"
+data-bs-title="quotidie">q</a>) is once per
+<a href="#d" class="tool" data-bs-toggle="tooltip"
+data-bs-title="day">d</a>, a
+<a href="#kq" class="tool" data-bs-toggle="tooltip"
+data-bs-title="kiloquotidie">kq</a> is once per
 <a href="#md" class="tool" data-bs-toggle="tooltip"
-data-bs-title="milliday">md</a>
-(<a href="#permil" id="permilliday" class="mono tool"
-data-bs-toggle="tooltip" data-bs-title="per milliday">‰</a>). The
-unofficial anthem of the Dec measurement system, “[Turn the beat
-around](https://en.wikipedia.org/wiki/Turn_the_Beat_Around#:~:text=a%20disco%20song%20written%20by%20Gerald%20Jackson%20and%20Peter%20Jackson%2C%20and%20performed%20by%20American%20actress%20and%20singer%20Vicki%20Sue%20Robinson%20in%201976)”,
-has a
-[tempo](https://en.wikipedia.org/wiki/Tempo#:~:text=the%20speed%20or%20pace%20of%20a%20given%20composition)
-of 188.64 <a href="#permil" class="mono tool" data-bs-toggle="tooltip"
-data-bs-title="per milliday">‰</a>, which corresponds to the *allegro*
-[marking](https://en.wikipedia.org/wiki/Tempo#Approximately_from_the_slowest_to_the_fastest:~:text=120%C2%A0bpm%29-,Allegro,-%E2%80%93%20fast%20and%20bright).
-A Dec clock⏰ticks at a rate of 100
-<a href="#permil" class="mono tool" data-bs-toggle="tooltip"
-data-bs-title="per milliday">‰</a>,
-<a href="#b" class="tool" data-bs-toggle="tooltip"
-data-bs-title="beats">b</a><sup>-1</sup>,
-1/<a href="#b" class="tool" data-bs-toggle="tooltip"
-data-bs-title="beats">b</a>, 1
-[inverse](https://en.wikipedia.org/wiki/Multiplicative_inverse#:~:text=x%2C%20denoted%20by-,1/x%20or%20x%E2%88%921,-%2C%20is%20a%20number)
-beat, or 1 perbeat
+data-bs-title="milliday">md</a> or 1000
+<a href="#q" class="tool" data-bs-toggle="tooltip"
+data-bs-title="quotidie">q</a>, and a perbeat
 (<a href="#per" id="perbeat" class="tool" data-bs-toggle="tooltip"
-data-bs-title="perbeat">þ</a>), which is 10/9 times more frequent than
-once per second (<a href="#s" class="tool" data-bs-toggle="tooltip"
-data-bs-title="second">s</a>).
+data-bs-title="perbeat">p</a>) is once per
+<a href="#b" class="tool" data-bs-toggle="tooltip"
+data-bs-title="beat">b</a>, 100
+<a href="#kq" class="tool" data-bs-toggle="tooltip"
+data-bs-title="kiloquotidie">kq</a>, or <span class="tool"
+data-bs-toggle="tooltip"
+data-bs-title="one hundred thousand">10<sup>5</sup></span>
+<a href="#q" class="tool" data-bs-toggle="tooltip"
+data-bs-title="quotidie">q</a>. A [normal resting heart
+rate](https://en.wikipedia.org/wiki/Heart_rate#:~:text=heart%20rate%20is-,60–100%20bpm,-.%20An%20ultra%2Dtrained)
+is between 86.4 and 144
+<a href="#kq" class="tool" data-bs-toggle="tooltip"
+data-bs-title="kiloquotidie">kq</a>. I used the
+[`librosa`](https://librosa.org) [Python](https://www.python.org)
+[library](https://en.wikipedia.org/wiki/Library_%28computing%29#:~:text=a%20collection%20of%20resources%20that%20can%20be%20used%20during%20software%20development)
+to estimate that the <span class="color76by100">1976</span> song “[Turn
+the beat
+around](https://en.wikipedia.org/wiki/Turn_the_Beat_Around#:~:text=a%20disco%20song%20written%20by%20Gerald%20Jackson%20and%20Peter%20Jackson%2C%20and%20performed%20by%20American%20actress%20and%20singer%20Vicki%20Sue%20Robinson%20in%201976)”,
+which is the unofficial anthem of Dec, has a
+[tempo](https://en.wikipedia.org/wiki/Tempo#:~:text=pace%20of%20a%20given%20composition)
+of about 186 <a href="#kq" class="tool" data-bs-toggle="tooltip"
+data-bs-title="kiloquotidie">kq</a>.
+
+<span id="eq-q">
+$$\textsf{q} = \dfrac{1}{\textsf{d}} \qquad(2)$$
+</span>
+
+<span id="eq-kq">
+$$\text{kq} = \dfrac{1}{\text{md}} = \dfrac{1000}{\text{d}} \qquad(3)$$
+</span>
+
+<span id="eq-p">
+$$\textsf{p} = \dfrac{1}{\textsf{b}} = \dfrac{100}{\text{md}} = \dfrac{100000}{\text{d}}  \qquad(4)$$
+</span>
 
 # Frequency period wavelength
 
 Dec uses <a href="#per" class="tool" data-bs-toggle="tooltip"
-data-bs-title="perbeat">þ</a>,
+data-bs-title="perbeat">p</a>,
 <a href="#b" class="tool" data-bs-toggle="tooltip"
 data-bs-title="beats">b</a>, and
 <a href="#z" class="tool" data-bs-toggle="tooltip"
@@ -1721,9 +1777,9 @@ data-bs-title="zem">z</a>, often with metric prefixes, to measure the
 and
 [wavelength](https://en.wikipedia.org/wiki/Wavelength#:~:text=the%20distance%20over%20which%20the%20wave%27s%20shape%20repeats),
 respectively, of a sound or light wave. Equations
-<a href="#eq-freq" class="quarto-xref">1</a>,
-<a href="#eq-peri" class="quarto-xref">2</a>, and
-<a href="#eq-wave" class="quarto-xref">3</a> below show how frequency,
+<a href="#eq-freq" class="quarto-xref">5</a>,
+<a href="#eq-peri" class="quarto-xref">6</a>, and
+<a href="#eq-wave" class="quarto-xref">7</a> below show how frequency,
 period, and wavelength are related to each other and to speed. The speed
 of light
 (<a href="#sol" id="speedoflight" class="tool" data-bs-toggle="tooltip"
@@ -1736,44 +1792,44 @@ data-bs-title="speed of sound">sos</a>.
 <div style="overflow-x:auto;overflow-y:hidden;">
 
 <span id="eq-freq">
-$$\text{frequency} = \dfrac{\text{speed}}{\text{wavelength}} = \dfrac{1}{\text{period}} \qquad(1)$$
+$$\text{frequency} = \dfrac{\text{speed}}{\text{wavelength}} = \dfrac{1}{\text{period}} \qquad(5)$$
 </span>
 
 <span id="eq-peri">
-$$\text{period} = \dfrac{\text{wavelength}}{\text{speed}} = \dfrac{1}{\text{frequency}} \qquad(2)$$
+$$\text{period} = \dfrac{\text{wavelength}}{\text{speed}} = \dfrac{1}{\text{frequency}} \qquad(6)$$
 </span>
 
 <span id="eq-wave">
-$$\text{wavelength} = \text{speed} \times \text{period} = \dfrac{\text{speed}}{\text{frequency}} \qquad(3)$$
+$$\text{wavelength} = \text{speed} \times \text{period} = \dfrac{\text{speed}}{\text{frequency}} \qquad(7)$$
 </span>
 
 </div>
 
 The approximate frequency limits of human senses are 328.32 to 682.56
 trillion <a href="#per" class="tool" data-bs-toggle="tooltip"
-data-bs-title="perbeats">þ</a> for
+data-bs-title="perbeats">p</a> for
 [visible](https://en.wikipedia.org/wiki/Visible_spectrum#:~:text=the%20band%20of%20the%20electromagnetic%20spectrum%20that%20is%20visible%20to%20the%20human%20eye)
 light and
 [17.28](https://en.wikipedia.org/wiki/Hearing_range#:~:text=commonly%20given%20as%2020%20to%2020%2C000)
 to
 [17280](https://en.wikipedia.org/wiki/Hearing_range#:~:text=commonly%20given%20as%2020%20to%2020%2C000)
 <a href="#per" class="tool" data-bs-toggle="tooltip"
-data-bs-title="perbeats">þ</a> for
+data-bs-title="perbeats">p</a> for
 [audible](https://en.wikipedia.org/wiki/Hearing_range#:~:text=the%20frequency%20range%20that%20can%20be%20heard%20by%20humans)
 sound. The range inputs below control the sound player beneath them. The
 first range input below represents a frequency: ${perbeats}
 <a href="#per" class="tool" data-bs-toggle="tooltip"
-data-bs-title="perbeats">þ</a>, a period: 1 ÷ ${perbeats}
+data-bs-title="perbeats">p</a>, a period: 1 / ${perbeats}
 <a href="#per" class="tool" data-bs-toggle="tooltip"
-data-bs-title="perbeats">þ</a> = ${parseFloat((1000 /
+data-bs-title="perbeats">p</a> = ${parseFloat((1000 /
 perbeats).toFixed(3))} <span class="tool" data-bs-toggle="tooltip"
 data-bs-title="thousandths of a beat">millibeats</span>
 (<a href="#mb" id="millibeat" class="tool" data-bs-toggle="tooltip"
 data-bs-title="millibeats">mb</a>), and a wavelength: 735.048
 <a href="#mv" class="tool" data-bs-toggle="tooltip"
-data-bs-title="milliomegar">mv</a> ÷ ${perbeats}
+data-bs-title="milliomegar">mv</a> / ${perbeats}
 <a href="#per" class="tool" data-bs-toggle="tooltip"
-data-bs-title="perbeats">þ</a> = ${parseFloat((735.048 /
+data-bs-title="perbeats">p</a> = ${parseFloat((735.048 /
 perbeats).toFixed(3))}
 <a href="#z" class="tool" data-bs-toggle="tooltip"
 data-bs-title="zem">z</a>.
@@ -1805,7 +1861,7 @@ Play((t) => Math.sin(perbeats / .864 * t * 2 * Math.PI), beats * .864, perbeats)
 # Decioctave octave note
 
 In addition to <a href="#per" class="tool" data-bs-toggle="tooltip"
-data-bs-title="perbeats">þ</a>, we can also express frequencies in
+data-bs-title="perbeats">p</a>, we can also express frequencies in
 [octaves](https://en.wikipedia.org/wiki/Octave#:~:text=an%20interval%20between%20two%20notes%2C%20one%20having%20twice%20the%20frequency%20of%20vibration%20of%20the%20other)
 (<a href="#o" id="octave" class="tool" data-bs-toggle="tooltip"
 data-bs-title="octave">o</a>), which are twofold changes (doublings) in
@@ -1819,24 +1875,24 @@ data-bs-title="octave">o</a>. The approximate frequency limits are
 <a href="#do" class="tool" data-bs-toggle="tooltip"
 data-bs-title="decioctaves">do</a> for human hearing and 23.76 to
 3616.64 <a href="#per" class="tool" data-bs-toggle="tooltip"
-data-bs-title="perbeats">þ</a> or <span class="color8">8</span> to
+data-bs-title="perbeats">p</a> or <span class="color8">8</span> to
 <span class="color0">80</span>
 <a href="#do" class="tool" data-bs-toggle="tooltip"
 data-bs-title="decioctaves">do</a> for an 88-key piano🎹. Equations
-<a href="#eq-octa" class="quarto-xref">4</a> and
-<a href="#eq-perb" class="quarto-xref">5</a> and the [source
+<a href="#eq-octa" class="quarto-xref">8</a> and
+<a href="#eq-perb" class="quarto-xref">9</a> and the [source
 code](https://en.wikipedia.org/wiki/Source_code#:~:text=human%20readable%20plain%20text%20that%20eventually%20results%20in%20controlling%20the%20behavior%20of%20a%20computer)
 below convert between <a href="#o" class="tool" data-bs-toggle="tooltip"
 data-bs-title="octaves">o</a> and
 <a href="#per" class="tool" data-bs-toggle="tooltip"
-data-bs-title="perbeats">þ</a>.
+data-bs-title="perbeats">p</a>.
 
 <span id="eq-octa">
-$$\text{o} = \log_2\\\left(\frac{\text{þ}}{14.1275}\right) \qquad(4)$$
+$$\text{o} = \log_2\\\left(\frac{\text{p}}{14.1275}\right) \qquad(8)$$
 </span>
 
 <span id="eq-perb">
-þ = 14.1275 × 2<sup>o</sup>   (5)
+p = 14.1275 × 2<sup>o</sup>   (9)
 </span>
 
 <div class="panel-tabset" data-group="language">
@@ -1914,11 +1970,10 @@ perbeat(3)
 # Color and sound
 
 Each <a href="#do" class="tool" data-bs-toggle="tooltip"
-data-bs-title="decioctave">do</a> has a corresponding musical note
-(<a href="#n" id="note" class="tool" data-bs-toggle="tooltip"
-data-bs-title="musical note">n</a>) that determines its Decolor label.
-The idea of linking colors and musical notes dates back to the
-<span class="color704">1704</span> book by [Isaac
+data-bs-title="decioctave">do</a> has a corresponding musical note that
+determines its Decolor label. The idea of linking colors and musical
+notes dates back to the <span class="color704">1704</span> book by
+[Isaac
 Newton](https://en.wikipedia.org/wiki/Isaac_Newton#:~:text=,an%20English%20polymath,-active%20as%20a)
 entitled
 [Opticks](https://en.wikipedia.org/wiki/Opticks#:~:text=a%20collection%20of%20three%20books%20by%20Isaac%20Newton)[1].
@@ -1929,21 +1984,13 @@ by [Clint Goss](https://www.clintgoss.com)[2], which presents a
 mathematical method of associating musical notes with colors by matching
 sound and light frequencies.
 
-<span id="eq-modulus">
-$$\text{dividend} \href{https://en.wikipedia.org/wiki/Modulo#:~:text=returns%20the%20remainder%20or%20signed%20remainder%20of%20a%20division}{\mathbin{-\mkern-3.5mu\raise{0.073em}{\scriptstyle\lfloor}}} \text{modulus} = \text{dividend} - \text{modulus} \times \left\lfloor\dfrac{\text{dividend}}{\text{modulus}}\right\rfloor \qquad(6)$$
-</span>
-
-<span id="eq-note">
-$$\text{n} = \text{o} \href{https://en.wikipedia.org/wiki/Modulo#:~:text=returns%20the%20remainder%20or%20signed%20remainder%20of%20a%20division}{\mathbin{-\mkern-3.5mu\raise{0.073em}{\scriptstyle\lfloor}}} 1 \times 10 \qquad(7)$$
-</span>
-
 The lollipops🍭in the chart below represent the ten Dec notes in Octave
 <span class="color4">4</span>. The lollipops and the
 <a href="#do" class="tool" data-bs-toggle="tooltip"
 data-bs-title="decioctaves">do</a> values above them are labeled with
 the ten main Decolors. Beneath each lollipop is its frequency rounded to
 the nearest <a href="#per" class="tool" data-bs-toggle="tooltip"
-data-bs-title="perbeat">þ</a>. Click or tap a lollipop to hear its
+data-bs-title="perbeat">p</a>. Click or tap a lollipop to hear its
 associated Dec sound label. The chart demonstrates that data points can
 be labeled with both color and sound.
 
@@ -1973,112 +2020,108 @@ be labeled with both color and sound.
 
 # Multiplicative inverse pair (mip)
 
-Dec classifies <a href="#b" class="tool" data-bs-toggle="tooltip"
-data-bs-title="a hundred-thousandth of a turn">b</a> and
-<a href="#per" class="tool" data-bs-toggle="tooltip"
-data-bs-title="perbeat">þ</a> as a “[multiplicative
-inverse](https://en.wikipedia.org/wiki/Multiplicative_inverse#:~:text=denoted%20by,x%E2%88%921)
-pair” (<a href="#mip" id="multiplicativeinversepair" class="tool"
-data-bs-toggle="tooltip"
-data-bs-title="multiplicative inverse pair">mip</a>). We can measure
-period in <a href="#b" class="tool" data-bs-toggle="tooltip"
+We can measure period in
+<a href="#b" class="tool" data-bs-toggle="tooltip"
 data-bs-title="beats">b</a> or
 <a href="#d" class="tool" data-bs-toggle="tooltip"
-data-bs-title="days">d</a>, frequency in
+data-bs-title="days">d</a>, length in
+<a href="#c" class="tool" data-bs-toggle="tooltip"
+data-bs-title="taur">c</a> or
+<a href="#z" class="tool" data-bs-toggle="tooltip"
+data-bs-title="zone equatorial meter">z</a>, and frequency in
 <a href="#per" class="tool" data-bs-toggle="tooltip"
-data-bs-title="perbeats">þ</a> or inverse days called <span class="tool"
-data-bs-toggle="tooltip" data-bs-title="per days">quotidie</span>
-(<a href="#q" id="quotidie" class="tool" data-bs-toggle="tooltip"
-data-bs-title="quotidie">q</a>), speed in
-<a href="#v" class="tool" data-bs-toggle="tooltip"
-data-bs-title="omegar">v</a>, and slowness in inverse
-<a href="#v" class="tool" data-bs-toggle="tooltip"
-data-bs-title="omegar">v</a> called upsilonr
-(<a href="#ur" id="upsilonr" class="tool" data-bs-toggle="tooltip"
-data-bs-title="upsilonr">ʌ</a>). Whereas
+data-bs-title="perbeats">p</a> or
+<a href="#q" class="tool" data-bs-toggle="tooltip"
+data-bs-title="quotidie">q</a>. Whereas
+<a href="#c" class="tool" data-bs-toggle="tooltip"
+data-bs-title="taur">c</a> and
 <a href="#d" class="tool" data-bs-toggle="tooltip"
-data-bs-title="days">d</a> and
-<a href="#v" class="tool" data-bs-toggle="tooltip"
-data-bs-title="omegar">v</a> are turns
+data-bs-title="days">d</a> are turns
 (<a href="#t" id="turn" class="tool" data-bs-toggle="tooltip"
 data-bs-title="turns">t</a>),
-<a href="#q" class="tool" data-bs-toggle="tooltip"
-data-bs-title="quotidie">q</a> and
-<a href="#ur" class="tool" data-bs-toggle="tooltip"
-data-bs-title="upsilonr">ʌ</a> are inverse turns
-(<a href="#inverset" id="inverseturn" class="big tool"
-data-bs-toggle="tooltip" data-bs-title="inverse turn"><span
-class="invt">ꓕ</span></a>). The frequency of a
-<a href="#cd" class="tool" data-bs-toggle="tooltip"
-data-bs-title="centidays">cd</a> is 100
-<a href="#q" class="tool" data-bs-toggle="tooltip"
-data-bs-title="quotidie">q</a> or 0.001
+<a href="#b" class="tool" data-bs-toggle="tooltip"
+data-bs-title="beats">b</a> and
+<a href="#z" class="tool" data-bs-toggle="tooltip"
+data-bs-title="zone equatorial meters">z</a> are
+<a href="#t" class="tool" data-bs-toggle="tooltip"
+data-bs-title="turn">t</a> submultiples, a
 <a href="#per" class="tool" data-bs-toggle="tooltip"
-data-bs-title="perbeats">þ</a>. A speed of 10
-<a href="#mv" class="tool" data-bs-toggle="tooltip"
-data-bs-title="milliomegar">mv</a> or 0.01
-<a href="#v" class="tool" data-bs-toggle="tooltip"
-data-bs-title="omegar">v</a> corresponds with a slowness of 100
-<a href="#ur" class="tool" data-bs-toggle="tooltip"
-data-bs-title="upsilonr">ʌ</a>.
+data-bs-title="perbeat">p</a> is an inverse turn
+(<a href="#f" id="inverseturn" class="big tool" data-bs-toggle="tooltip"
+data-bs-title="inverse turn">ꊰ</a>) multiple, and a
+<a href="#q" class="tool" data-bs-toggle="tooltip"
+data-bs-title="quotidie">q</a> is an
+<a href="#f" class="big tool" data-bs-toggle="tooltip"
+data-bs-title="inverse turn">ꊰ</a>. The symbol for inverse turns can
+either be the [Yi
+syllable](https://en.wikipedia.org/wiki/Yi_Syllables#Syllables:~:text=the%20Liangshan%20Standard%20Yi%20script%20for%20writing%20the%20Nuosu%20%28or%20Northern%20Yi%2C%20Sichuan%20Yi%29%20language)
+<a href="#f" class="big tool" data-bs-toggle="tooltip"
+data-bs-title="inverse turns">ꊰ</a> or the letter
+<a href="#f" class="tool" data-bs-toggle="tooltip"
+data-bs-title="inverse turns">f</a>.
+<a href="#eq-f" class="quarto-xref">Equation 10</a> below converts
+<a href="#t" class="tool" data-bs-toggle="tooltip"
+data-bs-title="turns">t</a> to
+<a href="#f" class="big tool" data-bs-toggle="tooltip"
+data-bs-title="inverse turns">ꊰ</a>, but could instead turn
+<a href="#f" class="big tool" data-bs-toggle="tooltip"
+data-bs-title="inverse turns">ꊰ</a> into
+<a href="#t" class="tool" data-bs-toggle="tooltip"
+data-bs-title="turns">t</a> if
+<a href="#f" class="big tool" data-bs-toggle="tooltip"
+data-bs-title="inverse turns">ꊰ</a> and
+<a href="#t" class="tool" data-bs-toggle="tooltip"
+data-bs-title="turns">t</a> swapped places:
+<a href="#t" class="tool" data-bs-toggle="tooltip"
+data-bs-title="turns">t</a> =
+<a href="#f" class="big tool" data-bs-toggle="tooltip"
+data-bs-title="inverse turns">ꊰ</a><sup>-1</sup> =
+1/<a href="#f" class="big tool" data-bs-toggle="tooltip"
+data-bs-title="inverse turns">ꊰ</a>.
 
-<span id="eq-b">
-$$\textsf{þ} = \textsf{b}^{\text{-1}} = \dfrac{1}{\textsf{b}} \qquad(8)$$
-</span>
-
-<span id="eq-d">
-$$\textsf{q} = \textsf{d}^{\text{-1}} = \dfrac{1}{\textsf{d}} \qquad(9)$$
-</span>
-
-<span id="eq-v">
-$$\textsf{ʌ} = \textsf{v}^{\text{-1}} = \dfrac{1}{\textsf{v}} = \dfrac{\textsf{d}}{\textsf{c}} = \dfrac{\textsf{b}}{\textsf{kz}} \qquad(10)$$
-</span>
-
-<span id="eq-t">
-$$\style{display:inline-block;scale:1 -1}{\text{t}} = \text{t}^{\text{-1}} = \dfrac{1}{\text{t}} \qquad(11)$$
+<span id="eq-f">
+$${\large\textsf{ꊰ}} = \text{t}^{\text{-1}} = \dfrac{1}{\text{t}} \qquad(10)$$
 </span>
 
 # Multiples and submultiples
 
 <a href="#tbl-sub" class="quarto-xref">Table 3</a> below lists the
 names, symbols, and
-<a href="#inverset" class="big tool" data-bs-toggle="tooltip"
-data-bs-title="inverse turn"><span class="invt">ꓕ</span></a> values of
-Dec turn
+<a href="#f" class="big tool" data-bs-toggle="tooltip"
+data-bs-title="inverse turn">ꊰ</a> values of Dec
+<a href="#t" class="tool" data-bs-toggle="tooltip"
+data-bs-title="turn">t</a>
 [submultiples](https://en.wikipedia.org/wiki/Multiple_%28mathematics%29#:~:text=of%20%22a%20being-,a%20unit%20fraction,-of%20b%22%20%28a).
 Outside of Dec,
-[minutes](https://en.wikipedia.org/wiki/Minute#:~:text=a%20unit%20of%20time%20defined%20as%20equal%20to%2060%20seconds)
-(<a href="#m" id="decminute" class="tool" data-bs-toggle="tooltip"
-data-bs-title="two-thirds of a thousandth of a turn">m</a>) and
-[seconds](https://en.wikipedia.org/wiki/Second#:~:text=a%20unit%20of%20time%20derived%20from%20the%20division%20of%20the%20day)
-(<a href="#s" id="second" class="tool" data-bs-toggle="tooltip"
-data-bs-title="a ninth of a ten-thousandth of a turn">s</a>) are parts
-of a day or a degree and are used for both angular and time measurement.
-Dec extends this flexibility to
 [hours](https://en.wikipedia.org/wiki/Hour#:~:text=contemporarily%20as%20exactly-,3%2C600%20seconds,-.%20There%20are%2060)
-(<a href="#h" id="dechour" class="tool" data-bs-toggle="tooltip"
-data-bs-title="a twenty-fifth of a turn">h</a>) by redefining
-<a href="#h" class="tool" data-bs-toggle="tooltip"
-data-bs-title="a twenty-fifth of a turn">h</a>,
-<a href="#m" class="tool" data-bs-toggle="tooltip"
-data-bs-title="two-thirds of a thousandth of a turn">m</a>, and
-<a href="#s" class="tool" data-bs-toggle="tooltip"
-data-bs-title="a ninth of a ten-thousandth of a turn">s</a> as turn
-submultiples. In Dec, 1
-<a href="#h" class="tool" data-bs-toggle="tooltip"
-data-bs-title="a twenty-fifth of a turn">h</a> is 4 <span id="centiturn"
-class="tool" data-bs-toggle="tooltip"
-data-bs-title="hundredths of a turn">centiturns</span>
-(<a href="#ct" class="tool" data-bs-toggle="tooltip"
-data-bs-title="a hundredth of a turn">¢</a>), 1
-<a href="#m" class="tool" data-bs-toggle="tooltip"
-data-bs-title="minute">m</a> is 2/3
-<a href="#mt" class="mono tool" data-bs-toggle="tooltip"
-data-bs-title="milliturns">₥</a>, and 1
-<a href="#s" class="tool" data-bs-toggle="tooltip"
-data-bs-title="second">s</a> is 10/9
-<a href="#b" class="tool" data-bs-toggle="tooltip"
-data-bs-title="beats">b</a>.
+(<a href="#h" id="dechour" class="mono tool" data-bs-toggle="tooltip"
+data-bs-title="a twenty-fifth of a turn">h</a>),
+[minutes](https://en.wikipedia.org/wiki/Minute#:~:text=a%20unit%20of%20time%20defined%20as%20equal%20to%2060%20seconds)
+(<a href="#m" id="decminute" class="mono tool" data-bs-toggle="tooltip"
+data-bs-title="two-thirds of a thousandth of a turn">m</a>), and
+[seconds](https://en.wikipedia.org/wiki/Second#:~:text=a%20unit%20of%20time%20derived%20from%20the%20division%20of%20the%20day)
+(<a href="#s" id="second" class="mono tool" data-bs-toggle="tooltip"
+data-bs-title="a ninth of a ten-thousandth of a turn">s</a>) are used
+for both angular and time measurement. Dec extends this flexibility not
+only to [units of
+time](https://en.wikipedia.org/wiki/Unit_of_time#:~:text=a%20unit%20for%20measuring%20time%20intervals)
+such as lines (<a href="#l" class="mono tool" data-bs-toggle="tooltip"
+data-bs-title="lines">l</a>) and
+<a href="#b" class="mono tool" data-bs-toggle="tooltip"
+data-bs-title="beats">b</a>: 1
+<a href="#l" class="mono tool" data-bs-toggle="tooltip"
+data-bs-title="lines">l</a> = 10
+<a href="#b" class="mono tool" data-bs-toggle="tooltip"
+data-bs-title="beats">b</a>, but also distance or length units like
+“orthodrome meters”
+(<a href="#om" id="orthodromemeter" class="mono tool"
+data-bs-toggle="tooltip" data-bs-title="an orthodrome meters">ॐ</a>) and
+<a href="#z" class="mono tool" data-bs-toggle="tooltip"
+data-bs-title="zone equatorial meter">z</a>: 1
+<a href="#om" class="mono tool" data-bs-toggle="tooltip"
+data-bs-title="an orthodrome meter">ॐ</a> = 10
+<a href="#z" class="mono tool" data-bs-toggle="tooltip"
+data-bs-title="zone equatorial meter">z</a>.
 
 <table>
 <colgroup>
@@ -2090,17 +2133,16 @@ data-bs-title="beats">b</a>.
 <tr>
 <th>name</th>
 <th>symbol</th>
-<th style="text-align: right;"><a href="#inverset" class="big tool"
-data-bs-toggle="tooltip" data-bs-title="inverse turn"><span
-class="invt">ꓕ</span></a></th>
+<th style="text-align: right;"><a href="#f" class="big tool"
+data-bs-toggle="tooltip" data-bs-title="inverse turn">ꊰ</a></th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td><a
 href="https://en.wikipedia.org/wiki/Deci-#:~:text=a%20factor%20of%20one%20tenth">dime</a></td>
-<td><a href="#dt" id="deciturn" class="iosevka tool"
-data-bs-toggle="tooltip" data-bs-title="a tenth of a turn">⅒</a></td>
+<td><a href="#dt" id="deciturn" class="mono tool"
+data-bs-toggle="tooltip" data-bs-title="a tenth of a turn">ð</a></td>
 <td style="text-align: right;">10</td>
 </tr>
 <tr>
@@ -2113,7 +2155,8 @@ data-bs-title="a twenty-fifth of a turn">h</a></td>
 <tr>
 <td><a
 href="https://en.wikipedia.org/wiki/Centi-#:~:text=a%20factor%20of%20one%20hundredth">cent</a></td>
-<td><a href="#ct" class="mono tool" data-bs-toggle="tooltip"
+<td><a href="#ct" id="centiturn" class="mono tool"
+data-bs-toggle="tooltip"
 data-bs-title="a hundredth of a turn">¢</a></td>
 <td style="text-align: right;">100</td>
 </tr>
@@ -2154,8 +2197,8 @@ data-bs-title="a hundred-thousandth of a turn">b</a></td>
 </tr>
 <tr>
 <td><a
-href="https://en.wikipedia.org/wiki/Micro-#:~:text=a%20factor%20of%20one%20millionth">mike</a></td>
-<td><a href="#ud" id="microday" class="tool" data-bs-toggle="tooltip"
+href="https://en.wikipedia.org/wiki/Micro-#:~:text=a%20factor%20of%20one%20millionth">mic</a></td>
+<td><a href="#mic" id="microturn" class="tool" data-bs-toggle="tooltip"
 data-bs-title="a millionth of a turn">µ</a></td>
 <td style="text-align: right;">1000000</td>
 </tr>
@@ -2176,110 +2219,269 @@ data-bs-title="zone equatorial meter">z</a></td>
 <tr>
 <td><a
 href="https://en.wikipedia.org/wiki/Nano-#:~:text=unit%20prefix%20meaning-,one%20billionth,-.%20Used%20primarily%20with">nan</a></td>
-<td><a href="#n" class="mono tool" data-bs-toggle="tooltip"
+<td><a href="#n" id="nanoturn" class="mono tool"
+data-bs-toggle="tooltip"
 data-bs-title="a billionth of a turn">n</a></td>
 <td style="text-align: right;">1000000000</td>
 </tr>
 </tbody>
 </table>
 
-Apart from <a href="#h" class="tool" data-bs-toggle="tooltip"
+Apart from <a href="#h" class="mono tool" data-bs-toggle="tooltip"
+data-bs-title="a twenty-fifth of a turn">h</a>,
+<a href="#m" class="mono tool" data-bs-toggle="tooltip"
+data-bs-title="two-thirds of a thousandth of a turn">m</a>,
+<a href="#s" class="mono tool" data-bs-toggle="tooltip"
+data-bs-title="a ninth of a ten-thousandth of a turn">s</a>,
+<a href="#l" class="mono tool" data-bs-toggle="tooltip"
+data-bs-title="a ten-thousandth of a turn">l</a>,
+<a href="#b" class="mono tool" data-bs-toggle="tooltip"
+data-bs-title="a hundred-thousandth of a turn">b</a>,
+<a href="#om" class="mono tool" data-bs-toggle="tooltip"
+data-bs-title="an orthodrome meter">ॐ</a>, and
+<a href="#z" class="mono tool" data-bs-toggle="tooltip"
+data-bs-title="zone equatorial meter">z</a>,
+<a href="#tbl-sub" class="quarto-xref">Table 3</a> also contains three
+units with
+[currency](https://en.wikipedia.org/wiki/Currency#:~:text=a%20standardized%20form%20of%20money%20used%20as%20a%20medium%20of%20exchange)
+names: dime (<a href="#dt" class="mono tool" data-bs-toggle="tooltip"
+data-bs-title="a tenth of a turn">ð</a>), cent
+(<a href="#ct" class="mono tool" data-bs-toggle="tooltip"
+data-bs-title="a hundredth of a turn">¢</a>), and mil
+(<a href="#mt" class="mono tool" data-bs-toggle="tooltip"
+data-bs-title="a thousandth of a turn">₥</a>), and two units with names
+that are metric prefix abbreviations: mic
+(<a href="#mic" class="tool" data-bs-toggle="tooltip"
+data-bs-title="a millionth of a turn">µ</a>) and nan
+(<a href="#n" class="mono tool" data-bs-toggle="tooltip"
+data-bs-title="a billionth of a turn">n</a>). The names in
+<a href="#tbl-sub" class="quarto-xref">Table 3</a> can replace more
+specific unit names. For example, mil can stand for <span class="tool"
+data-bs-toggle="tooltip"
+data-bs-title="thousandths of a wěi">**mil**liwěi</span>,
+<span class="tool" data-bs-toggle="tooltip"
+data-bs-title="thousandths of a jīng">**mil**lijīng</span>,
+<span class="tool" data-bs-toggle="tooltip"
+data-bs-title="thousandths of a compass rose">**mil**liroses</span>,
+<span class="tool" data-bs-toggle="tooltip"
+data-bs-title="thousandths of a taur">**mil**litaur</span>,
+<span class="tool" data-bs-toggle="tooltip"
+data-bs-title="thousandths of a day">**mil**lidays</span>, or
+<span class="tool" data-bs-toggle="tooltip"
+data-bs-title="thousandths of an omegar">**mil**liomegar</span>.
+
+In Dec, it is easy to convert dimes to
+<a href="#h" class="tool" data-bs-toggle="tooltip"
+data-bs-title="a twenty-fifth of a turn">hours</a>: 1
+<a href="#dt" class="mono tool" data-bs-toggle="tooltip"
+data-bs-title="a tenth of a turn">ð</a> = 2.5
+<a href="#h" class="tool" data-bs-toggle="tooltip"
+data-bs-title="hour">h</a>,
+<a href="#h" class="tool" data-bs-toggle="tooltip"
+data-bs-title="a twenty-fifth of a turn">hours</a> to
+<a href="#ct" class="tool" data-bs-toggle="tooltip"
+data-bs-title="hundredths of a turn">cents</a>,
+<a href="#mt" class="tool" data-bs-toggle="tooltip"
+data-bs-title="thousandths of a turn">mil</a>, or
+<a href="#m" class="tool" data-bs-toggle="tooltip"
+data-bs-title="fifteen-hundredths of a turn">min</a>: 1
+<a href="#h" class="tool" data-bs-toggle="tooltip"
+data-bs-title="hour">h</a> = 4
+<a href="#ct" class="tool" data-bs-toggle="tooltip"
+data-bs-title="cents">¢</a> = 40
+<a href="#mt" class="mono tool" data-bs-toggle="tooltip"
+data-bs-title="milliturns">₥</a> = 60
+<a href="#m" class="tool" data-bs-toggle="tooltip"
+data-bs-title="minutes">m</a>,
+<a href="#ct" class="tool" data-bs-toggle="tooltip"
+data-bs-title="hundredths of a turn">cents</a> to
+<a href="#h" class="tool" data-bs-toggle="tooltip"
+data-bs-title="a twenty-fifth of a turn">hours</a>,
+<a href="#mt" class="tool" data-bs-toggle="tooltip"
+data-bs-title="thousandths of a turn">mil</a>, or
+<a href="#m" class="tool" data-bs-toggle="tooltip"
+data-bs-title="fifteen-hundredths of a turn">min</a>: 1
+<a href="#ct" class="tool" data-bs-toggle="tooltip"
+data-bs-title="cent">¢</a> =
+[0.25](https://en.wiktionary.org/wiki/quarter-hour#:~:text=quarter%20of%20an%20hour%3B%20period%20of%20time%20equal%20to%2015%20minutes)
+<a href="#h" class="tool" data-bs-toggle="tooltip"
+data-bs-title="hours">h</a> = 15
+<a href="#m" class="tool" data-bs-toggle="tooltip"
+data-bs-title="minutes">m</a> = 10
+<a href="#mt" class="mono tool" data-bs-toggle="tooltip"
+data-bs-title="milliturns">₥</a>,
+<a href="#mt" class="tool" data-bs-toggle="tooltip"
+data-bs-title="thousandths of a turn">mil</a> to
+<a href="#m" class="tool" data-bs-toggle="tooltip"
+data-bs-title="fifteen-hundredths of a turn">min</a>, <span class="tool"
+data-bs-toggle="tooltip"
+data-bs-title="ninety-thousandths of a turn">sec</span>, or
+<span class="tool" data-bs-toggle="tooltip"
+data-bs-title="hundred thousandths of a day">beats</span>:
+<a href="#mt" class="mono tool" data-bs-toggle="tooltip"
+data-bs-title="milliturn">₥</a> = 1.5
+<a href="#m" class="tool" data-bs-toggle="tooltip"
+data-bs-title="minute">m</a> = 90
+<a href="#s" class="tool" data-bs-toggle="tooltip"
+data-bs-title="seconds">s</a> = 100
+<a href="#b" class="mono tool" data-bs-toggle="tooltip"
+data-bs-title="a hundred-thousandth of a turn">b</a>, <span class="tool"
+data-bs-toggle="tooltip"
+data-bs-title="a fifteen-hundredth of a turn">min</span> to
+<span class="tool" data-bs-toggle="tooltip"
+data-bs-title="ninety-thousandths of a turn">sec</span>:
+<a href="#m" class="tool" data-bs-toggle="tooltip"
+data-bs-title="minute">m</a> = 60
+<a href="#s" class="tool" data-bs-toggle="tooltip"
+data-bs-title="seconds">s</a>, and <span class="tool"
+data-bs-toggle="tooltip"
+data-bs-title="ninety-thousandths of a turn">sec</span> to
+<span class="tool" data-bs-toggle="tooltip"
+data-bs-title="hundred thousandths of a day">beats</span>:
+<a href="#s" class="tool" data-bs-toggle="tooltip"
+data-bs-title="seconds">s</a> = 10/9
+<a href="#b" class="mono tool" data-bs-toggle="tooltip"
+data-bs-title="a hundred-thousandth of a turn">b</a>. To convert to
+<a href="#t" class="tool" data-bs-toggle="tooltip"
+data-bs-title="turns">t</a>, we divide a
+<a href="#d" class="tool" data-bs-toggle="tooltip"
+data-bs-title="days">t</a> submultiple by its
+<a href="#f" class="big tool" data-bs-toggle="tooltip"
+data-bs-title="inverse turn">ꊰ</a> value in
+<a href="#tbl-sub" class="quarto-xref">Table 3</a>: ${decTimeintHsl()}
+<a href="#mt" class="mono tool" data-bs-toggle="tooltip"
+data-bs-title="milliturns">₥</a> / <span class="tool"
+data-bs-toggle="tooltip"
+data-bs-title="a thousand">10<sup>3</sup></span> = 0.${decTimemilHsl()}
+<a href="#d" class="tool" data-bs-toggle="tooltip"
+data-bs-title="days">t</a>.
+
+## Hour minute second
+
+``` {ojs}
+//| echo: false
+//| class: slider
+//| label: zoninput
+viewof selZone = Inputs.range([0, 9], {label: "Zone", value: 5, step: 1})
+```
+
+The Dec “time of day”
+(<a href="#tod" id="timeofday" class="tool" data-bs-toggle="tooltip"
+data-bs-title="time of day">tod</a>) can be expressed in
+<a href="#b" class="mono tool" data-bs-toggle="tooltip"
+data-bs-title="a hundred-thousandth of a turn">b</a>:
+${decTimecmdHsl()},
+<a href="#mt" class="mono tool" data-bs-toggle="tooltip"
+data-bs-title="milliturns">₥</a> and
+<a href="#s" class="tool" data-bs-toggle="tooltip"
+data-bs-title="seconds">s</a>: ${decTimemilHsl()}+${decTimes90Hsl()}, or
+<a href="#h" class="tool" data-bs-toggle="tooltip"
 data-bs-title="hours">h</a>,
 <a href="#m" class="tool" data-bs-toggle="tooltip"
 data-bs-title="minutes">m</a>, and
 <a href="#s" class="tool" data-bs-toggle="tooltip"
-data-bs-title="seconds">s</a>,
-<a href="#tbl-sub" class="quarto-xref">Table 3</a> also contains three
-units named after
-[currency](https://en.wikipedia.org/wiki/Currency#:~:text=a%20standardized%20form%20of%20money%20used%20as%20a%20medium%20of%20exchange),
-namely
-“[dime](https://en.wikipedia.org/wiki/Dime#:~:text=coin%29%2C%20a-,ten%2Dcent%20coin,-and%20subunit%20of)”,
-“[cent](https://en.wikipedia.org/wiki/Cent#:~:text=a%20one%2Dhundredth%20subdivision%20of%20several%20units%20of%20currency)”,
-and
-“[mil](https://en.wikipedia.org/wiki/Mill_%28currency%29#:~:text=1%E2%81%841000%20of%20the%20base%20unit)”,
-and three more units with names that are inspired by music, poetry, and
-the performing arts:
-“[line](https://en.wikipedia.org/wiki/Line#Music:~:text=a%20linear%20succession%20of%20musical%20tones)”,
-“[beat](https://en.wikipedia.org/wiki/Beat#Other_uses_in_music:~:text=the%20basic%20time%20in%20music)”,
-and
-“[mike](https://en.wikipedia.org/wiki/Microphone#:~:text=1%5D%20or-,mike,-%2C%5Ba)”.
-The names in <a href="#tbl-sub" class="quarto-xref">Table 3</a> can take
-the place of more specific names. For example, “mil” can stand in for
-<a href="#mw" class="tool" data-bs-toggle="tooltip"
-data-bs-title="milliwěi">mw</a>,
-<a href="#mj" class="tool" data-bs-toggle="tooltip"
-data-bs-title="millijīng">mj</a>, or
-<a href="#mr" class="tool" data-bs-toggle="tooltip"
-data-bs-title="milliroses">mr</a>.
-
-## Hour minute second
-
-In Dec, it is easy to convert
-<a href="#h" class="tool" data-bs-toggle="tooltip"
-data-bs-title="a twenty-fifth of a turn">hours</a> to
-<a href="#ct" class="tool" data-bs-toggle="tooltip"
-data-bs-title="hundredths of a turn">cents</a>: 1
-<a href="#h" class="tool" data-bs-toggle="tooltip"
-data-bs-title="hour">h</a> = 4
-<a href="#ct" class="tool" data-bs-toggle="tooltip"
-data-bs-title="cents">¢</a>,
-<a href="#ct" class="tool" data-bs-toggle="tooltip"
-data-bs-title="hundredths of a turn">cents</a> to
-<a href="#m" class="tool" data-bs-toggle="tooltip"
-data-bs-title="fifteen-hundredths of a turn">min</a> or
-<a href="#mt" class="tool" data-bs-toggle="tooltip"
-data-bs-title="thousandths of a turn">mil</a>: 1
-<a href="#ct" class="tool" data-bs-toggle="tooltip"
-data-bs-title="cent">¢</a> = 15
-<a href="#m" class="tool" data-bs-toggle="tooltip"
-data-bs-title="minutes">m</a> = 10
-<a href="#mt" class="mono tool" data-bs-toggle="tooltip"
-data-bs-title="milliturns">₥</a>, <span class="tool"
-data-bs-toggle="tooltip"
-data-bs-title="a fifteen-hundredth of a turn">minutes</span> to
-<span class="tool" data-bs-toggle="tooltip"
-data-bs-title="ninety-thousandths of a turn">seconds</span>:
-<a href="#m" class="tool" data-bs-toggle="tooltip"
-data-bs-title="minute">m</a> = 60
-<a href="#s" class="tool" data-bs-toggle="tooltip"
-data-bs-title="seconds">s</a>, and
-<a href="#mt" class="tool" data-bs-toggle="tooltip"
-data-bs-title="thousandths of a turn">mil</a> to <span class="tool"
-data-bs-toggle="tooltip"
-data-bs-title="ninety-thousandths of a turn">seconds</span>:
-<a href="#mt" class="mono tool" data-bs-toggle="tooltip"
-data-bs-title="milliturn">₥</a> = 90
-<a href="#s" class="tool" data-bs-toggle="tooltip"
-data-bs-title="seconds">s</a>. Comparing
-<a href="#ct" class="tool" data-bs-toggle="tooltip"
-data-bs-title="cents">¢</a> with
-<a href="#h" class="tool" data-bs-toggle="tooltip"
-data-bs-title="hour">h</a> or
-<a href="#mt" class="mono tool" data-bs-toggle="tooltip"
-data-bs-title="milliturn">₥</a> with
-<a href="#m" class="tool" data-bs-toggle="tooltip"
-data-bs-title="minute">m</a> is intuitive because 1
-<a href="#ct" class="tool" data-bs-toggle="tooltip"
-data-bs-title="cent">¢</a> is a
-[quarter-hour](https://en.wiktionary.org/wiki/quarter-hour#:~:text=quarter%20of%20an%20hour%3B%20period%20of%20time%20equal%20to%2015%20minutes)
-and 1 <a href="#mt" class="mono tool" data-bs-toggle="tooltip"
-data-bs-title="milliturn">₥</a> is 1.5
-<a href="#m" class="tool" data-bs-toggle="tooltip"
-data-bs-title="minutes">m</a>. We can express the current Zone
-<span class="color0">0</span> “time of day”
-(<a href="#tod" id="timeofday" class="tool" data-bs-toggle="tooltip"
-data-bs-title="time of day">tod</a>) in
-<a href="#b" class="mono tool" data-bs-toggle="tooltip"
-data-bs-title="a hundred-thousandth of a turn">b</a>:
-${decTimeP0cmdHsl}, as
-<a href="#mt" class="mono tool" data-bs-toggle="tooltip"
-data-bs-title="milliturns">₥</a>+<a href="#s" class="tool" data-bs-toggle="tooltip"
-data-bs-title="seconds">s</a>: ${decTimeP0milHsl}+${decTimeP0s90Hsl}, or
-as <a href="#h" class="tool" data-bs-toggle="tooltip"
-data-bs-title="hour">h</a>+<a href="#m" class="tool" data-bs-toggle="tooltip"
-data-bs-title="minutes">m</a>+<a href="#s" class="tool" data-bs-toggle="tooltip"
 data-bs-title="seconds">s</a>:
-${decTimeP0h25Hsl}+${decTimeP0m60Hsl}+${decTimeP0s60Hsl}.
+${decTimeh25Hsl()}+${decTimem60Hsl()}+${decTimes60Hsl()}. The five
+digits in the <a href="#b" class="mono tool" data-bs-toggle="tooltip"
+data-bs-title="a hundred-thousandth of a turn">b</a> representation of
+the <a href="#tod" class="tool" data-bs-toggle="tooltip"
+data-bs-title="time of day">tod</a> can be summarized as
+<a href="#dt" class="mono tool" data-bs-toggle="tooltip"
+data-bs-title="a tenth of a turn">ð</a><a href="#ct" class="mono tool" data-bs-toggle="tooltip"
+data-bs-title="a hundredth of a turn">¢</a><a href="#mt" class="mono tool" data-bs-toggle="tooltip"
+data-bs-title="a thousandth of a turn">₥</a><a href="#l" class="mono tool" data-bs-toggle="tooltip"
+data-bs-title="a ten-thousandth of a turn">l</a><a href="#b" class="mono tool" data-bs-toggle="tooltip"
+data-bs-title="a hundred-thousandth of a turn">b</a>. Changing the
+<a href="#tzo" class="tool" data-bs-toggle="tooltip"
+data-bs-title="time zone offsets">tzo</a> using the “Zone” range input
+above only affects the
+<a href="#dt" class="mono tool" data-bs-toggle="tooltip"
+data-bs-title="a tenth of a turn">ð</a> digit, one or both of the
+<a href="#h" class="tool" data-bs-toggle="tooltip"
+data-bs-title="hour">h</a> digits, and possibly the first of the two
+<a href="#m" class="tool" data-bs-toggle="tooltip"
+data-bs-title="minutes">m</a> digits, but not
+<a href="#ct" class="mono tool" data-bs-toggle="tooltip"
+data-bs-title="a hundredth of a turn">¢</a>,
+<a href="#mt" class="mono tool" data-bs-toggle="tooltip"
+data-bs-title="a thousandth of a turn">₥</a>,
+<a href="#l" class="mono tool" data-bs-toggle="tooltip"
+data-bs-title="a ten-thousandth of a turn">l</a>,
+<a href="#b" class="mono tool" data-bs-toggle="tooltip"
+data-bs-title="a hundred-thousandth of a turn">b</a>, or
+<a href="#s" class="tool" data-bs-toggle="tooltip"
+data-bs-title="seconds">s</a> digits.
+
+``` {ojs}
+//| echo: false
+hmsFrac = {
+  const slot = k => htl.html`<span class="alcslot" data-k=${k}></span>`;
+  const frac = (num, den) => htl.html`<span class="alcfrac"><span>${num}</span><span>${den}</span></span>`;
+  const sup = (base, exp) => htl.html`${base}<sup>${exp}</sup>`;
+  const rel = r => htl.html`<span class="alcrel">${r}</span>`;
+  const row = (...parts) => htl.html`<span class="alcrow">${parts}</span>`;
+  const body = htl.html`<span class="alcbody">${
+    row(slot("day"), " ", rel("="), " ", frac(slot("cmd"), sup("10", "5")))} ${
+    row(rel("≈"), " ", frac(slot("mil"), sup("10", "3")), " + ", frac(slot("s90"), sup("9×10", "4")))} ${
+    row(rel("="), " ", frac(slot("h25"), "25"), " + ", frac(slot("m60"), "1500"), " + ", frac(slot("s60"), sup("9×10", "4")))}</span>`;
+  const div = htl.html`<div class="alc" role="math">${body}</div>`;
+  // When rows wrap onto new lines, line up each wrapped row's leading
+  // relation sign under the first row's "=", then shrink the body to fit
+  // so the whole equation stays centered.
+  div.alignRels = () => {
+    const rows = [...body.querySelectorAll(".alcrow")];
+    body.style.width = "";
+    for (const r of rows) r.style.marginLeft = "";
+    const left = body.getBoundingClientRect().left;
+    const x0 = rows[0].querySelector(".alcrel").getBoundingClientRect().left;
+    let wrapped = false;
+    rows.forEach((r, i) => {
+      if (i === 0 || r.offsetTop <= rows[i - 1].offsetTop) return;
+      wrapped = true;
+      const shift = x0 - r.querySelector(".alcrel").getBoundingClientRect().left;
+      r.style.marginLeft = `${shift}px`;
+    });
+    if (wrapped) {
+      const right = Math.max(...rows.map(r => r.getBoundingClientRect().right));
+      body.style.width = `${Math.ceil(right - left) + 1}px`;
+    }
+  };
+  const ro = new ResizeObserver(() => div.alignRels());
+  ro.observe(div);
+  invalidation.then(() => ro.disconnect());
+  return div;
+}
+```
+
+``` {ojs}
+//| echo: false
+hmsFracTick = {
+  const hue = x => `hsl(${d3.hsl(piecewiseColor(x)).h}` + slStr;
+  const s90 = Math.floor(decTime * 9e4) % 90;
+  const parts = {
+    day: [decTimecmd, () => htl.html`0.${decTimecmdHsl()}`],
+    cmd: [decTimecmd, () => textcolor(decTimecmd, hue(decTime))],
+    mil: [decTimemil, decTimeintHsl],
+    s90: [s90, () => textcolor(s90, hue(decTime * 1e3 % 1))],
+    h25: [decTimeh25, () => textcolor(decTimeh25, hue(decTime))],
+    m60: [decTimem60, () => textcolor(decTimem60, hue(decTime * 25 % 1))],
+    s60: [decTimes60, () => textcolor(decTimes60, hue(decTime * 1500 % 1))],
+  };
+  let changed = false;
+  for (const el of hmsFrac.querySelectorAll("[data-k]")) {
+    const [value, render] = parts[el.dataset.k];
+    if (el.dataset.v !== String(value)) {
+      el.dataset.v = value;
+      el.replaceChildren(render());
+      changed = true;
+    }
+  }
+  if (changed) hmsFrac.alignRels();
+  hmsFrac.setAttribute("aria-label",
+    `0.${String(decTimecmd).padStart(5, "0")} = ${decTimecmd}/10^5 ≈ ${decTimemil}/10^3 + ${s90}/90000 = ` +
+    `${decTimeh25}/25 + ${decTimem60}/1500 + ${decTimes60}/90000`);
+}
+```
 
 <a href="#tbl-mul" class="quarto-xref">Table 4</a> below shows the
 names, symbols, and <a href="#t" class="tool" data-bs-toggle="tooltip"
@@ -2305,7 +2507,7 @@ In Dec, bǎi means
 [hecto](https://en.wikipedia.org/wiki/Hecto-#:~:text=a%20factor%20of%20one%20hundred)turn
 and xún means
 [deca](https://en.wikipedia.org/wiki/Deca-#:~:text=%28SI%29%20denoting-,a%20factor%20of%20ten,-%2C%20with%20symbol%20da)turn.
-In Korean,
+The Korean word for
 [100](https://en.wikipedia.org/wiki/Korean_numerals#Substitution_for_disambiguation:~:text=hundred,%E7%99%BE)
 can be written as [백](https://en.wiktionary.org/wiki/백) using
 [Hangul](https://en.wikipedia.org/wiki/Hangul#:~:text=the%20modern%20writing%20system%20for%20the%20Korean%20language)
@@ -2316,19 +2518,17 @@ Whereas the symbol for xún
 data-bs-title="groups of ten days">x</a>) is derived from Pinyin, the
 symbol for bǎi
 (<a href="#baekil" id="baek" class="mono tool" data-bs-toggle="tooltip"
-data-bs-title="one hundred turns">ﾲ</a>) is from Hangul. Dec uses
-<a href="#baekil" class="mono tool" data-bs-toggle="tooltip"
-data-bs-title="one hundred turns">ﾲ</a>, the first
+data-bs-title="one hundred turns">ﾲ</a>) is from Hangul. The first
 [letter](https://en.wikipedia.org/wiki/Hangul#Letters:~:text=Letters%20in%20the%20Korean%20alphabet%20are%20called%20jamo)
-in 백, as the symbol for bǎi, because it can, unlike 백 or 百, match the
+in 백 is the symbol for bǎi, because it can, unlike 백 or 百, match the
 width of all of the other symbols in
 <a href="#tbl-mul" class="quarto-xref">Table 4</a>.
 
 <table>
 <colgroup>
-<col style="width: 56%" />
-<col style="width: 25%" />
-<col style="width: 17%" />
+<col style="width: 55%" />
+<col style="width: 26%" />
+<col style="width: 18%" />
 </colgroup>
 <thead>
 <tr>
@@ -2341,6 +2541,20 @@ data-bs-toggle="tooltip" data-bs-title="turns">t</a></th>
 <tbody>
 <tr>
 <td><a
+href="https://en.wikipedia.org/wiki/Tera-#:~:text=1012%20or%201000000000000">ter</a></td>
+<td><a href="#T" id="ter" class="mono tool" data-bs-toggle="tooltip"
+data-bs-title="one trillion turns">T</a></td>
+<td style="text-align: right;">1000000000000</td>
+</tr>
+<tr>
+<td><a
+href="https://en.wikipedia.org/wiki/Binary_prefix#gibi:~:text=gibi,-Gi">gibi</a></td>
+<td><a href="#gib" id="gibi" class="mono tool" data-bs-toggle="tooltip"
+data-bs-title="1073741824 turns">㎇</a></td>
+<td style="text-align: right;">1073741824</td>
+</tr>
+<tr>
+<td><a
 href="https://en.wikipedia.org/wiki/Giga-#:~:text=a%20factor%20of%20a%20short%2Dscale%20billion%20or%20long%2Dscale%20milliard">gig</a></td>
 <td><a href="#G" id="gig" class="mono tool" data-bs-toggle="tooltip"
 data-bs-title="one billion turns">G</a></td>
@@ -2348,10 +2562,24 @@ data-bs-title="one billion turns">G</a></td>
 </tr>
 <tr>
 <td><a
+href="https://en.wikipedia.org/wiki/Binary_prefix#mebi:~:text=mebi,-Mi">mebi</a></td>
+<td><a href="#mib" id="mebi" class="mono tool" data-bs-toggle="tooltip"
+data-bs-title="1048576 turns">㎆</a></td>
+<td style="text-align: right;">1048576</td>
+</tr>
+<tr>
+<td><a
 href="https://en.wikipedia.org/wiki/Mega-#:~:text=a%20factor%20of%20one%20million">meg</a></td>
 <td><a href="#M" id="meg" class="mono tool" data-bs-toggle="tooltip"
 data-bs-title="one million turns">M</a></td>
 <td style="text-align: right;">1000000</td>
+</tr>
+<tr>
+<td><a
+href="https://en.wikipedia.org/wiki/Binary_prefix#kibi:~:text=10%20scientific%20notation-,kibi,-Ki">kibi</a></td>
+<td><a href="#kib" id="kibi" class="mono tool" data-bs-toggle="tooltip"
+data-bs-title="1024 turns">㎅</a></td>
+<td style="text-align: right;">1024</td>
 </tr>
 <tr>
 <td><a
@@ -2386,45 +2614,47 @@ data-bs-title="five turns">⬠</a></td>
 
 The names in Tables <a href="#tbl-sub" class="quarto-xref">3</a> and
 <a href="#tbl-mul" class="quarto-xref">4</a> can be used on their own,
-just as kilo could refer to a
+just as kilo could refer to an
+<a href="#si" class="tool" data-bs-toggle="tooltip"
+data-bs-title="International System of Units">SI</a>
 [kilogram](https://en.wikipedia.org/wiki/Kilogram#:~:text=the%20base%20unit%20of%20mass%20in%20the%20International%20System%20of%20Units)
 (<a href="#sik" id="sikilogram" class="tool" data-bs-toggle="tooltip"
 data-bs-title="SI kilogram">sik</a>) outside of Dec. A
 <a href="#sik" class="tool" data-bs-toggle="tooltip"
 data-bs-title="SI kilogram">sik</a> is 1000
+<a href="#si" class="tool" data-bs-toggle="tooltip"
+data-bs-title="International System of Units">SI</a>
 [grams](https://en.wikipedia.org/wiki/Gram#:~:text=a%20unit%20of%20mass%20in%20the%20International%20System%20of%20Units)
 (<a href="#sig" id="sigram" class="tool" data-bs-toggle="tooltip"
 data-bs-title="SI grams">sig</a>) and a kebigram is 1024
 <a href="#sig" class="tool" data-bs-toggle="tooltip"
 data-bs-title="SI grams">sig</a>, but Dec splits a
 <a href="#sik" class="tool" data-bs-toggle="tooltip"
-data-bs-title="SI kilogram">sik</a> into 15625 cubic
-<a href="#cz" class="tool" data-bs-toggle="tooltip"
-data-bs-title="centizem">cz</a>
-(<a href="#cz3" id="cubiccentizem" class="tool" data-bs-toggle="tooltip"
-data-bs-title="cubic centizem">cz<sup>3</sup></a>) and a kebigram into
-16000 <a href="#cz3" class="tool" data-bs-toggle="tooltip"
-data-bs-title="cubic centizem">cz<sup>3</sup></a>. In
-<a href="#cz3" class="tool" data-bs-toggle="tooltip"
-data-bs-title="cubic centizem">cz<sup>3</sup></a>, a
+data-bs-title="SI kilogram">sik</a> into 15625 grains
+(<a href="#g" id="grain" class="tool" data-bs-toggle="tooltip"
+data-bs-title="grain">g</a>) and a kebigram into 16000
+<a href="#g" class="tool" data-bs-toggle="tooltip"
+data-bs-title="grain">g</a>. In
+<a href="#g" class="tool" data-bs-toggle="tooltip"
+data-bs-title="grain">g</a>, a
 <a href="#sik" class="tool" data-bs-toggle="tooltip"
 data-bs-title="SI kilogram">sik</a> cannot be evenly halved and a
 kebigram can be evenly halved seven times: 16000 = 125 × 2<sup>7</sup>.
 
 In Dec, 1 [astronomical
 unit](https://en.wikipedia.org/wiki/Astronomical_unit#:~:text=length%20defined%20as-,149597870700%C2%A0m,-.%5B1)
-is 3.74 kilotaur (<a href="#kc" class="tool" data-bs-toggle="tooltip"
+is 3.74 kilotaur
+(<a href="#kc" id="kilotaur" class="tool" data-bs-toggle="tooltip"
 data-bs-title="kilotaur">kc</a>). For astronomy, Dec defines a new unit
 called a “parallax microturn”
 (<a href="#parmic" id="parallaxmicroturn" class="tool"
 data-bs-toggle="tooltip" data-bs-title="parallax microturn">parmic</a>)
-as 3.74
-<a href="#gc" id="gigataur" class="tool" data-bs-toggle="tooltip"
-data-bs-title="gigataur">gc</a> / 𝜏. A parmic is roughly equal to
-2.51667 light years, 919.22 light days, or 595.239 <span class="tool"
-data-bs-toggle="tooltip" data-bs-title="a million taur">megataur</span>.
-A light beat is about 6.4755
-<a href="#c" class="tool" data-bs-toggle="tooltip"
+as 3.74 <span class="tool" data-bs-toggle="tooltip"
+data-bs-title="billion taur">gigataur</span> / 𝜏. A parmic is roughly
+equal to 2.51667 light years, 919.22 light days, or 595.239
+<span class="tool" data-bs-toggle="tooltip"
+data-bs-title="a million taur">megataur</span>. A light beat is about
+6.4755 <a href="#c" class="tool" data-bs-toggle="tooltip"
 data-bs-title="taur">c</a>, which means that light can go around the
 Earth roughly 6.5 times per
 <a href="#b" class="tool" data-bs-toggle="tooltip"
@@ -2442,8 +2672,8 @@ Centauri
 b](https://en.wikipedia.org/wiki/Proxima_Centauri_b#:~:text=an%20exoplanet%20orbiting%20within%20the%20habitable%20zone%20of%20the%20red%20dwarf%20star%20Proxima%20Centauri%20in%20the%20constellation%20Centaurus),
 the nearest potentially [habitable
 planet](https://en.wikipedia.org/wiki/Planetary_habitability#:~:text=potential%20to%20develop%20and%20sustain%20an%20environment%20hospitable%20to%20life),
-is 1 <a href="#gc" class="tool" data-bs-toggle="tooltip"
-data-bs-title="gigataur">gc</a>, 1.68
+is 1 <span class="tool" data-bs-toggle="tooltip"
+data-bs-title="billion taur">gigataur</span>, 1.68
 <a href="#parmic" class="tool" data-bs-toggle="tooltip"
 data-bs-title="parallax microturn">parmic</a>, or 4.228 light years.
 
@@ -2451,7 +2681,7 @@ The [angular
 diameter](https://en.wikipedia.org/wiki/Angular_diameter#:~:text=how%20large%20a%20sphere%20or%20a%20circle%20appears)
 of an object is how wide it appears from a distance. In turns, it is
 about the diameter of the object divided by 𝜏 times its distance, as
-shown in <a href="#eq-angdiam" class="quarto-xref">Equation 12</a>. The
+shown in <a href="#eq-angdiam" class="quarto-xref">Equation 11</a>. The
 Sun is roughly 400 times wider than the Moon, 34.8
 <a href="#c" class="tool" data-bs-toggle="tooltip"
 data-bs-title="taur">c</a> versus 86.9
@@ -2467,7 +2697,7 @@ data-bs-title="milliturns">₥</a> for the Sun and 1.44
 <a href="#mt" class="mono tool" data-bs-toggle="tooltip"
 data-bs-title="milliturns">₥</a> for the Moon, about 50 times the
 angular resolution of the human eye👁️, which is roughly 30
-<a href="#ud" class="tool" data-bs-toggle="tooltip"
+<a href="#mic" class="tool" data-bs-toggle="tooltip"
 data-bs-title="mikes">µ</a>. Over a year, the Sun ranges from 1.46 to
 1.51 <a href="#mt" class="mono tool" data-bs-toggle="tooltip"
 data-bs-title="milliturns">₥</a>, whereas the Moon ranges from 1.36 to
@@ -2479,7 +2709,7 @@ total when the Moon appears larger than the Sun and annular when it
 appears smaller.
 
 <span id="eq-angdiam">
-$$\text{angular diameter} \approx \dfrac{\text{diameter}}{\tau \times \text{distance}} \qquad(12)$$
+$$\text{angular diameter} \approx \dfrac{\text{diameter}}{\tau \times \text{distance}} \qquad(11)$$
 </span>
 
 Because the sky appears to make one full turn per day, it moves 1
@@ -2522,8 +2752,8 @@ data-bs-title="zem">z</a> hand measures above therefore double as angle
 measures: two spread hands🤲 (1
 <a href="#z" class="tool" data-bs-toggle="tooltip"
 data-bs-title="zem">z</a>) span about 1
-<a href="#dt" class="iosevka tool" data-bs-toggle="tooltip"
-data-bs-title="dime">⅒</a>, one spread hand✋ (0.5
+<a href="#dt" class="mono tool" data-bs-toggle="tooltip"
+data-bs-title="dime">ð</a>, one spread hand✋ (0.5
 <a href="#z" class="tool" data-bs-toggle="tooltip"
 data-bs-title="zem">z</a>) about 5
 <a href="#ct" class="mono tool" data-bs-toggle="tooltip"
@@ -2536,8 +2766,7 @@ data-bs-title="cent">¢</a> of that span.
 As a scientist of European origin, I have a strong preference for the
 [International System of
 Units](https://en.wikipedia.org/wiki/International_System_of_Units#:~:text=the%20world%27s%20most%20widely%20used%20system%20of%20measurement)
-(<a href="#si" id="internationalsystemofunits" class="tool"
-data-bs-toggle="tooltip"
+(<a href="#si" class="tool" data-bs-toggle="tooltip"
 data-bs-title="International System of Units">SI</a>) over the United
 States🇺🇸(<a href="#us" id="unitedstates" class="tool" data-bs-toggle="tooltip"
 data-bs-title="United States">US</a>) [customary measurement
@@ -2741,7 +2970,7 @@ data-bs-title="millionths of a taur">µc</a>) per
 data-bs-title="millidays">md</a>, or nanotaur
 (<a href="#nc" id="nanotaur" class="tool" data-bs-toggle="tooltip"
 data-bs-title="billionths of a taur">nc</a>) per microday
-(<a href="#ud" class="tool" data-bs-toggle="tooltip"
+(<a href="#ud" id="microday" class="tool" data-bs-toggle="tooltip"
 data-bs-title="millionths of a day">µd</a>), or
 [ell](https://en.wikipedia.org/wiki/Ell#:~:text=a%20northwestern%20European%20unit%20of%20measurement)
 (<a href="#ell" id="cubit" class="tool" data-bs-toggle="tooltip"
@@ -2764,13 +2993,13 @@ is a millionth,
 [nano](https://en.wikipedia.org/wiki/Nano-#:~:text=unit%20prefix%20meaning-,one%20billionth,-.%20Used%20primarily%20with)
 is a billionth, a <a href="#uc" class="tool" data-bs-toggle="tooltip"
 data-bs-title="millionths of a taur">µc</a> is a bǎizem
-(<a href="#bzem" id="baizem" class="lower tool" data-bs-toggle="tooltip"
-data-bs-title="a hundred zem">ﾲz</a>), an
+(<a href="#bzem" id="baizem" class="tool" data-bs-toggle="tooltip"
+data-bs-title="a hundred zem"><span class="lower">ﾲ</span>z</a>), an
 <a href="#nc" class="tool" data-bs-toggle="tooltip"
 data-bs-title="billionths of a taur">nc</a> is a <span class="tool"
 data-bs-toggle="tooltip"
 data-bs-title="a tenth of a zone equatorial meter">decizem</span>
-(<a href="#dz" class="tool" data-bs-toggle="tooltip"
+(<a href="#dz" id="decizem" class="tool" data-bs-toggle="tooltip"
 data-bs-title="decizem">dz</a>), and an
 <a href="#ell" class="tool" data-bs-toggle="tooltip"
 data-bs-title="ell">ℓ</a> is a
@@ -3197,11 +3426,11 @@ $\text {kg}\over\text z^2$ or 40 $\text {sik}\over\text{sim}^2$. A
 person with the weight and height selected by the range inputs below
 would be considered ${bmiStr}: ${kgrains}
 <a href="#kg" class="tool" data-bs-toggle="tooltip"
-data-bs-title="kilograins">kg</a> ÷ ${zem2}
+data-bs-title="kilograins">kg</a> / ${zem2}
 <a href="#z2" class="tool" data-bs-toggle="tooltip"
 data-bs-title="square zem">z²</a> = ${bmi} $\text {kg}\over\text z^2$ =
 ${kgrams} <a href="#sik" class="tool" data-bs-toggle="tooltip"
-data-bs-title="SI kilograms">sik</a> ÷ ${meter2}
+data-bs-title="SI kilograms">sik</a> / ${meter2}
 <a href="#m2" class="tool" data-bs-toggle="tooltip"
 data-bs-title="square meters">sim²</a> = ${bmim2}
 $\text {sik}\over\text{sim}^2$.
@@ -3843,52 +4072,40 @@ videos](https://observablehq.com/resource-center#videos).
 
 - <a href="#arcbeat" id="a">a</a>: arcbeat, a hundred thousandth of a
   circle, 0.0036 degrees, 0.216 arcminutes, 12.96 arcseconds
-
   - <a href="#milliarcbeats" id="ma">ma</a>: milliarcbeat, a thousandth
     of an arcbeat, a hundred millionth of a circle, 12.96
     milliarcseconds
-
 - <a href="#beat" id="b">b</a>: beat, centimilliday, a hundred
   thousandth of a day, 864 milliseconds
-
   - <a href="#millibeat" id="mb">mb</a>: millibeat, centimicroday, a
     thousandth of a beat, a hundred millionth of a day, 864 microseconds
-
 - <a href="#beatpercentiday" id="bpc">bpc</a>: a musical or heart beat
   per centiday, a tenth of a beat per milliday, 0.069<span class="tool"
   data-bs-toggle="tooltip" data-bs-title="base9 digit 4">♂</span> beats
   per minute, 100 beats per day
-
 - <a href="#beatpermilliday" id="bpm">bpm</a>: a musical or heart beat
   per milliday, ten beats per centiday, 0.69<span class="tool"
   data-bs-toggle="tooltip" data-bs-title="base9 digit 4">♂</span> beats
   per minute, 1000 beats per day
-
 - <a href="#bodymassindex" id="bmi">BMI</a>: body mass index, kilograins
   of body mass divided by height in zem squared (kg/z²)
-
 - <a href="#base6" id="b6">b6</a>: base6, senary, 6 digits written as
   counting rods, 𝍠 𝍮 𝍯 𝍰 𝍱 𝍭, whose number of horizontal strokes is the
   value of the digit; the first digit of a minute or second counts tens
   of minutes or seconds
-
 - <a href="#base9" id="b9">b9</a>: base9, nonary, 9 digits written as
   the astronomical symbols of the Sun and the eight planets, ☉ ☿ ♀ ♁ ♂ ♃
   ♄ ♅ ♆; the first digit after a tod with seconds appended counts tens
   of seconds
-
 - <a href="#base10" id="b10">b10</a>: base10, decimal, the digits 0 to 9
-
 - <a href="#base24" id="b24">b24</a>: base24, 24 digits written as the
   lowercase Greek letters α to ω; counts sid after a number of seconds
   or heh after a UTC offset
-
 - <a href="#base25" id="b25">b25</a>: base25, pentavigesimal, 25 digits
   written as Ogham letters; zero-based digits run from the Ogham space
   mark (<span class="ogham"> </span>) for 0 through ᚁ (Beith) for 1 to ᚘ
   (Ifin) for 24, and one-based digits put ᚙ (Eamhancholl) for 25 in
   place of the space mark; counts hours
-
 - <a href="#hectoday" id="baekil">ﾲ</a>: bǎi, a hundred turns; as a
   duration, a Dec season, 1 hectoday, 10 decadays, or one hundred days;
   ﾲ, the halfwidth Hangul letter pieup (U+FFB2), looks like a capital H
@@ -3896,17 +4113,14 @@ videos](https://observablehq.com/resource-center#videos).
   the Korean celebration of the first 100 days of a baby’s life, whose
   first letter is pieup (ㅂ), and 百日宴 (bǎi rì yàn), the Chinese
   banquet for the same occasion
-
   - <a href="#positiveintegerhectoday" id="pibaekil">piﾲ</a>: positive
     integer hectoday, ⌊pid ÷ 100⌋, 0 to 3
   - <a href="#negativeintegerhectoday" id="nibaekil">niﾲ</a>: negative
     integer hectoday, ⌊nid ÷ 100⌋, -4 to -1
-
 - <a href="#taur" id="c">c</a>: taur, 𝜏*r*, 100000 kilozem, 40000
   kilometers, nearly the circumference of the Earth, roughly the product
   of 𝜏 and the radius of the Earth, approximately the dividend of the
   surface area and the diameter of the Earth
-
   - <a href="#gigataur" id="gc">gc</a>: gigataur, a billion taur
   - <a href="#kilotaur" id="kc">kc</a>: kilotaur, a thousand taur,
     10<sup>8</sup> kilozem
@@ -3918,12 +4132,10 @@ videos](https://observablehq.com/resource-center#videos).
     of a taur, 100 millizem, 1 decizem, 4 centimeters
   - <a href="#cubicnanotaur" id="nc3">nc³</a>: cubic nanotaur, *n*𝜏*r*³,
     1 cubic decizem
-
 - <a href="#day" id="d">d</a>: day, a tenth of a decaday, a seventh of a
   week, a fifth of a pentaday, 10 decidays, 24 heh, 25 hours, 100
   centidays, 1000 millidays, 1440 bem, 1500 minutes, 86400 SI seconds,
   90000 seconds, 100000 beats, the inverse of a quotidie
-
   - <a href="#dayofxun" id="dox">dox</a>: day of xún
   - <a href="#dayofpentaday" id="dop">do⬠</a>: day of pentaday
   - <a href="#dayofmonth" id="dom">dom</a>: day of month
@@ -4029,10 +4241,8 @@ videos](https://observablehq.com/resource-center#videos).
     86.4 milliseconds
   - <a href="#nanoday" id="nd">nd</a>: nanoday, a billionth of a day,
     86.4 microseconds
-
 - <a href="#degree" id="deg">°</a>: degree, 1/360 turns, 180/𝜋 or 360/𝜏
   radians
-
   - <a href="#compassdegree" id="cdeg">c°</a>: compass degree
   - <a href="#greenwichdegrees" id="gdeg">g°</a>: Greenwich degree, a
     longitude in degrees East (positive) or West (negative) of the
@@ -4040,52 +4250,37 @@ videos](https://observablehq.com/resource-center#videos).
   - <a href="#huedegree" id="hdeg">h°</a>: hue degree
   - <a href="#degreecelsius" id="degc">°C</a>: degree Celsius, the unit
     of temperature on the Celsius scale, which Dec does not redefine
-
 - <a href="#egg" id="e">e</a>: egg, 1000 grains, 2 ounces, 64 SI grams
-
 - <a href="#equationoftime" id="eot">eot</a>: equation of time, ast −
   mst as a function of toy, about -9.8 to 11.4 millidays
-
 - <a href="#cubit" id="ell">ℓ</a>: ell, cubit, 10/9 zem
-
-- <a href="#foot" id="f">f</a>: foot, 75 centizem, 0.75 zem, 300
-  millimeters
-
 - <a href="#gig" id="G">G</a>: gig, gigaturn, a billion turns
-
+  - <a href="#gibi" id="gib">㎇</a>: gibi, gibiturn, 1024 mebi,
+    1073741824 turns
 - <a href="#gutta" id="g">g</a>: drop (gutta in Latin) or grain (granum
   in Latin), 64 SI microliters or 64 SI milligrams
-
   - <a href="#kilograin" id="kg">kg</a>: kilograin or kilodrop, 64 SI
     grams or 64 SI milliliters
   - <a href="#megagrain" id="Mg">Mg</a>: megagrain or megadrop, 64 SI
     kilograms or 64 SI liters
-
 - <a href="#dechour" id="h">h</a>: hour, a twenty-fifth of a day, 40
   millidays, 60 minutes, 3600 seconds, 0.96 heh, 57.6 bem; written as
   one b25 digit
-
   - <a href="#hehour" id="heh">heh</a>: Hipparchian equinoctial hour, a
     twenty-fourth of a day, 41.<span class="tool"
     data-bs-toggle="tooltip" data-bs-title="base9 digit 6">♄</span>
     millidays, 25/24 hours, 60 bem, 3600 SI seconds
-
 - <a href="#hexadecimal" id="hex">hex</a>: hexadecimal, base 16
-
 - <a href="#huesaturationlightness" id="hsl">HSL</a>: hue saturation
   lightness
-
 - <a href="#huesaturationvalue" id="hsv">HSV</a>: hue saturation value
-
 - <a href="#inch" id="i">i</a>: inch, a sixteenth of a zem, 25
   millimeters
-
 - <a href="#internationalorganizationforstandardization" id="iso">ISO</a>:
   [International Organization for
   Standardization](https://en.wikipedia.org/wiki/International_Organization_for_Standardization),
   the body behind ISO 8601 dates such as 1970-01-01 (ISO month date) and
   1970-W01-4 (ISO week date)
-
 - <a href="#jing" id="j">j</a>: jīng (经), a full circle around the
   Earth moving North or South through both Poles, a measure of latitude;
   short for 经圈 (jīngquān), “meridian circle,” to emphasize a full
@@ -4097,39 +4292,32 @@ videos](https://observablehq.com/resource-center#videos).
   (北京) and Nánjīng (南京), jīng (经) is related to North (Běi) and
   South (Nán); on a loom, 经 is the warp, the threads that run
   lengthwise
-
   - <a href="#decijing" id="dj">dj</a>: decijīng, a tenth of a jīng (经)
   - <a href="#millijing" id="mj">mj</a>: millijīng, a thousandth of a
     jīng (经)
-
 - <a href="#kilo" id="k">k</a>: kilo, a thousand turns
-
+  - <a href="#kibi" id="kib">㎅</a>: kibi, kibiturn, 1024 turns
 - <a href="#kilometer" id="km">ksim</a>: kilometer, kilo SI meter, 1000
   meters, 2500 zem, 2.5 kilozem
-
 - <a href="#kilometersperhour" id="kmph">ksim/h</a>: kilometers per
   hour, 1 ksim/h = 0.625 mv
-
 - <a href="#line" id="l">l</a>: line, a ten-thousandth of a turn, a
   tenth of a mil; as a duration, 1 decimilliday
-
 - <a href="#meg" id="M">M</a>: meg, megaturn, a million turns
-
+  - <a href="#mebi" id="mib">㎆</a>: mebi, mebiturn, 1024 kibi, 1048576
+    turns
 - <a href="#decminute" id="m">m</a>: minute, a fifteen-hundredth of a
   day, a sixtieth of a hour, 60 seconds, 0.<span class="tool"
   data-bs-toggle="tooltip" data-bs-title="base9 digit 6">♄</span>
   millidays, 0.96 bem, 57.6 SI seconds; written as one b6 digit followed
   by one b10 digit
-
   - <a href="#birunianequinoctialminute" id="bem">bem</a>: Birunian
     equinoctial minute, a sixtieth of a heh, a fourteen-hundred-fortieth
     of a day, 0.<span class="tool" data-bs-toggle="tooltip"
     data-bs-title="base9 digit 6">♄</span><span class="tool"
     data-bs-toggle="tooltip" data-bs-title="base24 digit 6">η</span>
     millidays, 25/24 minutes, 60 SI seconds
-
 - <a href="#squaremeter" id="m2">sim²</a>: square meter, 6.25 square zem
-
   - <a href="#squarecentimeter" id="cm2">csim²</a>: square centimeter,
     6.25 square centizem
   - <a href="#squaredecimeter" id="dm2">dsim²</a>: square decimeter,
@@ -4138,11 +4326,9 @@ videos](https://observablehq.com/resource-center#videos).
     6.25 square kilozem
   - <a href="#cubiccentimeter" id="cm3">csim³</a>: cubic centimeter, 1
     SI milliliter, a thousandth of an SI liter, 15.625 drops
-
 - <a href="#pentaday" id="p">⬠</a>: pentaday, a group of five days, half
   a decaday, a pent of days; symbolized by a pentagon (⬠), which has
   five sides
-
   - <a href="#pentadayofxun" id="pox">⬠ox</a>: pentaday of xún, 0 for
     Dox 0 to 4 and 1 for Dox 5 to 9
   - <a href="#pentadayofbimester" id="pob">⬠ob</a>: pentaday of
@@ -4152,61 +4338,45 @@ videos](https://observablehq.com/resource-center#videos).
   - <a href="#liminalinterconnectingmargin" id="lim">lim</a>: liminal
     interconnecting margin, the pair of days between two ⬠ir, Do⬠ 4 and
     the following Do⬠ 0
-
 - <a href="#multiplicativeinversepair" id="mip">mip</a>: multiplicative
-  inverse pair, two units whose product is 1, such as b and þ, d and q,
+  inverse pair, two units whose product is 1, such as b and p, d and q,
   or v and ʌ
-
-- <a href="#note" id="n">n</a>: note, a specific frequency within an
-  octave
-
 - <a href="#nationaloceanicandatmosphericadministration"
   id="noaa">NOAA</a>: [National Oceanic and Atmospheric
   Administration](https://www.noaa.gov), source of the General Solar
   Position Calculations document
-
 - <a href="#octave" id="o">o</a>: octave, a two fold change in frequency
-
   - <a href="#decioctave" id="do">do</a>: decioctave, a tenth of a two
     fold change in frequency
-
 - <a href="#orthodromemeter" id="om" class="mono">ॐ</a>: om, orthodrome
   meter, decazem, 10 zem, 4 SI meters, about a ten-millionth of an
   orthodrome
-
-- <a href="#perbeat" id="per">þ</a>: perbeat, the inverse of a beat,
-  1/beat, once per beat, every beat, 100000 q; symbolized by thorn (þ),
-  which looks like a combination of the letters “p” and “b”
-
+- <a href="#perbeat" id="per">p</a>: perbeat, the inverse of a beat,
+  1/beat, once per beat, every beat, 100000 quotidie
   - <a href="#permilliday" id="permil">‰</a>: per milliday, the inverse
-    of a milliday, once per milliday, 1000 q, a hundredth of a perbeat
-
+    of a milliday, once per milliday, 1000 quotidie, a hundredth of a
+    perbeat
 - <a href="#parallaxmicroturn" id="parmic">parmic</a>: parallax
   microturn, the distance at which 1 astronomical unit spans a
   microturn, 3.74 gigataur ÷ 𝜏, about 595.239 megataur or 2.51667 light
   years
-
 - <a href="#quotidie" id="q">q</a>: quotidie, the inverse of a day, a
   hundred thousandth of a perbeat; the letter “q” in quotidie can be
   flipped vertically to produce the letter “d” in day
-
-- <a href="#rose" id="r">r</a>: compass rose, a full *r*otation along
+  - <a href="#kiloquotidie" id="kq">kq</a>: kiloquotidie, a thousand
+    quotidie, once per milliday, a hundredth of a perbeat
+- <a href="#rose" id="r">r</a>: compass rose, a full **r**otation along
   the horizon, 360 compass degrees
-
   - <a href="#solarazimuthangle" id="saa">saa</a>: solar azimuth angle,
     the direction of the Sun along the horizon measured clockwise from
     North
   - <a href="#millirose" id="mr">mr</a>: compass millirose, a thousandth
-    of a *r*otation along the horizon, 0.36 compass degrees
-
+    of a **r**otation along the horizon, 0.36 compass degrees
 - <a href="#radian" id="rad">rad</a>: radian, 1/𝜏 turns, 360/𝜏 degrees,
   1/𝜋 turns, 180/𝜋 degrees
-
 - <a href="#redgreenblue" id="rgb">RGB</a>: red green blue
-
 - <a href="#second" id="s">s</a>: second, a sixtieth of a minute, 1/90
   millidays, 10/9 beats, 1 second = 0.96 SI seconds
-
   - <a href="#decasecond" id="decasec">Ds</a>: decasecond, ten seconds,
     1/9 millidays, 9.6 SI seconds
   - <a href="#decisecond" id="ds">ds</a>: decisecond, a tenth of a
@@ -4216,63 +4386,46 @@ videos](https://observablehq.com/resource-center#videos).
     second, 40 milliseconds
   - <a href="#sisecond" id="sis">sis</a>: SI second, a sixtieth of a
     bem, 25/24 seconds, 1/86.4 millidays, 1/86400 days
-
 - <a href="#spinorbitinterval" id="soi">soi</a>: spin orbit interval, a
   lunar day, 1.03505 days
-
   - <a href="#soiofyear" id="soy">soy</a>: soi of year
   - <a href="#soiofbimester" id="sob">sob</a>: soi of bimester
-
 - <a href="#internationalsystemofunits" id="si">SI</a>: [International
   System of
   Units](https://en.wikipedia.org/wiki/International_System_of_Units#:~:text=the%20world%27s%20most%20widely%20used%20system%20of%20measurement)
-
 - <a href="#sigram" id="sig">sig</a>: SI gram, a thousandth of an SI
   kilogram, 15.625 grains, 15.625 cubic centizem of water, 1000 SI
   milligrams
-
   - <a href="#similligram" id="msig">msig</a>: SI milligram, a
     thousandth of an SI gram, 1/64 grain
-
 - <a href="#sikilogram" id="sik">sik</a>: SI kilogram, the base unit of
   mass in the International System of Units, 15.625 kilograins, 15625
   cubic centizem of water, 1000 SI grams
-
 - <a href="#siliter" id="sil">sil</a>: SI liter, a cubic decimeter,
   15625 drops
-
   - <a href="#similliliter" id="msil">msil</a>: SI milliliter, a cubic
     centimeter, a thousandth of an SI liter, 15.625 drops
   - <a href="#simicroliter" id="usil">µsil</a>: SI microliter, a cubic
     millimeter, a millionth of an SI liter, 0.015625 drops
-
 - <a href="#simeter" id="sim">sim</a>: SI meter, the base unit of length
   in the International System of Units, 2.5 zem, 10 decimeters
-
 - <a href="#speedoflight" id="sol">sol</a>: speed of light, 647551709.28
   mv, 299792458 sim per sis
-
 - <a href="#speedofsound" id="sos">sos</a>: speed of sound at 15 degrees
   Celsius, 735.048 milliomegar, 326.688 meters per second, 340.3 meters
   per SI second
-
 - <a href="#solardeclinationangle" id="sda">sda</a>: solar declination
   angle, the latitude at which the Sun is directly overhead
-
 - <a href="#solarelevationangle" id="sea">sea</a>: solar elevation
   angle, the angle of the Sun above the horizon, negative when the Sun
   is below the horizon
-
 - <a href="#tau" id="2pi">𝜏</a>: 2𝜋 or approximately 6.2831853
-
   - <a href="#taudividedby2" id="pi">𝜋</a>: pi, 𝜏/2 or approximately
     3.1415927
   - <a href="#taudividedby900" id="sampi">ϡ</a>: sampi, the Greek
     numeral for 900, 𝜏/900 or approximately 0.0069813 radians, 0.4
     degrees
-
 - <a href="#timeofday" id="tod">tod</a>: time of day
-
   - <a href="#beginningofday" id="bod">bod</a>: beginning of day,
     midnight at the start of the day, Tod 0
   - <a href="#endofday" id="eod">eod</a>: end of day, midnight at the
@@ -4319,51 +4472,45 @@ videos](https://observablehq.com/resource-center#videos).
     from sunset to sunrise, 1 − law
   - <a href="#nightarchalf" id="nah">nah</a>: night arc half, naw/2, the
     time from sunset to solar midnight or from solar midnight to sunrise
-
+- <a href="#ter" id="T">T</a>: ter, teraturn, a trillion turns
 - <a href="#turn" id="t">t</a>: turn, 360 degrees, 𝜏 or 2𝜋 radians; as a
   dimension, shared by quantities measured in turns, such as days (d)
   and omegar (v)
-
-  - <a href="#inverseturn" id="inverset" class="big"><span
-    class="invt">ꓕ</span></a>: inverse turn, 1/t, a lowercase t flipped
-    upside down, the dimension shared by quotidie, perbeat, and upsilonr
+  - <a href="#inverseturn" id="f" class="big">ꊰ</a>: inverse turn, 1/t,
+    also written f; ꊰ is a Yi syllable; the dimension shared by
+    quotidie, perbeat, and upsilonr
   - <a href="#centiturn" id="ct" class="mono">¢</a>: cent, centiturn, a
     hundredth of a turn, 3.6 degrees, 𝜏/100 or 𝜋/50 radians
-  - <a href="#deciturn" id="dt" class="iosevka">⅒</a>: dime, deciturn, a
+  - <a href="#deciturn" id="dt" class="mono">ð</a>: dime, deciturn, a
     tenth of a turn, 36 degrees, 𝜏/10 or 𝜋/5 radians
   - <a href="#milliturn" id="mt" class="mono">₥</a>: mil, milliturn, a
     thousandth of a turn, 0.36 degrees, 𝜏/1000 or 𝜋/500 radians
-
+  - <a href="#microturn" id="mic" class="mono">µ</a>: mic, microturn, a
+    millionth of a turn
+  - <a href="#nanoturn" id="n" class="mono">n</a>: nan, nanoturn, a
+    billionth of a turn
 - <a href="#timezoneoffset" id="tzo">tzo</a>: time zone offset
-
 - <a href="#ounce" id="u">u</a>: ounce (uncia in Latin), 500 grains, 32
   SI grams, 500 drops, 32 SI milliliters
-
 - <a href="#universaltimeoffset" id="uto">uto</a>: universal time
   offset, the offset in decidays that turns a Zone 0 tod into Universal
   Time; a tzo is an integer uto
-
   - <a href="#solartimeoffset" id="sto">sto</a>: solar time offset, any
-    offset added to a Zone 0 tod, written after the tod as tod-offset;
-    represents a single longitude, whereas a tzo is one of the 10
-    single-digit offsets of the Dec time zones
-
+    offset added to a Zone 0 tod, can be combined with a tod to make a
+    tod−sto Dec time; represents a single longitude, whereas a tzo is
+    one of the ten single-digit offsets of the Dec time zones
 - <a href="#coordinateduniversaltime" id="utc">UTC</a>: [Coordinated
   Universal
   Time](https://en.wikipedia.org/wiki/Coordinated_Universal_Time#:~:text=the%20primary%20time%20standard%20globally%20used%20to%20regulate%20clocks%20and%20time)
-
 - <a href="#unitedstates" id="us">US</a>: [United
   States](https://en.wikipedia.org/wiki/Imperial_and_US_customary_measurement_systems)
-
 - <a href="#universaltime" id="ut">UT</a>: [Universal
   Time](https://en.wikipedia.org/wiki/Universal_Time#:~:text=a%20time%20standard%20based%20on%20Earth%27s%20rotation),
   a time standard based on the rotation of the Earth
-
 - <a href="#omegar" id="v">v</a>: omegar, ωr, 1000 mph, 1000 miles per
   hour, 1.6 megameters per hour, 0.<span class="tool"
   data-bs-toggle="tooltip" data-bs-title="base9 digit 4">♂</span>
   kilometers per second, roughly 1.36 times the speed of sound
-
   - <a href="#kiloomegar" id="kv">kv</a>: kiloomegar, kωr,
     1.<span class="tool" data-bs-toggle="tooltip"
     data-bs-title="base9 digit 6">♄</span> gigameters per hour,
@@ -4375,10 +4522,16 @@ videos](https://observablehq.com/resource-center#videos).
     data-bs-toggle="tooltip" data-bs-title="base9 digit 4">♂</span>
     meters per second, 1 zem per beat, approximately 0.136% of the speed
     of sound
-
 - <a href="#upsilonr" id="ur">ʌ</a>: upsilonr, the inverse of an omegar,
-  1/v, d/c, b/kz, a unit of slowness; symbolized by a turned v (ʌ)
-
+  1/v, d/c, b/kz, a unit of slowness; **upsi**lonr is symbolized by an
+  **upsi**de-down v (ʌ); the letter ʊ is called [Latin
+  upsilon](https://en.wikipedia.org/wiki/Latin_upsilon#:~:text=called%20Latin%20upsilon%20or%20sometimes%20inverted%20omega)
+  or [**upsi**de-down
+  omega](https://en.wiktionary.org/wiki/%E2%84%A7#:~:text=An-,upside%2Ddown%20omega,-or%20ohm%20sign);
+  using the International Phonetic Alphabet, the English pronounciation
+  of
+  “[up](https://en.wiktionary.org/wiki/up#Pronunciation:~:29%3A%20/-,%CA%8Cp,-/%2C%20%5B%CA%8Cp%CC%9A%5D&text=%29%3A%20/-,%CA%8Cp,-/%2C%20%5B%CA%8C%CA%94p)”
+  can be written as ʌp
 - <a href="#wei" id="w">w</a>: wěi (纬), parallel, a full circle around
   the Earth moving East or West at the same latitude, a measure of
   longitude; short for 纬圈 (wěiquān), “latitude circle”; can be thought
@@ -4387,17 +4540,14 @@ videos](https://observablehq.com/resource-center#videos).
   **E**ast across a map, starts the word “width,” as in the width of a
   map, and is one of the widest letters in proportional fonts; on a
   loom, 纬 is the weft, the threads that run crosswise
-
   - <a href="#deciwei" id="dw">dw</a>: deciwěi, a tenth of a wěi (纬), a
     tenth of a parallel
   - <a href="#milliwei" id="mw">mw</a>: milliwěi, a thousandth of a wěi
     (纬), a thousandth of a parallel
   - <a href="#microwei" id="uw">µw</a>: microwěi, a millionth of a wěi
     (纬), a millionth of a parallel
-
 - <a href="#xun" id="x">x</a>: xún (旬), decaday, a group of ten days, 2
   pentadays, represented by x like the Roman numeral X
-
   - <a href="#positiveintegerxun" id="pix">pix</a>: positive integer
     xún, ⌊pid ÷ 10⌋, 0 to 36
   - <a href="#negativeintegerxun" id="nix">nix</a>: negative integer
@@ -4408,9 +4558,7 @@ videos](https://observablehq.com/resource-center#videos).
     together equal an nix, e.g. 2̄3 = -20 + 3 = -17
   - <a href="#xuninterdecilerange" id="xir">xir</a>: xún interdecile
     range, Dox 1 to 8, the days between Dox 0 and 9
-
 - <a href="#year" id="y">y</a>: year
-
   - <a href="#milliyear" id="my">my</a>: milliyear, a thousandth of a
     year
   - <a href="#yearofera" id="yoe">yoe</a>: year of era, integer years
@@ -4443,15 +4591,14 @@ videos](https://observablehq.com/resource-center#videos).
     ÷ 7, 0 to 53, where boydow (beginning of year day of week) is the
     dow of Day 0
   - <a href="#weekofmonth" id="wom">wom</a>: week of month
-
 - <a href="#zoneequatorialmeter" id="z">z</a>: zem, zone equatorial
   meter, 4 decimeters, 16 inches
-
   - <a href="#squarekilozem" id="kz2">kz²</a>: square kilozem, a million
     square zem, megahexamilliare, Mx, hexakilare, 16 hectares, 1600
     ares, 40 acres, 0.16 square kilometers, 0.0625 square miles
-  - <a href="#baizem" id="bzem" class="mono">ﾲz</a>: bǎizem, a hundred
-    zem, 1 microtaur, 40 meters
+  - <a href="#baizem" id="bzem" class="mono"><span
+    class="lower">ﾲ</span>z</a>: bǎizem, a hundred zem, 1 microtaur, 40
+    meters
   - <a href="#kilozem" id="kz">kz</a>: kilozem, 1000 zem, 400 meters, a
     quarter mile
   - <a href="#squarezem" id="z2">z²</a>: square zem, hexamilliare, 16
@@ -5084,36 +5231,37 @@ function dote2date(dote, zone = 0) {
   ), zone]}
 sunLonHsl = textcolor(sunLon, `hsl(${d3.hsl(piecewiseColor(sunLon % 1000 / 1000)).h}` + slStr)
 sunLatHsl = textcolor(sunLat, `hsl(${d3.hsl(piecewiseColor((sunLat + 1000) % 1000 / 1000)).h}` + slStr)
-dz = unix2dote(now)
-ydz = dote2date(...dz)
 decZone = ydz[2]
 decZonePos = (decZone + 10) % 10
 decSign = decZone < 0 ? "+" : "–"
-ydzP0 = dote2date(...unix2dote(now, 0))
-decYearP0 = ydzP0[0]
-decYdaP0 = ydzP0[1]
-decDateP0 = Math.floor(decYdaP0)
-decDateP0pad = String(decDateP0).padStart(3, "0")
-decTimeP0 = ydzP0[1] % 1
-decDekP0 = Math.floor(decDateP0 / 10)
-decDodP0 = decDateP0 % 10
-decYearP0hsl = () => textcolor(decYearP0, `hsl(${d3.hsl(piecewiseColor(decYearP0 % 1000 / 1000)).h}` + slStr)
-decDateP0hsl = () => textcolor(decDateP0pad, `hsl(${d3.hsl(piecewiseColor(decDateP0 / (365 + isLeapP0))).h}` + slStr)
-decYdaP0hsl = textcolor(decYdaP0.toFixed(5).padStart(9, "0"), `hsl(${d3.hsl(piecewiseColor(decYdaP0 / (365 + isLeapP0))).h}` + slStr)
-decTimeP0hsl = () => textcolor((decTimeP0 * 10).toFixed(4), `hsl(${d3.hsl(piecewiseColor(decTimeP0)).h}` + slStr)
-decTimeP0cmd = Math.floor(decTimeP0 * 1e5)
-decTimeP0mil = Math.floor(decTimeP0 * 1e3)
-decTimeP0h25 = Math.floor(decTimeP0 * 25)
-decTimeP0m60 = Math.floor(decTimeP0 * 1500) % 60
-decTimeP0s60 = Math.floor(decTimeP0 * 9e4) % 60
-decTimeP0cmdHsl = textcolor(String(decTimeP0cmd).padStart(5, "0"), `hsl(${d3.hsl(piecewiseColor(decTimeP0)).h}` + slStr)
-decTimeP0milHsl = textcolor(String(decTimeP0mil).padStart(3, "0"), `hsl(${d3.hsl(piecewiseColor(decTimeP0)).h}` + slStr)
-decTimeP0s90Hsl = textcolor(String(Math.floor(decTimeP0 * 9e4) % 90).padStart(2, "0"), `hsl(${d3.hsl(piecewiseColor(decTimeP0 * 1e3 % 1)).h}` + slStr)
-decTimeP0h25Hsl = textcolor(String(decTimeP0h25).padStart(2, "0"), `hsl(${d3.hsl(piecewiseColor(decTimeP0)).h}` + slStr)
-decTimeP0m60Hsl = textcolor(String(decTimeP0m60).padStart(2, "0"), `hsl(${d3.hsl(piecewiseColor(decTimeP0 * 25 % 1)).h}` + slStr)
-decTimeP0s60Hsl = textcolor(String(decTimeP0s60).padStart(2, "0"), `hsl(${d3.hsl(piecewiseColor(decTimeP0 * 1500 % 1)).h}` + slStr)
-decDekP0hsl = textcolor(decDekP0, `hsl(${d3.hsl(piecewiseColor(decDekP0 / 37)).h}` + slStr)
-decDodP0hsl = textcolor(decDodP0, `hsl(${d3.hsl(piecewiseColor(decDodP0 / 10)).h}` + slStr)
+selZoneHsl = () => textcolor(selZone, `hsl(${d3.hsl(piecewiseColor(selZone / 10)).h}` + slStr)
+ydz = dote2date(...unix2dote(now, 0))
+decYear = ydz[0]
+decYda = ydz[1]
+decDate = Math.floor(decYda)
+decDatepad = String(decDate).padStart(3, "0")
+decTime = (ydz[1] + selZone / 10) % 1
+decDek = Math.floor(decDate / 10)
+decDod = decDate % 10
+decYearhsl = () => textcolor(decYear, `hsl(${d3.hsl(piecewiseColor(decYear % 1000 / 1000)).h}` + slStr)
+decDatehsl = () => textcolor(decDatepad, `hsl(${d3.hsl(piecewiseColor(decDate / (365 + isLeap))).h}` + slStr)
+decYdahsl = textcolor(decYda.toFixed(5).padStart(9, "0"), `hsl(${d3.hsl(piecewiseColor(decYda / (365 + isLeap))).h}` + slStr)
+decTimehsl = () => textcolor((decTime * 10).toFixed(4), `hsl(${d3.hsl(piecewiseColor(decTime)).h}` + slStr)
+decTimecmd = Math.floor(decTime * 1e5)
+decTimemil = Math.floor(decTime * 1e3)
+decTimeh25 = Math.floor(decTime * 25)
+decTimem60 = Math.floor(decTime * 1500) % 60
+decTimes60 = Math.floor(decTime * 9e4) % 60
+decTimecmdHsl = () => textcolor(String(decTimecmd).padStart(5, "0"), `hsl(${d3.hsl(piecewiseColor(decTime)).h}` + slStr)
+decTimemilHsl = () => textcolor(String(decTimemil).padStart(3, "0"), `hsl(${d3.hsl(piecewiseColor(decTime)).h}` + slStr)
+decTimeintHsl = () => textcolor(parseInt(decTimemil), `hsl(${d3.hsl(piecewiseColor(decTime)).h}` + slStr)
+decTimes90Hsl = () => textcolor(String(Math.floor(decTime * 9e4) % 90).padStart(2, "0"), `hsl(${d3.hsl(piecewiseColor(decTime * 1e3 % 1)).h}` + slStr)
+decTimeh25Hsl = () => textcolor(String(decTimeh25).padStart(2, "0"), `hsl(${d3.hsl(piecewiseColor(decTime)).h}` + slStr)
+decTimem60Hsl = () => textcolor(String(decTimem60).padStart(2, "0"), `hsl(${d3.hsl(piecewiseColor(decTime * 25 % 1)).h}` + slStr)
+decTimes60Hsl = () => textcolor(String(decTimes60).padStart(2, "0"), `hsl(${d3.hsl(piecewiseColor(decTime * 1500 % 1)).h}` + slStr)
+decDekhsl = textcolor(decDek, `hsl(${d3.hsl(piecewiseColor(decDek / 37)).h}` + slStr)
+decDodhsl = textcolor(decDod, `hsl(${d3.hsl(piecewiseColor(decDod / 10)).h}` + slStr)
+isLeap = decYear % 4 == 0 && decYear % 100 != 0 || decYear % 400 == 0;
 decLon = longitude % 10
 decLonHsl = textcolor(parseFloat(decLon.toFixed(2)), `hsl(${d3.hsl(piecewiseColor(decLon / 10)).h}` + slStr)
 decZon = Math.floor(decLon)
@@ -5131,7 +5279,6 @@ point1zone = Math.floor(point1long)
 point0lHsl = textcolor(parseFloat(point0long.toFixed(2)), `hsl(${d3.hsl(piecewiseColor(point0long / 10)).h}` + slStr)
 point0zHsl = textcolor(point0zone, `hsl(${d3.hsl(piecewiseColor(point0zone / 10)).h}` + slStr)
 point1zHsl = textcolor(point1zone, `hsl(${d3.hsl(piecewiseColor(point1zone / 10)).h}` + slStr)
-isLeapP0 = decYearP0 % 4 == 0 && decYearP0 % 100 != 0 || decYearP0 % 400 == 0;
 timezones = FileAttachment("../asset/timezones.json").json()
 zones = topojson.feature(timezones, timezones.objects.timezones).features
 mesh = topojson.mesh(timezones, timezones.objects.timezones)
