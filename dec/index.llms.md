@@ -299,37 +299,45 @@ Table 4
 
 The names in Tables [3](#tbl-sub) and [4](#tbl-mul) can be used on their own, just as kilo could refer to an [SI](#si) [kilogram](https://en.wikipedia.org/wiki/Kilogram#:~:text=the%20base%20unit%20of%20mass%20in%20the%20International%20System%20of%20Units) ([sik](#sik)) outside of Dec. A [sik](#sik) is 1000 [SI](#si) [grams](https://en.wikipedia.org/wiki/Gram#:~:text=a%20unit%20of%20mass%20in%20the%20International%20System%20of%20Units) ([sig](#sig)) and a kebigram is 1024 [sig](#sig), but Dec splits a [sik](#sik) into 15625 grains ([g](#g)) and a kebigram into 16000 [g](#g). Whereas 15625 [g](#g) cannot be evenly halved, 16000 [g](#g) can be evenly halved seven times: 16000 = 125 × 2⁷.
 
+#### 16 Astronomical distance units
+
 The [astronomical unit](https://en.wikipedia.org/wiki/Astronomical_unit#:~:text=length%20defined%20as-,149597870700%C2%A0m,-.%5B1) ([au](#au)) represents the average distance between the Sun and the Earth and is defined by Dec to be 3.74 kilotaur. For astronomy, Dec defines a new unit called a “parallax microturn” ([parmic](#parmic)) as 3.74 gigataur ([Gc](#Gc)) divided by [𝜏](#tau). The giga prefix means one billion (10⁹), [𝜏](#tau) is the number of radians in a full turn, and 1 [parmic](#parmic) is about 0.59524 [Gc](#Gc).
 
 A light year ([ly](#ly)) is the [sol](#sol) multiplied by 365.25 days: 64755170928 [kz](#kz) / [d](#d) × 365.25 [d](#d) = 23651826181452 [kz](#kz). To convert a [parmic](#parmic) into [ly](#ly), we divide 3.74 [Gc](#Gc) by [𝜏](#tau) and by the number of [Gc](#Gc) in 1 [ly](#ly): 3.74 / [𝜏](#tau) / 0.23651826181452 ≈ 2.51667 [ly](#ly). A light beat is 6.4755170928 [c](#c), which means light can go around the world almost six and a half times in one [b](#b).
 
 The average distance between the Earth and the Moon🌕is about 9.6 [c](#c). Light would need roughly 3 [b](#b) to go from the Earth to the Moon and back or nearly 3 [md](#md) for the shortest possible round trip between Earth and Venus. The approximate distance from Earth to [Proxima Centauri b](https://en.wikipedia.org/wiki/Proxima_Centauri_b#:~:text=an%20exoplanet%20orbiting%20within%20the%20habitable%20zone%20of%20the%20red%20dwarf%20star%20Proxima%20Centauri%20in%20the%20constellation%20Centaurus), the nearest potentially [habitable](https://en.wikipedia.org/wiki/Planetary_habitability#:~:text=potential%20to%20develop%20and%20sustain%20an%20environment%20hospitable%20to%20life) [exoplanet](https://en.wikipedia.org/wiki/Exoplanet#:~:text=a%20planet%20outside%20the%20Solar%20System), is 1 [Gc](#Gc), 1.68 [parmic](#parmic), or 4.228 [ly](#ly).
 
+#### 17 Diameter and distance
+
 The [angular diameter](https://en.wikipedia.org/wiki/Angular_diameter#:~:text=how%20large%20a%20sphere%20or%20a%20circle%20appears) of an object is how wide it appears from a distance. In turns, the angular diameter is the actual diameter divided by the product of [𝜏](#tau) and distance, as shown in [Equation 11](#eq-angdiam). The Sun and the Moon both appear to be about 1.5 [₥](#mt) wide in the sky, because the Sun is roughly 400 times wider than the Moon but also around 400 times farther away.
 
 $$\text{angular diameter} \approx \dfrac{\text{diameter}}{\tau \times \text{distance}} \tag{11}$$
 
+The image below is based on the 2011 article entitled “Circle drawing as evaluative movement task in stroke rehabilitation: an explorative study” ([Krabben et al. 2011+023](#ref-krabben2011circle)) and is an overhead depiction of a person with their arm extended in front of them. The length of the outstretched arm is about 200 [cz](#cz) from the shoulder joint to the tip of the middle finger.
+
 ![Overhead view of a person with the right arm stretched straight ahead, on axes in centizem; the shoulder is at 0 and the middle fingertip reaches about 200 centizem.](../asset/human_axes.png)![Overhead view of a person with the right arm stretched straight ahead, on axes in centizem; the shoulder is at 0 and the middle fingertip reaches about 200 centizem.](../asset/human_axes_dark.png)
 
-The image above is based on the 2011 article entitled “Circle drawing as evaluative movement task in stroke rehabilitation: an explorative study” by Krabben *et al.* ([2011+023](#ref-krabben2011circle)) and is an overhead depiction of a person with their right arm extended in front of them so the tip of their right middle finger is about 1.6 [z](#z) ahead of their eye. A circle with a radius of 1.6 [z](#z) has a circumference of 10 [z](#z). a pinky is about 2.8 [₥](#mt) wide, a fist✊is about 28 [₥](#mt). A circle with a radius of 10/[𝜏](#tau) ≈ 1.6 [z](#z), about the distance from your eye to your fingertips with your arm outstretched, has a circumference of 10 [z](#z). At arm’s length, the [z](#z) hand measures above therefore double as angle measures: two spread hands🤲 (1 [z](#z)) span about 1 [ð](#dt), one spread hand✋ (0.5 [z](#z)) about 5 [¢](#ct), and each of its five fingers accounts for about 1 [¢](#ct) of that span.
+In the image, the tip of the middle finger on the raised arm is roughly 160 [cz](#cz) ahead of the eyes and each finger of the outstretched hand in the image represents an arc with a length of roughly 5 [cz](#cz) and an angle of around 1 [¢](#ct). With 20 such hands, we could create a full circle that covers 100 [¢](#ct) and has a circumference of 10 [z](#z).
+
+tips of the fingers At arm’s length, a pinky is about 2.8 [₥](#mt) wide, a fist✊is about 28 [₥](#mt). A circle with a radius of 1.6 [z](#z) has a circumference of 10 [z](#z). A circle with a radius of 10/[𝜏](#tau) ≈ 1.6 [z](#z), about the distance from your eye to your fingertips with your arm outstretched, has a circumference of 10 [z](#z). At arm’s length, the [z](#z) hand measures above therefore double as angle measures: two spread hands🤲 (1 [z](#z)) span about 1 [ð](#dt), one spread hand✋ () about 5 [¢](#ct), and each of its five fingers accounts for about 1 [¢](#ct) of that span.
 
 The angular resolution of the human eye👁️is roughly 30 [µ](#mic). A [solar eclipse](https://en.wikipedia.org/wiki/Solar_eclipse#:~:text=Types) is total when the Moon appears larger than the Sun and annular when it appears smaller.
 
 Because the sky appears to make one full turn per day, it moves 1 [₥](#mt) per [md](#md), so an angle in the sky measured in [₥](#mt) is also a time measured in [md](#md). At the Equator, where the Sun sets straight down, a sunset🌅lasts about 1.5 [md](#md) from the moment the Sun touches the horizon until it disappears. Against the background stars, the Moon makes one full turn about every 27.3 [d](#d), or about 36.6 [₥](#mt) per day, so it moves its own width in about 39 [md](#md), almost exactly 1 [h](#h).
 
-#### 16 Système international d’unités
+#### 18 Système international d’unités
 
 As a scientist of European origin, I have a strong preference for the [International System of Units](https://en.wikipedia.org/wiki/International_System_of_Units#:~:text=the%20world%27s%20most%20widely%20used%20system%20of%20measurement) ([SI](#si)) over the United States🇺🇸([US](#us)) [customary measurement system](https://en.wikipedia.org/wiki/Imperial_and_US_customary_measurement_systems). Nevertheless, having grown up in the [US](#us), I understand the animosity towards unfamiliar measurement units expressed by Grandpa Simpson in “A Star Is Burns”, Season 6 Episode 18 of [the Simpsons](https://en.wikipedia.org/wiki/The_Simpsons#:~:text=an%20American%20animated%20sitcom).
 
 [![](../asset/metric.jpg)](../asset/metric.jpg)
 
-#### 17 US customary units
+#### 19 US customary units
 
 Dec redefines [US](#us) customary units to facilitate their [conversion](https://en.wikipedia.org/wiki/Conversion_of_units#:~:text=the%20conversion%20of%20the%20unit%20of%20measurement%20in%20which%20a%20quantity%20is%20expressed) to and from [SI](#si) or Dec units. The values in the first column of the tables below are approximate [fold changes](https://en.wikipedia.org/wiki/Fold_change#:~:text=measure%20describing%20how%20much%20a%20quantity%20changes%20between%20an%20original%20and%20a%20subsequent%20measurement) from original to redefined [US](#us) customary units. A fold change of 1 means 0 [change](https://en.wikipedia.org/wiki/Relative_change#:~:text=compare%20two%20quantities%20while%20taking%20into%20account%20the%20%22sizes%22%20of%20the%20things%20being%20compared) is required for alignment with the [SI](#si) and Dec units shown in the second and third column, respectively.
 
 Unlike Dec and [SI](#si), the [US](#us) customary measurement system does not use metric prefixes to scale units by [powers of ten](https://en.wikipedia.org/wiki/Power_of_10#:~:text=any%20of%20the%20integer%20powers%20of%20the%20number%20ten). Redefined [US](#us) customary units can serve as convenient reference points and provide intuitive names for certain fractions and multiples of Dec and [SI](#si) units. For example, after being redefined, one hand is equal to a decimeter or a quarter [z](#z).
 
-#### 18 Length and distance
+#### 20 Length and distance
 
 The [unidimensional](https://en.wiktionary.org/wiki/unidimensional#:~:text=not%20comparable%29-,one%2Ddimensional,-quotations%C2%A0%E2%96%BC) (1D) [US](#us) customary units in [Table 5](#tbl-1d) below can be split into two groups: [human-](https://en.wikipedia.org/wiki/List_of_human-based_units_of_measurement#:~:text=units%20of%20measurement%20based%20on%20human%20body%20parts) or horse-based length units and [surveying](https://en.wikipedia.org/wiki/Surveying#:~:text=determining%20the%20terrestrial%20positions%20of%20points%20based%20on%20the%20distances%20and%20angles%20between%20them) distance units. A horse🐴length is about as long as a [cruiser](https://en.wikipedia.org/wiki/Cruiser_%28motorcycle%29#:~:text=a%20motorcycle%20in%20the%20style%20of%20those%20made%20by%20American%20manufacturers) or [touring motorcycle](https://en.wikipedia.org/wiki/Touring_motorcycle#:~:text=a%20type%20of%20motorcycle%20designed%20for%20touring)🏍️, as long as the [tallest National Basketball🏀Association players](https://en.wikipedia.org/wiki/List_of_tallest_players_in_NBA_history#List) are tall, and roughly half of the length of a [compact](https://en.wikipedia.org/wiki/Compact_car#:~:text=sits%20between%20subcompact%20cars%20and%20mid%2Dsize%20cars) to [mid-size](https://en.wikipedia.org/wiki/Mid-size_car#:~:text=larger%20than%20compact%20cars%20and%20smaller%20than%20full%2Dsize%20cars) car.
 
@@ -353,7 +361,7 @@ The [unidimensional](https://en.wiktionary.org/wiki/unidimensional#:~:text=not%2
 
 Table 5
 
-#### 19 Miles per hour
+#### 21 Miles per hour
 
 When we divide a 1D unit by a time unit, we obtain a speed unit. A mile per [h](#h) (mph) is exactly one [mv](#mv). We can also equate an [mv](#mv) with microtaur ([µc](#uc)) per [md](#md), or nanotaur ([nc](#nc)) per microday ([µd](#ud)), or [ell](https://en.wikipedia.org/wiki/Ell#:~:text=a%20northwestern%20European%20unit%20of%20measurement) ([ℓ](#ell)) per [s](#s): [mv](#mv) = [µc](#uc)/[md](#md) = [nc](#nc)/[µd](#ud) = [ℓ](#ell)/[s](#s), where [micro](https://en.wikipedia.org/wiki/Micro-#:~:text=a%20factor%20of-,one%20millionth,-%2810%E2%88%926%29.) is a millionth, [nano](https://en.wikipedia.org/wiki/Nano-#:~:text=unit%20prefix%20meaning-,one%20billionth,-.%20Used%20primarily%20with) is a billionth, a [µc](#uc) is a bǎizem ([ﾲz](#bzem)), an [nc](#nc) is a decizem ([dz](#dz)), and an [ℓ](#ell) is a [cubit](https://en.wikipedia.org/wiki/Cubit#:~:text=an%20ancient%20unit%20of%20length%20based%20on%20the%20distance%20from%20the%20elbow%20to%20the%20tip%20of%20the%20middle%20finger) or 10/9 [z](#z).
 
@@ -366,7 +374,7 @@ When we divide a 1D unit by a time unit, we obtain a speed unit. A mile per [h](
 
 Table 6
 
-#### 20 Are hectare acre
+#### 22 Are hectare acre
 
 If we raise a 1D unit to the second power, we get a [bidimensional](https://en.wiktionary.org/wiki/bidimensional#:~:text=not%20comparable%29-,Two%2Ddimensional,-.) (2D) area unit. A [z²](#z2) is 1 hexamilliare, 16 square (sq.) decimeters ([dsim²](#dm2)), ~0.1975 [sq. yards](https://en.wikipedia.org/wiki/Square_yard#:~:text=U.S.%20customary%20unit%20of%20area), 1 + $7\over9$ [sq. feet](https://en.wikipedia.org/wiki/Square_foot#:~:text=the%20area%20of%20a%20square%20with%20sides%20of%201%20foot), or 256 sq. inches. A sq. kilozem ([kz²](#kz2)) is 1 hexakilare, 16 [hectares](https://en.wikipedia.org/wiki/Hectare#:~:text=a%20square%20with%20100%2Dmetre%20sides), 1600 [ares](https://en.wikipedia.org/wiki/Hectare#Are), 40 [acres](https://en.wikipedia.org/wiki/Acre#:~:text=%20is-,a%20unit%20of%20land%20area,-used%20in%20the), 0.16 sq. [kilometers](https://en.wikipedia.org/wiki/Kilometre#:~:text=a%20unit%20of%20length%20in%20the%20International%20System%20of%20Units) ([ksim²](#km2)), 0.0625 [sq. miles](https://en.wikipedia.org/wiki/Square_mile#:~:text=US%20unit%20of%20measure%20for%20area), 10⁶ [z²](#z2), or 1 megahexamilliare.
 
@@ -380,7 +388,7 @@ If we raise a 1D unit to the second power, we get a [bidimensional](https://en.w
 
 Table 7
 
-#### 21 Drop wineglass keg
+#### 23 Drop wineglass keg
 
 [US](#us) tridimensional (3D) volume units tend to scale by [powers of two](https://en.wikipedia.org/wiki/Power_of_two#:~:text=a%20number%20of%20the%20form%202n%20where%20n%20is%20an%20integer). A cubic (cu.) decizem ([dz³](#dz3)) is like a double shot, either of espresso☕️or of liquor🥃, and is equal to 1 cu. nanotaur ([nc³](#nc3)), 1 wineglass (🍷glass), 2 ounces ([u](#u)), 4 tablespoons (table🥄), 64 cu. centimeters ([csim³](#cm3)), 64 milliliters ([msil](#msil)), 1000 drops ([g](#g)), or 1000 cu. centizem ([cz³](#cz3)).
 
@@ -403,7 +411,7 @@ Table 7
 
 Table 8
 
-#### 22 Grain pound ton
+#### 24 Grain pound ton
 
 Dec and [SI](#si) measurements of mass are based on volumes of water🌊. A [dz³](#dz3) of water weighs $1\over7$ pounds, 64 [sig](#sig), or 1000 grains ([g](#g)). One [u](#u) of water weighs $1\over14$ pounds, 500 Dec [g](#g), or 32 [sig](#sig). In Dec, [g](#g) is short for [*granum*](https://en.wiktionary.org/wiki/granum) and [*gutta*](https://en.wiktionary.org/wiki/gutta), the Latin words for grain and drop, respectively. Similarly, [u](#u) originates from [*uncia*](https://en.wiktionary.org/wiki/uncia), the Latin word for “a twelfth”. A pound and a US customary [avoirdupois pound](https://en.wikipedia.org/wiki/Avoirdupois#:~:text=7%2C000%20grains) are both 7000 grains. Dec keeps the count but shrinks the grain from 64.79891 to 64 milligrams ([msig](#msig)), so its pound is about 1.23% lighter, just as Dec keeps 60 minutes in an hour but makes the hour a twenty-fifth of a day.
 
@@ -417,7 +425,7 @@ Dec and [SI](#si) measurements of mass are based on volumes of water🌊. A [dz�
 
 Table 9
 
-#### 23 Body mass index (bmi)
+#### 25 Body mass index (bmi)
 
 A [z³](#z3) is 1 keg. A keg of water weighs 64 [sik](#sik) or 1000 kilograins ([kg](#kg)). If [Leonardo da Vinci](https://en.wikipedia.org/wiki/Leonardo_da_Vinci#:~:text=an%20Italian%20polymath%20of%20the%20High%20Renaissance)’s [Vitruvian Man](https://en.wikipedia.org/wiki/Vitruvian_Man#:~:text=a%20drawing%20by%20the%20Italian%20Renaissance%20artist%20and%20scientist%20Leonardo%20da%20Vinci) were 4 [z](#z) tall, we could measure 1 [z](#z) from his knees to his feet or from his elbows to his fingertips. If he also weighed 1000 [kg](#kg), his [body mass index](https://en.wikipedia.org/wiki/Body_mass_index#:~:text=the%20body%20mass%20divided%20by%20the%20square%20of%20the%20body%20height) ([BMI](#bmi)) would be 62.5 [kg](#kg) per [z²](#z2) ($\text {kg}\over\text z^2$) or 25 [sik](#sik) per [sim²](#m2) ($\text {sik}\over\text{sim}^2$).
 
@@ -425,13 +433,13 @@ A [z³](#z3) is 1 keg. A keg of water weighs 64 [sik](#sik) or 1000 kilograins (
 
 A normal [BMI](#bmi) ranges from 46.25 to 62.5 $\text {kg}\over\text z^2$ or 18.5 to 25 $\text {sik}\over\text{sim}^2$. An obese person has a [BMI](#bmi) above 75 $\text {kg}\over\text z^2$ or 30 $\text {sik}\over\text{sim}^2$. Severe or morbid obesity is defined as a [BMI](#bmi) above 100 $\text {kg}\over\text z^2$ or 40 $\text {sik}\over\text{sim}^2$. A person with the weight and height selected by the range inputs below would be considered : [kg](#kg) / [z²](#z2) = $\text {kg}\over\text z^2$ = [sik](#sik) / [sim²](#m2) = $\text {sik}\over\text{sim}^2$.
 
-#### 24 Centizem centimeter inch
+#### 26 Centizem centimeter inch
 
 The longest length depicted in the image of a ruler📏below is 1 [dz](#dz), 1 [nc](#nc), 4 centimeters, or $8\over5$ inches, and the shortest length is $1\over2$ [mz](#mz), $1\over5$ millimeters, $1\over125$ inches, or $1\over127$ [US](#us) customary inches. A [US](#us) customary inch is $127\over2$ [mz](#mz), $127\over5$ millimeters, or $127\over125$ inches. A inch is $5\over2$ centimeters. A centimeter is $5\over2$ [cz](#cz). A [z](#z) is 4 decimeters or 16 inches.
 
 ![](../asset/ruler1dz.svg)[Wikimedia](https://commons.wikimedia.org/wiki/File:Ruler_illustration.svg)
 
-#### 25 Claude Boniface Collignon
+#### 27 Claude Boniface Collignon
 
 In 1788, [Claude Boniface Collignon](https://en.wikipedia.org/wiki/Claude_Boniface_Collignon#:~:text=a%20French%20attorney%20who%20contributed%20to%20scientific%20and%20social%20reforms%20in%20the%20time%20of%20the%20French%20Revolution) proposed measuring length in [dz](#dz) or [nc](#nc) and tracking time in [xún](https://en.wikipedia.org/wiki/Chinese_calendar#:~:text=into%20nine%2D%20or-,ten%2Dday%20weeks,-known%20as%20x%C3%BAn) ([x](#x)), [dd](#dd), [md](#md), [µd](#ud), and nanodays ([nd](#nd))[^3]. On 2025+039, while searching for units akin to [c](#c) and [z](#z), I noticed the definition of a zem, 1 [z](#z) = 10⁻⁸ [c](#c) = 40 centimeters, in a table of [ten possible length units](https://www.roma1.infn.it/~dagos/history/sm/node12.html) from an [arxiv](https://arxiv.org/abs/physics/0412078) [article](https://www.roma1.infn.it/~dagos/history/sm/sm.html) entitled “Why does the meter beat the second?”[^4].
 

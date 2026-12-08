@@ -12,9 +12,9 @@ Introducing Dec, a measurement system that combines metric prefixes with units b
 
 |            |              |
 |------------|--------------|
-| Word Count | 11,033 words |
+| Word Count | 11,126 words |
 
-1796709608
+1796759365
 
 ![](../asset/cal16.svg)
 
