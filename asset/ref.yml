@@ -186,3 +186,30 @@ references:
   type: article-journal
   URL: https://doi.org/10.1080/01621459.1979.10481038
   volume: 74
+- id: krabben2011circle
+  author:
+    - family: Krabben
+      given: Thijs
+    - family: Molier
+      given: Birgit I.
+    - family: Houwink
+      given: Annemieke
+    - family: Rietman
+      given: Johan S.
+    - family: Buurke
+      given: Jaap H.
+    - family: Prange
+      given: Gerdienke B.
+  citation-key: krabben2011circle
+  container-title: Journal of NeuroEngineering and Rehabilitation
+  container-title-short: J NeuroEng Rehabil
+  DOI: 10.1186/1743-0003-8-15
+  issued:
+    literal: 2011+023
+  page: "15"
+  title: >
+    Circle drawing as evaluative movement task in stroke rehabilitation:
+    an explorative study
+  type: article-journal
+  URL: https://doi.org/10.1186/1743-0003-8-15
+  volume: 8
