@@ -10,3 +10,6 @@ docs/
 /.quarto/
 
 **/*.quarto_ipynb
+
+# Blender backup files
+*.blend1
