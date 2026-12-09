@@ -1798,6 +1798,12 @@ hues = Object.fromEntries([
     0.49008,
     0.599,
     0.704,
+    0.11,
+    0.24,
+    0.26,
+    0.56,
+    0.76,
+    0.96,
     0.754,
     0.788,
     0.815,
@@ -2948,6 +2954,48 @@ html`
   border-radius: 4px;
   font-weight: 400;
 }
+.color11by100 {
+  background: hsl(${hues[0.11]} ${colorS / 10}% ${colorL / 10}%);
+  color: ${yiq(`hsl(${hues[0.11]}, ${colorS / 10}%, ${colorL / 10}%)`) > 0.51 ? "black" : "white"};
+  padding: 0px .5px;
+  border-radius: 4px;
+  font-weight: 400;
+}
+.color24by100 {
+  background: hsl(${hues[0.24]} ${colorS / 10}% ${colorL / 10}%);
+  color: ${yiq(`hsl(${hues[0.24]}, ${colorS / 10}%, ${colorL / 10}%)`) > 0.51 ? "black" : "white"};
+  padding: 0px .5px;
+  border-radius: 4px;
+  font-weight: 400;
+}
+.color26by100 {
+  background: hsl(${hues[0.26]} ${colorS / 10}% ${colorL / 10}%);
+  color: ${yiq(`hsl(${hues[0.26]}, ${colorS / 10}%, ${colorL / 10}%)`) > 0.51 ? "black" : "white"};
+  padding: 0px .5px;
+  border-radius: 4px;
+  font-weight: 400;
+}
+.color56by100 {
+  background: hsl(${hues[0.56]} ${colorS / 10}% ${colorL / 10}%);
+  color: ${yiq(`hsl(${hues[0.56]}, ${colorS / 10}%, ${colorL / 10}%)`) > 0.51 ? "black" : "white"};
+  padding: 0px .5px;
+  border-radius: 4px;
+  font-weight: 400;
+}
+.color76by100 {
+  background: hsl(${hues[0.76]} ${colorS / 10}% ${colorL / 10}%);
+  color: ${yiq(`hsl(${hues[0.76]}, ${colorS / 10}%, ${colorL / 10}%)`) > 0.51 ? "black" : "white"};
+  padding: 0px .5px;
+  border-radius: 4px;
+  font-weight: 400;
+}
+.color96by100 {
+  background: hsl(${hues[0.96]} ${colorS / 10}% ${colorL / 10}%);
+  color: ${yiq(`hsl(${hues[0.96]}, ${colorS / 10}%, ${colorL / 10}%)`) > 0.51 ? "black" : "white"};
+  padding: 0px .5px;
+  border-radius: 4px;
+  font-weight: 400;
+}
 .color8 {
   background: hsl(276 ${colorS / 10}% ${colorL / 10}%);
   color: ${yiq(`hsl(276, ${colorS / 10}%, ${colorL / 10}%)`) > 0.51 ? "black" : "white"};
@@ -3412,7 +3460,7 @@ h4.anchored {
   max-width: 100%;
   height: 220px;
 }
-#zemhands svg {
+.zemhands svg {
   max-width: 100%;
 }
 svg#lefthand {

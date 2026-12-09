@@ -152,8 +152,10 @@ updated as new preferences come up; don't let it grow into a changelog.
 - Retired names: longitude is in wěi (`w`, `dw`, `mw`), not parallels/λ; latitude is in
   jīng (`j`, `dj`, `mj`), not meridians (`m`, `mm`) or φ, but geographic terms like "prime
   meridian" and "quarter meridian" stay; "parallel" is fine for explaining what a wěi is,
-  but avoid "lines of longitude/latitude", since Dec measures longitude with lines of
-  latitude and vice versa; days in the year is `syl`, not `n` (`n` is the nanoturn); the inverse of a beat is
+  and parallels are "circles of latitude", never "lines of latitude"; "lines of longitude"
+  is fine for the ten half-circle lines that separate the Dec time zones (ten full circles
+  would make only five lines), so don't swap it for "meridian", which can mean a half or a
+  full circle; days in the year is `syl`, not `n` (`n` is the nanoturn); the inverse of a beat is
   perbeat (`p`, formerly `þ`), not `iob`; the 400-year period
   is a quadricentennial (`qoe`, `yoq`, `doq`), not a cycle (`coe`, `yoc`, `doc`), because
   Hinnant calls it an era; the 467-day Decyther period is a hexadecimester (`doh♀`, `qoh`,
@@ -178,9 +180,10 @@ updated as new preferences come up; don't let it grow into a changelog.
   ⬠ox, ⬠ob, ⬠ir, do⬠ (ids stay `#p`, `#pox`, `#pob`, `#pir`, `#dop`). The sim comes from a quarter orthodrome, the zem from a tenth of one. The turn submultiples
   are dime `ð` (`&eth;`, formerly `⅒`), cent `¢`, mil `₥` (never "mill"), mic `µ`
   (glossary `#mic`, since `#ut` is UT), and nan `n`; ð, ¢, ₥, and n get `.mono`; `₥` is the
-  milliturn everywhere, never `mt`. `m` is the Dec minute, so it is never the meter: the SI meter is
-  `sim`, with prefixes and powers built on it (`ksim`, `dsim²`, `csim³`, `ksim/h` for
-  kilometers per Dec hour). The micro prefix is the micro sign `µ` (U+00B5, `&micro;`);
+  milliturn everywhere, never `mt`. `m` is the Dec minute, so it is never the meter: an SI unit is
+  `si` followed by its usual SI symbol, prefix included: `sim`, `sikm`, `sidm`, `sicm`,
+  `sim²`, `sidm²`, `sicm³`, `sikm/h` (kilometers per Dec hour), `sig`, `sikg`, `simg`,
+  `sil`, `siml`, `sis`. Glossary ids follow the symbol (`#sikm`, `#sicm3`, `#sikg`). The micro prefix is the micro sign `µ` (U+00B5, `&micro;`);
   the Greek letter `μ` (U+03BC) is reserved for the base24 digit 11.
 - Prefixes: Dec doesn't use every metric prefix or use them exactly as SI does. `k` is
   kilo (a thousand turns), never keg (the keg is z³). Ter is `T` (`#T`; lowercase `t` is the turn). The binary
@@ -220,6 +223,12 @@ updated as new preferences come up; don't let it grow into a changelog.
   them off by one. This mismatch comes from negative UTC offsets, not a weakness in Dec. Dec
   meets people where they are by adjusting dom/dow to their offset, so don't present it as
   a Dec drawback.
+- Declef, the Dec music system (a later article), is built on 14.1275 p for C0 (Octave 0,
+  Decioctave 0), as in eq-octa, eq-perb, and the code that uses them. It is deliberately
+  not 440 Hz tuning (exact value 14.1278 p): Declef closely matches C and F♯ to Decioctaves
+  0 and 5, the notes in between drift, and base24 gives exact standard piano notes when
+  needed. Values derived from it (e.g. 3616.64 p for C8, 113.02 p) are correct; don't flag
+  them as off from standard pitch.
 - When a review comment argues about science (cosmology, astronomy, climate), base it on
   current evidence and on what the sentence actually claims, and say why.
 - When a request quotes broken markdown syntax verbatim (e.g. a link written as

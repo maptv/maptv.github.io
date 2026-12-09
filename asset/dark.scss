@@ -267,11 +267,11 @@ div > form > div > input[type="range"] {
   fill: #f00;
 }
 
-svg#lefthand, svg#cubiczem, #iobpiano svg, #fig-colorwheelcompass svg, .colorcomparer svg, svg.leftplot, svg.rightplot, svg.topplot, svg.btmplot {
+svg#lefthand, svg.cubiczem, #iobpiano svg, #fig-colorwheelcompass svg, .colorcomparer svg, svg.leftplot, svg.rightplot, svg.topplot, svg.btmplot {
   background: #000 !important;
 }
 
-div#firstnav svg g.nodes a:nth-child(1) rect.basic.label-container {
+div.firstnav svg g.nodes a:nth-child(1) rect.basic.label-container {
   stroke: magenta;
   stroke-width: 6px;
 }
