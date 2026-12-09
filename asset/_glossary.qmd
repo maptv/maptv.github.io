@@ -215,12 +215,12 @@
     - [woy](#weekofyear){#woy}: week of year, (boydow + bow) &div; 7, 0 to 53, where boydow (beginning of year day of week) is the dow of Day 0
     - [wom](#weekofmonth){#wom}: week of month
 - [z](#zoneequatorialmeter){#z}: zem, zone equatorial meter, 4 decimeters, 16 inches
-    - [kz&sup2;](#squarekilozem){#kz2}: square kilozem, a million square zem, megahexamilliare, Mx, hexakilare, 16 hectares, 1600 ares, 40 acres, 0.16 square kilometers, 0.0625 square miles
+    - [kz&sup2;](#squarekilozem){#kz2}: square kilozem, a million square zem, 16 hectares, 1600 ares, 40 acres, 0.16 square kilometers, 0.0625 square miles
     - [[ﾲ]{.lower}z](#baizem){#bzem .mono}: bǎizem, a hundred zem, 1 microtaur, 40 meters
     - [kz](#kilozem){#kz}: kilozem, 1000 zem, 400 meters, a quarter mile
-    - [z&sup2;](#squarezem){#z2}: square zem, hexamilliare, 16 square decimeters, 1.[♅]{.tool data-bs-toggle="tooltip" data-bs-title="base9 digit 7"} square feet, 256 square inches
+    - [z&sup2;](#squarezem){#z2}: square zem, 16 square decimeters, 1.[♅]{.tool data-bs-toggle="tooltip" data-bs-title="base9 digit 7"} square feet, 256 square inches
     - [cz&sup2;](#squarecentizem){#cz2}: square centizem, a ten-thousandth of a square zem, 16 square millimeters
-    - [Dz&sup2;](#squaredecazem){#Dz2}: square decazem, 1 hexadeciare, 16 square meters, 19.75 square yards, 100 square zem
+    - [Dz&sup2;](#squaredecazem){#Dz2}: square decazem, 16 square meters, 19.75 square yards, 100 square zem
     - [z&sup3;](#cubiczem){#z3}: cubic zem, 1 keg, 64 SI liters, 1000 wine glasses, a million drops, half a barrel
     - [dz&sup3;](#cubicdecizem){#dz3}: cubic decizem, 1000 drops, 64 SI milliliters, 2 ounces, 1 wine glass
     - [cz&sup3;](#cubiccentizem){#cz3}: cubic centizem, 1 drop, 64 SI microliters
