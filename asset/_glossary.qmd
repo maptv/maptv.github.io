@@ -3,6 +3,7 @@
 ::: {.column-page-right #gloslist}
 - [a](#arcbeat){#a}: arcbeat, a hundred thousandth of a circle, 0.0036 degrees, 0.216 arcminutes, 12.96 arcseconds
     - [ma](#milliarcbeats){#ma}: milliarcbeat, a thousandth of an arcbeat, a hundred millionth of a circle, 12.96 milliarcseconds
+- [au](#astronomicalunit){#au}: astronomical unit, the average distance between the Sun and the Earth, 3.74 kilotaur, 149597870700 SI meters
 - [b](#beat){#b}: beat, centimilliday, a hundred thousandth of a day, 864 milliseconds
     - [mb](#millibeat){#mb}: millibeat, centimicroday, a thousandth of a beat, a hundred millionth of a day, 864 microseconds
 - [bpc](#beatpercentiday){#bpc}: a musical or heart beat per centiday, a tenth of a beat per milliday, 0.069[♂]{.tool data-bs-toggle="tooltip" data-bs-title="base9 digit 4"} beats per minute, 100 beats per day
@@ -13,13 +14,14 @@
 - [b10](#base10){#b10}: base10, decimal, the digits 0 to 9
 - [b24](#base24){#b24}: base24, 24 digits written as the lowercase Greek letters α to ω; counts sid after a number of seconds or heh after a UTC offset
 - [b25](#base25){#b25}: base25, pentavigesimal, 25 digits written as Ogham letters; zero-based digits run from the Ogham space mark ([&#x1680;]{.ogham}) for 0 through ᚁ (Beith) for 1 to ᚘ (Ifin) for 24, and one-based digits put ᚙ (Eamhancholl) for 25 in place of the space mark; counts hours
-- [ﾲ](#hectoday){#baekil}: bǎi, a hundred turns; as a duration, a Dec season, 1 hectoday, 10 decadays, or one hundred days; ﾲ, the halfwidth Hangul letter pieup (U+FFB2), looks like a capital H with a line at the bottom; the inspiration for ﾲ is Baek-il (백일), the Korean celebration of the first 100 days of a baby's life, whose first letter is pieup (ㅂ), and 百日宴 (bǎi rì yàn), the Chinese banquet for the same occasion
-    - [piﾲ](#positiveintegerhectoday){#pibaekil}: positive integer hectoday, &LeftFloor;pid &div; 100&RightFloor;, 0 to 3
-    - [niﾲ](#negativeintegerhectoday){#nibaekil}: negative integer hectoday, &LeftFloor;nid &div; 100&RightFloor;, -4 to -1
+- [[ﾲ]{.lower}](#hectoday){#baekil}: bǎi, a hundred turns; as a duration, a Dec season, 1 hectoday, 10 decadays, or one hundred days; [ﾲ]{.lower}, the halfwidth Hangul letter pieup (U+FFB2), looks like a capital H with a line at the bottom; the inspiration for [ﾲ]{.lower} is Baek-il (백일), the Korean celebration of the first 100 days of a baby's life, whose first letter is pieup (ㅂ), and 百日宴 (bǎi rì yàn), the Chinese banquet for the same occasion
+    - [pi[ﾲ]{.lower}](#positiveintegerhectoday){#pibaekil}: positive integer hectoday, &LeftFloor;pid &div; 100&RightFloor;, 0 to 3
+    - [ni[ﾲ]{.lower}](#negativeintegerhectoday){#nibaekil}: negative integer hectoday, &LeftFloor;nid &div; 100&RightFloor;, -4 to -1
 - [c](#taur){#c}: taur, 𝜏*r*, 100000 kilozem, 40000 kilometers, nearly the circumference of the Earth, roughly the product of 𝜏 and the radius of the Earth, approximately the dividend of the surface area and the diameter of the Earth
-    - [gc](#gigataur){#gc}: gigataur, a billion taur
+    - [Gc](#gigataur){#Gc}: gigataur, a billion taur
     - [kc](#kilotaur){#kc}: kilotaur, a thousand taur, 10^8^ kilozem
     - [mc](#millitaur){#mc}: millitaur, *m*𝜏*r*, a thousandth of a taur, 100 kilozem, 40 kilometers
+    - [mc&sup2;](#squaremillitaur){#mc2}: square millitaur, 10000 square kilozem, 625 square miles, 1600 square SI kilometers
     - [&micro;c](#microtaur){#uc}: microtaur, *&micro;*𝜏*r*, a millionth of a taur, 100 zem, 40 meters
     - [nc](#nanotaur){#nc}: nanotaur, *n*𝜏*r*, a billionth of a taur, 100 millizem, 1 decizem, 4 centimeters
     - [nc&sup3;](#cubicnanotaur){#nc3}: cubic nanotaur, *n*𝜏*r*&sup3;, 1 cubic decizem
@@ -44,7 +46,7 @@
     - [nia](#negativeintervalada){#nia}: negative interval ada, pia &minus; syl, the negative of the time until the start of the next year
     - [doq](#dayofquadricentennial){#doq}: day of quadricentennial, days since the start of the current Gregorian quadricentennial, 0 to 146096
     - [doh~♀~](#dayofhexadecimester){#dohvenus}: Decyther day of hexadecimester, days since the start of the current 467-day Decyther hexadecimester, doe [&LeftFloor;]{.hyphen} 467, 0 to 466
-    - [doﾲ](#dayofhectoday){#dobaekil}: day of hectoday, doy [&LeftFloor;]{.hyphen} 100, the percent of a hectoday that has elapsed
+    - [do[ﾲ]{.lower}](#dayofhectoday){#dobaekil}: day of hectoday, doy [&LeftFloor;]{.hyphen} 100, the percent of a hectoday that has elapsed
     - [dob](#dayofbimester){#dob}: day of bimester, 0 to 58 in common bimesters or 0 to 59 in leap bimesters
     - dob~♀~: Decyther day of bimester, 0 to 57 in antes and the post of Qoh 2 or 0 to 58 in the other posts
     - [dot](#dayoftricennium){#dot}: day of tricennium, days since the start of the current 30-year lunar cycle, 0 to 10630
@@ -95,18 +97,12 @@
     - [mj](#millijing){#mj}: millijīng, a thousandth of a jīng (经)
 - [k](#kilo){#k}: kilo, a thousand turns
     - [㎅](#kibi){#kib}: kibi, kibiturn, 1024 turns
-- [ksim](#kilometer){#km}: kilometer, kilo SI meter, 1000 meters, 2500 zem, 2.5 kilozem
-- [ksim/h](#kilometersperhour){#kmph}: kilometers per hour, 1 ksim/h = 0.625 mv
 - [l](#line){#l}: line, a ten-thousandth of a turn, a tenth of a mil; as a duration, 1 decimilliday
+- [ly](#lightyear){#ly}: light year, the distance light travels in 365.25 days, 23651826181452 kilozem, about 0.23652 gigataur
 - [M](#meg){#M}: meg, megaturn, a million turns
     - [㎆](#mebi){#mib}: mebi, mebiturn, 1024 kibi, 1048576 turns
 - [m](#decminute){#m}: minute, a fifteen-hundredth of a day, a sixtieth of a hour, 60 seconds, 0.[♄]{.tool data-bs-toggle="tooltip" data-bs-title="base9 digit 6"} millidays, 0.96 bem, 57.6 SI seconds; written as one b6 digit followed by one b10 digit
     - [bem](#birunianequinoctialminute){#bem}: Birunian equinoctial minute, a sixtieth of a heh, a fourteen-hundred-fortieth of a day, 0.[♄]{.tool data-bs-toggle="tooltip" data-bs-title="base9 digit 6"}[η]{.tool data-bs-toggle="tooltip" data-bs-title="base24 digit 6"} millidays, 25/24 minutes, 60 SI seconds
-- [sim&sup2;](#squaremeter){#m2}: square meter, 6.25 square zem
-    - [csim&sup2;](#squarecentimeter){#cm2}: square centimeter, 6.25 square centizem
-    - [dsim&sup2;](#squaredecimeter){#dm2}: square decimeter, 6.25 square decizem
-    - [ksim&sup2;](#squarekilometer){#km2}: square kilometer, 6.25 square kilozem
-    - [csim&sup3;](#cubiccentimeter){#cm3}: cubic centimeter, 1 SI milliliter, a thousandth of an SI liter, 15.625 drops
 - [⬠](#pentaday){#p}: pentaday, a group of five days, half a decaday, a pent of days; symbolized by a pentagon (⬠), which has five sides
     - [⬠ox](#pentadayofxun){#pox}: pentaday of xún, 0 for Dox 0 to 4 and 1 for Dox 5 to 9
     - [⬠ob](#pentadayofbimester){#pob}: pentaday of bimester, &LeftFloor;dob &div; 5&RightFloor;, 0 to 11
@@ -137,12 +133,21 @@
     - [sob](#soiofbimester){#sob}: soi of bimester
 - [SI](#internationalsystemofunits){#si}: [International System of Units](https://en.wikipedia.org/wiki/International_System_of_Units#:~:text=the%20world%27s%20most%20widely%20used%20system%20of%20measurement)
 - [sig](#sigram){#sig}: SI gram, a thousandth of an SI kilogram, 15.625 grains, 15.625 cubic centizem of water, 1000 SI milligrams
-    - [msig](#similligram){#msig}: SI milligram, a thousandth of an SI gram, 1/64 grain
-- [sik](#sikilogram){#sik}: SI kilogram, the base unit of mass in the International System of Units, 15.625 kilograins, 15625 cubic centizem of water, 1000 SI grams
+    - [simg](#similligram){#simg}: SI milligram, a thousandth of an SI gram, 1/64 grain
+    - [sikg](#sikilogram){#sikg}: SI kilogram, the base unit of mass in the International System of Units, 15.625 kilograins, 15625 cubic centizem of water, 1000 SI grams
 - [sil](#siliter){#sil}: SI liter, a cubic decimeter, 15625 drops
-    - [msil](#similliliter){#msil}: SI milliliter, a cubic centimeter, a thousandth of an SI liter, 15.625 drops
-    - [µsil](#simicroliter){#usil}: SI microliter, a cubic millimeter, a millionth of an SI liter, 0.015625 drops
+    - [siml](#similliliter){#siml}: SI milliliter, a cubic centimeter, a thousandth of an SI liter, 15.625 drops
+    - [si&micro;l](#simicroliter){#siul}: SI microliter, a cubic millimeter, a millionth of an SI liter, 0.015625 drops
 - [sim](#simeter){#sim}: SI meter, the base unit of length in the International System of Units, 2.5 zem, 10 decimeters
+    - [sikm](#kilometer){#sikm}: SI kilometer, 1000 SI meters, 2500 zem, 2.5 kilozem
+    - [sidm](#decimeter){#sidm}: SI decimeter, a tenth of an SI meter, 25 centizem, a quarter zem, 4 inches
+    - [sicm](#centimeter){#sicm}: SI centimeter, a hundredth of an SI meter, 2.5 centizem, 0.4 inches
+- [sikm/h](#kilometersperhour){#kmph}: SI kilometers per hour, 1 sikm/h = 0.625 mv
+- [sim&sup2;](#squaremeter){#sim2}: square SI meter, 6.25 square zem
+    - [sicm&sup2;](#squarecentimeter){#sicm2}: square SI centimeter, 6.25 square centizem
+    - [sidm&sup2;](#squaredecimeter){#sidm2}: square SI decimeter, 6.25 square decizem
+    - [sikm&sup2;](#squarekilometer){#sikm2}: square SI kilometer, 6.25 square kilozem
+    - [sicm&sup3;](#cubiccentimeter){#sicm3}: cubic SI centimeter, 1 SI milliliter, a thousandth of an SI liter, 15.625 drops
 - [sol](#speedoflight){#sol}: speed of light, 647551709.28 mv, 299792458 sim per sis
 - [sos](#speedofsound){#sos}: speed of sound at 15 degrees Celsius, 735.048 milliomegar, 326.688 meters per second, 340.3 meters per SI second
 - [sda](#solardeclinationangle){#sda}: solar declination angle, the latitude at which the Sun is directly overhead
@@ -197,7 +202,7 @@
 - [x](#xun){#x}: xún (旬), decaday, a group of ten days, 2 pentadays, represented by x like the Roman numeral X
     - [pix](#positiveintegerxun){#pix}: positive integer xún, &LeftFloor;pid &div; 10&RightFloor;, 0 to 36
     - [nix](#negativeintegerxun){#nix}: negative integer xún, &LeftFloor;nid &div; 10&RightFloor;, -37 to -1
-    - [mix](#mixedintegerxun){#mix}: mixed integer xún, the first two digits of an niﾲ mid: a negative niﾲ digit under a vinculum followed by the xún elapsed in that hectoday, which together equal an nix, e.g. 2̄3 = -20 + 3 = -17
+    - [mix](#mixedintegerxun){#mix}: mixed integer xún, the first two digits of an ni[ﾲ]{.lower} mid: a negative ni[ﾲ]{.lower} digit under a vinculum followed by the xún elapsed in that hectoday, which together equal an nix, e.g. 2̄3 = -20 + 3 = -17
     - [xir](#xuninterdecilerange){#xir}: xún interdecile range, Dox 1 to 8, the days between Dox 0 and 9
 - [y](#year){#y}: year
     - [my](#milliyear){#my}: milliyear, a thousandth of a year
