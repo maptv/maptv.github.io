@@ -216,6 +216,9 @@ mjx-utext[variant="normal"], mjx-utext[variant="bold"] {
    GNU FreeMono (GPL v3 with the font exception) fit its 0.6 em monospace
    cell, like Baekil. ⬠ comes from FreeMono Bold, whose thicker strokes match
    the weight of the digits beside it (⬠72); the regular pentagon looked faint.
+   FreeMono Bold has no ॐ, so the om subset is FreeMono's regular glyph
+   emboldened by 30 units (its outline stroked and merged with the fill) to
+   match.
    mainfont and monofont in _quarto.yml list the family too. */
 @font-face {
   font-family: "FreeMonoSym";
@@ -757,6 +760,11 @@ a.uri {
 .raise {
   position: relative;
   top: -0.15em; /* Adjust this value to raise it higher or lower */
+}
+
+.low {
+  position: relative;
+  top: 0.05em; /* Adjust this value to raise it higher or lower */
 }
 
 .lower {

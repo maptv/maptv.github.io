@@ -239,7 +239,7 @@ perbeat(3)
 
 #### 14 Color and sound
 
-Each [do](#do) has a corresponding musical note that determines its Decolor label. The idea of linking colors and musical notes dates back to the 1704 book by [Isaac Newton](https://en.wikipedia.org/wiki/Isaac_Newton#:~:text=,an%20English%20polymath,-active%20as%20a) entitled [Opticks](https://en.wikipedia.org/wiki/Opticks#:~:text=a%20collection%20of%20three%20books%20by%20Isaac%20Newton)[^1]. On 2025+080, I read [The Color of Sound](https://www.flutopedia.com/sound_color.htm) by [Clint Goss](https://www.clintgoss.com)[^2], which presents a mathematical method of associating musical notes with colors by matching sound and light frequencies.
+Each [do](#do) has a corresponding musical note that determines its Decolor label. The idea of linking colors and musical notes dates back to the 1704 book by [Isaac Newton](https://en.wikipedia.org/wiki/Isaac_Newton#:~:text=an%20English%20polymath) entitled [Opticks](https://en.wikipedia.org/wiki/Opticks#:~:text=a%20collection%20of%20three%20books%20by%20Isaac%20Newton)[^1]. On 2025+080, I read [The Color of Sound](https://www.flutopedia.com/sound_color.htm) by [Clint Goss](https://www.clintgoss.com)[^2], which presents a mathematical method of associating musical notes with colors by matching sound and light frequencies.
 
 The lollipops🍭in the chart below represent the ten Dec notes in Octave 4. The lollipops and the [do](#do) values above them are labeled with the ten main Decolors. Beneath each lollipop is its frequency rounded to the nearest [p](#per). Click a lollipop to hear its associated Dec [chime](https://en.wikipedia.org/wiki/Chime#:~:text=the%20sounds%20produced%20by%20a%20striking%20clock%20to%20announce%20the%20hours) (Dechime). The chart demonstrates that data points can be labeled with both color and sound.
 
@@ -777,7 +777,7 @@ Krabben, Thijs, Birgit I. Molier, Annemieke Houwink, Johan S. Rietman, Jaap H. B
 
 [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
 
-[^1]: [Newton, Isaac](https://en.wikipedia.org/wiki/Isaac_Newton#:~:text=,an%20English%20polymath,-active%20as%20a). 1704. *Opticks*. <https://doi.org/10.5479/sil.302475.39088000644674>.
+[^1]: [Newton, Isaac](https://en.wikipedia.org/wiki/Isaac_Newton#:~:text=an%20English%20polymath). 1704. *Opticks*. <https://doi.org/10.5479/sil.302475.39088000644674>.
 
 [^2]: [Goss, Clint](https://www.clintgoss.com). 2022+098. *The Color of Sound*. <https://www.flutopedia.com/sound_color.htm>.
 
