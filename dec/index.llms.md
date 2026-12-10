@@ -74,9 +74,11 @@ Dec color (Decolor) labels🏷️provide a general idea of angular [measure](htt
 >
 > Feeling ***disoriented***😵‍💫? Of [***course***](https://en.wikipedia.org/wiki/Course_(navigation)#:~:text=the%20cardinal%20direction%20in%20which%20the%20craft%20is%20to%20be%20steered) you are! Color labels can help you find your [***bearings***](https://en.wikipedia.org/wiki/Bearing_(navigation)#:~:text=the%20horizontal%20angle%20between%20the%20direction%20of%20an%20object%20and%20north%20or%20another%20object), stay on [***track***](https://en.wikipedia.org/wiki/Course_(navigation)#:~:text=The%20path%20that%20a%20vessel%20follows), and avoid [***heading***](https://en.wikipedia.org/wiki/Course_(navigation)#:~:text=the%20direction%20where%20the%20watercraft's%20bow%20or%20the%20aircraft's%20nose%20is%20pointed) aches🤕. Orange you glad I couldn’t think of a color pun?
 
+#### 4 Major latitude circles
+
 The Equator is the midpoint of the [tropics](https://en.wikipedia.org/wiki/Tropics#:~:text=the%20region%20of%20Earth%20surrounding%20the%20equator%2C%20where%20the%20Sun%20may%20shine%20directly%20overhead) and is the only [major circles of latitude](https://en.wikipedia.org/wiki/Circle_of_latitude#Major_circles_of_latitude:~:text=the%20divisions%20between%20the%20five%20principal%20geographical%20zones) that is fixed. The other four major circles of latitude, the Tropics of [Cancer](https://en.wikipedia.org/wiki/Tropic_of_Cancer#:~:text=northernmost%20circle%20of%20latitude%20where%20the%20Sun%20can%20be%20seen%20directly%20overhead)♋(65 [mj](#mj)) and [Capricorn](https://en.wikipedia.org/wiki/Tropic_of_Capricorn#:~:text=the%20southernmost%20latitude%20where%20the%20Sun%20can%20be%20seen%20directly%20overhead)♑️(-65 [mj](#mj)) and the [Arctic](https://en.wikipedia.org/wiki/Arctic_Circle#:~:text=the%20southernmost%20latitude%20at%20which%2C%20on%20the%20winter%20solstice%20in%20the%20Northern%20Hemisphere%2C%20the%20Sun%20does%20not%20rise%20all%20day%2C%20and%20on%20the%20Northern%20Hemisphere%27s%20summer%20solstice%2C%20the%20Sun%20does%20not%20set) (250 [mj](#mj) − 65 [mj](#mj) = 185 [mj](#mj)) and [Antarctic](https://en.wikipedia.org/wiki/Antarctic_Circle#:~:text=the%20Sun%20is%20above%20the%20horizon%20for%2024%20continuous%20hours%20at%20least%20once%20per%20year%20(and%20therefore%20visible%20at%20solar%20midnight)%20and%20the%20centre%20of%20the%20Sun%20(ignoring%20refraction)%20is%20below%20the%20horizon%20for%2024%20continuous%20hours%20at%20least%20once%20per%20year%20(and%20therefore%20not%20visible%20at%20solar%20noon)) (65 [mj](#mj) − 250 [mj](#mj) = -185 [mj](#mj)) Circles, separate the five [geographical zones](https://en.wikipedia.org/wiki/Geographical_zone#:~:text=five%20main%20latitude%20regions) and depend on the [axial tilt](https://en.wikipedia.org/wiki/Axial_tilt#Earth:~:text=the%20angle%20between%20the%20ecliptic%20and%20the%20celestial%20equator%20on%20the%20celestial%20sphere) of the Earth🌏: 65 [₥](#mt).
 
-#### 4 Dec time zones
+#### 5 Dec time zones
 
 Enable the [“Grid” toggle input](#toggles) above [Table 1](#tbl-map) to see Latitudes [-2](https://en.wikipedia.org/wiki/72nd_parallel_south#:~:text=a%20circle%20of%20latitude%20that%20is%2072%20degrees%20south%20of%20the%20Earth's%20equatorial%20plane%20in%20the%20Antarctic) (-200 [mj](#mj)), [-1](https://en.wikipedia.org/wiki/36th_parallel_south#:~:text=a%20circle%20of%20latitude%20that%20is%2036%20degrees%20south%20of%20the%20Earth's%20equatorial%20plane) (-100 [mj](#mj)), [0](https://en.wikipedia.org/wiki/Equator#:~:text=the%20circle%20of%20latitude%20that%20divides%20Earth%20into%20the%20Northern%20and%20Southern%20hemispheres) (0 [mj](#mj)), [1](https://en.wikipedia.org/wiki/36th_parallel_north#:~:text=a%20circle%20of%20latitude%20that%20is%2036%20degrees%20north%20of%20the%20Earth's%20equatorial%20plane) (100 [mj](#mj)), and [2](https://en.wikipedia.org/wiki/72nd_parallel_north#:~:text=a%20circle%20of%20latitude%20that%20is%2072%20degrees%20north%20of%20the%20Earth's%20equatorial%20plane%2C%20in%20the%20Arctic) (200 [mj](#mj)) on the [map](#fig-distmap) above along with the ten major lines of longitude that divide the Earth🌎into the ten Dec time zones. In Dec, [Longitude 0](https://en.wikipedia.org/wiki/18th_meridian_west#:~:text=a%20line%20of%20longitude%20that%20extends%20from%20the%20North%20Pole%20across%20the%20Arctic%20Ocean%2C%20Greenland%2C%20Iceland%2C%20the%20Atlantic%20Ocean%2C%20the%20Canary%20Islands%2C%20the%20Southern%20Ocean%2C%20and%20Antarctica%20to%20the%20South%20Pole) (0 [mw](#mw)) serves as the [Prime Meridian](https://en.wikipedia.org/wiki/Prime_meridian#:~:text=an%20arbitrarily%2Dchosen%20meridian%20%28a%20line%20of%20longitude%29%20in%20a%20geographic%20coordinate%20system%20at%20which%20longitude%20is%20defined%20to%20be%200%C2%B0), [International Date Line](https://en.wikipedia.org/wiki/International_Date_Line#:~:text=the%20line%20between%20the%20South%20and%20North%20Poles%20that%20is%20the%20boundary%20between%20one%20calendar%20day%20and%20the%20next), the start of Zone 0, and the end of Zone 9.
 
@@ -84,7 +86,7 @@ Like the ten major lines of longitude that separate them, the ten Dec time zones
 
 Each Dec time zone is 0.1 [w](#w) wide and 0.5 [j](#j) long. While 1 [j](#j) is always about one (~1) [c](#c) long, the length of a [w](#w) [varies by latitude](https://en.wikipedia.org/wiki/Longitude#Length_of_a_degree_of_longitude:~:text=depends%20only%20on%20the%20radius%20of%20a%20circle%20of%20latitude). At the Equator, a [w](#w) is ~1 [c](#c) long. At the [North](https://en.wikipedia.org/wiki/North_Pole#:~:text=the%20point%20in%20the%20Northern%20Hemisphere%20where%20the%20Earth%27s%20axis%20of%20rotation%20meets%20its%20surface) (250 [mj](#mj)) or [South](https://en.wikipedia.org/wiki/South_Pole#:~:text=the%20point%20in%20the%20Southern%20Hemisphere%20where%20the%20Earth%27s%20axis%20of%20rotation%20meets%20its%20surface) (-250 [mj](#mj)) Pole, the length of a [w](#w) is zero. The approximate length in [c](#c) of a [w](#w) is the [cosine](https://en.wikipedia.org/wiki/Sine_and_cosine#:~:text=the%20ratio%20of%20the%20length%20of%20the%20adjacent%20leg%20to%20that%20of%20the%20hypotenuse) of its latitude, which Dec can calculate using turns, [radians](https://en.wikipedia.org/wiki/Radian#:~:text=the%20dimensionless%20unit%20of%20angle%20in%20the%20International%20System%20of%20Units), or [degrees](https://en.wikipedia.org/wiki/Degree_(angle)#:~:text=a%20unit%20of%20measurement%20of%20a%20plane%20angle%20in%20which%20one%20full%20rotation%20is%20assigned%20the%20value%20of%20360%20degrees): cos() = .
 
-#### 5 Zone equatorial meter (zem)
+#### 6 Zone equatorial meter (zem)
 
 ![](../asset/Modulor_measurements.svg)[Wikimedia](https://commons.m.wikimedia.org/wiki/File:Modulor_measurements.svg#mw-jump-to-license)
 
@@ -92,7 +94,7 @@ Apart from [c](#c), Dec also measures distance using a unit called the **z**one 
 
 ![](../asset/hands.svg)[Wikimedia](https://commons.wikimedia.org/wiki/File:Typing-colour_for-finger-positions.svg)
 
-#### 6 Length area volume
+#### 7 Length area volume
 
 You can approximate a [z](#z) using your hands🤲. With your palms flat on a table in front of you and the tips of your thumbs👍touching, the maximum distance between the tips of your pinkies is ~1 [z](#z). When you spread out the fingers on one hand✋, make the [ILY](https://en.wikipedia.org/wiki/ILY_sign#:~:text=a%20sign%20from%20a%20combination%20of%20the%20signs%20for%20the%20letters%20I%2C%20L%2C%20and%20Y%20%28for%20%22I%20love%20you%22%29)🤟sign, or the “[call me](https://en.wikipedia.org/wiki/Shaka_sign#:~:text=the%20gesture%20is%20commonly%20understood%20to%20mimic%20the%20handset%20of%20a%20traditional%20landline%20telephone)”, “[drink](https://en.wikipedia.org/wiki/Shaka_sign#:~:text=placing%20the%20thumb%20to%20the%20mouth%20and%20motioning%20the%20little%20finger%20upward%20as%20if%20tipping%20up%20a%20bottle%27s%20bottom%20end)”, or “[shaka](https://en.wikipedia.org/wiki/Shaka_sign#:~:text=a%20gesture%20with%20friendly%20intent%20often%20associated%20with%20Hawaii%20and%20surf%20culture)”🤙sign, your thumb and pinky tips are roughly 0.5 [z](#z) apart.
 
@@ -110,23 +112,25 @@ You can also imagine a [z²](#z2) to be a square pillow that fits in between you
 
 [Dimensions.com](https://www.dimensions.com/element/sitting-male-side-1)
 
-#### 7 Typical seat height
+#### 8 Typical seat height
 
 According to [dimensions.com](https://www.dimensions.com), 115 [centizem](#cz) ([cz](#cz)) is the [typical seat height](https://www.dimensions.com/element/sitting-female-side-1#:~:text=Seat%20Height%20(Typical)%3A-,18%E2%80%9D%20%7C%2046%20cm,-Style%3A%20Casual) for both men and women in the age range of 25 to 45 [y](#y). The centi prefix means a hundredth (10⁻²). A box📦or [cube pouf](https://www.dimensions.com/element/cube-poufs#:~:text=simple%20forms%20great%20for%20sitting%2C%20foot%20rests%20or%20temporary%20side%20tables) that is the size of a cubic zem ([z³](#z3)) would likely fit under a typical chair or in between the shins of two people sitting in front of each other with their knees and feet 1 [z](#z) apart.
 
-#### 8 Perpetually setting sun
+#### 9 Perpetually setting sun
 
 In [Slovak](https://sk.wikipedia.org/wiki/Zem)🇸🇰, [zem](#z) means Earth. This is fitting because all Dec units introduced above are derived from physical attributes of the Earth. At the Equator, the Earth rotates on its axis at a speed of about 1.00188 [v](#v). If we could indefinitely maintain this speed while flying West in an airplane✈️towards the setting sun, we would be able to perpetually fly [into the sunset](https://tvtropes.org/pmwiki/pmwiki.php/Main/RidingIntoTheSunset)🌅.
 
-#### 9 Airplane cruising speed
+#### 10 Airplane cruising speed
 
 To travel fast enough for a perpetual sunset, we would need to [sustain](https://en.wikipedia.org/wiki/Supercruise#:~:text=sustained%20supersonic%20flight) [supersonic](https://en.wikipedia.org/wiki/Supersonic_speed#:~:text=the%20speed%20of%20an%20object%20that%20exceeds%20the%20speed%20of%20sound) flight. The [speed of sound](https://en.wikipedia.org/wiki/Speed_of_sound#:~:text=the%20distance%20travelled%20per%20unit%20of%20time%20by%20a%20sound%20wave)🔊([sos](#sos)) at 15 [degrees Celsius](https://en.wikipedia.org/wiki/Celsius#:~:text=the%20unit%20of%20temperature%20on%20the%20Celsius%20temperature%20scale) ([°C](#degc)) and 1 [standard atmosphere](https://en.wikipedia.org/wiki/Standard_atmosphere_(unit)#:~:text=a%20unit%20of%20pressure%20defined%20as%20101325%20Pa) is Mach 1 or roughly 735 [mv](#mv). [Mach numbers](https://en.wikipedia.org/wiki/Mach_number) are relative to the [sos](#sos), which varies greatly by air temperature and pressure. The approximate [cruising](https://en.wikipedia.org/wiki/Cruise_%28aeronautics%29#:~:text=phase%20of%20aircraft%20flight%20from%20when%20the%20aircraft%20levels%20off%20after%20a%20climb) speed of a [Boeing 747](https://en.wikipedia.org/wiki/Boeing_747#:~:text=sweep%2C%20allowing%20a-,Mach%C2%A00.85,-%28490%C2%A0kn;%20900) is 540 [mv](#mv) or Mach 0.85.
 
 The highway🛣️speed of a car🚗is approximately tenfold slower than the cruising speed of an airplane. If we are driving on a highway at a speed of 50 [mv](#mv) and our exit is 1000 [z](#z) away, we will have 20 centimillidays ([cmd](#cmd)) until we have to exit the highway. To ensure we do not miss our exit, we can periodically check a countdown of the remaining [z](#z): .
 
-#### 10 Centimilliday (cmd)
+#### 11 Centimilliday (cmd)
 
 Dec refers to [cmd](#cmd) as beats ([b](#b)) because they are similar in duration to heart❤️beats or [musical beats](https://en.wikipedia.org/wiki/Beat_(music)#:~:text=I-,n%20music%20and%20music%20theory%2C%20the%20beat%20is%20the%20basic%20unit%20of%20time,-%2C%20the). In Dec, 1 [d](#d) can be split into 100 centidays ([cd](#cd)) or 100000 (10⁵) [b](#b) and 1 [mc](#mc) can be divided into 100 kilozem ([kz](#kz)) or 10⁵ [z](#z). The kilo prefix means a thousand (10³). By changing prefixes and units, we can adapt [mv](#mv) for different [magnitudes](https://en.wikipedia.org/wiki/Magnitude_%28mathematics%29#:~:text=a%20property%20which%20determines%20whether%20the%20object%20is%20larger%20or%20smaller%20than%20other%20objects%20of%20the%20same%20kind): [mv](#mv) = [mc](#mc)/[d](#d) = [kz](#kz)/[cd](#cd) = [z](#z)/[b](#b).
+
+#### 12 Marathon and lap
 
 Since 1924, the distance of an Olympic marathon has been 1.054875 [mc](#mc). In Dec, a marathon is 1 [mc](#mc), as [originally defined](https://en.wikipedia.org/wiki/Marathon#Distance:~:text=Games%20were%20about-,40%20kilometres,-%2824.9%C2%A0mi) for the [first modern Olympic games](https://en.wikipedia.org/wiki/1896_Summer_Olympics#:~:text=the%20first%20international%20Olympic%20Games%20held%20in%20modern%20history) in 1896. The 2026 [world record marathon time](https://en.wikipedia.org/wiki/Marathon#Area_records:~:text=World-,1%3A59%3A30,2026,-Sabastian%20Sawe%C2%A0) is about 83 [md](#md). If we ran 1 [mc](#mc) in 83 [md](#md), our approximate mean speed would be 12.0482 [mv](#mv) and our approximate mean [slowness](https://en.wiktionary.org/wiki/slowness#Noun:~:text=the%20reciprocal%20of%20velocity%2C%20that%20delineates%20the%20amount%20of%20time%20required%20for%20an%20object%20to%20travel%20a%20given%20distance) would be 83 upsilonr ([ʌ](#ur)).
 
@@ -136,7 +140,7 @@ As shown in [Equation 1](#eq-v) above, [ʌ](#ur) is the inverse of [v](#v) and 
 
 Whereas an [mc](#mc) is a marathon, a [kz](#kz) is a [lap](https://en.wiktionary.org/wiki/lap#Noun_2:~:text=One%20circuit%20around%20a%20race%20track) around a standard [running track](https://en.wikipedia.org/wiki/Running_track#Measurement_of_a_track:~:text=running%20track%20is-,400%C2%A0m,-%281%2C312.3%C2%A0ft) using its [innermost lane](https://en.wikipedia.org/wiki/Running_track#Lane_measurement:~:text=Delta%20%28800m%29-,1,400.000%20m,-36.80%20m). Humans usually [transition from walking to running](https://en.wikipedia.org/wiki/Transition_from_walking_to_running#Preferred_transition_speed:~:text=typically%20occurs%20around-,2.0%C2%A0m/s,-%287.2%C2%A0km) at a speed of around 4.3 [mv](#mv). The approximate range of [preferred walking speeds](https://en.wikipedia.org/wiki/Preferred_walking_speed) for humans is [2.4](https://en.wikipedia.org/wiki/Preferred_walking_speed#:~:text=%C2%A0km/h%3B-,2.5%C2%A0mph,-%3B%203.6%C2%A0ft) to [3.6](https://en.wikipedia.org/wiki/Preferred_walking_speed#:~:text=%C2%A0km/h%3B-,3.7%C2%A0mph,-%3B%205.4%C2%A0ft) [mv](#mv). A walking speed of 3 [mv](#mv) and a step length of 2 [z](#z) correspond to a [cadence](https://en.wikipedia.org/wiki/Gait_%28human%29#:~:text=rate%20at%20which%20someone%20walks%20that%20is%20measured%20in%20steps%20per%20minute) of 150 kiloquotidie ([kq](#kq)).
 
-#### 11 Heart rate tempo
+#### 13 Heart rate tempo
 
 Equations [2](#eq-q), [3](#eq-kq), and [4](#eq-p) below show that a quotidie ([q](#q)) is once per [d](#d), a [kq](#kq) is once per [md](#md) or 1000 [q](#q), and a perbeat ([p](#per)) is once per [b](#b), 100 [kq](#kq), or 10⁵ [q](#q). A [normal resting heart rate](https://en.wikipedia.org/wiki/Heart_rate#:~:text=heart%20rate%20is-,60%E2%80%93100%20bpm,-.%20An%20ultra%2Dtrained) is between 86.4 and 144 [kq](#kq). I used the [`librosa`](https://librosa.org) [Python](https://www.python.org) [library](https://en.wikipedia.org/wiki/Library_%28computing%29#:~:text=a%20collection%20of%20resources%20that%20can%20be%20used%20during%20software%20development) to estimate that the 1976 song “[Turn the beat around](https://en.wikipedia.org/wiki/Turn_the_Beat_Around#:~:text=a%20disco%20song%20written%20by%20Gerald%20Jackson%20and%20Peter%20Jackson%2C%20and%20performed%20by%20American%20actress%20and%20singer%20Vicki%20Sue%20Robinson%20in%201976)”, which is the unofficial anthem of Dec, has a [tempo](https://en.wikipedia.org/wiki/Tempo#:~:text=pace%20of%20a%20given%20composition) of about 186 [kq](#kq).
 
@@ -146,7 +150,7 @@ $$\textsf{kq} = \dfrac{1}{\textsf{md}} = \dfrac{1000}{\textsf{d}} \tag{3}$$
 
 $$\textsf{p} = \dfrac{1}{\textsf{b}} = \dfrac{100}{\textsf{md}} = \dfrac{100000}{\textsf{d}} \tag{4}$$
 
-#### 12 Frequency period wavelength
+#### 14 Frequency period wavelength
 
 Dec uses [p](#per), [b](#b), and [z](#z), often with metric prefixes, to measure the [frequency](https://en.wikipedia.org/wiki/Frequency#:~:text=the%20number%20of%20occurrences%20of%20a%20repeating%20event%20per%20unit%20of%20time), [period](https://en.wikipedia.org/wiki/Frequency#:~:text=the%20reciprocal%20of%20the%20frequency), and [wavelength](https://en.wikipedia.org/wiki/Wavelength#:~:text=the%20distance%20over%20which%20the%20wave%27s%20shape%20repeats), respectively, of a sound or light wave. Equations [5](#eq-freq), [6](#eq-peri), and [7](#eq-wave) below show how frequency, period, and wavelength are related to each other and to speed. The speed of light ([sol](#sol)) is 64755170928 [kz](#kz) per [d](#d), which is about 880965 times faster than the [sos](#sos).
 
@@ -156,9 +160,11 @@ $$\text{period} = \dfrac{\text{wavelength}}{\text{speed}} = \dfrac{1}{\text{freq
 
 $$\text{wavelength} = \text{speed} \times \text{period} = \dfrac{\text{speed}}{\text{frequency}} \tag{7}$$
 
+#### 15 Visible audible frequencies
+
 The approximate frequency limits of human senses are 328.32 to 682.56 trillion [p](#per) for [visible](https://en.wikipedia.org/wiki/Visible_spectrum#:~:text=the%20band%20of%20the%20electromagnetic%20spectrum%20that%20is%20visible%20to%20the%20human%20eye) light and [17.28](https://en.wikipedia.org/wiki/Hearing_range#:~:text=commonly%20given%20as%2020%20to%2020%2C000) to [17280](https://en.wikipedia.org/wiki/Hearing_range#:~:text=commonly%20given%20as%2020%20to%2020%2C000) [p](#per) for [audible](https://en.wikipedia.org/wiki/Hearing_range#:~:text=the%20frequency%20range%20that%20can%20be%20heard%20by%20humans) sound. The range inputs below control the sound player beneath them. The first range input below represents a frequency: [p](#per), a period: 1 / [p](#per) = millibeats ([mb](#mb)), and a wavelength: 735.048 [mv](#mv) / [p](#per) = [z](#z).
 
-#### 13 Decioctave octave note
+#### 16 Decioctave octave note
 
 In addition to [p](#per), we can also express frequencies in [octaves](https://en.wikipedia.org/wiki/Octave#:~:text=an%20interval%20between%20two%20notes%2C%20one%20having%20twice%20the%20frequency%20of%20vibration%20of%20the%20other) ([o](#o)), which are twofold changes (doublings) in frequency, or decioctaves ([do](#do)), which are tenths of an [o](#o). The approximate frequency limits are 3 to 103 [do](#do) for human hearing and 23.76 to 3616.64 [p](#per) or 8 to 80 [do](#do) for an 88-key piano🎹. Equations [8](#eq-octa) and [9](#eq-perb) and the [source code](https://en.wikipedia.org/wiki/Source_code#:~:text=human%20readable%20plain%20text%20that%20eventually%20results%20in%20controlling%20the%20behavior%20of%20a%20computer) below convert between [o](#o) and [p](#per).
 
@@ -237,19 +243,19 @@ perbeat(3)
 
     [1] 113.02
 
-#### 14 Color and sound
+#### 17 Color and sound
 
 Each [do](#do) has a corresponding musical note that determines its Decolor label. The idea of linking colors and musical notes dates back to the 1704 book by [Isaac Newton](https://en.wikipedia.org/wiki/Isaac_Newton#:~:text=an%20English%20polymath) entitled [Opticks](https://en.wikipedia.org/wiki/Opticks#:~:text=a%20collection%20of%20three%20books%20by%20Isaac%20Newton)[^1]. On 2025+080, I read [The Color of Sound](https://www.flutopedia.com/sound_color.htm) by [Clint Goss](https://www.clintgoss.com)[^2], which presents a mathematical method of associating musical notes with colors by matching sound and light frequencies.
 
 The lollipops🍭in the chart below represent the ten Dec notes in Octave 4. The lollipops and the [do](#do) values above them are labeled with the ten main Decolors. Beneath each lollipop is its frequency rounded to the nearest [p](#per). Click a lollipop to hear its associated Dec [chime](https://en.wikipedia.org/wiki/Chime#:~:text=the%20sounds%20produced%20by%20a%20striking%20clock%20to%20announce%20the%20hours) (Dechime). The chart demonstrates that data points can be labeled with both color and sound.
 
-We can measure period in [b](#b) or [d](#d), length in [c](#c) or [z](#z), and frequency in [p](#per) or [q](#q). Whereas [c](#c) and [d](#d) are turns ([t](#t)), [b](#b) and [z](#z) are [t](#t) submultiples, a [p](#per) is an inverse turn ([ꊰ](#f)) multiple, and a [q](#q) is an [ꊰ](#f). The symbol for inverse turns can either be the [Yi syllable](https://en.wikipedia.org/wiki/Yi_Syllables#Syllables:~:text=the%20Liangshan%20Standard%20Yi%20script%20for%20writing%20the%20Nuosu%20%28or%20Northern%20Yi%2C%20Sichuan%20Yi%29%20language) [ꊰ](#f) or the letter [f](#f). [Equation 10](#eq-f) below converts [t](#t) to [ꊰ](#f), but could instead turn [ꊰ](#f) into [t](#t) if [ꊰ](#f) and [t](#t) swapped places: [t](#t) = [ꊰ](#f)⁻¹ = 1/[ꊰ](#f).
+We can measure period in [b](#b) or [d](#d), length in [c](#c) or [z](#z), and frequency in [p](#per) or [q](#q). Whereas [c](#c) and [d](#d) are turns ([t](#t)), [b](#b) and [z](#z) are [t](#t) [submultiples](https://en.wikipedia.org/wiki/Multiple_%28mathematics%29#:~:text=of%20%22a%20being-,a%20unit%20fraction,-of%20b%22%20%28a), a [p](#per) is an inverse turn ([ꊰ](#f)) multiple, and a [q](#q) is an [ꊰ](#f). The symbol for inverse turns can either be the [Yi syllable](https://en.wikipedia.org/wiki/Yi_Syllables#Syllables:~:text=the%20Liangshan%20Standard%20Yi%20script%20for%20writing%20the%20Nuosu%20%28or%20Northern%20Yi%2C%20Sichuan%20Yi%29%20language) [ꊰ](#f) or the letter [f](#f). [Equation 10](#eq-f) below converts [t](#t) to [ꊰ](#f), but could instead turn [ꊰ](#f) into [t](#t) if [ꊰ](#f) and [t](#t) swapped places: [t](#t) = [ꊰ](#f)⁻¹ = 1/[ꊰ](#f).
 
 $${\large\textsf{ꊰ}} = \textsf{t}^{\text{-1}} = \dfrac{1}{\textsf{t}} \tag{10}$$
 
-#### 15 Multiples and submultiples
+#### 18 Multiples and submultiples
 
-[Table 3](#tbl-sub) below lists the names, symbols, and [ꊰ](#f) values of Dec [t](#t) [submultiples](https://en.wikipedia.org/wiki/Multiple_%28mathematics%29#:~:text=of%20%22a%20being-,a%20unit%20fraction,-of%20b%22%20%28a). Outside of Dec, [hours](https://en.wikipedia.org/wiki/Hour#:~:text=contemporarily%20as%20exactly-,3%2C600%20seconds,-.%20There%20are%2060) ([h](#h)), [minutes](https://en.wikipedia.org/wiki/Minute#:~:text=a%20unit%20of%20time%20defined%20as%20equal%20to%2060%20seconds) ([m](#m)), and [seconds](https://en.wikipedia.org/wiki/Second#:~:text=a%20unit%20of%20time%20derived%20from%20the%20division%20of%20the%20day) ([s](#s)) are used for both angular and time measurement. Dec extends this flexibility not only to [units of time](https://en.wikipedia.org/wiki/Unit_of_time#:~:text=a%20unit%20for%20measuring%20time%20intervals) such as lines ([l](#l)) and [b](#b): 1 [l](#l) = 10 [b](#b), but also distance or length units like “orthodrome meters” ([ॐ](#om)) and [z](#z): 1 [ॐ](#om) = 10 [z](#z).
+[Table 3](#tbl-sub) below lists the names, symbols, and [ꊰ](#f) values of Dec [t](#t) submultiples. Outside of Dec, [hours](https://en.wikipedia.org/wiki/Hour#:~:text=contemporarily%20as%20exactly-,3%2C600%20seconds,-.%20There%20are%2060) ([h](#h)), [minutes](https://en.wikipedia.org/wiki/Minute#:~:text=a%20unit%20of%20time%20defined%20as%20equal%20to%2060%20seconds) ([m](#m)), and [seconds](https://en.wikipedia.org/wiki/Second#:~:text=a%20unit%20of%20time%20derived%20from%20the%20division%20of%20the%20day) ([s](#s)) are used for both angular and time measurement. Dec extends this flexibility not only to [units of time](https://en.wikipedia.org/wiki/Unit_of_time#:~:text=a%20unit%20for%20measuring%20time%20intervals) such as lines ([l](#l)) and [b](#b): 1 [l](#l) = 10 [b](#b), but also distance or length units like “orthodrome meters” ([ॐ](#om)) and [z](#z): 1 [ॐ](#om) = 10 [z](#z).
 
 | name | symbol | [ꊰ](#f) |
 |----|----|---:|
@@ -299,17 +305,19 @@ Table 4
 
 The names in Tables [3](#tbl-sub) and [4](#tbl-mul) can be used on their own, just as kilo could refer to an [SI](#si) [kilogram](https://en.wikipedia.org/wiki/Kilogram#:~:text=the%20base%20unit%20of%20mass%20in%20the%20International%20System%20of%20Units) ([sikg](#sikg)) outside of Dec. A [sikg](#sikg) is 1000 [SI](#si) [grams](https://en.wikipedia.org/wiki/Gram#:~:text=a%20unit%20of%20mass%20in%20the%20International%20System%20of%20Units) ([sig](#sig)) and a kebigram is 1024 [sig](#sig), but Dec splits a [sikg](#sikg) into 15625 grains ([g](#g)) and a kebigram into 16000 [g](#g). Whereas 15625 [g](#g) cannot be evenly halved, 16000 [g](#g) can be evenly halved seven times: 16000 = 125 × 2⁷.
 
-#### 16 Astronomical distance units
+#### 19 Astronomical distance units
 
 The [astronomical unit](https://en.wikipedia.org/wiki/Astronomical_unit#:~:text=length%20defined%20as-,149597870700%C2%A0m,-.%5B1) ([au](#au)) represents the average distance between the Sun and the Earth and is defined by Dec to be 3.74 kilotaur ([kc](#kc)). For astronomy, Dec defines a new unit called a “parallax microturn” ([parmic](#parmic)) as 3.74 gigataur ([Gc](#Gc)) divided by [𝜏](#2pi). The giga prefix means one billion (10⁹), [𝜏](#2pi) is the number of radians in a full turn, and 1 [parmic](#parmic) is about 0.59524 [Gc](#Gc).
 
 ![Unit circle marked in degrees and radians, with each key angle labeled as a fraction of pi, of tau, and of a turn, the signs of the six trigonometric functions in each quadrant, and corner diagrams for converting between turns, radians, and degrees.](../asset/Degree-Radian_Conversion_tau.svg)![Unit circle marked in degrees and radians, with each key angle labeled as a fraction of pi, of tau, and of a turn, the signs of the six trigonometric functions in each quadrant, and corner diagrams for converting between turns, radians, and degrees.](../asset/Degree-Radian_Conversion_tau_dark.svg)[Wikimedia](https://commons.wikimedia.org/wiki/File:Degree-Radian_Conversion_tau.svg)
 
+#### 20 Light travel time
+
 A light year ([ly](#ly)) is the [sol](#sol) multiplied by 365.25 days: 64755170928 [kz](#kz) / [d](#d) × 365.25 [d](#d) = 23651826181452 [kz](#kz). To convert a [parmic](#parmic) into [ly](#ly), we divide 3.74 [Gc](#Gc) by [𝜏](#2pi) and by the number of [Gc](#Gc) in 1 [ly](#ly): 3.74 / [𝜏](#2pi) / 0.23651826181452 ≈ 2.51667 [ly](#ly). A light beat is 6.4755170928 [c](#c), which means light can go around the world almost six and a half times in one [b](#b).
 
 The average distance between the Earth and the Moon🌕is about 9.6 [c](#c). Light would need roughly 3 [b](#b) to go from the Earth to the Moon and back or nearly 3 [md](#md) for the shortest possible round trip between Earth and Venus. The approximate distance from Earth to [Proxima Centauri b](https://en.wikipedia.org/wiki/Proxima_Centauri_b#:~:text=an%20exoplanet%20orbiting%20within%20the%20habitable%20zone%20of%20the%20red%20dwarf%20star%20Proxima%20Centauri%20in%20the%20constellation%20Centaurus), the nearest potentially [habitable](https://en.wikipedia.org/wiki/Planetary_habitability#:~:text=potential%20to%20develop%20and%20sustain%20an%20environment%20hospitable%20to%20life) [exoplanet](https://en.wikipedia.org/wiki/Exoplanet#:~:text=a%20planet%20outside%20the%20Solar%20System), is 1 [Gc](#Gc), 1.68 [parmic](#parmic), or 4.228 [ly](#ly).
 
-#### 17 Diameter and distance
+#### 21 Diameter and distance
 
 The [apparent diameter](https://en.wikipedia.org/wiki/Angular_diameter#:~:text=how%20large%20a%20sphere%20or%20a%20circle%20appears) of an object is how wide it appears. In turns, the apparent diameter is the actual diameter divided by the product of [𝜏](#2pi) and distance, as shown in [Equation 11](#eq-angdiam). Viewed from Earth, the Sun and the Moon both appear to be about 1.5 [₥](#mt) wide because the Sun is roughly 400 times wider but also around 400 times farther away than the Moon.
 
@@ -325,19 +333,19 @@ Plugging 1 [cz](#cz) as the actual diameter and 160 [cz](#cz) as the distance in
 
 ![](../asset/Measurements_of_the_hand.svg)[Wikimedia](https://commons.wikimedia.org/wiki/File:Measurements_of_the_hand.svg)
 
-#### 18 Système international d’unités
+#### 22 Système international d’unités
 
 As a scientist of European origin, I have a strong preference for the [International System of Units](https://en.wikipedia.org/wiki/International_System_of_Units#:~:text=the%20world%27s%20most%20widely%20used%20system%20of%20measurement) ([SI](#si)) over the United States🇺🇸([US](#us)) [customary measurement system](https://en.wikipedia.org/wiki/Imperial_and_US_customary_measurement_systems). Nevertheless, having grown up in the [US](#us), I understand the animosity towards unfamiliar measurement units expressed by Grandpa Simpson in “A Star Is Burns”, Season 6 Episode 18 of [The Simpsons](https://en.wikipedia.org/wiki/The_Simpsons#:~:text=an%20American%20animated%20sitcom).
 
 [![Grandpa Simpson shaking his fist, captioned: The metric system is the tool of the devil! My car gets forty rods to the hoghead and that's the way I likes it!](../asset/metric.jpg)](../asset/metric.jpg)
 
-#### 19 US customary units
+#### 23 US customary units
 
 Dec redefines [US](#us) customary units to facilitate their [conversion](https://en.wikipedia.org/wiki/Conversion_of_units#:~:text=the%20conversion%20of%20the%20unit%20of%20measurement%20in%20which%20a%20quantity%20is%20expressed) to and from [SI](#si) or Dec units. The values in the first column of the tables below are approximate [fold changes](https://en.wikipedia.org/wiki/Fold_change#:~:text=measure%20describing%20how%20much%20a%20quantity%20changes%20between%20an%20original%20and%20a%20subsequent%20measurement) from original to redefined [US](#us) customary units. A fold change of 1 means 0 [change](https://en.wikipedia.org/wiki/Relative_change#:~:text=compare%20two%20quantities%20while%20taking%20into%20account%20the%20%22sizes%22%20of%20the%20things%20being%20compared) is required for alignment with the Dec and [SI](#si) units shown in the second and third columns, respectively.
 
 Unlike Dec and [SI](#si), the [US](#us) customary measurement system does not use metric prefixes to scale units by [powers of ten](https://en.wikipedia.org/wiki/Power_of_10#:~:text=any%20of%20the%20integer%20powers%20of%20the%20number%20ten). Redefined [US](#us) customary units can serve as convenient reference points and provide intuitive names for certain fractions and multiples of Dec and [SI](#si) units. For example, after being redefined, one hand is equal to 1 [sidm](#sidm) or a quarter [z](#z).
 
-#### 20 Length and distance
+#### 24 Length and distance
 
 The [unidimensional](https://en.wiktionary.org/wiki/unidimensional#:~:text=not%20comparable%29-,one%2Ddimensional,-quotations%C2%A0%E2%96%BC) (1D) [US](#us) customary units in [Table 5](#tbl-1d) below can be split into two groups: [human-](https://en.wikipedia.org/wiki/List_of_human-based_units_of_measurement#:~:text=units%20of%20measurement%20based%20on%20human%20body%20parts) or horse-based length units and [surveying](https://en.wikipedia.org/wiki/Surveying#:~:text=determining%20the%20terrestrial%20positions%20of%20points%20based%20on%20the%20distances%20and%20angles%20between%20them) distance units. A horse🐴length is about as long as a [cruiser](https://en.wikipedia.org/wiki/Cruiser_%28motorcycle%29#:~:text=a%20motorcycle%20in%20the%20style%20of%20those%20made%20by%20American%20manufacturers) or [touring motorcycle](https://en.wikipedia.org/wiki/Touring_motorcycle#:~:text=a%20type%20of%20motorcycle%20designed%20for%20touring)🏍️, as long as the [tallest National Basketball🏀Association players](https://en.wikipedia.org/wiki/List_of_tallest_players_in_NBA_history#List) are tall, and roughly half of the length of a [compact](https://en.wikipedia.org/wiki/Compact_car#:~:text=sits%20between%20subcompact%20cars%20and%20mid%2Dsize%20cars) to [mid-size](https://en.wikipedia.org/wiki/Mid-size_car#:~:text=larger%20than%20compact%20cars%20and%20smaller%20than%20full%2Dsize%20cars) car.
 
@@ -361,7 +369,7 @@ The [unidimensional](https://en.wiktionary.org/wiki/unidimensional#:~:text=not%2
 
 Table 5
 
-#### 21 Miles per hour
+#### 25 Miles per hour
 
 When we divide a 1D unit by a time unit, we obtain a speed unit. A mile per [h](#h) (mph) is exactly one [mv](#mv). We can also equate an [mv](#mv) with microtaur ([µc](#uc)) per [md](#md), or nanotaur ([nc](#nc)) per microday ([µd](#ud)), or [ell](https://en.wikipedia.org/wiki/Ell#:~:text=a%20northwestern%20European%20unit%20of%20measurement) ([ℓ](#ell)) per [s](#s): [mv](#mv) = [µc](#uc)/[md](#md) = [nc](#nc)/[µd](#ud) = [ℓ](#ell)/[s](#s), where [micro](https://en.wikipedia.org/wiki/Micro-#:~:text=a%20factor%20of-,one%20millionth,-%2810%E2%88%926%29.) is a millionth, [nano](https://en.wikipedia.org/wiki/Nano-#:~:text=unit%20prefix%20meaning-,one%20billionth,-.%20Used%20primarily%20with) is a billionth, a [µc](#uc) is a bǎizem ([ﾲz](#bzem)), an [nc](#nc) is a decizem ([dz](#dz)), and an [ℓ](#ell) is a [cubit](https://en.wikipedia.org/wiki/Cubit#:~:text=an%20ancient%20unit%20of%20length%20based%20on%20the%20distance%20from%20the%20elbow%20to%20the%20tip%20of%20the%20middle%20finger) or 10/9 [z](#z).
 
@@ -374,7 +382,7 @@ When we divide a 1D unit by a time unit, we obtain a speed unit. A mile per [h](
 
 Table 6
 
-#### 22 Are hectare acre
+#### 26 Are hectare acre
 
 If we multiply a 1D unit by itself or raise it to the second power, we get a [bidimensional](https://en.wiktionary.org/wiki/bidimensional#:~:text=not%20comparable%29-,Two%2Ddimensional,-.) (2D) area unit. A [z²](#z2) is 16/81 [square (sq.) yards](https://en.wikipedia.org/wiki/Square_yard#:~:text=U.S.%20customary%20unit%20of%20area), 16/9 [sq. feet](https://en.wikipedia.org/wiki/Square_foot#:~:text=the%20area%20of%20a%20square%20with%20sides%20of%201%20foot), 16 sq. [SI](#si) decimeters ([sidm²](#sidm2)), 16 sq. hands, or 256 sq. inches. A sq. kilozem ([kz²](#kz2)) is 16 [hectares](https://en.wikipedia.org/wiki/Hectare#:~:text=a%20square%20with%20100%2Dmetre%20sides), 40 [acres](https://en.wikipedia.org/wiki/Acre#:~:text=%20is-,a%20unit%20of%20land%20area,-used%20in%20the), 1600 [ares](https://en.wikipedia.org/wiki/Hectare#Are), or 10⁶ [z²](#z2). A sq. [mc](#mc) ([mc²](#mc2)) is 625 [sq. miles](https://en.wikipedia.org/wiki/Square_mile#:~:text=US%20unit%20of%20measure%20for%20area), 1600 sq. [SI](#si) [kilometers](https://en.wikipedia.org/wiki/Kilometre#:~:text=a%20unit%20of%20length%20in%20the%20International%20System%20of%20Units) ([sikm²](#sikm2)), or 10000 [kz²](#kz2).
 
@@ -388,7 +396,7 @@ If we multiply a 1D unit by itself or raise it to the second power, we get a [bi
 
 Table 7
 
-#### 23 Drop wineglass keg
+#### 27 Drop wineglass keg
 
 [US](#us) customary tridimensional (3D) volume units tend to scale by [powers of two](https://en.wikipedia.org/wiki/Power_of_two#:~:text=a%20number%20of%20the%20form%202n%20where%20n%20is%20an%20integer). A cubic (cu.) decizem ([dz³](#dz3)) is like a double shot, either of espresso☕️or of liquor🥃, and is equal to 1 cu. nanotaur ([nc³](#nc3)), 1 wineglass (🍷glass), 2 ounces ([u](#u)), 4 tablespoons (table🥄), 64 cu. [SI](#si) centimeters ([sicm³](#sicm3)), 64 [SI](#si) milliliters ([siml](#siml)), 1000 drops ([g](#g)), or 1000 cu. centizem ([cz³](#cz3)).
 
@@ -411,7 +419,7 @@ Table 7
 
 Table 8
 
-#### 24 Grain pound ton
+#### 28 Grain pound ton
 
 Dec and [SI](#si) measurements of mass are based on volumes of water🌊. A [dz³](#dz3) of water weighs 1/16 kebigrams, 1/7 pounds, 64 [sig](#sig), or 1000 [g](#g). One [u](#u) of water weighs 1/14 pounds, 500 [g](#g), or 32 [sig](#sig). In Dec, [g](#g) is short for both [*granum*](https://en.wiktionary.org/wiki/granum) and [*gutta*](https://en.wiktionary.org/wiki/gutta), the Latin words for grain and drop, respectively. Similarly, [u](#u) originates from [*uncia*](https://en.wiktionary.org/wiki/uncia), the Latin word for “a twelfth”.
 
@@ -425,7 +433,7 @@ Dec and [SI](#si) measurements of mass are based on volumes of water🌊. A [dz�
 
 Table 9
 
-#### 25 Body mass index (BMI)
+#### 29 Body mass index (BMI)
 
 A [z³](#z3) is 1 keg. A keg of water weighs 64 [sikg](#sikg) or 1000 kilograins ([kg](#kg)). If [Leonardo da Vinci](https://en.wikipedia.org/wiki/Leonardo_da_Vinci#:~:text=an%20Italian%20polymath%20of%20the%20High%20Renaissance)’s [Vitruvian Man](https://en.wikipedia.org/wiki/Vitruvian_Man#:~:text=a%20drawing%20by%20the%20Italian%20Renaissance%20artist%20and%20scientist%20Leonardo%20da%20Vinci) were 4 [z](#z) tall, we could measure 1 [z](#z) from his knees to his feet or from his elbows to his fingertips. If he also weighed 1000 [kg](#kg), his [body mass index](https://en.wikipedia.org/wiki/Body_mass_index#:~:text=the%20body%20mass%20divided%20by%20the%20square%20of%20the%20body%20height) ([BMI](#bmi)) would be 62.5 [kg](#kg) per [z²](#z2) ([kg](#kg)/[z²](#z2)) or 25 [sikg](#sikg) per [sim²](#sim2) ([sikg](#sikg)/[sim²](#sim2)), which is the upper limit of a normal [BMI](#bmi).
 
@@ -433,13 +441,13 @@ A [z³](#z3) is 1 keg. A keg of water weighs 64 [sikg](#sikg) or 1000 kilograins
 
 A normal [BMI](#bmi) ranges from 46.25 to 62.5 [kg](#kg)/[z²](#z2) or 18.5 to 25 [sikg](#sikg)/[sim²](#sim2). An obese [BMI](#bmi) is above 75 [kg](#kg)/[z²](#z2) or 30 [sikg](#sikg)/[sim²](#sim2). Severe obesity is defined as a [BMI](#bmi) above 100 [kg](#kg)/[z²](#z2) or 40 [sikg](#sikg)/[sim²](#sim2). A person with the weight and height selected by the range inputs below would be considered : [kg](#kg) / [z²](#z2) = [kg](#kg)/[z²](#z2) = [sikg](#sikg) / [sim²](#sim2) = [sikg](#sikg)/[sim²](#sim2).
 
-#### 26 Centizem centimeter inch
+#### 30 Centizem centimeter inch
 
 The length of the ruler📏depicted in the image below is 1 [dz](#dz), 1 [nc](#nc), 4 [SI](#si) centimeters ([sicm](#sicm)), or 8/5 inches ([i](#i)). The shortest length that the depicted ruler could measure is 1/2 [mz](#mz), 1/5 [SI](#si) millimeters, 1/125 [i](#i), or 1/127 [US](#us) customary inches. A [US](#us) customary inch is 127/2 [mz](#mz), 127/5 [SI](#si) millimeters, or 127/125 [i](#i). An inch is 5/2 [sicm](#sicm). A [sicm](#sicm) is 5/2 [cz](#cz). A [z](#z) is 4 [sidm](#sidm) or 16 [i](#i).
 
 ![](../asset/ruler1dz.svg)[Wikimedia](https://commons.wikimedia.org/wiki/File:Ruler_illustration.svg)
 
-#### 27 Claude Boniface Collignon
+#### 31 Claude Boniface Collignon
 
 In 1788, [Claude Boniface Collignon](https://en.wikipedia.org/wiki/Claude_Boniface_Collignon#:~:text=a%20French%20attorney%20who%20contributed%20to%20scientific%20and%20social%20reforms%20in%20the%20time%20of%20the%20French%20Revolution) proposed measuring length in [dz](#dz) or [nc](#nc) and tracking time in [xún](https://en.wikipedia.org/wiki/Chinese_calendar#:~:text=into%20nine%2D%20or-,ten%2Dday%20weeks,-known%20as%20x%C3%BAn) ([x](#x)), [dd](#dd), [md](#md), [µd](#ud), and nanodays ([nd](#nd))[^3]. On 2025+039, while searching for units akin to [c](#c) and [z](#z), I noticed the definition of a zem, 1 [z](#z) = 10⁻⁸ [c](#c) = 40 [sicm](#sicm), in a table of [ten possible length units](https://www.roma1.infn.it/~dagos/history/sm/node12.html) from an [arXiv](https://arxiv.org/abs/physics/0412078) [article](https://www.roma1.infn.it/~dagos/history/sm/sm.html) entitled “Why does the meter beat the second?”[^4].
 
