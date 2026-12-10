@@ -18,7 +18,8 @@ viewof sortParamsHemi = Inputs.form([
   return Plot.plot({
     ariaDescription: "Stacked bar chart of the populations of the Northern and Southern Hemispheres, each divided by UTC offset",
     width: Math.min(width, 1000),
-    height: 100 + Math.min(width / 25, 20),
+    height: 86 + Math.min(width / 25, 20),
+    marginTop: 6,
     marginBottom: 50,
     style: `overflow: visible;font-size:${15 + Math.min(width / 90, 11)}px;`,
     color: {scheme: "RdBu", className: "barPlotLegend"},

@@ -1412,18 +1412,35 @@ hmsSidHsl = hmsB9b24[2] && textcolor(hmsB9b24[2], ({background: piecewiseColor(h
 oghamDigits = [" ", ..."ᚁᚂᚃᚄᚅᚆᚇᚈᚉᚊᚋᚌᚍᚎᚏᚐᚑᚒᚓᚔᚕᚖᚗᚘ"]
 rodDigits = ["𝍠", "𝍮", "𝍯", "𝍰", "𝍱", "𝍭"]
 oghamFonts = "'Noto Sans Ogham', 'Segoe UI Historic', 'Apple Symbols', Geneva, sans-serif"
+// The triplet below the counting rod table reads the heh, bem, and sis
+// inputs as UTC and adds the tzo selected beneath it (hmsTzo, in dd;
+// 1 dd = 216000 ticks), wrapping at 1 d (2160000 ticks).
+hmsZoneTick = (hmsTick + hmsTzo * 216000) % 2160000
+hmsParts = ({
+  hour: Math.floor(hmsZoneTick / 86400),
+  minute: Math.floor(hmsZoneTick % 86400 / 1440),
+  second: Math.floor(hmsZoneTick % 1440 / 24),
+  sid: hmsZoneTick % 24,
+})
+// The site's .mono stack (asset/style.css).
+hmsMonoFonts = "Baekil, FreeMonoSym, Menlo, Monaco, Consolas, monospace"
+hmsSpan = (text, frac, fontFamily = hmsMonoFonts) => textcolor(text, ({background: piecewiseColor(frac), fontFamily}))
 decHmsHsl = () => {
-  const hour = Math.floor(hmsTick / 86400)
-  const minute = Math.floor(hmsTick % 86400 / 1440)
-  const second = Math.floor(hmsTick % 1440 / 24)
-  const sid = hmsTick % 24
-  const span = (text, frac, fontFamily = monofonts) => textcolor(text, ({background: piecewiseColor(frac), fontFamily}))
+  const {hour, minute, second, sid} = hmsParts
   return htl.html`<span class="nowrap">${[
-    span(oghamDigits[hour], hour / 25, oghamFonts),
-    span(rodDigits[Math.floor(minute / 10)] + minute % 10, minute / 60),
-    span(rodDigits[Math.floor(second / 10)] + second % 10, second / 60),
-    sid ? span(sid2b24(sid), sid / 24) : ""
+    hmsSpan(oghamDigits[hour], hour / 25, oghamFonts),
+    hmsSpan(rodDigits[Math.floor(minute / 10)] + minute % 10, minute / 60),
+    hmsSpan(rodDigits[Math.floor(second / 10)] + second % 10, second / 60),
+    sid ? hmsSpan(sid2b24(sid), sid / 24) : ""
   ]}</span>`
+}
+// The same triplet as b10 numbers of h, m, and s; a sid remainder is
+// written as a fraction of a second (e.g. 30⁵⁄₂₄).
+hmsHourHsl = () => hmsSpan(hmsParts.hour, hmsParts.hour / 25)
+hmsMinuteHsl = () => hmsSpan(hmsParts.minute, hmsParts.minute / 60)
+hmsSecondHsl = () => {
+  const {second, sid} = hmsParts
+  return hmsSpan(sid ? htl.html`${second}<sup>${sid}</sup>⁄<sub>24</sub>` : second, (second + sid / 24) / 60)
 }
 leapTod = (zeroTime + leapCount / 86400) % 1
 leapDecidayTod = (leapTod * 10).toFixed(4)
@@ -1823,53 +1840,17 @@ function interval(range = [], options = {}) {
     collide = true,
     format = ([start, end]) => `${start}=${end}\u2212${Math.abs(start-end)}`,
     color,
-    width = 360,
     theme,
-    __ns__ = randomScope(),
   } = options;
-  const css = `
-#${__ns__} {
-  font: 13px/1.2 var(--sans-serif);
-  display: flex;
-  align-items: baseline;
-  flex-wrap: wrap;
-  max-width: 100%;
-  width: auto;
-}
-@media only screen and (min-width: 30em) {
-  #${__ns__} {
-    flex-wrap: nowrap;
-    width: ${cssLength(width)};
-  }
-}
-#${__ns__} .label {
-  width: 120px;
-  padding: 5px 0 4px 0;
-  margin-right: 6.5px;
-  flex-shrink: 0;
-}
-#${__ns__} .form {
-  display: flex;
-  width: 100%;
-}
-#${__ns__} .range {
-  flex-shrink: 1;
-  width: 100%;
-}
-#${__ns__} .range-slider {
-  width: 100%;
-}
-  `;
+  // Same markup as an Inputs.range form (label, then an input div with
+  // the value box and the track), so the class: slider rules size and
+  // line it up with the range inputs: the output takes the number box's
+  // place and the two-thumb slider takes the range track's.
   const $range = rangeInput({min, max, value: [value[0], value[1]], step, collide, color, width: "100%", theme});
-  const $output = htl.html`<output>`;
-  const $view = htl.html`<div id=${__ns__}>
-${label == null ? '' : htl.html`<div class="label">${label}`}
-<div class=form>
-  <div class=range>
-    ${$range}<div class=range-output>${$output}</div>
-  </div>
-</div>
-${htl.html`<style>${css}`}
+  const $output = htl.html`<output class="interval-output">`;
+  const $view = htl.html`<form class="oi-3a86ea interval-form" onsubmit=${e => e.preventDefault()}>
+${label == null ? '' : htl.html`<label>${label}`}
+<div class="oi-3a86ea-input">${$output}${$range}</div>
   `;
   const update = () => {
     const content = format([$range.value[0], $range.value[1]]);
@@ -3356,6 +3337,12 @@ div.cell-output:has(#daylightapp) {
 .togs input[type=checkbox] {
   margin-top: 8px;
 }
+/* Observable Inputs give forms a 13px top and bottom margin on phones
+   (< 480px); drop it around the stacked bar charts' toggles and the map
+   toggles so the controls sit close to what they control. */
+.togs form.oi-3a86ea, div#toggles form.oi-3a86ea {
+  margin: 0;
+}
 div:has(form#formEl) {
   overflow: visible;
   position: relative;
@@ -3432,9 +3419,7 @@ div#projselect > div, div#sizeinput > div, div#speedinput > div,  div#yawinput >
 }
 @media (max-width: 991.98px) {
   .marginInputs form > label {
-    width: 110px;
-    flex-shrink: 0;
-    white-space: nowrap;
+    width: 100px;
   }
 }
 button#rstbtn:hover {
@@ -3538,32 +3523,52 @@ div.equationgroup {
   margin-bottom: -8px;
   overflow: visible;
 }
-/* Range inputs (class: slider): same layout as the sliders on /dec —
-   a fixed 100px label column, a number box, and a track that fills the
-   rest of a form capped at 500px, all on one row at every width. The
-   label never shrinks or wraps, so "Day of year" stays on one line and
-   lines up with the rows next to it on phones. */
+/* Range inputs (class: slider): the same rules as on /dec — a 100px
+   label column, a 110px number box, and a track that fills the rest of
+   a form capped at 500px, all on one row. */
 div.slider {
   max-width: 100%;
   overflow-x: visible;
 }
-div.slider form.oi-3a86ea {
+div.slider form {
   width: 100%;
   max-width: 500px;
-  flex-wrap: nowrap;
   overflow-x: visible;
 }
-div.slider form.oi-3a86ea > label {
-  width: 110px;
-  flex-shrink: 0;
-  white-space: nowrap;
+div.slider label {
+  width: 100px;
 }
 div.slider input[type="number"] {
   width: 110px;
   margin-left: 2px;
 }
-div.slider input[type="range"] {
-  width: 100%;
+form.oi-3a86ea {
+  flex-wrap: nowrap;
+}
+/* The dst interval input (dstinput) is laid out like a range input:
+   its span output takes the place and size of the number box, so it ends
+   where the box above it ends, and its two-thumb track lines up with the
+   track above it. */
+div.slider output.interval-output {
+  width: 110px;
+  margin-left: 2px;
+  flex-shrink: 1.5;
+  /* As much horizontal padding and border as the number box (2 + 2 on
+     each side), so both shrink by the same amount on phones; all of it
+     on the left, so the text ends flush with the box above. */
+  padding: 1px 0 1px 8px;
+  border: 0;
+  /* Right-anchored: when phones shrink the box below the text, the text
+     spills left into the short "Span" label column, not onto the track. */
+  display: flex;
+  justify-content: flex-end;
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+div.slider .interval-form .range-slider {
+  min-width: 0;
+  flex-shrink: 1;
+  margin: 0 0 0 6.5px;
 }
 /* Shape and Ticks radio inputs (class: radio) share one row, each
    label sized to its text; the row wraps only if it can't fit. */

@@ -3,14 +3,19 @@
 hmsFrac = {
   const slot = k => htl.html`<span class="alcslot" data-k=${k}></span>`;
   const frac = (num, den) => htl.html`<span class="alcfrac"><span>${num}</span><span>${den}</span></span>`;
-  const sup = (base, exp) => htl.html`${base}<sup>${exp}</sup>`;
+  // Powers of ten get a tooltip that spells out their value, like
+  // [10^3^]{.tool} in the prose.
+  const pow = (exp, title) => htl.html`<span class="tool" data-bs-toggle="tooltip" data-bs-title=${title}>10<sup>${exp}</sup></span>`;
   const rel = r => htl.html`<span class="alcrel">${r}</span>`;
   const row = (...parts) => htl.html`<span class="alcrow">${parts}</span>`;
   const body = htl.html`<span class="alcbody">${
-    row(slot("day"), " ", rel("="), " ", frac(slot("cmd"), sup("10", "5")))} ${
-    row(rel("≈"), " ", frac(slot("mil"), sup("10", "3")), " + ", frac(slot("s90"), sup("9×10", "4")))} ${
-    row(rel("="), " ", frac(slot("h25"), "25"), " + ", frac(slot("m60"), "1500"), " + ", frac(slot("s60"), sup("9×10", "4")))}</span>`;
+    row(slot("day"), " ", rel("="), " ", frac(slot("cmd"), pow("5", "a hundred thousand")))} ${
+    row(rel("≈"), " ", frac(slot("mil"), pow("3", "a thousand")), " + ", frac(slot("s90"), htl.html`9×${pow("4", "ten thousand")}`))} ${
+    row(rel("="), " ", frac(slot("h25"), "25"), " + ", frac(slot("m60"), "1500"), " + ", frac(slot("s60"), htl.html`9×${pow("4", "ten thousand")}`))}</span>`;
   const div = htl.html`<div class="alc" role="math">${body}</div>`;
+  // asset/tooltip.html only sets up the tooltips that exist at page load.
+  for (const el of div.querySelectorAll('[data-bs-toggle="tooltip"]'))
+    window.bootstrap?.Tooltip.getOrCreateInstance(el);
   // When rows wrap onto new lines, line up each wrapped row's leading
   // relation sign under the first row's "=", then shrink the body to fit
   // so the whole equation stays centered.

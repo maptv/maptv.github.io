@@ -19,7 +19,8 @@ viewof sortParams = Inputs.form([
   return Plot.plot({
     ariaDescription: "Stacked bar chart of world population by UTC offset, with one bar for negative offsets and one for non-negative offsets",
     width: Math.min(width, 1000),
-    height: 100 + Math.min(width / 25, 20),
+    height: 86 + Math.min(width / 25, 20),
+    marginTop: 6,
     marginBottom: 50,
     style: `overflow: visible;font-size:${15 + Math.min(width / 90, 11)}px;`,
     color: {scheme: "RdBu", className: "barPlotLegend"},
