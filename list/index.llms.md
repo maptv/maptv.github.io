@@ -26,9 +26,9 @@ Introducing Decalendar, a solar calendar which measures time in years and days w
 
 |            |              |
 |------------|--------------|
-| Word Count | 53,760 words |
+| Word Count | 53,783 words |
 
-1796855568
+1796887245
 
 ![](../asset/daywide.svg)
 
