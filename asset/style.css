@@ -153,6 +153,14 @@ code span.er {
   src: url("NotoSansKR-FFB2.woff2") format("woff2");
   unicode-range: U+FFB2;
 }
+/* The theme gives headings a one-font stack (Tahoma) that drops the subset
+   fonts above, so a heading drew ﾲ, ॐ, ⬠, and the pinyin vowels from a
+   system fallback (a serif ﾲ in "Day of hectoday") and fell straight to the
+   browser default where Tahoma is missing (iOS). Inheriting the body stack
+   keeps Tahoma first for everything else, so headings look the same. */
+h1, h2, h3, h4, h5, h6, .h1, .h2, .h3, .h4, .h5, .h6 {
+  font-family: inherit;
+}
 /* The binary prefix symbols ㎅ ㎆ ㎇ (kibi, mebi, gibi; U+3385-3387, square
    kb, mb, gb) are East Asian Wide: every font that has them, CJK fallbacks
    included, draws them 1 em wide, twice the width of a monospace cell. This
@@ -190,7 +198,9 @@ code span.er {
    subsets (Bitstream Vera license), ʌ is the v glyph turned 180 degrees,
    with Verdana's x-height, like the Pinyin subsets above. mainfont in
    _quarto.yml lists the family; the mjx-utext rule covers \textsf{ʌ} in
-   equations, which MathJax draws from an inline sans-serif font stack. */
+   equations, which MathJax draws from an inline sans-serif font stack.
+   Baekil in the same rules draws ﾲ in equations (\textsf{piﾲ}, \text{doﾲ})
+   with the body text glyph instead of a serif system fallback. */
 @font-face {
   font-family: "Upsilonr";
   src: url("DejaVuSans-upsilonr.woff2") format("woff2");
@@ -204,10 +214,10 @@ code span.er {
   unicode-range: U+028C;
 }
 mjx-utext[variant*="sans-serif"] {
-  font-family: MJXZERO, Upsilonr, sans-serif !important;
+  font-family: MJXZERO, Upsilonr, Baekil, sans-serif !important;
 }
 mjx-utext[variant="normal"], mjx-utext[variant="bold"] {
-  font-family: MJXZERO, Upsilonr, serif !important;
+  font-family: MJXZERO, Upsilonr, Baekil, serif !important;
 }
 
 /* The om symbol ॐ (U+0950, Devanagari om) and the pent symbol ⬠ (U+2B20,
