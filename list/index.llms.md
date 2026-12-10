@@ -40,9 +40,9 @@ Introducing Declock, a timekeeping system that displays time in decimal days and
 
 |            |              |
 |------------|--------------|
-| Word Count | 10,688 words |
+| Word Count | 10,686 words |
 
-1796936211
+1796940035
 
 ![](../asset/1939ww2europe.svg)
 

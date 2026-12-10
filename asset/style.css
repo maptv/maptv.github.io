@@ -762,9 +762,39 @@ a.uri {
 }
 
 /* b25 digits (Dec hours) are Ogham letters; 0 is the Ogham space mark,
-   which Ogham fonts draw as a bare stem line. */
+   which Ogham fonts draw as a bare stem line. b6 digits are counting rods.
+   Both come from proportional fonts, so each glyph gets a fixed-width,
+   centered box to keep them monospaced; the widths fit the widest glyph of
+   each set (ᚅ ≈ 0.88em, 𝍮–𝍭 ≈ 0.72em). A monospace font comes first, as the
+   box's primary font, and the glyphs fall back to the fonts after it. With
+   that font and line-height 1.176 (20px at 17px), a box is exactly as tall
+   as a .mono digit's colored box and sits on the same baseline. */
+.ogham,
+.countingrod {
+  display: inline-block;
+  text-align: center;
+  line-height: 1.176;
+}
+
 .ogham {
-  font-family: "Noto Sans Ogham", "Segoe UI Historic", "Apple Symbols", Geneva, sans-serif;
+  width: 0.9em;
+  font-family: Menlo, Monaco, Consolas, "DejaVu Sans Mono", "Courier New", "Noto Sans Ogham", "Segoe UI Historic", "Apple Symbols", Geneva, monospace;
+}
+
+.countingrod {
+  width: 0.72em;
+  font-family: Menlo, Monaco, Consolas, "DejaVu Sans Mono", "Courier New", monospace;
+}
+
+/* Headings never take clicks, so a heading box that overlaps an input (e.g.
+   a range slider right above it) can't swallow them. Links and tooltips
+   inside headings stay clickable and hoverable. */
+h1, h2, h3, h4, h5, h6 {
+  pointer-events: none;
+}
+
+:is(h1, h2, h3, h4, h5, h6) :is(a, .tool) {
+  pointer-events: auto;
 }
 
 .raise {
