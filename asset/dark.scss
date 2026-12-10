@@ -46,11 +46,11 @@ svg.mermaid-js .marker, svg.flowchart .marker {
     stroke: none !important;
 }
 
-g#restdays.cluster rect {
+g.restdays.cluster rect {
     fill: darkblue !important;
 }
 
-g#workdays.cluster rect {
+g.workdays.cluster rect {
     fill: darkgreen !important;
 }
 
