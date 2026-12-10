@@ -1411,37 +1411,41 @@ hmsSidHsl = hmsB9b24[2] && textcolor(hmsB9b24[2], ({background: piecewiseColor(h
 // 1/24 seconds: 86400 per hour, 1440 per minute, 24 per second.
 oghamDigits = [" ", ..."ᚁᚂᚃᚄᚅᚆᚇᚈᚉᚊᚋᚌᚍᚎᚏᚐᚑᚒᚓᚔᚕᚖᚗᚘ"]
 rodDigits = ["𝍠", "𝍮", "𝍯", "𝍰", "𝍱", "𝍭"]
-oghamFonts = "'Noto Sans Ogham', 'Segoe UI Historic', 'Apple Symbols', Geneva, sans-serif"
-// The triplet below the counting rod table reads the heh, bem, and sis
-// inputs as UTC and adds the tzo selected beneath it (hmsTzo, in dd;
-// 1 dd = 216000 ticks), wrapping at 1 d (2160000 ticks).
-hmsZoneTick = (hmsTick + hmsTzo * 216000) % 2160000
+// The triplet below the counting rod table is the current tod in the Dec
+// time zone selected beneath it (hmsTzo, in dd; 1 dd = 9000 s). It ticks
+// once per Dec second (960 ms), which divides a day evenly, so each tick
+// lands on a whole second and the triplet needs no sid digit.
+hmsNow = Generators.observe(notify => {
+  let timer;
+  const step = () => {
+    notify(Date.now());
+    timer = setTimeout(step, 960 - Date.now() % 960);
+  };
+  step();
+  return () => clearTimeout(timer);
+})
+hmsZoneSec = (Math.floor((hmsNow % 864e5 + 864e5) % 864e5 / 960) + hmsTzo * 9000) % 90000
 hmsParts = ({
-  hour: Math.floor(hmsZoneTick / 86400),
-  minute: Math.floor(hmsZoneTick % 86400 / 1440),
-  second: Math.floor(hmsZoneTick % 1440 / 24),
-  sid: hmsZoneTick % 24,
+  hour: Math.floor(hmsZoneSec / 3600),
+  minute: Math.floor(hmsZoneSec % 3600 / 60),
+  second: hmsZoneSec % 60,
 })
 // The site's .mono stack (asset/style.css).
 hmsMonoFonts = "Baekil, FreeMonoSym, Menlo, Monaco, Consolas, monospace"
-hmsSpan = (text, frac, fontFamily = hmsMonoFonts) => textcolor(text, ({background: piecewiseColor(frac), fontFamily}))
+hmsSpan = (text, frac) => textcolor(text, ({background: piecewiseColor(frac), fontFamily: hmsMonoFonts}))
 decHmsHsl = () => {
-  const {hour, minute, second, sid} = hmsParts
+  const {hour, minute, second} = hmsParts
   return htl.html`<span class="nowrap">${[
-    hmsSpan(oghamDigits[hour], hour / 25, oghamFonts),
-    hmsSpan(rodDigits[Math.floor(minute / 10)] + minute % 10, minute / 60),
-    hmsSpan(rodDigits[Math.floor(second / 10)] + second % 10, second / 60),
-    sid ? hmsSpan(sid2b24(sid), sid / 24) : ""
+    hmsSpan(htl.html`<span class="ogham">${oghamDigits[hour]}</span>`, hour / 25),
+    hmsSpan(htl.html`<span class="countingrod">${rodDigits[Math.floor(minute / 10)]}</span>${minute % 10}`, minute / 60),
+    hmsSpan(htl.html`<span class="countingrod">${rodDigits[Math.floor(second / 10)]}</span>${second % 10}`, second / 60),
   ]}</span>`
 }
-// The same triplet as b10 numbers of h, m, and s; a sid remainder is
-// written as a fraction of a second (e.g. 30⁵⁄₂₄).
-hmsHourHsl = () => hmsSpan(hmsParts.hour, hmsParts.hour / 25)
-hmsMinuteHsl = () => hmsSpan(hmsParts.minute, hmsParts.minute / 60)
-hmsSecondHsl = () => {
-  const {second, sid} = hmsParts
-  return hmsSpan(sid ? htl.html`${second}<sup>${sid}</sup>⁄<sub>24</sub>` : second, (second + sid / 24) / 60)
-}
+// The same triplet as b10 numbers of h, m, and s, each zero padded to two
+// digits (the Dec form pads itself: a rod and a digit per part).
+hmsHourHsl = () => hmsSpan(String(hmsParts.hour).padStart(2, "0"), hmsParts.hour / 25)
+hmsMinuteHsl = () => hmsSpan(String(hmsParts.minute).padStart(2, "0"), hmsParts.minute / 60)
+hmsSecondHsl = () => hmsSpan(String(hmsParts.second).padStart(2, "0"), hmsParts.second / 60)
 leapTod = (zeroTime + leapCount / 86400) % 1
 leapDecidayTod = (leapTod * 10).toFixed(4)
 leapTodHsl = () => textcolor(leapDecidayTod, piecewiseColor(leapTod))
