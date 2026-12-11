@@ -6,7 +6,7 @@ description: >
   based on turns instead of radians or degrees.
 image: /asset/colorWheelCompass.svg
 url: https://maptv.github.io/dec
-decdate: 2026+283
+decdate: 2026+285
 path: /dec
 slug: dec
 aliases:
