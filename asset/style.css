@@ -825,3 +825,8 @@ h1, h2, h3, h4, h5, h6 {
   transform: scaleY(-1);
   display: inline-block;
 }
+
+.acuteexample {
+  display: inline-block;
+  transform: translateX(1px);
+}

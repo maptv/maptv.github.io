@@ -26,9 +26,9 @@ Introducing Decalendar, a solar calendar which measures time in years and days w
 
 |            |              |
 |------------|--------------|
-| Word Count | 53,818 words |
+| Word Count | 53,814 words |
 
-1796934796
+1796964833
 
 ![](../asset/daywide.svg)
 
@@ -40,9 +40,9 @@ Introducing Declock, a timekeeping system that displays time in decimal days and
 
 |            |              |
 |------------|--------------|
-| Word Count | 10,686 words |
+| Word Count | 10,702 words |
 
-1796940035
+1796963315
 
 ![](../asset/1939ww2europe.svg)
 
