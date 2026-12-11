@@ -10,7 +10,7 @@ Author
 
 Published
 
-2026+283
+2026+285
 
 Modified
 
@@ -82,7 +82,7 @@ The Equator is the midpoint of the [tropics](https://en.wikipedia.org/wiki/Tropi
 
 Enable the [“Grid” toggle input](#toggles) above [Table 1](#tbl-map) to see Latitudes [-2](https://en.wikipedia.org/wiki/72nd_parallel_south#:~:text=a%20circle%20of%20latitude%20that%20is%2072%20degrees%20south%20of%20the%20Earth's%20equatorial%20plane%20in%20the%20Antarctic) (-200 [mj](#mj)), [-1](https://en.wikipedia.org/wiki/36th_parallel_south#:~:text=a%20circle%20of%20latitude%20that%20is%2036%20degrees%20south%20of%20the%20Earth's%20equatorial%20plane) (-100 [mj](#mj)), [0](https://en.wikipedia.org/wiki/Equator#:~:text=the%20circle%20of%20latitude%20that%20divides%20Earth%20into%20the%20Northern%20and%20Southern%20hemispheres) (0 [mj](#mj)), [1](https://en.wikipedia.org/wiki/36th_parallel_north#:~:text=a%20circle%20of%20latitude%20that%20is%2036%20degrees%20north%20of%20the%20Earth's%20equatorial%20plane) (100 [mj](#mj)), and [2](https://en.wikipedia.org/wiki/72nd_parallel_north#:~:text=a%20circle%20of%20latitude%20that%20is%2072%20degrees%20north%20of%20the%20Earth's%20equatorial%20plane%2C%20in%20the%20Arctic) (200 [mj](#mj)) on the [map](#fig-distmap) above along with the ten major lines of longitude that divide the Earth🌎into the ten Dec time zones. In Dec, [Longitude 0](https://en.wikipedia.org/wiki/18th_meridian_west#:~:text=a%20line%20of%20longitude%20that%20extends%20from%20the%20North%20Pole%20across%20the%20Arctic%20Ocean%2C%20Greenland%2C%20Iceland%2C%20the%20Atlantic%20Ocean%2C%20the%20Canary%20Islands%2C%20the%20Southern%20Ocean%2C%20and%20Antarctica%20to%20the%20South%20Pole) (0 [mw](#mw)) serves as the [Prime Meridian](https://en.wikipedia.org/wiki/Prime_meridian#:~:text=an%20arbitrarily%2Dchosen%20meridian%20%28a%20line%20of%20longitude%29%20in%20a%20geographic%20coordinate%20system%20at%20which%20longitude%20is%20defined%20to%20be%200%C2%B0), [International Date Line](https://en.wikipedia.org/wiki/International_Date_Line#:~:text=the%20line%20between%20the%20South%20and%20North%20Poles%20that%20is%20the%20boundary%20between%20one%20calendar%20day%20and%20the%20next), the start of Zone 0, and the end of Zone 9.
 
-Like the ten major lines of longitude that separate them, the ten Dec time zones are numbered 0 to 9. The integer assigned to each time zone is its “time zone offset” ([tzo](#tzo)). Dec measures [tzo](#tzo) in single-digit, non-negative decidays ([dd](#dd)). The deci prefix means a tenth (10⁻¹). To find its corresponding [tzo](#tzo), we [floor](https://en.wikipedia.org/wiki/Floor_and_ceiling_functions#:~:text=the%20greatest%20integer%20less%20than%20or%20equal%20to%20x) the deciwěi ([dw](#dw)) longitude of a location: ⌊⌋ = .
+Like the ten major lines of longitude that separate them, the ten Dec time zones are numbered 0 to 9. The [integer](https://en.wikipedia.org/wiki/Integer#:~:text=the%20number%20zero%20(0)%2C%20a%20positive%20natural%20number%20%281%2C%202%2C%203%2C%20...%29%2C%20or%20the%20negation%20of%20a%20positive%20natural%20number%20%28%E2%88%921%2C%20%E2%88%922%2C%20%E2%88%923%2C%20...%29) assigned to each time zone is its “time zone offset” ([tzo](#tzo)). Dec measures [tzo](#tzo) in single-digit, non-negative decidays ([dd](#dd)). The deci prefix means a tenth (10⁻¹). To find its corresponding [tzo](#tzo), we [floor](https://en.wikipedia.org/wiki/Floor_and_ceiling_functions#:~:text=the%20greatest%20integer%20less%20than%20or%20equal%20to%20x) the deciwěi ([dw](#dw)) longitude of a location: ⌊⌋ = .
 
 Each Dec time zone is 0.1 [w](#w) wide and 0.5 [j](#j) long. While 1 [j](#j) is always about one (~1) [c](#c) long, the length of a [w](#w) [varies by latitude](https://en.wikipedia.org/wiki/Longitude#Length_of_a_degree_of_longitude:~:text=depends%20only%20on%20the%20radius%20of%20a%20circle%20of%20latitude). At the Equator, a [w](#w) is ~1 [c](#c) long. At the [North](https://en.wikipedia.org/wiki/North_Pole#:~:text=the%20point%20in%20the%20Northern%20Hemisphere%20where%20the%20Earth%27s%20axis%20of%20rotation%20meets%20its%20surface) (250 [mj](#mj)) or [South](https://en.wikipedia.org/wiki/South_Pole#:~:text=the%20point%20in%20the%20Southern%20Hemisphere%20where%20the%20Earth%27s%20axis%20of%20rotation%20meets%20its%20surface) (-250 [mj](#mj)) Pole, the length of a [w](#w) is zero. The approximate length in [c](#c) of a [w](#w) is the [cosine](https://en.wikipedia.org/wiki/Sine_and_cosine#:~:text=the%20ratio%20of%20the%20length%20of%20the%20adjacent%20leg%20to%20that%20of%20the%20hypotenuse) of its latitude, which Dec can calculate using turns, [radians](https://en.wikipedia.org/wiki/Radian#:~:text=the%20dimensionless%20unit%20of%20angle%20in%20the%20International%20System%20of%20Units), or [degrees](https://en.wikipedia.org/wiki/Degree_(angle)#:~:text=a%20unit%20of%20measurement%20of%20a%20plane%20angle%20in%20which%20one%20full%20rotation%20is%20assigned%20the%20value%20of%20360%20degrees): cos() = .
 
@@ -486,7 +486,7 @@ references:
   title: Dec Measurement System
   url: https://maptv.github.io/dec
   issued:
-    literal: 2026+283
+    literal: 2026+285
 ```
 
 Quarto configuration files, such as `_quarto.yml` and `_metadata.yml`, are written in yaml. Quarto input files, including Quarto markdown, [Jupyter](https://jupyter.org) notebook, [markdown](https://quarto.org/docs/authoring/markdown-basics), and specially formatted [script files](https://quarto.org/docs/computations/render-scripts), can start with a [yaml header](https://quarto.org/docs/authoring/front-matter.html). Therefore, we could put the metadata above directly into a Quarto configuration or input file rather than into a bibliography file.
@@ -504,7 +504,7 @@ As an alternative to yaml, I suggest the [BibTeX](https://en.wikipedia.org/wiki/
   author = "Martin Laptev",
   title = "Dec Measurement System",
   url = "https://maptv.github.io/dec",
-  year = 2026+283
+  year = 2026+285
 }
 ```
 
@@ -553,8 +553,8 @@ In alphabetical order below, you will find a list of the [Observable](https://ob
 - [b24](#base24): base24, 24 digits written as the lowercase Greek letters α to ω; counts sid after a number of seconds or heh after a UTC offset
 - [b25](#base25): base25, pentavigesimal, 25 digits written as Ogham letters; zero-based digits run from the Ogham space mark ( ) for 0 through ᚁ (Beith) for 1 to ᚘ (Ifin) for 24, and one-based digits put ᚙ (Eamhancholl) for 25 in place of the space mark; counts hours
 - [ﾲ](#hectoday): bǎi, a hundred turns; as a duration, a Dec season, 1 hectoday, 10 decadays, or one hundred days; ﾲ, the halfwidth Hangul letter pieup (U+FFB2), looks like a capital H with a line at the bottom; the inspiration for ﾲ is Baek-il (백일), the Korean celebration of the first 100 days of a baby’s life, whose first letter is pieup (ㅂ), and 百日宴 (bǎi rì yàn), the Chinese banquet for the same occasion
-  - [piﾲ](#positiveintegerhectoday): positive integer hectoday, ⌊pid ÷ 100⌋, 0 to 3
-  - [niﾲ](#negativeintegerhectoday): negative integer hectoday, ⌊nid ÷ 100⌋, -4 to -1
+  - [piﾲ](#positiveintegerhectoday): positive integer hectoday, ⌊pid / 100⌋, 0 to 3
+  - [niﾲ](#negativeintegerhectoday): negative integer hectoday, ⌊nid / 100⌋, -4 to -1
 - [c](#taur): taur, 𝜏*r*, 100000 kilozem, 40000 kilometers, nearly the circumference of the Earth, roughly the product of 𝜏 and the radius of the Earth, approximately the dividend of the surface area and the diameter of the Earth
   - [Gc](#gigataur): gigataur, a billion taur
   - [kc](#kilotaur): kilotaur, a thousand taur, 10⁸ kilozem
@@ -643,7 +643,7 @@ In alphabetical order below, you will find a list of the [Observable](https://ob
   - [bem](#birunianequinoctialminute): Birunian equinoctial minute, a sixtieth of a heh, a fourteen-hundred-fortieth of a day, 0.♄η millidays, 25/24 minutes, 60 SI seconds
 - [⬠](#pentaday): pentaday, a group of five days, half a decaday, a pent of days; symbolized by a pentagon (⬠), which has five sides
   - [⬠ox](#pentadayofxun): pentaday of xún, 0 for Dox 0 to 4 and 1 for Dox 5 to 9
-  - [⬠ob](#pentadayofbimester): pentaday of bimester, ⌊dob ÷ 5⌋, 0 to 11
+  - [⬠ob](#pentadayofbimester): pentaday of bimester, ⌊dob / 5⌋, 0 to 11
   - [⬠ir](#pentadayinterquintilerange): pentaday interquintile range, Do⬠ 1 to 3, the three days between two lim
   - [lim](#liminalinterconnectingmargin): liminal interconnecting margin, the pair of days between two ⬠ir, Do⬠ 4 and the following Do⬠ 0
 - [mip](#multiplicativeinversepair): multiplicative inverse pair, two units whose product is 1, such as b and p, d and q, or v and ʌ
@@ -653,7 +653,7 @@ In alphabetical order below, you will find a list of the [Observable](https://ob
 - [ॐ](#orthodromemeter): om, orthodrome meter, decazem, 10 zem, 4 SI meters, about a ten-millionth of an orthodrome
 - [p](#perbeat): perbeat, the inverse of a beat, 1/beat, once per beat, every beat, 100000 quotidie
   - [‰](#permilliday): per milliday, the inverse of a milliday, once per milliday, 1000 quotidie, a hundredth of a perbeat
-- [parmic](#parallaxmicroturn): parallax microturn, the distance at which 1 astronomical unit spans a microturn, 3.74 gigataur ÷ 𝜏, about 595.239 megataur or 2.51667 light years
+- [parmic](#parallaxmicroturn): parallax microturn, the distance at which 1 astronomical unit spans a microturn, 3.74 gigataur / 𝜏, about 595.239 megataur or 2.51667 light years
 - [q](#quotidie): quotidie, the inverse of a day, a hundred thousandth of a perbeat; the letter “q” in quotidie can be flipped vertically to produce the letter “d” in day
   - [kq](#kiloquotidie): kiloquotidie, a thousand quotidie, once per milliday, a hundredth of a perbeat
 - [r](#rose): compass rose, a full **r**otation along the horizon, 360 compass degrees
@@ -701,8 +701,8 @@ In alphabetical order below, you will find a list of the [Observable](https://ob
   - [hms](#hourminutesecond): hour minute second, a tod written as an hod, moh, and sisom triplet
   - [dsisa](#dailysisecondaggregate): daily SI second aggregate, SI seconds since midnight, tod × 86400
   - [hsisa](#hourlysisecondaggregate): hourly SI second aggregate, SI seconds since the top of the hour, dsisa −⌊ 3600
-  - [hod](#hourofday): hour of day in heh, ⌊dsisa ÷ 3600⌋, 0 to 23
-  - [moh](#minuteofhour): minute of hour in bem, ⌊hsisa ÷ 60⌋, 0 to 59
+  - [hod](#hourofday): hour of day in heh, ⌊dsisa / 3600⌋, 0 to 23
+  - [moh](#minuteofhour): minute of hour in bem, ⌊hsisa / 60⌋, 0 to 59
   - [sisom](#sisecondofminute): SI second of minute, ⌊hsisa −⌊ 60⌋, 0 to 59
   - [mod](#millidayofday): milliday of day, ⌊tod × 1000⌋, 0 to 999
   - [tom](#timeofmilliday): time of milliday, the part of a tod left after its mod, tod × 1000 −⌊ 1 millidays, 0 to under 100 beats
@@ -738,15 +738,15 @@ In alphabetical order below, you will find a list of the [Observable](https://ob
   - [mw](#milliwei): milliwěi, a thousandth of a wěi (纬), a thousandth of a parallel
   - [µw](#microwei): microwěi, a millionth of a wěi (纬), a millionth of a parallel
 - [x](#xun): xún (旬), decaday, a group of ten days, 2 pentadays, represented by x like the Roman numeral X
-  - [pix](#positiveintegerxun): positive integer xún, ⌊pid ÷ 10⌋, 0 to 36
-  - [nix](#negativeintegerxun): negative integer xún, ⌊nid ÷ 10⌋, -37 to -1
+  - [pix](#positiveintegerxun): positive integer xún, ⌊pid / 10⌋, 0 to 36
+  - [nix](#negativeintegerxun): negative integer xún, ⌊nid / 10⌋, -37 to -1
   - [mix](#mixedintegerxun): mixed integer xún, the first two digits of an niﾲ mid: a negative niﾲ digit under a vinculum followed by the xún elapsed in that hectoday, which together equal an nix, e.g. 2̄3 = -20 + 3 = -17
   - [xir](#xuninterdecilerange): xún interdecile range, Dox 1 to 8, the days between Dox 0 and 9
 - [y](#year): year
   - [my](#milliyear): milliyear, a thousandth of a year
   - [yoe](#yearofera): year of era, integer years since the Dec epoch
   - [eya](#epochalyearaggregate): epochal year aggregate, yoe + toy, years since the Dec epoch including the fraction of the current year
-  - [toy](#timeofyear): time of year, the fraction of the year that has elapsed, eya −⌊ 1, ada ÷ syl
+  - [toy](#timeofyear): time of year, the fraction of the year that has elapsed, eya −⌊ 1, ada / syl
   - [ymd](#yearmonthday): year month day, a Gregorian calendar date triplet
   - [syl](#solaryearlength): solar year length, 365 or 366 days, pid − nid
   - [lyl](#lunaryearlength): lunar year length, 354 or 355 days
@@ -755,7 +755,7 @@ In alphabetical order below, you will find a list of the [Observable](https://ob
   - [yoq](#yearofquadricentennial): year of quadricentennial, years since the start of the current quadricentennial, 0 to 399
   - [yot](#yearoftricennium): year of tricennium, lunar years since the start of the current 30-year lunar cycle, 0 to 29
   - [moy](#monthofyear): month of year, zero-based, Moy 0 is March
-  - [woy](#weekofyear): week of year, (boydow + bow) ÷ 7, 0 to 53, where boydow (beginning of year day of week) is the dow of Day 0
+  - [woy](#weekofyear): week of year, (boydow + bow) / 7, 0 to 53, where boydow (beginning of year day of week) is the dow of Day 0
   - [wom](#weekofmonth): week of month
 - [z](#zoneequatorialmeter): zem, zone equatorial meter, 4 decimeters, 16 inches
   - [kz²](#squarekilozem): square kilozem, a million square zem, 16 hectares, 1600 ares, 40 acres, 0.16 square kilometers, 0.0625 square miles

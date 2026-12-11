@@ -10,7 +10,7 @@ Author
 
 Published
 
-2026+242
+2026+285
 
 Modified
 
@@ -36,7 +36,7 @@ To rotate the globe🌐in the Earth🌏orbit diagram, drag the red circle horizo
 
 #### 1 Annual day aggregate (ada)
 
-The red line indicates a “day of year” ([doy](#doy)): , which identifies a day in a year like a [Gregorian calendar](https://en.wikipedia.org/wiki/Gregorian_calendar#:~:text=the%20calendar%20used%20in%20most%20parts%20of%20the%20world) month and “day of month” ([dom](#dom)). The red dot denotes a “time of day” ([tod](#tod)): , which specifies a point in a day like an “hour minute second” ([hms](#hms)) triplet. Together, a [doy](#doy) and [tod](#tod) can form an “annual day aggregate” ([ada](#ada)):  + ÷ 1000 = .
+The red line indicates a “day of year” ([doy](#doy)): , which identifies a day in a year like a [Gregorian calendar](https://en.wikipedia.org/wiki/Gregorian_calendar#:~:text=the%20calendar%20used%20in%20most%20parts%20of%20the%20world) month and “day of month” ([dom](#dom)). The red dot denotes a “time of day” ([tod](#tod)): , which specifies a point in a day like an “hour minute second” ([hms](#hms)) triplet. Together, a [doy](#doy) and [tod](#tod) can form an “annual day aggregate” ([ada](#ada)):  + / 1000 = .
 
 $$\begin{split}
 \text{doy} &= \lfloor\text{ada}\rfloor \\
@@ -44,7 +44,7 @@ $$\begin{split}
 \end{split}
 \tag{1}$$
 
-As their names suggest, [doy](#doy) and [ada](#ada) are measured in days. The [measurement unit](https://en.wikipedia.org/wiki/Unit_of_measurement#:~:text=a%20definite%20magnitude%20of%20a%20quantity) of a [tod](#tod) can be a day or a [submultiple](https://en.wikipedia.org/wiki/Multiple_%28mathematics%29#Submultiple:~:text=of%20%22a%20being-,a%20unit%20fraction,-of%20b%22%20) of a day with a metric prefix. By changing how a decimal [tod](#tod) is measured, we can shift its [decimal separator](https://en.wikipedia.org/wiki/Decimal_separator#:~:text=a%20symbol%20that%20separates%20the%20integer%20part%20from%20the%20fractional%20part%20of%20a%20number) or turn it into an integer. The [tod](#tod) along the y-axis of the area chart are integers because they have three digits and are measured in millidays ([md](#md)).
+As their names suggest, [doy](#doy) and [ada](#ada) are measured in days. The [measurement unit](https://en.wikipedia.org/wiki/Unit_of_measurement#:~:text=a%20definite%20magnitude%20of%20a%20quantity) of a [tod](#tod) can be a day or a [submultiple](https://en.wikipedia.org/wiki/Multiple_%28mathematics%29#Submultiple:~:text=of%20%22a%20being-,a%20unit%20fraction,-of%20b%22%20) of a day with a metric prefix. By changing how a decimal [tod](#tod) is measured, we can shift its [decimal separator](https://en.wikipedia.org/wiki/Decimal_separator#:~:text=a%20symbol%20that%20separates%20the%20integer%20part%20from%20the%20fractional%20part%20of%20a%20number) or turn it into an [integer](https://en.wikipedia.org/wiki/Integer#:~:text=the%20number%20zero%20(0)%2C%20a%20positive%20natural%20number%20%281%2C%202%2C%203%2C%20...%29%2C%20or%20the%20negation%20of%20a%20positive%20natural%20number%20%28%E2%88%921%2C%20%E2%88%922%2C%20%E2%88%923%2C%20...%29). The [tod](#tod) along the y-axis of the area chart are integers because they have three digits and are measured in millidays.
 
 #### 2 Epochal day aggregate (eda)
 
@@ -57,31 +57,25 @@ $$\begin{split}
 &= \text{eda} \mathbin{-\mkern-3.5mu\raise{0.073em}{\scriptstyle\lfloor}} 1
 \end{split} \tag{3}$$
 
-##### UNIX time equation
-
-Similarly, [UNIX time](https://en.wikipedia.org/wiki/Unix_time#:~:text=the%20number%20of%20non%2Dleap%20seconds%20that%20have%20elapsed%20since%2000%3A00%3A00%20UTC%20on%201%C2%A0January%201970%2C%20the%20Unix%20epoch) tallies the seconds since the [UNIX epoch](https://en.wikipedia.org/wiki/Unix_time#:~:text=00%3A00%3A00%20UTC%20on%201%C2%A0January%201970), which is exactly 719468 days after the Dec epoch. To get the [tod](#tod) in Zone 0, the Dec time zone that is in between the two leftmost vertical lines on the map, we can divide UNIX time by the [number of seconds in a day](https://en.wikipedia.org/wiki/Day#:~:text=average%2C%20this%20is-,24%20hours%20(86%2C400%20seconds),-.%20As%20a%20day) and then keep the remainder after dividing the resulting days by 1 as in [Equation 4](#eq-unixtod).
-
-$$\text{tod} = \text{unix} \div 86400 \mathbin{-\mkern-3.5mu\raise{0.073em}{\scriptstyle\lfloor}} 1 \tag{4}$$
-
 ##### Julian date equation
 
-[Julian dates](https://en.wikipedia.org/wiki/Julian_day#:~:text=the%20Julian%20day%20number%20plus%20the%20fraction%20of%20a%20day%20since%20the%20preceding%20noon) track the days since the beginning of the [Julian period](https://en.wikipedia.org/wiki/Julian_day#:~:text=a%20chronological%20interval%20of%207980%C2%A0years%2C%20derived%20from%20three%20multi%2Dyear%20cycles:%20the%20Indiction%2C%20Solar%2C%20and%20Lunar%20cycles) and thus are akin to [eda](#eda). We can produce a Zone 5 [tod](#tod) from a [Julian date](https://en.wikipedia.org/wiki/Julian_day#:~:text=the%20Julian%20day%20number%20plus%20the%20fraction%20of%20a%20day%20since%20the%20preceding%20noon) simply by keeping the remainder after dividing by one. If we want a Zone 0 [tod](#tod) instead, we should add 5 decidays to the Julian date, divide the sum by one, and then keep the remainder as in [Equation 5](#eq-juliantod) below.
+Similarly, [Julian dates](https://en.wikipedia.org/wiki/Julian_day#:~:text=the%20Julian%20day%20number%20plus%20the%20fraction%20of%20a%20day%20since%20the%20preceding%20noon) track the number of days that have gone by since the beginning of the [Julian period](https://en.wikipedia.org/wiki/Julian_day#:~:text=a%20chronological%20interval%20of%207980%C2%A0years%2C%20derived%20from%20three%20multi%2Dyear%20cycles:%20the%20Indiction%2C%20Solar%2C%20and%20Lunar%20cycles). We can produce a Zone 5 [tod](#tod) from a [Julian date](https://en.wikipedia.org/wiki/Julian_day#:~:text=the%20Julian%20day%20number%20plus%20the%20fraction%20of%20a%20day%20since%20the%20preceding%20noon) simply by keeping the remainder after dividing by one. If we want a Zone 0 [tod](#tod) instead, we should add 5 decidays to the Julian date, divide the sum by one, and then keep the remainder, as in [Equation 4](#eq-juliantod) below.
 
-$$\text{tod} = (\text{julian} + 0.5) \mathbin{-\mkern-3.5mu\raise{0.073em}{\scriptstyle\lfloor}} 1 \tag{5}$$
+$$\text{tod} = (\text{julian} + 0.5) \mathbin{-\mkern-3.5mu\raise{0.073em}{\scriptstyle\lfloor}} 1 \tag{4}$$
+
+##### UNIX time equation
+
+[UNIX time](https://en.wikipedia.org/wiki/Unix_time#:~:text=the%20number%20of%20non%2Dleap%20seconds%20that%20have%20elapsed%20since%2000%3A00%3A00%20UTC%20on%201%C2%A0January%201970%2C%20the%20Unix%20epoch) counts [International System of Units](https://en.wikipedia.org/wiki/International_System_of_Units#:~:text=the%20world%27s%20most%20widely%20used%20system%20of%20measurement) ([SI](https://maptv.github.io/dec/time/#si)) seconds ([sis](#sis)) since the [UNIX epoch](https://en.wikipedia.org/wiki/Unix_time#:~:text=00%3A00%3A00%20UTC%20on%201%C2%A0January%201970). Dec [seconds](https://en.wikipedia.org/wiki/Second#:~:text=a%20unit%20of%20time%20derived%20from%20the%20division%20of%20the%20day) ([s](#s)) are 4% shorter than [sis](#sis) and the Dec epoch is exactly [719468](https://howardhinnant.github.io/date_algorithms.html#civil_from_days:~:text=I%27ve%20also%20subtracted-,719468,-from%20this%20final) days before the UNIX epoch. To get the [tod](#tod) in Zone 0, we can divide UNIX time by the [number of sis in one day](https://en.wikipedia.org/wiki/Day#:~:text=average%2C%20this%20is-,24%20hours%20(86%2C400%20seconds),-.%20As%20a%20day) to convert from sis to days, divide by one, and then keep the remainder, as in [Equation 5](#eq-unixtod) below.
+
+$$\text{tod} = \text{unix} / 86400 \mathbin{-\mkern-3.5mu\raise{0.073em}{\scriptstyle\lfloor}} 1 \tag{5}$$
 
 #### 3 Hour minute second (hms)
 
-In Dec, there are 10 decidays ([dd](#dd)), 25 [hours](https://en.wikipedia.org/wiki/Hour#:~:text=contemporarily%20as%20exactly-,3%2C600%20seconds,-.%20There%20are%2060) ([h](#h)), 1000 millidays ([md](#md)), 1500 [minutes](https://en.wikipedia.org/wiki/Minute#:~:text=a%20unit%20of%20time%20defined%20as%20equal%20to%2060%20seconds) ([m](#m)), 90000 [seconds](https://en.wikipedia.org/wiki/Second#:~:text=a%20unit%20of%20time%20derived%20from%20the%20division%20of%20the%20day) ([s](#s)), or 100000 centimillidays ([cmd](#cmd)) in 1 day ([d](#d)). Whereas [eda](#eda), UNIX times, and Julian dates are each like a date and a time combined into one number, an [hms](https://maptv.github.io/dec/time/#hms) triplet is like a [tod](#tod) that is split into three numbers. [Equation 6](#eq-dechms) below converts the three components of an [hms](#hms) triplet into fractional days and combines them into [tod](#tod).
-
-In Dec, an [hms](https://maptv.github.io/dec/time/#hms) triplet consists of an “[h](#h) of day” (hod), a “[m](#m) of hour” (moh), and a [s](#s) of “minute” (som) are used for b [h](#h), [m](#m), [s](#s)
-
-Whereas a [UTC](https://maptv.github.io/dec/time/#utc) [hms](https://maptv.github.io/dec/time/#hms) triplet consists of a Hipparchian equinoctial hour (heh), [Birunia](https://en.wikipedia.org/wiki/Al-Biruni)n equinoctial minute (bem), and [International System of Units](https://en.wikipedia.org/wiki/International_System_of_Units#:~:text=the%20world%27s%20most%20widely%20used%20system%20of%20measurement) ([SI](https://maptv.github.io/dec/time/#si)) second ([sis](https://maptv.github.io/dec/time/#sis)): tod = heh/24 + bem/1440 + sis/86400, a Dec hms triplet comprises an hour (h), minute (m), and second (s): tod = h/25 + m/1500 + s/90000.
-
-an hms triplet comprises an hour (h), minute (m), and second (s): tod = h/25 + m/1500 + s/90000. Outside of Dec, an hms triplet consists of a Hipparchian equinoctial hour (heh), Birunian equinoctial minute (bem), and International System of Units (SI) second (sis): tod = heh/24 + bem/1440 + sis/86400,
-
-Equations [6](#eq-dechms) and [7](#eq-utchms) below both create a [tod](#tod) by summing the three components of an [hms](#hms) triplet after transforming them into fractional days. [Equation 6](#eq-dechms) is for Dec [hms](#hms) triplets and [Equation 7](#eq-utchms) is for [Coordinated Universal Time](https://en.wikipedia.org/wiki/Coordinated_Universal_Time#:~:text=the%20primary%20time%20standard%20globally%20used%20to%20regulate%20clocks%20and%20time) ([UTC](#utc)) [hms](#hms) triplets. The [computer programming](https://en.wikipedia.org/wiki/Computer_programming#:~:text=the%20composition%20of%20sequences%20of%20instructions%2C%20called%20programs%2C%20that%20computers%20can%20follow%20to%20perform%20tasks) [code](https://en.wikipedia.org/wiki/Source_code#:~:text=human%20readable%20plain%20text%20that%20eventually%20results%20in%20controlling%20the%20behavior%20of%20a%20computer) in the [tabset panel](https://quarto.org/docs/interactive/layout.html#tabset-panel) below obtains [tod](#tod) using Equations [4](#eq-unixtod) and [7](#eq-utchms).
+Whereas [eda](#eda), UNIX times, and Julian dates are each like a date and a time combined into one number, an [hms](https://maptv.github.io/dec/time/#hms) triplet is like a [tod](#tod) that is split into three numbers. In Dec, there are 10 decidays ([dd](#dd)), 25 [hours](https://en.wikipedia.org/wiki/Hour#:~:text=contemporarily%20as%20exactly-,3%2C600%20seconds,-.%20There%20are%2060) ([h](#h)), 1000 millidays ([md](#md)), 1500 [minutes](https://en.wikipedia.org/wiki/Minute#:~:text=a%20unit%20of%20time%20defined%20as%20equal%20to%2060%20seconds) ([m](#m)), 90000 [seconds](https://en.wikipedia.org/wiki/Second#:~:text=a%20unit%20of%20time%20derived%20from%20the%20division%20of%20the%20day) ([s](#s)), or 100000 centimillidays ([cmd](#cmd)) in 1 day ([d](#d)). [Equation 6](#eq-dechms) below combines [h](#h), [m](#m), and [s](#s) into a [tod](#tod).
 
 $$\text{tod} = \dfrac{\text{h}}{25} + \dfrac{\text{m}}{1500} + \dfrac{\text{s}}{90000} \tag{6}$$
+
+Equations [6](#eq-dechms) and [7](#eq-utchms) below both create a [tod](#tod) by summing the three components of an [hms](#hms) triplet after transforming them into fractional days. [Equation 6](#eq-dechms) is for Dec [hms](#hms) triplets and [Equation 7](#eq-utchms) is for [Coordinated Universal Time](https://en.wikipedia.org/wiki/Coordinated_Universal_Time#:~:text=the%20primary%20time%20standard%20globally%20used%20to%20regulate%20clocks%20and%20time) ([UTC](#utc)) [hms](#hms) triplets. The [computer programming](https://en.wikipedia.org/wiki/Computer_programming#:~:text=the%20composition%20of%20sequences%20of%20instructions%2C%20called%20programs%2C%20that%20computers%20can%20follow%20to%20perform%20tasks) [code](https://en.wikipedia.org/wiki/Source_code#:~:text=human%20readable%20plain%20text%20that%20eventually%20results%20in%20controlling%20the%20behavior%20of%20a%20computer) in the [tabset panel](https://quarto.org/docs/interactive/layout.html#tabset-panel) below obtains [tod](#tod) using Equations [5](#eq-unixtod) and [7](#eq-utchms).
 
 $$\text{tod} = \dfrac{\text{heh}}{24} + \dfrac{\text{bem}}{1440} + \dfrac{\text{sis}}{86400} \tag{7}$$
 
@@ -168,8 +162,8 @@ $$\begin{split}
 & = \text{unix} \mathbin{-\mkern-3.5mu\raise{0.073em}{\scriptstyle\lfloor}}  86400
 \end{split}
 \tag{8}$$ $$\text{hsisa} = \text{dsisa} \mathbin{-\mkern-3.5mu\raise{0.073em}{\scriptstyle\lfloor}}  3600
-\tag{9}$$ $$\text{hod} = \lfloor \text{dsisa} \div 3600 \rfloor
-\tag{10}$$ $$\text{moh} = \lfloor \text{hsisa} \div 60 \rfloor
+\tag{9}$$ $$\text{hod} = \lfloor \text{dsisa} / 3600 \rfloor
+\tag{10}$$ $$\text{moh} = \lfloor \text{hsisa} / 60 \rfloor
 \tag{11}$$ $$\text{sisom} = \lfloor \text{hsisa} \mathbin{-\mkern-3.5mu\raise{0.073em}{\scriptstyle\lfloor}}  60 \rfloor
 \tag{12}$$
 
@@ -229,11 +223,11 @@ The [Global Positioning System](https://en.wikipedia.org/wiki/Global_Positioning
 
 On or before the deadline to abolish leap seconds, the tolerance for disagreement between [UTC](#utc) and [Universal Time](https://en.wikipedia.org/wiki/Universal_Time#Versions:~:text=a%20time%20standard%20based%20on%20Earth%27s%20rotation) ([UT](#ut)) will increase from [0.9375 seconds](https://en.wikipedia.org/wiki/Leap_second#:~:text=a%20maximum%20permitted%20variance%20of%20%C2%B10.9%20seconds) ([s](#s)) to [3750](https://www.bipm.org/en/cgpm-2026/resolution-5#:~:text=UTC%7C%20will%20be-,3%C2%A0600%C2%A0seconds,-(1%C2%A0hour)%2C%20ensuring) [s](#s). Since 1972+122, only [27](https://en.wikipedia.org/wiki/Leap_second#:~:text=27%20leap%20seconds%20have%20been%20added%20to%20UTC) leap seconds have been inserted, which is 0.75% of 3750 [s](#s), and at this rate it will take over five millennia for the disparity between [UT](#ut) and [UTC](#utc) to reach 3750 [s](#s).
 
-Instead of leap seconds, Dec matches [UT](#ut) using a “[universal time](https://en.wikipedia.org/wiki/Universal_Time#:~:text=a%20time%20standard%20based%20on%20Earth%27s%20rotation) [offset](https://en.wikipedia.org/wiki/UTC_offset#:~:text=the%20difference%20in%20hours%20and%20minutes%20between%20Coordinated%20Universal%20Time%20(UTC)%20and%20the%20standard%20time%20at%20a%20particular%20place)” ([uto](#uto)). With the [leap second insertion dates](https://en.wikipedia.org/wiki/Leap_second#:~:text=Announced%20leap%20seconds%20to%20date) provided by the [International Earth Rotation and Reference Systems Service](https://en.wikipedia.org/wiki/International_Earth_Rotation_and_Reference_Systems_Service#:~:text=the%20body%20responsible%20for%20maintaining%20global%20time%20and%20reference%20frame%20standards), we can approximate the [uto](#uto) that yields [UT](#ut) when added to the Zone 0 [tod](#tod) on the [Dec date](../../dec/date) chosen by the [range](https://observablehq.com/framework/inputs/range)🎚️inputs below: ÷ 8640 = ÷ 90000 = .
+Instead of leap seconds, Dec matches [UT](#ut) using a “[universal time](https://en.wikipedia.org/wiki/Universal_Time#:~:text=a%20time%20standard%20based%20on%20Earth%27s%20rotation) [offset](https://en.wikipedia.org/wiki/UTC_offset#:~:text=the%20difference%20in%20hours%20and%20minutes%20between%20Coordinated%20Universal%20Time%20(UTC)%20and%20the%20standard%20time%20at%20a%20particular%20place)” ([uto](#uto)). With the [leap second insertion dates](https://en.wikipedia.org/wiki/Leap_second#:~:text=Announced%20leap%20seconds%20to%20date) provided by the [International Earth Rotation and Reference Systems Service](https://en.wikipedia.org/wiki/International_Earth_Rotation_and_Reference_Systems_Service#:~:text=the%20body%20responsible%20for%20maintaining%20global%20time%20and%20reference%20frame%20standards), we can approximate the [uto](#uto) that yields [UT](#ut) when added to the Zone 0 [tod](#tod) on the [Dec date](../../dec/date) chosen by the [range](https://observablehq.com/framework/inputs/range)🎚️inputs below: / 8640 = / 90000 = .
 
 #### 5 Second interval difference (sid)
 
-The equation above divides leap seconds by the number of [sis](#sis) or deciseconds ([ds](#ds)) in a deciday ([dd](#dd)): 8640 [sis](#sis) = 90000 [ds](#ds) = 1 [dd](#dd). To avoid [repeating decimals](https://en.wikipedia.org/wiki/Repeating_decimal#:~:text=the%20same%20sequence%20of%20digits%20is%20repeated%20forever) when turning [sis](#sis) into [ds](#ds), we can display the result as a fraction such as or put a Dec [quadravigesimal](https://en.wikipedia.org/wiki/List_of_numeral_systems#:~:text=24-,Quadravigesimal,-%5B48%5D) (base24) digit in place of the ones digit and decimal part of the [ds](#ds): = × 10 + ÷ 2.4.
+The equation above divides leap seconds by the number of [sis](#sis) or deciseconds ([ds](#ds)) in a deciday ([dd](#dd)): 8640 [sis](#sis) = 90000 [ds](#ds) = 1 [dd](#dd). To avoid [repeating decimals](https://en.wikipedia.org/wiki/Repeating_decimal#:~:text=the%20same%20sequence%20of%20digits%20is%20repeated%20forever) when turning [sis](#sis) into [ds](#ds), we can display the result as a fraction such as or put a Dec [quadravigesimal](https://en.wikipedia.org/wiki/List_of_numeral_systems#:~:text=24-,Quadravigesimal,-%5B48%5D) (base24) digit in place of the ones digit and decimal part of the [ds](#ds): = × 10 + / 2.4.
 
 Known as a “second interval difference” ([sid](#sid)), the base24 ([b24](#b24)) character at the end of is a letter of the [Greek alphabet](https://en.wikipedia.org/wiki/Greek_alphabet#:~:text=the%20writing%20system%20used%20for%20the%20Greek%20language). To display [sis](#sis) in [ds](#ds), we can concatenate the integer part of the [s](#s) we obtain from [Equation 13](#eq-sis) with the [b24](#b24) representation of the [sid](#sid) we get from [Equation 14](#eq-sid). The table beneath these equations lists [base10](https://en.wikipedia.org/wiki/Decimal#:~:text=a%20numeral%20system%20that%20uses%20ten%20as%20its%20radix%20%28base%29) ([b10](#b10)) and [b24](#b24) equivalents.
 
@@ -323,9 +317,9 @@ Whereas [b24](#b24) is like glue that allows us to combine [s](#s) and [sid](#si
 
 Table 2
 
-A [tod](#tod) with four [b10](#b10) digits, one [b9](#b9), and one [b24](#b24) digit can match the time represented by any [hms](#hms) triplet, because the product of the bases of its digits is evenly divisible by the number of [sis](#sis) in a day: 10000 × 9 × 24 ÷ 86400 = 2160000 ÷ 86400 = 25. For [hod](#hod), one [b24](#b24) digit is sufficient. The [hms](#hms) triplet selected by the range inputs below corresponds to [Hod](#hod) and [Tod](#tod) .
+A [tod](#tod) with four [b10](#b10) digits, one [b9](#b9), and one [b24](#b24) digit can match the time represented by any [hms](#hms) triplet, because the product of the bases of its digits is evenly divisible by the number of [sis](#sis) in a day: 10000 × 9 × 24 / 86400 = 2160000 / 86400 = 25. For [hod](#hod), one [b24](#b24) digit is sufficient. The [hms](#hms) triplet selected by the range inputs below corresponds to [Hod](#hod) and [Tod](#tod) .
 
-In [Table 3](#tbl-time) below, the quotidie ([q](#q)) column shows how many multiples of the unit in each row can fit into one day and the [md](#md) column uses endings called Dec terminators to transform the fraction of a day that each unit represents from a repeating decimal into a [terminating decimal](https://en.wikipedia.org/wiki/Repeating_decimal#:~:text=a%20finite%20number%20of%20nonzero%20digits). The [b9](#b9) digit in the terminators in [Table 3](#tbl-time) represents 6 decaseconds ([Ds](#decasec)): 6 ÷ 9 = 0.♄.
+In [Table 3](#tbl-time) below, the quotidie ([q](#q)) column shows how many multiples of the unit in each row can fit into one day and the [md](#md) column uses endings called Dec terminators to transform the fraction of a day that each unit represents from a repeating decimal into a [terminating decimal](https://en.wikipedia.org/wiki/Repeating_decimal#:~:text=a%20finite%20number%20of%20nonzero%20digits). The [b9](#b9) digit in the terminators in [Table 3](#tbl-time) represents 6 decaseconds ([Ds](#decasec)): 6 / 9 = 0.♄.
 
 | Time units  | [q](#q) | [md](#md) |
 |-------------|--------:|:----------|
@@ -392,7 +386,7 @@ Table 5
 
 Since the place value of each digit is the place value of the digit to its left divided by its own base, a hour minute second is a [tod](#tod) written with one [b25](#b25), two [b6](#b6), and two [b10](#b10) digits, plus one [b24](#b24) [sid](#sid) digit when it does not land on a whole [s](#s). When expressed as a Dec [hms](#hms) triplet, the current [tod](#tod) in the Dec time zone selected by the “Offset” range input below is or .
 
-Rather than use a terminator as in [Table 3](#tbl-time), Dec expresses one [heh](#heh) in [dd](#dd) as a single [b24](#b24) digit: 0.41♄ = β. If we add β [dd](#dd) to the Zone 0 [tod](#tod), we get the [tod](#tod) associated with the [UTC+1 offset](https://en.wikipedia.org/wiki/UTC%2B01:00#:~:text=a%20time%20offset%20from%20UTC%20of%20%2B01%3A00): 0. + β ÷ 10 = 0.. Currently, the Zone 0 Dec time is −0 and the UTC+1 Dec time is −β. Dec times consist of a [tod](#tod), a minus sign (−), and an offset.
+Rather than use a terminator as in [Table 3](#tbl-time), Dec expresses one [heh](#heh) in [dd](#dd) as a single [b24](#b24) digit: 0.41♄ = β. If we add β [dd](#dd) to the Zone 0 [tod](#tod), we get the [tod](#tod) associated with the [UTC+1 offset](https://en.wikipedia.org/wiki/UTC%2B01:00#:~:text=a%20time%20offset%20from%20UTC%20of%20%2B01%3A00): 0. + β / 10 = 0.. Currently, the Zone 0 Dec time is −0 and the UTC+1 Dec time is −β. Dec times consist of a [tod](#tod), a minus sign (−), and an offset.
 
 #### 6 Coordinated Universal Time
 
@@ -422,7 +416,7 @@ Adding one day to the [doy](#doy) has no effect on the [tod](#tod), but it incre
 
 #### 8 Time zone offset (tzo)
 
-In Dec, “time zone offsets” ([tzo](#tzo)) are derived solely from longitude. Dec measures [longitude](https://en.wikipedia.org/wiki/Longitude#:~:text=denoted%20by%20the%20Greek%20letter%20lambda) in [wěi](https://en.wiktionary.org/wiki/%E7%B7%AF#:~:text=(geography)-,latitude,-coordinate%20terms%C2%A0%E2%96%B2) ([w](#w)), arcbeats ([a](#a)), or submultiples thereof. If we travel East or West until we reach our starting point, we will cover 1 [w](#w) or 100000 (10⁵) [a](#a). A [tzo](#tzo) is essentially a deciwěi ([dw](#dw)) longitude that became a single-digit [b10](#b10) integer via [truncation](https://en.wikipedia.org/wiki/Truncation#Truncation_and_floor_function:~:text=truncation%20is%20limiting%20the%20number%20of%20digits%20right%20of%20the%20decimal%20point) or [flooring](https://en.wikipedia.org/wiki/Floor_and_ceiling_functions#:~:text=takes%20as%20input%20a%20real%20number%20x%2C%20and%20gives%20as%20output%20the%20greatest%20integer%20less%20than%20or%20equal%20to%20x): ⌊ ÷ 100⌋ = .
+In Dec, “time zone offsets” ([tzo](#tzo)) are derived solely from longitude. Dec measures [longitude](https://en.wikipedia.org/wiki/Longitude#:~:text=denoted%20by%20the%20Greek%20letter%20lambda) in [wěi](https://en.wiktionary.org/wiki/%E7%B7%AF#:~:text=(geography)-,latitude,-coordinate%20terms%C2%A0%E2%96%B2) ([w](#w)), arcbeats ([a](#a)), or submultiples thereof. If we travel East or West until we reach our starting point, we will cover 1 [w](#w) or 100000 (10⁵) [a](#a). A [tzo](#tzo) is essentially a deciwěi ([dw](#dw)) longitude that became a single-digit [b10](#b10) integer via [truncation](https://en.wikipedia.org/wiki/Truncation#Truncation_and_floor_function:~:text=truncation%20is%20limiting%20the%20number%20of%20digits%20right%20of%20the%20decimal%20point) or [flooring](https://en.wikipedia.org/wiki/Floor_and_ceiling_functions#:~:text=takes%20as%20input%20a%20real%20number%20x%2C%20and%20gives%20as%20output%20the%20greatest%20integer%20less%20than%20or%20equal%20to%20x): ⌊ / 100⌋ = .
 
 The range input above selects a milliwěi ([mw](#mw)) longitude and the [interval](https://observablehq.com/@mootari/range-slider) input beneath it determines the start and end of “[daylight saving time](https://en.wikipedia.org/wiki/Daylight_saving_time#:~:text=the%20practice%20of%20advancing%20clocks)” ([dst](#dst)) by selecting the “[dst](#dst) initiation [doy](#doy)” ([did](#did)), which is the last [doy](#doy) before [dst](#dst), and the “[dst](#dst) expiration [doy](#doy)” ([ded](#ded)), which is the first [doy](#doy) after [dst](#dst). Dec represents [dst](#dst) by appending a minus sign, and [square brackets](https://en.wikipedia.org/wiki/Iverson_bracket#:~:text=is%20defined%20to%20take%20the%20value%201%20for%20the%20values%20of%20the%20variables%20for%20which%20the%20statement%20is%20true%2C%20and%20takes%20the%20value%200%20otherwise) that contain an [inequality](https://en.wikipedia.org/wiki/Inequality_%28mathematics%29#:~:text=a%20non%2Dequal%20comparison%20between%20two%20numbers%20or%20other%20mathematical%20expressions) to an a [tzo](#tzo), : [tzo](#tzo)−\[[did](#did)\<[doy](#doy)\<[ded](#ded)\].
 
@@ -472,13 +466,13 @@ Dec uses [currency](https://en.wikipedia.org/wiki/Currency#:~:text=a%20standardi
 
 Outside of Dec, longitudes are often provided in [Greenwich](https://en.wikipedia.org/wiki/Prime_meridian_&28Greenwich&29#:~:text=a%20geographical%20reference%20line%20that%20passes%20through%20the%20Royal%20Observatory%2C%20Greenwich%2C%20in%20London%2C%20England) [degrees](https://en.wikipedia.org/wiki/Degree_%28angle%29#:~:text=a%20unit%20of%20measurement%20of%20a%20plane%20angle%20in%20which%20one%20full%20rotation%20is%20assigned%20the%20value%20of%20360%20degrees) ([g°](#gdeg)). [Equation 16](#eq-deg2wei) converts [g°](#gdeg) to [w](#w) and [Equation 17](#eq-wei2deg) does the opposite. To obtain a [sto](#sto), we can pass [w](#w) to [Equation 18](#eq-wei2sto) or [g°](#gdeg) to [Equation 19](#eq-deg2sto) below. As shown in [Equation 20](#eq-mst) below, we can sum an [sto](#sto) with the Zone 0 [tod](#tod) to get a yearly average of solar time called “[mean solar time](https://en.wikipedia.org/wiki/Solar_time#Mean_solar_time:~:text=it%20follows%20an%20imaginary%20%22mean%20Sun%22%20that%20moves%20along%20the%20celestial%20equator%20at%20a%20constant%20rate%20that%20matches%20the%20real%20Sun%27s%20average%20rate%20over%20the%20year)” ([mst](#mst)).
 
-$$\text{w} = (\text{g}^\circ + 378) \div 360 \mathbin{-\mkern-3.5mu\raise{0.073em}{\scriptstyle\lfloor}} 1 \tag{16}$$
+$$\text{w} = (\text{g}^\circ + 378) / 360 \mathbin{-\mkern-3.5mu\raise{0.073em}{\scriptstyle\lfloor}} 1 \tag{16}$$
 
 $$\text{g}^\circ = (\text{w} + 0.45) \mathbin{-\mkern-3.5mu\raise{0.073em}{\scriptstyle\lfloor}} 1 \times 360 - 180 \tag{17}$$
 
 $$\text{sto} = (0.95 + \text{w}) \mathbin{-\mkern-3.5mu\raise{0.073em}{\scriptstyle\lfloor}} 1 \tag{18}$$
 
-$$\text{sto} = (\text{g}^\circ + 360) \div 360 \mathbin{-\mkern-3.5mu\raise{0.073em}{\scriptstyle\lfloor}} 1 \tag{19}$$
+$$\text{sto} = (\text{g}^\circ + 360) / 360 \mathbin{-\mkern-3.5mu\raise{0.073em}{\scriptstyle\lfloor}} 1 \tag{19}$$
 
 $$\text{mst} = (\text{tod} + \text{sto}) \mathbin{-\mkern-3.5mu\raise{0.073em}{\scriptstyle\lfloor}} 1 \tag{20}$$
 
@@ -492,7 +486,7 @@ To obtain a [toy](#toy), we divide an [ada](#ada) by a “solar year length” (
 
 $$\text{ast} = (0.95 + \text{tod} + \text{w} +  \text{eot}) \mathbin{-\mkern-3.5mu\raise{0.073em}{\scriptstyle\lfloor}} 1 \tag{21}$$
 
-$$\text{toy} = \text{ada} \div \text{syl} \tag{22}$$
+$$\text{toy} = \text{ada} / \text{syl} \tag{22}$$
 
 $$\text{syl} = \text{leap} + 365 \tag{23}$$
 
@@ -884,11 +878,11 @@ A [tod](#tod) can be either a “positive interval [tod](#tod)” ([pit](#pit)) 
 
 Similarly, a [doy](#doy) can be either a “positive integer [doy](#doy)” ([pid](#pid)) that counts up the days since the “beginning of year” ([boy](#boy)) or a “negative integer [doy](#doy)” ([nid](#nid)) that counts down the days until the “end of year” ([eoy](#eoy)) and an [ada](#ada) can be either a “positive interval [ada](#ada)” ([pia](#pia)) that joins a [pid](#pid) and [pit](#pit) or a “negative interval [ada](#ada)” ([nia](#nia)) that links a [nid](#nid) and [nit](#nit): [nia](#nia) = [nid](#nid) + [nit](#nit) = [pia](#pia) − [eoy](#eoy).
 
-When a [doy](#doy) and a [tod](#tod) are in the same equation, we multiply the [tod](#tod) by a conversion factor or divide it by an inverse conversion factor so that its measurement unit matches that of the [doy](#doy): =  + ÷ 10⁵ =  + ÷ 10⁵. If the subtrahend is an [eod](#eod), it disappears after advancing the [doy](#doy) by one day and turning the [tod](#tod) from a [pit](#pit) into a [nit](#nit).
+When a [doy](#doy) and a [tod](#tod) are in the same equation, we multiply the [tod](#tod) by a conversion factor or divide it by an inverse conversion factor so that its measurement unit matches that of the [doy](#doy): =  + / 10⁵ =  + / 10⁵. If the subtrahend is an [eod](#eod), it disappears after advancing the [doy](#doy) by one day and turning the [tod](#tod) from a [pit](#pit) into a [nit](#nit).
 
 #### 25 Year of era (yoe)
 
-Likewise, a subtrahend that is an [eoy](#eoy) is not displayed as part of a [doy](#doy) or an [ada](#ada) because it becomes incorporated into the “year of era” ([yoe](#yoe)):  + ÷ =  + ÷ . Essentially, the [doy](#doy) takes up any amount of time that spills over from the [tod](#tod) and the [yoe](#yoe) absorbs any amount of time that does not fit into the [doy](#doy).
+Likewise, a subtrahend that is an [eoy](#eoy) is not displayed as part of a [doy](#doy) or an [ada](#ada) because it becomes incorporated into the “year of era” ([yoe](#yoe)):  + / =  + / . Essentially, the [doy](#doy) takes up any amount of time that spills over from the [tod](#tod) and the [yoe](#yoe) absorbs any amount of time that does not fit into the [doy](#doy).
 
 The [ada](#ada) is like a [sōzu](https://en.wikipedia.org/wiki/Shishi-odoshi#:~:text=a%20type%20of%20water%20fountain%20used%20in%20Japanese%20gardens), a Japanese garden fountain that fills until it reaches a tipping point, empties out, and then begins to fill up again. In this analogy, time flows like water from the [ada](#ada) to the [yoe](#yoe), the [eoy](#eoy) is the total volume of the sōzu, the [pia](#pia) is the volume that is filled with water, and the absolute value of the [nia](#nia) is the volume that is empty: [eoy](#eoy) = [pia](#pia) − [nia](#nia).
 
@@ -943,7 +937,7 @@ references:
   title: Declock
   url: https://maptv.github.io/dec/time
   issued:
-    literal: 2026+242
+    literal: 2026+285
 ```
 
 Quarto configuration files, such as `_quarto.yml` and `_metadata.yml`, are written in yaml. Quarto input files, including Quarto markdown, [Jupyter](https://jupyter.org) notebook, [markdown](https://quarto.org/docs/authoring/markdown-basics), and specially formatted [script files](https://quarto.org/docs/computations/render-scripts), can start with a [yaml header](https://quarto.org/docs/authoring/front-matter.html). Therefore, we could put the metadata above directly into a Quarto configuration or input file rather than into a bibliography file.
@@ -961,7 +955,7 @@ As an alternative to yaml, I suggest the [BibTeX](https://en.wikipedia.org/wiki/
   author = "Martin Laptev",
   title = "Declock",
   url = "https://maptv.github.io/dec/time",
-  year = 2026+242
+  year = 2026+285
 }
 ```
 
@@ -987,8 +981,8 @@ When provided with [`nature.csl`](https://github.com/citation-style-language/sty
 - [b24](#base24): base24, 24 digits written as the lowercase Greek letters α to ω; counts sid after a number of seconds or heh after a UTC offset
 - [b25](#base25): base25, pentavigesimal, 25 digits written as Ogham letters; zero-based digits run from the Ogham space mark ( ) for 0 through ᚁ (Beith) for 1 to ᚘ (Ifin) for 24, and one-based digits put ᚙ (Eamhancholl) for 25 in place of the space mark; counts hours
 - [ﾲ](#hectoday): bǎi, a hundred turns; as a duration, a Dec season, 1 hectoday, 10 decadays, or one hundred days; ﾲ, the halfwidth Hangul letter pieup (U+FFB2), looks like a capital H with a line at the bottom; the inspiration for ﾲ is Baek-il (백일), the Korean celebration of the first 100 days of a baby’s life, whose first letter is pieup (ㅂ), and 百日宴 (bǎi rì yàn), the Chinese banquet for the same occasion
-  - [piﾲ](#positiveintegerhectoday): positive integer hectoday, ⌊pid ÷ 100⌋, 0 to 3
-  - [niﾲ](#negativeintegerhectoday): negative integer hectoday, ⌊nid ÷ 100⌋, -4 to -1
+  - [piﾲ](#positiveintegerhectoday): positive integer hectoday, ⌊pid / 100⌋, 0 to 3
+  - [niﾲ](#negativeintegerhectoday): negative integer hectoday, ⌊nid / 100⌋, -4 to -1
 - [c](#taur): taur, 𝜏*r*, 100000 kilozem, 40000 kilometers, nearly the circumference of the Earth, roughly the product of 𝜏 and the radius of the Earth, approximately the dividend of the surface area and the diameter of the Earth
   - [Gc](#gigataur): gigataur, a billion taur
   - [kc](#kilotaur): kilotaur, a thousand taur, 10⁸ kilozem
@@ -1077,7 +1071,7 @@ When provided with [`nature.csl`](https://github.com/citation-style-language/sty
   - [bem](#birunianequinoctialminute): Birunian equinoctial minute, a sixtieth of a heh, a fourteen-hundred-fortieth of a day, 0.♄η millidays, 25/24 minutes, 60 SI seconds
 - [⬠](#pentaday): pentaday, a group of five days, half a decaday, a pent of days; symbolized by a pentagon (⬠), which has five sides
   - [⬠ox](#pentadayofxun): pentaday of xún, 0 for Dox 0 to 4 and 1 for Dox 5 to 9
-  - [⬠ob](#pentadayofbimester): pentaday of bimester, ⌊dob ÷ 5⌋, 0 to 11
+  - [⬠ob](#pentadayofbimester): pentaday of bimester, ⌊dob / 5⌋, 0 to 11
   - [⬠ir](#pentadayinterquintilerange): pentaday interquintile range, Do⬠ 1 to 3, the three days between two lim
   - [lim](#liminalinterconnectingmargin): liminal interconnecting margin, the pair of days between two ⬠ir, Do⬠ 4 and the following Do⬠ 0
 - [mip](#multiplicativeinversepair): multiplicative inverse pair, two units whose product is 1, such as b and p, d and q, or v and ʌ
@@ -1087,7 +1081,7 @@ When provided with [`nature.csl`](https://github.com/citation-style-language/sty
 - [ॐ](#orthodromemeter): om, orthodrome meter, decazem, 10 zem, 4 SI meters, about a ten-millionth of an orthodrome
 - [p](#perbeat): perbeat, the inverse of a beat, 1/beat, once per beat, every beat, 100000 quotidie
   - [‰](#permilliday): per milliday, the inverse of a milliday, once per milliday, 1000 quotidie, a hundredth of a perbeat
-- [parmic](#parallaxmicroturn): parallax microturn, the distance at which 1 astronomical unit spans a microturn, 3.74 gigataur ÷ 𝜏, about 595.239 megataur or 2.51667 light years
+- [parmic](#parallaxmicroturn): parallax microturn, the distance at which 1 astronomical unit spans a microturn, 3.74 gigataur / 𝜏, about 595.239 megataur or 2.51667 light years
 - [q](#quotidie): quotidie, the inverse of a day, a hundred thousandth of a perbeat; the letter “q” in quotidie can be flipped vertically to produce the letter “d” in day
   - [kq](#kiloquotidie): kiloquotidie, a thousand quotidie, once per milliday, a hundredth of a perbeat
 - [r](#rose): compass rose, a full **r**otation along the horizon, 360 compass degrees
@@ -1135,8 +1129,8 @@ When provided with [`nature.csl`](https://github.com/citation-style-language/sty
   - [hms](#hourminutesecond): hour minute second, a tod written as an hod, moh, and sisom triplet
   - [dsisa](#dailysisecondaggregate): daily SI second aggregate, SI seconds since midnight, tod × 86400
   - [hsisa](#hourlysisecondaggregate): hourly SI second aggregate, SI seconds since the top of the hour, dsisa −⌊ 3600
-  - [hod](#hourofday): hour of day in heh, ⌊dsisa ÷ 3600⌋, 0 to 23
-  - [moh](#minuteofhour): minute of hour in bem, ⌊hsisa ÷ 60⌋, 0 to 59
+  - [hod](#hourofday): hour of day in heh, ⌊dsisa / 3600⌋, 0 to 23
+  - [moh](#minuteofhour): minute of hour in bem, ⌊hsisa / 60⌋, 0 to 59
   - [sisom](#sisecondofminute): SI second of minute, ⌊hsisa −⌊ 60⌋, 0 to 59
   - [mod](#millidayofday): milliday of day, ⌊tod × 1000⌋, 0 to 999
   - [tom](#timeofmilliday): time of milliday, the part of a tod left after its mod, tod × 1000 −⌊ 1 millidays, 0 to under 100 beats
@@ -1172,15 +1166,15 @@ When provided with [`nature.csl`](https://github.com/citation-style-language/sty
   - [mw](#milliwei): milliwěi, a thousandth of a wěi (纬), a thousandth of a parallel
   - [µw](#microwei): microwěi, a millionth of a wěi (纬), a millionth of a parallel
 - [x](#xun): xún (旬), decaday, a group of ten days, 2 pentadays, represented by x like the Roman numeral X
-  - [pix](#positiveintegerxun): positive integer xún, ⌊pid ÷ 10⌋, 0 to 36
-  - [nix](#negativeintegerxun): negative integer xún, ⌊nid ÷ 10⌋, -37 to -1
+  - [pix](#positiveintegerxun): positive integer xún, ⌊pid / 10⌋, 0 to 36
+  - [nix](#negativeintegerxun): negative integer xún, ⌊nid / 10⌋, -37 to -1
   - [mix](#mixedintegerxun): mixed integer xún, the first two digits of an niﾲ mid: a negative niﾲ digit under a vinculum followed by the xún elapsed in that hectoday, which together equal an nix, e.g. 2̄3 = -20 + 3 = -17
   - [xir](#xuninterdecilerange): xún interdecile range, Dox 1 to 8, the days between Dox 0 and 9
 - [y](#year): year
   - [my](#milliyear): milliyear, a thousandth of a year
   - [yoe](#yearofera): year of era, integer years since the Dec epoch
   - [eya](#epochalyearaggregate): epochal year aggregate, yoe + toy, years since the Dec epoch including the fraction of the current year
-  - [toy](#timeofyear): time of year, the fraction of the year that has elapsed, eya −⌊ 1, ada ÷ syl
+  - [toy](#timeofyear): time of year, the fraction of the year that has elapsed, eya −⌊ 1, ada / syl
   - [ymd](#yearmonthday): year month day, a Gregorian calendar date triplet
   - [syl](#solaryearlength): solar year length, 365 or 366 days, pid − nid
   - [lyl](#lunaryearlength): lunar year length, 354 or 355 days
@@ -1189,7 +1183,7 @@ When provided with [`nature.csl`](https://github.com/citation-style-language/sty
   - [yoq](#yearofquadricentennial): year of quadricentennial, years since the start of the current quadricentennial, 0 to 399
   - [yot](#yearoftricennium): year of tricennium, lunar years since the start of the current 30-year lunar cycle, 0 to 29
   - [moy](#monthofyear): month of year, zero-based, Moy 0 is March
-  - [woy](#weekofyear): week of year, (boydow + bow) ÷ 7, 0 to 53, where boydow (beginning of year day of week) is the dow of Day 0
+  - [woy](#weekofyear): week of year, (boydow + bow) / 7, 0 to 53, where boydow (beginning of year day of week) is the dow of Day 0
   - [wom](#weekofmonth): week of month
 - [z](#zoneequatorialmeter): zem, zone equatorial meter, 4 decimeters, 16 inches
   - [kz²](#squarekilozem): square kilozem, a million square zem, 16 hectares, 1600 ares, 40 acres, 0.16 square kilometers, 0.0625 square miles
