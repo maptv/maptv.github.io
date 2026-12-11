@@ -15,8 +15,8 @@
 - [b24](#base24){#b24}: base24, 24 digits written as the lowercase Greek letters α to ω; counts sid after a number of seconds or heh after a UTC offset
 - [b25](#base25){#b25}: base25, pentavigesimal, 25 digits written as Ogham letters; zero-based digits run from the Ogham space mark ([&#x1680;]{.ogham}) for 0 through ᚁ (Beith) for 1 to ᚘ (Ifin) for 24, and one-based digits put ᚙ (Eamhancholl) for 25 in place of the space mark; counts hours
 - [[ﾲ]{.lower}](#hectoday){#baekil}: bǎi, a hundred turns; as a duration, a Dec season, 1 hectoday, 10 decadays, or one hundred days; [ﾲ]{.lower}, the halfwidth Hangul letter pieup (U+FFB2), looks like a capital H with a line at the bottom; the inspiration for [ﾲ]{.lower} is Baek-il (백일), the Korean celebration of the first 100 days of a baby's life, whose first letter is pieup (ㅂ), and 百日宴 (bǎi rì yàn), the Chinese banquet for the same occasion
-    - [pi[ﾲ]{.lower}](#positiveintegerhectoday){#pibaekil}: positive integer hectoday, &LeftFloor;pid &div; 100&RightFloor;, 0 to 3
-    - [ni[ﾲ]{.lower}](#negativeintegerhectoday){#nibaekil}: negative integer hectoday, &LeftFloor;nid &div; 100&RightFloor;, -4 to -1
+    - [pi[ﾲ]{.lower}](#positiveintegerhectoday){#pibaekil}: positive integer hectoday, &LeftFloor;pid / 100&RightFloor;, 0 to 3
+    - [ni[ﾲ]{.lower}](#negativeintegerhectoday){#nibaekil}: negative integer hectoday, &LeftFloor;nid / 100&RightFloor;, -4 to -1
 - [c](#taur){#c}: taur, 𝜏*r*, 100000 kilozem, 40000 kilometers, nearly the circumference of the Earth, roughly the product of 𝜏 and the radius of the Earth, approximately the dividend of the surface area and the diameter of the Earth
     - [Gc](#gigataur){#Gc}: gigataur, a billion taur
     - [kc](#kilotaur){#kc}: kilotaur, a thousand taur, 10^8^ kilozem
@@ -105,7 +105,7 @@
     - [bem](#birunianequinoctialminute){#bem}: Birunian equinoctial minute, a sixtieth of a heh, a fourteen-hundred-fortieth of a day, 0.[♄]{.tool data-bs-toggle="tooltip" data-bs-title="base9 digit 6"}[η]{.tool data-bs-toggle="tooltip" data-bs-title="base24 digit 6"} millidays, 25/24 minutes, 60 SI seconds
 - [⬠](#pentaday){#p}: pentaday, a group of five days, half a decaday, a pent of days; symbolized by a pentagon (⬠), which has five sides
     - [⬠ox](#pentadayofxun){#pox}: pentaday of xún, 0 for Dox 0 to 4 and 1 for Dox 5 to 9
-    - [⬠ob](#pentadayofbimester){#pob}: pentaday of bimester, &LeftFloor;dob &div; 5&RightFloor;, 0 to 11
+    - [⬠ob](#pentadayofbimester){#pob}: pentaday of bimester, &LeftFloor;dob / 5&RightFloor;, 0 to 11
     - [⬠ir](#pentadayinterquintilerange){#pir}: pentaday interquintile range, Do⬠ 1 to 3, the three days between two lim
     - [lim](#liminalinterconnectingmargin){#lim}: liminal interconnecting margin, the pair of days between two ⬠ir, Do⬠ 4 and the following Do⬠ 0
 - [mip](#multiplicativeinversepair){#mip}: multiplicative inverse pair, two units whose product is 1, such as b and p, d and q, or v and ʌ
@@ -115,7 +115,7 @@
 - [ॐ](#orthodromemeter){#om .mono}: om, orthodrome meter, decazem, 10 zem, 4 SI meters, about a ten-millionth of an orthodrome
 - [p](#perbeat){#per}: perbeat, the inverse of a beat, 1/beat, once per beat, every beat, 100000 quotidie
     - [‰](#permilliday){#permil}: per milliday, the inverse of a milliday, once per milliday, 1000 quotidie, a hundredth of a perbeat
-- [parmic](#parallaxmicroturn){#parmic}: parallax microturn, the distance at which 1 astronomical unit spans a microturn, 3.74 gigataur &div; 𝜏, about 595.239 megataur or 2.51667 light years
+- [parmic](#parallaxmicroturn){#parmic}: parallax microturn, the distance at which 1 astronomical unit spans a microturn, 3.74 gigataur / 𝜏, about 595.239 megataur or 2.51667 light years
 - [q](#quotidie){#q}: quotidie, the inverse of a day, a hundred thousandth of a perbeat; the letter "q" in quotidie can be flipped vertically to produce the letter "d" in day
     - [kq](#kiloquotidie){#kq}: kiloquotidie, a thousand quotidie, once per milliday, a hundredth of a perbeat
 - [r](#rose){#r}: compass rose, a full **r**otation along the horizon, 360 compass degrees
@@ -163,8 +163,8 @@
     - [hms](#hourminutesecond){#hms}: hour minute second, a tod written as an hod, moh, and sisom triplet
     - [dsisa](#dailysisecondaggregate){#dsisa}: daily SI second aggregate, SI seconds since midnight, tod &times; 86400
     - [hsisa](#hourlysisecondaggregate){#hsisa}: hourly SI second aggregate, SI seconds since the top of the hour, dsisa [&LeftFloor;]{.hyphen} 3600
-    - [hod](#hourofday){#hod}: hour of day in heh, &LeftFloor;dsisa &div; 3600&RightFloor;, 0 to 23
-    - [moh](#minuteofhour){#moh}: minute of hour in bem, &LeftFloor;hsisa &div; 60&RightFloor;, 0 to 59
+    - [hod](#hourofday){#hod}: hour of day in heh, &LeftFloor;dsisa / 3600&RightFloor;, 0 to 23
+    - [moh](#minuteofhour){#moh}: minute of hour in bem, &LeftFloor;hsisa / 60&RightFloor;, 0 to 59
     - [sisom](#sisecondofminute){#sisom}: SI second of minute, &LeftFloor;hsisa [&LeftFloor;]{.hyphen} 60&RightFloor;, 0 to 59
     - [mod](#millidayofday){#mod}: milliday of day, &LeftFloor;tod &times; 1000&RightFloor;, 0 to 999
     - [tom](#timeofmilliday){#tom}: time of milliday, the part of a tod left after its mod, tod &times; 1000 [&LeftFloor;]{.hyphen} 1 millidays, 0 to under 100 beats
@@ -200,15 +200,15 @@
     - [mw](#milliwei){#mw}: milliwěi, a thousandth of a wěi (纬), a thousandth of a parallel
     - [&micro;w](#microwei){#uw}: microwěi, a millionth of a wěi (纬), a millionth of a parallel
 - [x](#xun){#x}: xún (旬), decaday, a group of ten days, 2 pentadays, represented by x like the Roman numeral X
-    - [pix](#positiveintegerxun){#pix}: positive integer xún, &LeftFloor;pid &div; 10&RightFloor;, 0 to 36
-    - [nix](#negativeintegerxun){#nix}: negative integer xún, &LeftFloor;nid &div; 10&RightFloor;, -37 to -1
+    - [pix](#positiveintegerxun){#pix}: positive integer xún, &LeftFloor;pid / 10&RightFloor;, 0 to 36
+    - [nix](#negativeintegerxun){#nix}: negative integer xún, &LeftFloor;nid / 10&RightFloor;, -37 to -1
     - [mix](#mixedintegerxun){#mix}: mixed integer xún, the first two digits of an ni[ﾲ]{.lower} mid: a negative ni[ﾲ]{.lower} digit under a vinculum followed by the xún elapsed in that hectoday, which together equal an nix, e.g. 2̄3 = -20 + 3 = -17
     - [xir](#xuninterdecilerange){#xir}: xún interdecile range, Dox 1 to 8, the days between Dox 0 and 9
 - [y](#year){#y}: year
     - [my](#milliyear){#my}: milliyear, a thousandth of a year
     - [yoe](#yearofera){#yoe}: year of era, integer years since the Dec epoch
     - [eya](#epochalyearaggregate){#eya}: epochal year aggregate, yoe + toy, years since the Dec epoch including the fraction of the current year
-    - [toy](#timeofyear){#toy}: time of year, the fraction of the year that has elapsed, eya [&LeftFloor;]{.hyphen} 1, ada &div; syl
+    - [toy](#timeofyear){#toy}: time of year, the fraction of the year that has elapsed, eya [&LeftFloor;]{.hyphen} 1, ada / syl
     - [ymd](#yearmonthday){#ymd}: year month day, a Gregorian calendar date triplet
     - [syl](#solaryearlength){#syl}: solar year length, 365 or 366 days, pid &minus; nid
     - [lyl](#lunaryearlength){#lyl}: lunar year length, 354 or 355 days
@@ -217,7 +217,7 @@
     - [yoq](#yearofquadricentennial){#yoq}: year of quadricentennial, years since the start of the current quadricentennial, 0 to 399
     - [yot](#yearoftricennium){#yot}: year of tricennium, lunar years since the start of the current 30-year lunar cycle, 0 to 29
     - [moy](#monthofyear){#moy}: month of year, zero-based, Moy 0 is March
-    - [woy](#weekofyear){#woy}: week of year, (boydow + bow) &div; 7, 0 to 53, where boydow (beginning of year day of week) is the dow of Day 0
+    - [woy](#weekofyear){#woy}: week of year, (boydow + bow) / 7, 0 to 53, where boydow (beginning of year day of week) is the dow of Day 0
     - [wom](#weekofmonth){#wom}: week of month
 - [z](#zoneequatorialmeter){#z}: zem, zone equatorial meter, 4 decimeters, 16 inches
     - [kz&sup2;](#squarekilozem){#kz2}: square kilozem, a million square zem, 16 hectares, 1600 ares, 40 acres, 0.16 square kilometers, 0.0625 square miles
