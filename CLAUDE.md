@@ -140,8 +140,11 @@ updated as new preferences come up; don't let it grow into a changelog.
   it never takes an "s", prefixed or not: "2 kilozem" means 2 thousand zone equatorial
   meters. Taur (𝜏r) and omegar (ωr) are readings of formulas, so they are invariable too:
   "2 kilotaur" is 2000𝜏r, never "kilotaurs" or "milliomegars". Transliterated foreign
-  words are also invariable: jīng, wěi, and xún never take an "s". Naturalized English
-  words with Latin or Greek roots (turn, beat, perbeat, degree) pluralize normally.
+  words are also invariable: jīng, wěi, and xún never take an "s". The short names of turn
+  multiples and submultiples are like abbreviations, so they are invariable too: dek, hect,
+  kilo, meg, dime, cent, mil, sec, mic, nan, and the rest ("4 cent", never "cents"; hect is
+  short for hectoday or hectodays). Naturalized English words with Latin or Greek roots
+  (turn, beat, line, perbeat, degree) pluralize normally.
 - Acronym case: acronyms Dec coins are all lowercase (doy, tod, tzo); external acronyms
   keep their standard form (UTC, HSL, HSV, RGB, ISO, JDN, BMI). This applies to link text
   and tooltips, not to anchors like `#utc`. Case can tell them apart: Dec's bpm (beats
@@ -162,9 +165,15 @@ updated as new preferences come up; don't let it grow into a changelog.
   `moh♀`, `boh`), not a cycle. A Venusian term whose acronym clashes with an Earth one
   (doh, doq, moh) is written with a ♀ subscript (`doh~♀~`) and links to a `…venus`
   glossary id (`#dohvenus`).
-- The hectoday (100 days) is `ﾲ` (U+FFB2, halfwidth Hangul pieup, from 백일 and 百日宴),
-  with `piﾲ`, `niﾲ`, `doﾲ` (ids `#baekil`, `#pibaekil`, `#nibaekil`, `#dobaekil`), not
-  `h`, `pih`, `nih`, `doh`. `h` is the Dec hour (1/25 d) and `m` the Dec minute (1/1500 d);
+- Dek and hect (formerly xún and bǎi) are the decaturn `Ӿ` and hectoturn `Ħ`. Without the
+  stroke they are the day-specific symbols: a dek of days (decaday, spelled with a c) is `X`
+  in `X`, `doX`, `piX`, `niX`, `miX`, `Xir`, `⬠oX` ("DoX 3" at the start of a phrase), and a
+  hect of days (hectoday) is `H` in `H`, `doH`, `piH`, `niH` (formerly `x` and `ﾲ`). Case keeps
+  them apart from the hour `h` and from Venusian `doh~♀~`. Prose says "day of dek", never "day
+  of xún". Anchors keep the old names (`#x`, `#dox`, `#pix`, `#xun`, `#dayofxun`, `#baekil`,
+  `#pibaekil`, `#nibaekil`, `#dobaekil`); xún, bǎi, and baek stay in the glossary only as
+  mnemonics. OJS identifiers (`decDoxGrave`) and CSS classes (`.doxdiagram`) keep their names.
+  `h` is the Dec hour (1/25 d) and `m` the Dec minute (1/1500 d);
   the 24-per-day hour, minute, and second are `heh` (Hipparchian equinoctial hour), `bem`
   (Birunian equinoctial minute), and `sis` (SI second, 1/86400 d); `s` (or sec) is the Dec
   second (1/90000 d). Don't use `bes`, and don't distinguish seconds with and without leap
@@ -174,23 +183,43 @@ updated as new preferences come up; don't let it grow into a changelog.
   inverse, the inverse turn, is the Yi syllable `ꊰ` (with `.big`) or the letter `f`, both
   linked to `#f`; `[ꓕ]{.invt}` (a flipped t) is retired, though `.invt` stays in
   `asset/style.css`. The orthodrome
-  meter (om, a decazem, 10 z = 4 sim, 1e-7 t) is `ॐ` with `.mono`, drawn from the FreeMono
-  subset family `FreeMonoSym`, which also has the pent symbol `⬠` (U+2B20, 5 t, from
+  meter (om, a decazem, 10 z = 4 sim, 1e-7 t) is `ø` with `.mono` (formerly `ॐ`). The FreeMono
+  subset family `FreeMonoSym` has the pent symbol `⬠` (U+2B20, 5 t, from
   FreeMono Bold for thicker strokes). A pentaday is ⬠, never p, and so are its acronyms:
-  ⬠ox, ⬠ob, ⬠ir, do⬠ (ids stay `#p`, `#pox`, `#pob`, `#pir`, `#dop`). The sim comes from a quarter orthodrome, the zem from a tenth of one. The turn submultiples
-  are dime `ð` (`&eth;`, formerly `⅒`), cent `¢`, mil `₥` (never "mill"), mic `µ`
-  (glossary `#mic`, since `#ut` is UT), and nan `n`; ð, ¢, ₥, and n get `.mono`; `₥` is the
-  milliturn everywhere, never `mt`. `m` is the Dec minute, so it is never the meter: an SI unit is
+  ⬠ox, ⬠ob, ⬠ir, do⬠ (ids stay `#p`, `#pox`, `#pob`, `#pir`, `#dop`). The sim comes from a quarter orthodrome, the zem from a tenth of one. - Stroked turn symbols: a stroke (like the crossbar of t) marks a general turn. Multiples:
+  dek `Ӿ`, hect `Ħ`, kilo `Ꝁ`, meg `M̸`, gig `Ǥ`, ter `Ŧ`, pet `Ᵽ`, exa `Ɇ`, zet `Ƶ`, yotta `Ɏ`
+  (not "yot", the year of tricennium), rot `Ɍ`, quet `Ꝗ`. Submultiples: dime `đ`, cent `ȼ`,
+  mil `₥` (never "mill" or `mt`), line `ł`, sec `ꟍ` (1/90000 t), beat `ƀ`, mic `µ̸`, om `ø`,
+  zem `ƶ`, nan `ꞥ`, pic `ᵽ`, femt `ꞙ`, att `ⱥ`, zept `z̸`, yoct `ɏ`, ront `ɍ`, quect `ꝗ`;
+  perbeat `ꝑ`. Multiples are uppercase and submultiples lowercase, with or without the stroke.
+  Digits of a turn number: ꝀĦӾt.đȼ₥łƀµ̸øƶꞥ. Ids: `#dt`, `#ct`, `#mt`, `#l`,
+  `#s`, `#b`, `#mic`, `#om`, `#z`, `#n`, `#k`, `#M`, `#G`, `#T`, `#dek`, `#hect`; the large and
+  small prefixes beyond these are listed only in the glossary, not in `tbl-mul`/`tbl-sub`.
+  Stroked symbols stand alone and appear from Tables 2 and 3 of /dec onward; with a prefix
+  the letters are plain (md, cd, Kz, mc, µd, Kg). Plain letters are for specific units: `b`
+  is a centimilliday (or centimilliwěi or centimillijīng), `ƀ` a centimilliturn; `s` a
+  second of a day, `z` a zem of length, `l` a line of a day. Beats and perbeats compared as
+  period and frequency are `b` and `p`. The stroke may be dropped only when the bare letter
+  is not already a Dec unit (ƀ→b, Ħ→H, Ӿ→X are fine; đ→d, ȼ→c, ₥→m, ø→o, ᵽ→p, ꞙ→f, ⱥ→a, ɍ→r,
+  z̸→z, ɏ→y, ꝗ→q are not). Mic is the micro sign plus U+0338, never Greek μ + U+0338.
+  Fonts: `DecTurn` and `DecTurnMono` in `asset/style.css` (DejaVu Sans subsets; ꟍ and ꞙ
+  are drawn by `.github/scripts/build_turn_fonts.py`, which rebuilds both) cover the letters Verdana and
+  Menlo lack. `m` is the Dec minute, so it is never the meter: an SI unit is
   `si` followed by its usual SI symbol, prefix included: `sim`, `sikm`, `sidm`, `sicm`,
   `sim²`, `sidm²`, `sicm³`, `sikm/h` (kilometers per Dec hour), `sig`, `sikg`, `simg`,
   `sil`, `siml`, `sis`. Glossary ids follow the symbol (`#sikm`, `#sicm3`, `#sikg`). The micro prefix is the micro sign `µ` (U+00B5, `&micro;`);
   the Greek letter `μ` (U+03BC) is reserved for the base24 digit 11.
-- Prefixes: Dec doesn't use every metric prefix or use them exactly as SI does. `k` is
-  kilo (a thousand turns), never keg (the keg is z³). Ter is `T` (`#T`; lowercase `t` is the turn). The binary
+- Prefixes: Dec doesn't use every metric prefix or use them exactly as SI does. `Ꝁ` (or `K`) is
+  kilo (a thousand turns), never keg (the keg is z³). Multiple prefixes are uppercase like
+  the multiples themselves: kilo `K` (`Kz`, `Kc`, `Kg`, `Kq`, `Kv`, `Kz²`, `Kωr`), hecto `H`
+  (hectozem `Hz`, which is not hertz: Dec uses perbeats), deca `X` (decasecond `Xs`, square
+  decazem `Xz²`), never `k`, `ﾲ`, or `D`. Anchors keep the old names (`#kz`, `#kg`, `#bzem`,
+  `#decasec`, `#Dz2`). SI units keep SI case after `si` (`sikg`, `sikm`), and a column of
+  plain SI units in a comparison table (`_kegtable.qmd`) stays SI. Ter is `Ŧ` (`#T`; lowercase `t` is the turn). The binary
   prefixes kibi `㎅`, mebi `㎆`, gibi `㎇` (`#kib`, `#mib`, `#gib`) come from the Baekil
-  font subset in `asset/style.css`; there is no TB character, so nothing comes after ter. Letters that SI uses for small prefixes keep their Dec
-  meanings: `f` inverse turn, `a` arcbeat, `z` zem, `y` year, `r` rose, `q` quotidie,
-  not femto, atto, zepto, yocto, ronto, quecto. `n` is the nanoturn. `p` alone is the
+  font subset in `asset/style.css`; there is no TB character, so no binary prefix comes after ter. Plain letters that SI uses for small prefixes keep their Dec
+  meanings: `f` inverse turn, `a` arcbeat, `z` zem, `y` year, `r` rose, `q` quotidie;
+  femto, atto, zepto, yocto, ronto, quecto are only the stroked `ꞙ ⱥ z̸ ɏ ɍ ꝗ`. `n` is the nanoturn. `p` alone is the
   perbeat (the pent is `⬠`); a picotaur (pc) is a decimillizem (dmz, 10^-4 z).
 - Audience: Dec articles are written for Dec users. Dec replaces much of the metric
   system and openly redefines units, so don't cater to readers of other systems or teach
@@ -199,7 +228,7 @@ updated as new preferences come up; don't let it grow into a changelog.
   second, and so on (1 mph, a mile per hour, = 1 mv). The conventional time units are
   heh, bem, and sis. Only when a non-Dec unit must be named, call it US customary, e.g.
   US customary mile (ucm).
-- Clashes with other systems are intentional, not problems to flag: `kg` is the kilograin
+- Clashes with other systems are intentional, not problems to flag: `Kg` is the kilograin
   (64 g), which Dec uses instead of the kilogram (a kilogram-sized unit is the kebigram,
   16 kilograins); `c` is the taur, and the `c` in E = mc² is a constant, not a unit (the
   speed of light is `sol`). If `c` alone is ever unclear, spell out taur or write 𝜏r.

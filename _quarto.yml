@@ -160,8 +160,8 @@ format:
   html:
     pagetitle: Martin Laptev
     page-layout: full
-    mainfont: Baekil, FreeMonoSym, Pinyin, Upsilonr, Tahoma, Verdana, Palatino, Times New Roman
-    monofont: Baekil, FreeMonoSym, Menlo, Monaco, PT Mono, Andale Mono, Consolas, Courier New
+    mainfont: Baekil, FreeMonoSym, Pinyin, Upsilonr, DecTurn, Tahoma, Verdana, Palatino, Times New Roman
+    monofont: Baekil, FreeMonoSym, DecTurnMono, Menlo, Monaco, PT Mono, Andale Mono, Consolas, Courier New
     toc: true
     toc-depth: 5
     number-sections: true
@@ -208,6 +208,7 @@ format:
       - asset/crossref.html
       - asset/mermaid-fix.html
       - asset/combining.html
+    lightbox: true
   commonmark: default
 title-block-banner: false
 execute:
@@ -215,7 +216,6 @@ execute:
   cache: true
 freeze: true
 cache: true
-lightbox: true
 toc: true
 # comments:
 #   giscus:

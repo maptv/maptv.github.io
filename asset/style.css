@@ -241,8 +241,33 @@ mjx-utext[variant="normal"], mjx-utext[variant="bold"] {
   unicode-range: U+2B20;
 }
 
+/* Turn multiples and submultiples have stroked symbols (Ꝁ Ǥ Ᵽ Ɇ Ꝗ Ӿ ƀ ꞥ ꟍ
+   ꞙ ⱥ ɏ ꝗ ꝑ and others). Verdana, the first mainfont that iOS has, lacks
+   most of them, Tahoma and Menlo lack several, and ꟍ (U+A7CD, Unicode 16)
+   is in almost no system font. DecTurn is a subset of DejaVu Sans (Bitstream
+   Vera license; renamed because two glyphs are new), which matches
+   Verdana's x-height like the Pinyin subset: ꟍ is DejaVu's s with a slash
+   and ꞙ is its f with a bar through the stem below the crossbar. DecTurnMono
+   holds the glyphs Menlo lacks, squeezed into Menlo's 0.6 em cell and
+   centered, like the Baekil subsets. unicode-range keeps both from touching
+   any other character. mainfont and monofont in _quarto.yml list them too.
+   The combining overlay in µ̸, M̸, and z̸ comes from the surrounding font. */
+@font-face {
+  font-family: "DecTurn";
+  src: url("DejaVuSans-turn.woff2") format("woff2");
+  unicode-range: U+0180, U+01B5-01B6, U+01E4, U+023C, U+0246, U+024C-024F,
+    U+04FE, U+1D7D, U+2C63, U+2C65, U+A740, U+A751, U+A756-A757, U+A799,
+    U+A7A5, U+A7CD;
+}
+@font-face {
+  font-family: "DecTurnMono";
+  src: url("DejaVuSansMono-turn.woff2") format("woff2");
+  unicode-range: U+01E4, U+0246, U+024E-024F, U+04FE, U+1D7D, U+2C63, U+2C65,
+    U+A740, U+A751, U+A756-A757, U+A799, U+A7A5, U+A7CD;
+}
+
 .mono {
-  font-family: Baekil, FreeMonoSym, Menlo, Monaco, Consolas, monospace;
+  font-family: Baekil, FreeMonoSym, DecTurnMono, Menlo, Monaco, Consolas, monospace;
 }
 
 /* Inverse turn: [ꓕ]{.invt} shows a lowercase t turned upside down in the
