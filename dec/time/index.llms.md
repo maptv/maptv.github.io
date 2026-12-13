@@ -1039,6 +1039,7 @@ When provided with [`nature.csl`](https://github.com/citation-style-language/sty
   - [cmd](#centimilliday): centimilliday, a hundred thousandth of a day, 1 beat, 864 milliseconds
   - [µd](#microday): microday, a millionth of a day, 86.4 milliseconds
   - [nd](#nanoday): nanoday, a billionth of a day, 86.4 microseconds
+- [Đ](#decmeasurementsystem): Dec measurement system; D with a stroke, which marked abbreviations of words containing the letter d in Medieval Latin; can be pronounced like the English word “the” or the Spanish word “de”; portmanteaus such as Decalendar and Decolor keep the letters Dec
 - [°](#degree): degree, 1/360 turns, 180/𝜋 or 360/𝜏 radians
   - [c°](#compassdegree): compass degree
   - [g°](#greenwichdegrees): Greenwich degree, a longitude in degrees East (positive) or West (negative) of the Greenwich meridian, -180 to 180
