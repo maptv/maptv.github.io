@@ -160,11 +160,23 @@ updated as new preferences come up; don't let it grow into a changelog.
   would make only five lines), so don't swap it for "meridian", which can mean a half or a
   full circle; days in the year is `syl`, not `n` (`n` is the nanoturn); the inverse of a beat is
   perbeat (`p`, formerly `þ`), not `iob`; the 400-year period
-  is a quadricentennial (`qoe`, `yoq`, `doq`), not a cycle (`coe`, `yoc`, `doc`), because
-  Hinnant calls it an era; the 467-day Decyther period is a hexadecimester (`doh♀`, `qoh`,
-  `moh♀`, `boh`), not a cycle. A Venusian term whose acronym clashes with an Earth one
-  (doh, doq, moh) is written with a ♀ subscript (`doh~♀~`) and links to a `…venus`
-  glossary id (`#dohvenus`).
+  is a quadricentennial (`Qoe`, `yoQ`, `doQ`), not a cycle (`coe`, `yoc`, `doc`), because
+  Hinnant calls it an era; the 467-day Decyther period is a hexadecimester (`doh♀`, `q♀oh♀`,
+  `🝱oh♀`, `boh`), not a cycle. Every Venusian period acronym is written with a ♀ subscript
+  (`doh~♀~`, `doq~♀~`, `boq~♀~`, `q~♀~oh~♀~`); those that clash with an Earth one link to a
+  `…venus` glossary id (`#dohvenus`). The era stays open-ended (`doe`, `yoe`, `boe` count from
+  the Dec epoch and never restart); 10000 years is a decamillennium, `ↂy`, and the digits of
+  a year number are ↂKHXy (decamillennium, millennium `Ky`, century `Hy`, decade `Xy`, year).
+- Calendar periods: a day (`d`) and a year (`y`) are each one turn of the Earth (a spin and
+  an orbit), so they stay lowercase. Groups of days or years are uppercase or symbols:
+  pentaday `⬠`, week `W`, dek `X`, month `🝱` (the alchemical symbol for month, U+1F771,
+  because months are 28 to 31 d), bimester `B`, hect `H`, tricennium `ﾵ` (halfwidth Hangul
+  sios, U+FFB5; 30 lunar years), quadricentennial `Q`. Acronyms follow: `doW`, `boW`, `Woy`,
+  `Wo🝱`, `do🝱`, `bo🝱`, `🝱oy`, `y🝱d`, `doB`, `boB`, `soB`, `⬠oB`, `doQ`, `yoQ`, `Qoe`,
+  `doﾵ`, `yoﾵ`; "DoW 0", "Do🝱 1", "DoB 0" at the start of a phrase (`🝱oy` and `Woy` start
+  the same way). Anchors, equation and section ids, OJS identifiers, and code keep the old
+  lowercase names (`#dow`, `#eq-moy`, `#sec-dom`, `dob` in code). "days in month" is
+  `di🝱` (a tooltip, not a glossary entry).
 - Dek and hect (formerly xún and bǎi) are the decaturn `Ӿ` and hectoturn `Ħ`. Without the
   stroke they are the day-specific symbols: a dek of days (decaday, spelled with a c) is `X`
   in `X`, `doX`, `piX`, `niX`, `miX`, `Xir`, `⬠oX` ("DoX 3" at the start of a phrase), and a
@@ -184,27 +196,30 @@ updated as new preferences come up; don't let it grow into a changelog.
   linked to `#f`; `[ꓕ]{.invt}` (a flipped t) is retired, though `.invt` stays in
   `asset/style.css`. The orthodrome
   meter (om, a decazem, 10 z = 4 sim, 1e-7 t) is `ø` with `.mono` (formerly `ॐ`). The FreeMono
-  subset family `FreeMonoSym` has the pent symbol `⬠` (U+2B20, 5 t, from
-  FreeMono Bold for thicker strokes). A pentaday is ⬠, never p, and so are its acronyms:
-  ⬠ox, ⬠ob, ⬠ir, do⬠ (ids stay `#p`, `#pox`, `#pob`, `#pir`, `#dop`). The sim comes from a quarter orthodrome, the zem from a tenth of one. - Stroked turn symbols: a stroke (like the crossbar of t) marks a general turn. Multiples:
-  dek `Ӿ`, hect `Ħ`, kilo `Ꝁ`, meg `M̸`, gig `Ǥ`, ter `Ŧ`, pet `Ᵽ`, exa `Ɇ`, zet `Ƶ`, yotta `Ɏ`
-  (not "yot", the year of tricennium), rot `Ɍ`, quet `Ꝗ`. Submultiples: dime `đ`, cent `ȼ`,
+  subset family `FreeMonoSym` has the pentagon `⬠` (U+2B20, from FreeMono Bold for thicker
+  strokes). The pent (5 t) is `⬠̸` (⬠ + U+0338, `#pt`), and a pentaday is ⬠, never p, and so
+  are its acronyms: ⬠oX, ⬠oB, ⬠ir, do⬠ (ids stay `#p`, `#pox`, `#pob`, `#pir`, `#dop`). The sim comes from a quarter orthodrome, the zem from a tenth of one. - Stroked turn symbols: a stroke (like the crossbar of t) marks a general turn. Multiples:
+  pent `⬠̸`, dek `Ӿ`, hect `Ħ`, kilo `Ꝁ`, myriad `ↂ̵` (the Roman numeral ↂ, U+2182, + U+0335),
+  lakh `Ł`, meg `M̸`, crore `Ȼ`, octad `Ø`, gig `Ǥ`, ter `Ŧ`, pet `Ᵽ`, exa `Ɇ`, zet `Ƶ`, yotta `Ɏ`,
+  rot `Ɍ`, quet `Ꝗ`. Submultiples: dime `đ`, cent `ȼ`,
   mil `₥` (never "mill" or `mt`), line `ł`, sec `ꟍ` (1/90000 t), beat `ƀ`, mic `µ̸`, om `ø`,
   zem `ƶ`, nan `ꞥ`, pic `ᵽ`, femt `ꞙ`, att `ⱥ`, zept `z̸`, yoct `ɏ`, ront `ɍ`, quect `ꝗ`;
   perbeat `ꝑ`. Multiples are uppercase and submultiples lowercase, with or without the stroke.
-  Digits of a turn number: ꝀĦӾt.đȼ₥łƀµ̸øƶꞥ. Ids: `#dt`, `#ct`, `#mt`, `#l`,
-  `#s`, `#b`, `#mic`, `#om`, `#z`, `#n`, `#k`, `#M`, `#G`, `#T`, `#dek`, `#hect`; the large and
+  Digits of a turn number: ǤØȻM̸Łↂ̵ꝀĦӾt.đȼ₥łƀµ̸øƶꞥ. Ids: `#dt`, `#ct`, `#mt`, `#l`,
+  `#s`, `#b`, `#mic`, `#om`, `#z`, `#n`, `#k`, `#myr`, `#L`, `#M`, `#C`, `#O`, `#G`, `#T`,
+  `#dek`, `#hect`, `#pt`; the large and
   small prefixes beyond these are listed only in the glossary, not in `tbl-mul`/`tbl-sub`.
   Stroked symbols stand alone and appear from Tables 2 and 3 of /dec onward; with a prefix
   the letters are plain (md, cd, Kz, mc, µd, Kg). Plain letters are for specific units: `b`
   is a centimilliday (or centimilliwěi or centimillijīng), `ƀ` a centimilliturn; `s` a
   second of a day, `z` a zem of length, `l` a line of a day. Beats and perbeats compared as
   period and frequency are `b` and `p`. The stroke may be dropped only when the bare letter
-  is not already a Dec unit (ƀ→b, Ħ→H, Ӿ→X are fine; đ→d, ȼ→c, ₥→m, ø→o, ᵽ→p, ꞙ→f, ⱥ→a, ɍ→r,
+  is not already a Dec unit (ƀ→b, Ħ→H, Ӿ→X, ⬠̸→⬠, ↂ̵→ↂ, Ł→L, M̸→M, Ȼ→C, Ø→O, Ŧ→T are fine; đ→d, ȼ→c, ₥→m, ø→o, ᵽ→p, ꞙ→f, ⱥ→a, ɍ→r,
   z̸→z, ɏ→y, ꝗ→q are not). Mic is the micro sign plus U+0338, never Greek μ + U+0338.
   Fonts: `DecTurn` and `DecTurnMono` in `asset/style.css` (DejaVu Sans subsets; ꟍ and ꞙ
   are drawn by `.github/scripts/build_turn_fonts.py`, which rebuilds both) cover the letters Verdana and
-  Menlo lack. `m` is the Dec minute, so it is never the meter: an SI unit is
+  Menlo lack, plus ↂ, Ȼ, ℥, ℨ, and ℈. `.github/scripts/build_symbol_fonts.py` builds the ﾵ
+  subset (Baekil family, like ﾲ) and the `Alchemy` subset (🝱 🝲 🝳, Noto Sans Symbols). `m` is the Dec minute, so it is never the meter: an SI unit is
   `si` followed by its usual SI symbol, prefix included: `sim`, `sikm`, `sidm`, `sicm`,
   `sim²`, `sidm²`, `sicm³`, `sikm/h` (kilometers per Dec hour), `sig`, `sikg`, `simg`,
   `sil`, `siml`, `sis`. Glossary ids follow the symbol (`#sikm`, `#sicm3`, `#sikg`). The micro prefix is the micro sign `µ` (U+00B5, `&micro;`);
@@ -215,12 +230,17 @@ updated as new preferences come up; don't let it grow into a changelog.
   (hectozem `Hz`, which is not hertz: Dec uses perbeats), deca `X` (decasecond `Xs`, square
   decazem `Xz²`), never `k`, `ﾲ`, or `D`. Anchors keep the old names (`#kz`, `#kg`, `#bzem`,
   `#decasec`, `#Dz2`). SI units keep SI case after `si` (`sikg`, `sikm`), and a column of
-  plain SI units in a comparison table (`_kegtable.qmd`) stays SI. Ter is `Ŧ` (`#T`; lowercase `t` is the turn). The binary
+  plain SI units in a comparison table (`_kegtable.qmd`) stays SI. Ter is `Ŧ` (`#T`; lowercase `t` is the turn, and the tricennium is `ﾵ`). The binary
   prefixes kibi `㎅`, mebi `㎆`, gibi `㎇` (`#kib`, `#mib`, `#gib`) come from the Baekil
   font subset in `asset/style.css`; there is no TB character, so no binary prefix comes after ter. Plain letters that SI uses for small prefixes keep their Dec
   meanings: `f` inverse turn, `a` arcbeat, `z` zem, `y` year, `r` rose, `q` quotidie;
   femto, atto, zepto, yocto, ronto, quecto are only the stroked `ꞙ ⱥ z̸ ɏ ɍ ꝗ`. `n` is the nanoturn. `p` alone is the
   perbeat (the pent is `⬠`); a picotaur (pc) is a decimillizem (dmz, 10^-4 z).
+- Apothecary units: `g` is both the drop (gutta) and the grain (granum), and the egg `e`
+  is the weight of a cubic decizem (dz³) of water. 1 dz³ = 1 e = 2 ounces `℥` (or `u`,
+  `#u`) = 4 half ounces `🝳` (`#hu`, a tablespoon) = 16 drams `ℨ` (`#dr`; black-letter Z,
+  not ʒ, which looks like z) = 32 half drams `🝲` (`#hdr`) = 48 scruples `℈` (`#scr`)
+  = 1000 g. The scruple's factor of 3 (20⅚ g) is deliberate, as in the apothecaries' system.
 - Audience: Dec articles are written for Dec users. Dec replaces much of the metric
   system and openly redefines units, so don't cater to readers of other systems or teach
   them the system they already use (no conversion cheat sheets). Redefined units take
@@ -271,7 +291,7 @@ updated as new preferences come up; don't let it grow into a changelog.
 - More glyph sets: Ogham letters = 0–24 (b25, Dec hours): zero-based from the Ogham space
   mark U+1680 (written `&#x1680;` in qmd) through ᚁ = 1 to ᚘ = 24, or one-based with
   ᚙ = 25 in place of 0. Counting rods 𝍠𝍮𝍯𝍰𝍱𝍭 = 0–5 (b6, tens of Dec minutes/seconds;
-  the number of horizontal strokes is the value). Zodiac signs ♈︎…♓︎⛎︎ = 0–12 (b13, woy
+  the number of horizontal strokes is the value). Zodiac signs ♈︎…♓︎⛎︎ = 0–12 (b13, Woy
   ranks in dec/date), each followed by VS15 (U+FE0E) for text presentation.
 - Dec hour minute second follows the same value rule: one b25, one b6, one b10, one b6,
   one b10 glyph (+ a b24 sid glyph): 1 h = 1/25 d = 40 md, 1 m = 60 s = 1/1500 d,

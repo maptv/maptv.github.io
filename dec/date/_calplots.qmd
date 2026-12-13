@@ -262,7 +262,7 @@ grePlot = Plot.plot({
 ```
 :::
 
-[First [dow]{.tool data-bs-toggle="tooltip" data-bs-title="day of week"} of the Gregorian calendar year]{.radiotitle}
+[First [doW]{.tool data-bs-toggle="tooltip" data-bs-title="day of week"} of the Gregorian calendar year]{.radiotitle}
 
 ```{ojs}
 //| echo: false

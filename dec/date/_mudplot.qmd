@@ -8,7 +8,8 @@ Plot.plot({
   marginBottom: 41,
   marginTop: 1,
   style: {
-    fontSize: "18px"
+    fontSize: "18px",
+    fontFamily: "Alchemy, system-ui, sans-serif"
   },
   x: {
     label: "Day of year",
@@ -18,7 +19,7 @@ Plot.plot({
     label: null
   },
   color: {
-    domain: ["doy", "bow", "bom", "dom", "dow", "mud"],
+    domain: ["doy", "boW", "bo🝱", "do🝱", "doW", "mud"],
     range: ["#2ca02c", "#d62728", "#1f77b4", "#9467bd", "#ff7f0e", "#8c564b"],
     legend: true,
     className: "lineplotlegend"
@@ -37,11 +38,11 @@ Plot.plot({
       y: x => x < 200 ? 360 : x < 300 ? 30 : 100,
       title: x => [
         `doy: ${doy[x]}`,
-        `bow: ${bow[x]}`,
-        `bom: ${bom[x]}`,
+        `boW: ${bow[x]}`,
+        `bo🝱: ${bom[x]}`,
         `mud: ${mud[x]}`,
-        `dom: ${dom[x]}`,
-        `dow: ${dow[x]}`
+        `do🝱: ${dom[x]}`,
+        `doW: ${dow[x]}`
       ].join("\n")
     })),
     Plot.line(doy, {
@@ -53,13 +54,13 @@ Plot.plot({
     Plot.line(doy, {
       x: x => x,
       y: x => bow[x],
-      stroke: () => "bow",
+      stroke: () => "boW",
       strokeWidth: 3
     }),
     Plot.line(doy, {
       x: x => x,
       y: x => bom[x],
-      stroke: () => "bom",
+      stroke: () => "bo🝱",
       strokeWidth: 3
     }),
     Plot.line(doy, {
@@ -71,13 +72,13 @@ Plot.plot({
     Plot.line(doy, {
       x: x => x,
       y: x => dom[x],
-      stroke: () => "dom",
+      stroke: () => "do🝱",
       strokeWidth: 3
     }),
     Plot.line(doy, {
       x: x => x,
       y: x => dow[x],
-      stroke: () => "dow",
+      stroke: () => "doW",
       strokeWidth: 3
     }),
     Plot.dot(doy, Plot.pointerX({
@@ -89,13 +90,13 @@ Plot.plot({
     Plot.dot(doy, Plot.pointerX({
       x: x => x,
       y: x => bow[x],
-      fill: () => "bow",
+      fill: () => "boW",
       r: 6
     })),
     Plot.dot(doy, Plot.pointerX({
       x: x => x,
       y: x => bom[x],
-      fill: () => "bom",
+      fill: () => "bo🝱",
       r: 6
     })),
     Plot.dot(doy, Plot.pointerX({
@@ -107,13 +108,13 @@ Plot.plot({
     Plot.dot(doy, Plot.pointerX({
       x: x => x,
       y: x => dom[x],
-      fill: () => "dom",
+      fill: () => "do🝱",
       r: 6
     })),
     Plot.dot(doy, Plot.pointerX({
       x: x => x,
       y: x => dow[x],
-      fill: () => "dow",
+      fill: () => "doW",
       r: 6
     })),
   ]
@@ -121,7 +122,7 @@ Plot.plot({
 ```
 
 
-[First [dow]{.tool data-bs-toggle="tooltip" data-bs-title="day of week"} of the Decalendar year]{.radiotitle}
+[First [doW]{.tool data-bs-toggle="tooltip" data-bs-title="day of week"} of the Decalendar year]{.radiotitle}
 
 ```{ojs}
 //| echo: false
