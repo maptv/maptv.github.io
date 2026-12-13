@@ -153,6 +153,24 @@ code span.er {
   src: url("NotoSansKR-FFB2.woff2") format("woff2");
   unicode-range: U+FFB2;
 }
+/* The tricennium symbol ﾵ (U+FFB5, halfwidth Hangul sios) is built like ﾲ
+   above, narrowed to 85% because ㅅ is wider than ㅂ, by
+   .github/scripts/build_symbol_fonts.py. */
+@font-face {
+  font-family: "Baekil";
+  src: url("NotoSansKR-FFB5.woff2") format("woff2");
+  unicode-range: U+FFB5;
+}
+/* The alchemical symbols for month (🝱, U+1F771), half dram (🝲, U+1F772),
+   and half ounce (🝳, U+1F773) are in almost no system font. This subset of
+   Noto Sans Symbols (OFL 1.1), instanced at weight 400, is built by
+   .github/scripts/build_symbol_fonts.py. mainfont and monofont in
+   _quarto.yml list the family. */
+@font-face {
+  font-family: "Alchemy";
+  src: url("NotoSansSymbols-alchemy.woff2") format("woff2");
+  unicode-range: U+1F771-1F773;
+}
 /* The theme gives headings a one-font stack (Tahoma) that drops the subset
    fonts above, so a heading drew ﾲ, ॐ, ⬠, and the pinyin vowels from a
    system fallback (a serif ﾲ in "Day of hectoday") and fell straight to the
@@ -214,10 +232,10 @@ h1, h2, h3, h4, h5, h6, .h1, .h2, .h3, .h4, .h5, .h6 {
   unicode-range: U+028C;
 }
 mjx-utext[variant*="sans-serif"] {
-  font-family: MJXZERO, Upsilonr, Baekil, sans-serif !important;
+  font-family: MJXZERO, Upsilonr, Baekil, Alchemy, DecTurn, sans-serif !important;
 }
 mjx-utext[variant="normal"], mjx-utext[variant="bold"] {
-  font-family: MJXZERO, Upsilonr, Baekil, serif !important;
+  font-family: MJXZERO, Upsilonr, Baekil, Alchemy, DecTurn, serif !important;
 }
 
 /* The om symbol ॐ (U+0950, Devanagari om) and the pent symbol ⬠ (U+2B20,
@@ -242,7 +260,8 @@ mjx-utext[variant="normal"], mjx-utext[variant="bold"] {
 }
 
 /* Turn multiples and submultiples have stroked symbols (Ꝁ Ǥ Ᵽ Ɇ Ꝗ Ӿ ƀ ꞥ ꟍ
-   ꞙ ⱥ ɏ ꝗ ꝑ and others). Verdana, the first mainfont that iOS has, lacks
+   ꞙ ⱥ ɏ ꝗ ꝑ Ȼ and others), and the myriad is the Roman numeral ↂ. The
+   ounce ℥, dram ℨ, and scruple ℈ are in the same subsets. Verdana, the first mainfont that iOS has, lacks
    most of them, Tahoma and Menlo lack several, and ꟍ (U+A7CD, Unicode 16)
    is in almost no system font. DecTurn is a subset of DejaVu Sans (Bitstream
    Vera license; renamed because two glyphs are new), which matches
@@ -251,23 +270,25 @@ mjx-utext[variant="normal"], mjx-utext[variant="bold"] {
    holds the glyphs Menlo lacks, squeezed into Menlo's 0.6 em cell and
    centered, like the Baekil subsets. unicode-range keeps both from touching
    any other character. mainfont and monofont in _quarto.yml list them too.
-   The combining overlay in µ̸, M̸, and z̸ comes from the surrounding font. */
+   The combining overlay in µ̸, M̸, z̸, ⬠̸, and ↂ̵ comes from the surrounding
+   font. */
 @font-face {
   font-family: "DecTurn";
   src: url("DejaVuSans-turn.woff2") format("woff2");
   unicode-range: U+0180, U+01B5-01B6, U+01E4, U+023C, U+0246, U+024C-024F,
     U+04FE, U+1D7D, U+2C63, U+2C65, U+A740, U+A751, U+A756-A757, U+A799,
-    U+A7A5, U+A7CD;
+    U+A7A5, U+A7CD, U+023B, U+2108, U+2125, U+2128, U+2182;
 }
 @font-face {
   font-family: "DecTurnMono";
   src: url("DejaVuSansMono-turn.woff2") format("woff2");
   unicode-range: U+01E4, U+0246, U+024E-024F, U+04FE, U+1D7D, U+2C63, U+2C65,
-    U+A740, U+A751, U+A756-A757, U+A799, U+A7A5, U+A7CD;
+    U+A740, U+A751, U+A756-A757, U+A799, U+A7A5, U+A7CD, U+2108, U+2125,
+    U+2128, U+2182;
 }
 
 .mono {
-  font-family: Baekil, FreeMonoSym, DecTurnMono, Menlo, Monaco, Consolas, monospace;
+  font-family: Baekil, FreeMonoSym, DecTurnMono, Alchemy, Menlo, Monaco, Consolas, monospace;
 }
 
 /* Inverse turn: [ꓕ]{.invt} shows a lowercase t turned upside down in the
