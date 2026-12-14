@@ -15,17 +15,17 @@
 - [b10](#base10){#b10}: base10, decimal, the digits 0 to 9
 - [b24](#base24){#b24}: base24, 24 digits written as the lowercase Greek letters α to ω; counts sid after a number of seconds or heh after a UTC offset
 - [b25](#base25){#b25}: base25, pentavigesimal, 25 digits written as Ogham letters; zero-based digits run from the Ogham space mark ([&#x1680;]{.ogham}) for 0 through ᚁ (Beith) for 1 to ᚘ (Ifin) for 24, and one-based digits put ᚙ (Eamhancholl) for 25 in place of the space mark; counts hours
-- [c](#taur){#c}: taur, 𝜏*r*, 100000 kilozem, 40000 kilometers, nearly the circumference of the Earth, roughly the product of 𝜏 and the radius of the Earth, approximately the dividend of the surface area and the diameter of the Earth
-    - [Gc](#gigataur){#Gc}: gigataur, a billion taur
-    - [Kc](#kilotaur){#kc}: kilotaur, a thousand taur, 10^8^ kilozem
-    - [mc](#millitaur){#mc}: millitaur, *m*𝜏*r*, a thousandth of a taur, 100 kilozem, 40 kilometers
-    - [mc&sup2;](#squaremillitaur){#mc2}: square millitaur, 10000 square kilozem, 625 square miles, 1600 square SI kilometers
-    - [&micro;c](#microtaur){#uc}: microtaur, *&micro;*𝜏*r*, a millionth of a taur, 100 zem, 40 meters
-    - [nc](#nanotaur){#nc}: nanotaur, *n*𝜏*r*, a billionth of a taur, 100 millizem, 1 decizem, 4 centimeters
-    - [nc&sup3;](#cubicnanotaur){#nc3}: cubic nanotaur, *n*𝜏*r*&sup3;, 1 cubic decizem
-- [d](#day){#d}: day, a tenth of a decaday, a seventh of a week, a fifth of a pentaday, 10 decidays, 24 heh, 25 hours, 100 centidays, 1000 millidays, 1440 bem, 1500 minutes, 86400 SI seconds, 90000 seconds, 100000 beats, the inverse of a quotidie
+- [o](#taur){#c}: taur, 𝜏*r*, o for orthodrome, a full circle; 100000 kilozem, 40000 kilometers, nearly the circumference of the Earth, roughly the product of 𝜏 and the radius of the Earth, approximately the dividend of the surface area and the diameter of the Earth
+    - [Go](#gigataur){#Gc}: gigataur, a billion taur
+    - [Ko](#kilotaur){#kc}: kilotaur, a thousand taur, 10^8^ kilozem
+    - [mo](#millitaur){#mc}: millitaur, *m*𝜏*r*, a thousandth of a taur, 100 kilozem, 40 kilometers
+    - [mo&sup2;](#squaremillitaur){#mc2}: square millitaur, 10000 square kilozem, 625 square miles, 1600 square SI kilometers
+    - [&micro;o](#microtaur){#uc}: microtaur, *&micro;*𝜏*r*, a millionth of a taur, 100 zem, 40 meters
+    - [no](#nanotaur){#nc}: nanotaur, *n*𝜏*r*, a billionth of a taur, 100 millizem, 1 decizem, 4 centimeters
+    - [no&sup3;](#cubicnanotaur){#nc3}: cubic nanotaur, *n*𝜏*r*&sup3;, 1 cubic decizem
+- [🝰](#day){#d}: day, a tenth of a decaday, a seventh of a week, a fifth of a pentaday, 10 decidays, 24 heh, 25 hours, 100 centidays, 1000 millidays, 1440 bem, 1500 minutes, 86400 SI seconds, 90000 seconds, 100000 beats
     - [doX](#dayofxun){#dox}: day of dek
-    - [do⬠](#dayofpentaday){#dop}: day of pentaday
+    - [doP](#dayofpentaday){#dop}: day of pentaday
     - [do🝱](#dayofmonth){#dom}: day of month
     - do🝱~♀~: Decyther day of month, 0 to 28 in Venusian short months or 0 to 29 in Venusian long months
     - [doW](#dayofweek){#dow}: day of week
@@ -63,13 +63,13 @@
     - [lid](#lunarintercalationdifference){#lid}: lunar intercalation difference, a lunar nid that only resets after lunar leap years, -1063 to -1
     - [ved](#venusianextracalationdifference){#ved}: Venusian extracalation difference, days until the end of Doh~♀~ 349, the last day of the one-day-shorter Q~♀~oh~♀~ 2, Bimester 5, and 🝱oh~♀~ 11, (doh~♀~ + 117) [&LeftFloor;]{.hyphen} 467 &minus; 467, -467 to -1
     - [mud](#misalignedunitdifference){#mud}: misaligned unit difference, pid &minus; do🝱 &minus; doW
-    - [dd](#deciday){#dd}: deciday, a tenth of a day, 2.4 heh, 2.5 hours, 144 bem, 150 minutes
-    - [cd](#centiday){#cd}: centiday, a hundredth of a day, 0.24 heh, 0.25 hours, 14.4 bem, 15 minutes
-    - [md](#milliday){#md}: milliday, a thousandth of a day, 1.44 bem, 1.5 minutes, 90 seconds
-    - [dmd](#decimilliday){#dmd}: decimilliday, a ten thousandth of a day, a line of time, 10 beats, 8640 milliseconds
-    - [cmd](#centimilliday){#cmd}: centimilliday, a hundred thousandth of a day, 1 beat, 864 milliseconds
-    - [µd](#microday){#ud}: microday, a millionth of a day, 86.4 milliseconds
-    - [nd](#nanoday){#nd}: nanoday, a billionth of a day, 86.4 microseconds
+    - [d](#deciday){#dd}: deciday, a tenth of a day, the inverse of a quotidecidie, 2.4 heh, 2.5 hours, 144 bem, 150 minutes
+    - [c](#centiday){#cd}: centiday, a hundredth of a day, 0.24 heh, 0.25 hours, 14.4 bem, 15 minutes
+    - [m](#milliday){#md}: milliday, a thousandth of a day, 1.44 bem, 1.5 minutes, 90 seconds
+    - [dm🝰](#decimilliday){#dmd}: decimilliday, a ten thousandth of a day, a line of time, 10 beats, 8640 milliseconds
+    - [cm🝰](#centimilliday){#cmd}: centimilliday, a hundred thousandth of a day, 1 beat, 864 milliseconds
+    - [µ🝰](#microday){#ud}: microday, a millionth of a day, 86.4 milliseconds
+    - [n🝰](#nanoday){#nd}: nanoday, a billionth of a day, 86.4 microseconds
 - [Đ](#decmeasurementsystem){#dec}: Dec measurement system; D with a stroke, which marked abbreviations of words containing the letter d in Medieval Latin; can be pronounced like the English word "the" or the Spanish word "de"; portmanteaus such as Decalendar and Decolor keep the letters Dec
 - [°](#degree){#deg}: degree, 1/360 turns, 180/𝜋 or 360/𝜏 radians
     - [c°](#compassdegree){#cdeg}: compass degree
@@ -97,8 +97,8 @@
 - [H](#hectoday){#baekil}: hect, hectoday, a Dec season, 10 decadays, one hundred days; H is Ħ, a hundred turns in general, without its stroke; formerly written ﾲ, the halfwidth Hangul letter pieup (U+FFB2), which looks like a capital H with a line at the bottom and was inspired by Baek-il (백일), the Korean celebration of the first 100 days of a baby's life, whose first letter is pieup (ㅂ), and 百日宴 (bǎi rì yàn), the Chinese banquet for the same occasion; bǎi (百) is the Pinyin form of the Chinese character for one hundred
     - [piH](#positiveintegerhectoday){#pibaekil}: positive integer hectoday, &LeftFloor;pid / 100&RightFloor;, 0 to 3
     - [niH](#negativeintegerhectoday){#nibaekil}: negative integer hectoday, &LeftFloor;nid / 100&RightFloor;, -4 to -1
-- [h](#dechour){#h}: hour, a twenty-fifth of a day, 40 millidays, 60 minutes, 3600 seconds, 0.96 heh, 57.6 bem; written as one b25 digit
-    - [heh](#hehour){#heh}: Hipparchian equinoctial hour, a twenty-fourth of a day, 41.[♄]{.tool data-bs-toggle="tooltip" data-bs-title="base9 digit 6"} millidays, 25/24 hours, 60 bem, 3600 SI seconds
+- [h](#dechour){#h}: hour, a twenty-fifth of a day, 40 millidays, 60 minutes, 3600 seconds, 0.96 heh, 57.6 bem; written as one b25 digit; as a general turn, ħ, a twenty-fifth of a turn, 4 cent, 40 mil
+    - [heh](#hehour){#heh}: Hipparchian equinoctial hour, a twenty-fourth of a day, 41.[♄]{.tool data-bs-toggle="tooltip" data-bs-title="base9 digit 6"} millidays, 25/24 hours, 60 bem, 3600 SI seconds; as a general turn, 🝮, the alchemical symbol for hour, a twenty-fourth of a turn, 15 degrees
 - [hex](#hexadecimal){#hex}: hexadecimal, base 16
 - [HSL](#huesaturationlightness){#hsl}: hue saturation lightness
 - [HSV](#huesaturationvalue){#hsv}: hue saturation value
@@ -109,23 +109,23 @@
     - [mj](#millijing){#mj}: millijīng, a thousandth of a jīng (经)
 - [l](#line){#l}: line, a ten-thousandth of a turn, a tenth of a mil; as a general turn, also written ł; as a duration, 1 decimilliday
 - [ly](#lightyear){#ly}: light year, the distance light travels in 365.25 days, 23651826181452 kilozem, about 0.23652 gigataur
-- [m](#decminute){#m}: minute, a fifteen-hundredth of a day, a sixtieth of a hour, 60 seconds, 0.[♄]{.tool data-bs-toggle="tooltip" data-bs-title="base9 digit 6"} millidays, 0.96 bem, 57.6 SI seconds; written as one b6 digit followed by one b10 digit
+- [′](#decminute){#m}: minute, a fifteen-hundredth of a day, a sixtieth of a hour, 60 seconds, 0.[♄]{.tool data-bs-toggle="tooltip" data-bs-title="base9 digit 6"} millidays, 0.96 bem, 57.6 SI seconds; written as one b6 digit followed by one b10 digit; the prime (′) can be a minute of time or of a coordinate; as a general turn, ′̵, a prime with a stroke, a fifteen-hundredth of a turn, 60 sec
     - [bem](#birunianequinoctialminute){#bem}: Birunian equinoctial minute, a sixtieth of a heh, a fourteen-hundred-fortieth of a day, 0.[♄]{.tool data-bs-toggle="tooltip" data-bs-title="base9 digit 6"}[η]{.tool data-bs-toggle="tooltip" data-bs-title="base24 digit 6"} millidays, 25/24 minutes, 60 SI seconds
 - [⬠](#pentaday){#p}: pentaday, a group of five days, half a decaday, a pent of days; symbolized by a pentagon (⬠), which has five sides; ⬠ is ⬠̸, five turns in general, without its stroke
-    - [⬠oX](#pentadayofxun){#pox}: pentaday of dek, 0 for DoX 0 to 4 and 1 for DoX 5 to 9
-    - [⬠oB](#pentadayofbimester){#pob}: pentaday of bimester, &LeftFloor;doB / 5&RightFloor;, 0 to 11
-    - [⬠ir](#pentadayinterquintilerange){#pir}: pentaday interquintile range, Do⬠ 1 to 3, the three days between two lim
-    - [lim](#liminalinterconnectingmargin){#lim}: liminal interconnecting margin, the pair of days between two ⬠ir, Do⬠ 4 and the following Do⬠ 0
+    - [PoX](#pentadayofxun){#pox}: pentaday of dek, 0 for DoX 0 to 4 and 1 for DoX 5 to 9
+    - [PoB](#pentadayofbimester){#pob}: pentaday of bimester, &LeftFloor;doB / 5&RightFloor;, 0 to 11
+    - [Pir](#pentadayinterquintilerange){#pir}: pentaday interquintile range, DoP 1 to 3, the three days between two lim
+    - [lim](#liminalinterconnectingmargin){#lim}: liminal interconnecting margin, the pair of days between two Pir, DoP 4 and the following DoP 0
 - [mip](#multiplicativeinversepair){#mip}: multiplicative inverse pair, two units whose product is 1, such as b and p, d and q, or v and ʌ
 - [🝱]{#month}: month, a Gregorian calendar month, 28 to 31 days; the alchemical symbol for month (U+1F771), because a month is not a fixed number of days
 - [NOAA](#nationaloceanicandatmosphericadministration){#noaa}: [National Oceanic and Atmospheric Administration](https://www.noaa.gov), source of the General Solar Position Calculations document
-- [o](#orthodromemeter){#om .mono}: om, orthodrome meter, decazem, 10 zem, 4 SI meters, about a ten-millionth of an orthodrome; the "o" in orthodrome represents a full circle; as a general turn, ø, a ten-millionth of a turn
-- [p](#perbeat){#per}: perbeat, the inverse of a beat, 1/beat, once per beat, every beat, 100000 quotidie; as a general inverse turn, ꝑ, 100000 inverse turns; the strokes are left off when beats (b) and perbeats (p) are compared as period and frequency
-    - [‰](#permilliday){#permil}: per milliday, the inverse of a milliday, once per milliday, 1000 quotidie, a hundredth of a perbeat
+- [ॐ](#orthodromemeter){#om .mono}: om, orthodrome meter, decazem, 10 zem, 4 SI meters, about a ten-millionth of an orthodrome; the Devanagari om (U+0950); as a general turn, ॐ̵, om with a combining short stroke overlay (U+0335), a ten-millionth of a turn
+- [p](#perbeat){#per}: perbeat, the inverse of a beat, 1/beat, once per beat, every beat, 10000 quotidecidie; as a general inverse turn, ꝑ, 100000 inverse turns; the strokes are left off when beats (b) and perbeats (p) are compared as period and frequency
+    - [‰](#permilliday){#permil}: per milliday, the inverse of a milliday, once per milliday, 100 quotidecidie, a hundredth of a perbeat
 - [parmic](#parallaxmicroturn){#parmic}: parallax microturn, the distance at which 1 astronomical unit spans a microturn, 3.74 gigataur / 𝜏, about 595.239 megataur or 2.51667 light years
-- [q](#quotidie){#q}: quotidie, the inverse of a day, a hundred thousandth of a perbeat; the letter "q" in quotidie can be flipped vertically to produce the letter "d" in day
-    - [Kq](#kiloquotidie){#kq}: kiloquotidie, a thousand quotidie, once per milliday, a hundredth of a perbeat
-- [Q]{#quadricentennial}: quadricentennial, 400 years, 146097 days, 20871 weeks, after which the Gregorian calendar repeats; uppercase like other groups of days, and unlike q, the quotidie
+- [q](#quotidie){#q}: quotidecidie, the inverse of a deciday, ten per day, a ten-thousandth of a perbeat; the letter q can be flipped vertically to produce d, the deciday
+    - [Hq](#hectoquotidecidie){#hq}: hectoquotidecidie, a hundred quotidecidie, once per milliday, a hundredth of a perbeat
+- [Q]{#quadricentennial}: quadricentennial, 400 years, 146097 days, 20871 weeks, after which the Gregorian calendar repeats; uppercase like other groups of days, and unlike q, the quotidecidie
 - [r](#rose){#r}: compass rose, a full **r**otation along the horizon, 360 compass degrees
     - [saa](#solarazimuthangle){#saa}: solar azimuth angle, the direction of the Sun along the horizon measured clockwise from North
     - [mr](#millirose){#mr}: compass millirose, a thousandth of a **r**otation along the horizon, 0.36 compass degrees
@@ -185,8 +185,8 @@
     - [naw](#nightarcwhole){#naw}: night arc whole, the time from sunset to sunrise, 1 &minus; law
     - [nah](#nightarchalf){#nah}: night arc half, naw/2, the time from sunset to solar midnight or from solar midnight to sunrise
 - [ﾵ]{#tricennium}: tricennium, a 30-year lunar cycle, 10631 days; the halfwidth Hangul letter sios (ㅅ, U+FFB5), which starts 삽 (sap) and 삼십 (samsip), Korean readings of 卅 (thirty), and looks like Λ, the Greek numeral 30
-- [t](#turn){#t}: turn, 360 degrees, 𝜏 or 2𝜋 radians; as a dimension, shared by quantities measured in turns, such as days (d) and omegar (v); the stroke through the symbols of turn multiples and submultiples, like the crossbar of t, marks a general turn rather than a more specific unit such as a day; multiples are uppercase and submultiples lowercase, with or without the stroke; the stroke may be dropped when the bare letter is not already a Dec unit (ƀ can be written b, but đ cannot be written d), and prefixes, as in md or Kz, have no stroke
-    - [ꊰ](#inverseturn){#f .big}: inverse turn, 1/t, also written f; ꊰ is a Yi syllable; the dimension shared by quotidie, perbeat, and upsilonr
+- [t](#turn){#t}: turn, 360 degrees, 𝜏 or 2𝜋 radians; as a dimension, shared by quantities measured in turns, such as days (🝰) and omegar (v); the stroke through the symbols of turn multiples and submultiples, like the crossbar of t, marks a general turn rather than a more specific unit such as a day; multiples are uppercase and submultiples lowercase, with or without the stroke; the stroke may be dropped when the bare letter is not already a Dec unit (ƀ can be written b, and đ d, because the day is 🝰), and prefixes, as in µ🝰 or Kz, have no stroke
+    - [ꊰ](#inverseturn){#f .big}: inverse turn, 1/t, also written f; ꊰ is a Yi syllable; the dimension shared by quotidecidie, perbeat, and upsilonr
     - [Ꝗ]{#quet .mono}: quet, quettaturn, 10^30^ turns
     - [Ɍ]{#rot .mono}: rot, ronnaturn, 10^27^ turns
     - [Ɏ]{#yotta .mono}: yotta, yottaturn, 10^24^ turns
@@ -195,15 +195,15 @@
     - [Ᵽ]{#pet .mono}: pet, petaturn, 10^15^ turns
     - [Ŧ](#ter){#T .mono}: ter, teraturn, a trillion turns
     - [Ǥ](#gig){#G .mono}: gig, gigaturn, a billion turns
-        - [㎇](#gibi){#gib}: gibi, gibiturn, 1024 mebi, 1073741824 turns
+        - [㎇̵](#gibi){#gib}: gibi, gibiturn, 1024 mebi, 1073741824 turns
     - [Ø](#octad){#O .mono}: octad, octaturn, a hundred million turns, a myriad myriad, after the octads of Archimedes; O with a stroke; an octad of days is an octaday, O; the O shape also recalls the Japanese oku (億) and the Korean eok (억), which start with a circle, ieung (ㅇ)
     - [Ȼ](#crore){#C .mono}: crore, croreturn, ten million turns, a hundred lakh, from the Indian numbering system (koṭi in Sanskrit); C with a stroke; a crore of days is a croreday, C
     - [M̸](#meg){#M .mono}: meg, megaturn, a million turns; a meg of days is a megaday, M
-        - [㎆](#mebi){#mib}: mebi, mebiturn, 1024 kibi, 1048576 turns
+        - [㎆̵](#mebi){#mib}: mebi, mebiturn, 1024 kibi, 1048576 turns
     - [Ł](#lakh){#L .mono}: lakh, lakhturn, a hundred thousand turns, ten myriad, from the Indian numbering system (lakṣa in Sanskrit); L with a stroke; a lakh of days is a lakhday, L
     - [ↂ̵](#myriad){#myr .mono}: myriad, myriaturn, ten thousand turns; the Roman numeral ten thousand (ↂ, U+2182) with a combining short stroke overlay (U+0335), and a reminder of ayuta (अयुत), the Sanskrit myriad; a myriad of days is a myriaday, ↂ, about 27.4 years
     - [Ꝁ](#kilo){#k .mono}: kilo, a thousand turns
-        - [㎅](#kibi){#kib}: kibi, kibiturn, 1024 turns
+        - [㎅̵](#kibi){#kib}: kibi, kibiturn, 1024 turns
     - [Ħ](#hectoturn){#hect .mono}: hect, hectoturn, a hundred turns; a hect of days is a hectoday, [H](#baekil)
     - [Ӿ](#decaturn){#dek .mono}: dek, decaturn, ten turns; X with a stroke; a dek of days is a decaday, [X](#x)
     - [⬠̸](#pent){#pt .mono}: pent, pentaturn, five turns; a pentagon (⬠) with a combining long solidus overlay (U+0338); a pent of days is a pentaday, [⬠](#p)
@@ -229,7 +229,7 @@
 - [v](#omegar){#v}: omegar, ωr, 1000 mph, 1000 miles per hour, 1.6 megameters per hour, 0.[♂]{.tool data-bs-toggle="tooltip" data-bs-title="base9 digit 4"} kilometers per second, roughly 1.36 times the speed of sound
     - [Kv](#kiloomegar){#kv}: kiloomegar, Kωr, 1.[♄]{.tool data-bs-toggle="tooltip" data-bs-title="base9 digit 6"} gigameters per hour, 0.4[♃♄]{.tool data-bs-toggle="tooltip" data-bs-title="base9 digits 5 and 6"} megameters per second, approximately 0.1544% of the speed of light
     - [mv](#milliomegar){#mv}: milliomegar, mωr, 1 mph, 1 mile per hour, 1.6 kilometers per hour, 0.[♂]{.tool data-bs-toggle="tooltip" data-bs-title="base9 digit 4"} meters per second, 1 zem per beat, approximately 0.136% of the speed of sound
-- [ʌ](#upsilonr){#ur}: upsilonr, the inverse of an omegar, 1/v, d/c, b/Kz, a unit of slowness; **upsi**lonr is symbolized by an **upsi**de-down v (ʌ); the letter ʊ is called [Latin upsilon](https://en.wikipedia.org/wiki/Latin_upsilon#:~:text=called%20Latin%20upsilon%20or%20sometimes%20inverted%20omega) or [**upsi**de-down omega](https://en.wiktionary.org/wiki/%E2%84%A7#:~:text=An-,upside%2Ddown%20omega,-or%20ohm%20sign); using the International Phonetic Alphabet, the English pronounciation of "[up](https://en.wiktionary.org/wiki/up#Pronunciation:~:29%3A%20/-,%CA%8Cp,-/%2C%20%5B%CA%8Cp%CC%9A%5D&text=%29%3A%20/-,%CA%8Cp,-/%2C%20%5B%CA%8C%CA%94p)" can be written as ʌp
+- [ʌ](#upsilonr){#ur}: upsilonr, the inverse of an omegar, 1/v, 🝰/o, b/Kz, a unit of slowness; **upsi**lonr is symbolized by an **upsi**de-down v (ʌ); the letter ʊ is called [Latin upsilon](https://en.wikipedia.org/wiki/Latin_upsilon#:~:text=called%20Latin%20upsilon%20or%20sometimes%20inverted%20omega) or [**upsi**de-down omega](https://en.wiktionary.org/wiki/%E2%84%A7#:~:text=An-,upside%2Ddown%20omega,-or%20ohm%20sign); using the International Phonetic Alphabet, the English pronounciation of "[up](https://en.wiktionary.org/wiki/up#Pronunciation:~:29%3A%20/-,%CA%8Cp,-/%2C%20%5B%CA%8Cp%CC%9A%5D&text=%29%3A%20/-,%CA%8Cp,-/%2C%20%5B%CA%8C%CA%94p)" can be written as ʌp
 - [W]{#week}: week, 7 days; uppercase like other groups of days
 - [w](#wei){#w}: wěi (纬), parallel, a full circle around the Earth moving East or West at the same latitude, a measure of longitude; short for 纬圈 (wěiquān), "latitude circle"; can be thought of as a measure of the **w**idth of a jīng on **E**arth; "w" is written from left to right, like a wěi running from **W**est to **E**ast across a map, starts the word "width," as in the width of a map, and is one of the widest letters in proportional fonts; on a loom, 纬 is the weft, the threads that run crosswise
     - [dw](#deciwei){#dw}: deciwěi, a tenth of a wěi (纬), a tenth of a parallel

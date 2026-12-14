@@ -6,15 +6,15 @@ Author
 
 ##### Dec Measurement System
 
-56 min
+57 min
 
 Introducing Dec, a measurement system that combines metric prefixes with units based on turns instead of radians or degrees.
 
 |            |              |
 |------------|--------------|
-| Word Count | 11,153 words |
+| Word Count | 11,286 words |
 
-1797223541
+1797273217
 
 ![](../asset/cal16.svg)
 
@@ -28,7 +28,7 @@ Introducing Decalendar, a solar calendar which measures time in years and days w
 |------------|--------------|
 | Word Count | 54,204 words |
 
-1797128645
+1797274841
 
 ![](../asset/daywide.svg)
 
@@ -40,9 +40,9 @@ Introducing Declock, a timekeeping system that displays time in decimal days and
 
 |            |              |
 |------------|--------------|
-| Word Count | 11,126 words |
+| Word Count | 11,116 words |
 
-1797128647
+1797273217
 
 ![](../asset/1939ww2europe.svg)
 
