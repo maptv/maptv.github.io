@@ -76,12 +76,24 @@
     - [g°](#greenwichdegrees){#gdeg}: Greenwich degree, a longitude in degrees East (positive) or West (negative) of the Greenwich meridian, -180 to 180
     - [h°](#huedegree){#hdeg}: hue degree
     - [°C](#degreecelsius){#degc}: degree Celsius, the unit of temperature on the Celsius scale, which Dec does not redefine
-- [e](#egg){#e}: egg, the weight of a cubic decizem of water, 1000 grains, 2 ounces, 64 SI grams
+- [e](#egg){#e}: egg, the weight or volume of a cubic decizem of water, 1000 grains or drops, 2 ounces, 64 SI grams or milliliters, a sixteenth of a quart
+    - [tablespoon]{#tablespoon}: tablespoon, half an ounce, 250 grains or drops, 16 SI grams or milliliters
+    - [cup]{#cup}: cup, 4 eggs, 8 ounces, 4000 grains or drops, 256 SI grams or milliliters
+    - [pound]{#pound}: pound, 16 ounces of mass, 8000 grains, half a kebigram, 512 SI grams; with the pint, the only pair of units that separates mass from volume
+    - [pint]{#pint}: pint, 16 ounces of volume, 8000 drops, half a quart, 512 SI milliliters; the volume counterpart of the pound
+    - [quart]{#quart}: quart, also called a kebigram or a kilotad, 2 pounds or pints, 16 eggs, 16000 grains or drops, 1024 SI grams or milliliters; the three names are synonyms, like grain and drop
+    - [gallon]{#gallon}: gallon, 4 quarts, 64 eggs, 64000 grains or drops, 4096 SI grams or milliliters
 - [eot](#equationoftime){#eot}: equation of time, ast &minus; mst as a function of toy, about -9.8 to 11.4 millidays
 - [ℓ](#cubit){#ell}: ell, cubit, 10/9 zem
 - [g](#gutta){#g}: drop (gutta in Latin) or grain (granum in Latin), 64 SI microliters or 64 SI milligrams
-    - [Kg](#kilograin){#kg}: kilograin or kilodrop, 64 SI grams or 64 SI milliliters
-    - [Mg](#megagrain){#Mg}: megagrain or megadrop, 64 SI kilograms or 64 SI liters
+    - [smidgen]{#smidgen}: smidgen, 2 grains or drops, a thirty-second of a teaspoon, 0.128 SI grams or milliliters
+    - [pinch]{#pinch}: pinch, 4 grains or drops, a sixteenth of a teaspoon, 0.256 SI grams or milliliters
+    - [dash]{#dash}: dash, 8 grains or drops, an eighth of a teaspoon, 0.512 SI grams or milliliters
+    - [tad]{#tad}: tad, 16 grains or drops, a quarter teaspoon, a thousandth of a quart (a kilotad is a quart), 1.024 SI grams or milliliters
+    - [barspoon]{#barspoon}: barspoon, 32 grains or drops, half a teaspoon, 2.048 SI grams or milliliters
+    - [teaspoon]{#teaspoon}: teaspoon, 64 grains or drops, the weight or volume of (4 cz)&sup3; of water, 4.096 SI grams or milliliters
+    - [Kg](#kilograin){#kg}: kilograin or kilodrop, 1 egg, 64 SI grams or 64 SI milliliters
+    - [Mg](#megagrain){#Mg}: megagrain or megadrop, 1 keg, 64 SI kilograms or 64 SI liters
 - [H](#hectoday){#baekil}: hect, hectoday, a Dec season, 10 decadays, one hundred days; H is Ħ, a hundred turns in general, without its stroke; formerly written ﾲ, the halfwidth Hangul letter pieup (U+FFB2), which looks like a capital H with a line at the bottom and was inspired by Baek-il (백일), the Korean celebration of the first 100 days of a baby's life, whose first letter is pieup (ㅂ), and 百日宴 (bǎi rì yàn), the Chinese banquet for the same occasion; bǎi (百) is the Pinyin form of the Chinese character for one hundred
     - [piH](#positiveintegerhectoday){#pibaekil}: positive integer hectoday, &LeftFloor;pid / 100&RightFloor;, 0 to 3
     - [niH](#negativeintegerhectoday){#nibaekil}: negative integer hectoday, &LeftFloor;nid / 100&RightFloor;, -4 to -1
@@ -107,9 +119,7 @@
 - [mip](#multiplicativeinversepair){#mip}: multiplicative inverse pair, two units whose product is 1, such as b and p, d and q, or v and ʌ
 - [🝱]{#month}: month, a Gregorian calendar month, 28 to 31 days; the alchemical symbol for month (U+1F771), because a month is not a fixed number of days
 - [NOAA](#nationaloceanicandatmosphericadministration){#noaa}: [National Oceanic and Atmospheric Administration](https://www.noaa.gov), source of the General Solar Position Calculations document
-- [o](#octave){#o}: octave, a two fold change in frequency
-  - [do](#decioctave){#do}: decioctave, a tenth of a two fold change in frequency
-- [ø](#orthodromemeter){#om .mono}: om, orthodrome meter, decazem, 10 zem, 4 SI meters, about a ten-millionth of an orthodrome; the "o" in orthodrome represents a full circle
+- [o](#orthodromemeter){#om .mono}: om, orthodrome meter, decazem, 10 zem, 4 SI meters, about a ten-millionth of an orthodrome; the "o" in orthodrome represents a full circle; as a general turn, ø, a ten-millionth of a turn
 - [p](#perbeat){#per}: perbeat, the inverse of a beat, 1/beat, once per beat, every beat, 100000 quotidie; as a general inverse turn, ꝑ, 100000 inverse turns; the strokes are left off when beats (b) and perbeats (p) are compared as period and frequency
     - [‰](#permilliday){#permil}: per milliday, the inverse of a milliday, once per milliday, 1000 quotidie, a hundredth of a perbeat
 - [parmic](#parallaxmicroturn){#parmic}: parallax microturn, the distance at which 1 astronomical unit spans a microturn, 3.74 gigataur / 𝜏, about 595.239 megataur or 2.51667 light years
@@ -210,11 +220,7 @@
     - [ɍ]{#ront .mono}: ront, rontoturn, 10^-27^ turns
     - [ꝗ]{#quect .mono}: quect, quectoturn, 10^-30^ turns
 - [tzo](#timezoneoffset){#tzo}: time zone offset
-- [℥](#ounce){#u}: ounce (uncia in Latin), also written u, half an egg, 500 grains, 32 SI grams, 500 drops, 32 SI milliliters, 2 half ounces, 8 drams, 24 scruples
-    - [🝳](#halfounce){#hu}: half ounce, a tablespoon, 250 grains, 16 SI grams, 16 SI milliliters, 4 drams
-    - [ℨ](#dram){#dr}: dram, an eighth of an ounce, 62.5 grains, 4 SI grams, 4 SI milliliters, 2 half drams, 3 scruples; ℨ is a black-letter Z, a form of the apothecaries' dram sign ʒ that does not look like the zem
-    - [🝲](#halfdram){#hdr}: half dram, a sixteenth of an ounce, 31.25 grains, 2 SI grams, 2 SI milliliters
-    - [℈](#scruple){#scr}: scruple, a third of a dram, a twenty-fourth of an ounce, 20⅚ grains, 1⅓ SI grams, 1⅓ SI milliliters
+- [u](#ounce){#u}: ounce (uncia in Latin), half an egg, 2 tablespoons, a sixteenth of a pound or pint, 500 grains or drops, 32 SI grams or milliliters
 - [uto](#universaltimeoffset){#uto}: universal time offset, the offset in decidays that turns a Zone 0 tod into Universal Time; a tzo is an integer uto
     - [sto](#solartimeoffset){#sto}: solar time offset, any offset added to a Zone 0 tod, can be combined with a tod to make a tod&minus;sto Dec time; represents a single longitude, whereas a tzo is one of the ten single-digit offsets of the Dec time zones
 - [UTC](#coordinateduniversaltime){#utc}: [Coordinated Universal Time](https://en.wikipedia.org/wiki/Coordinated_Universal_Time#:~:text=the%20primary%20time%20standard%20globally%20used%20to%20regulate%20clocks%20and%20time)
@@ -229,6 +235,8 @@
     - [dw](#deciwei){#dw}: deciwěi, a tenth of a wěi (纬), a tenth of a parallel
     - [mw](#milliwei){#mw}: milliwěi, a thousandth of a wěi (纬), a thousandth of a parallel
     - [&micro;w](#microwei){#uw}: microwěi, a millionth of a wěi (纬), a millionth of a parallel
+- [x](#octave){#chroma}: octave, a twofold change in frequency; going up one octave multiplies the frequency by 2, going down one octave multiplies the frequency by 0.5, and x looks like the multiplication sign; x is also like chi (χ), the first letter in chroma
+  - [dx](#decioctave){#do}: decioctave, a tenth of an octave
 - [X](#xun){#x}: dek, decaday, a group of ten days, 2 pentadays; X is Ӿ, ten turns in general, without its stroke, and is reminiscent of xún (旬), the Chinese ten-day week, and the Roman numeral X
     - [piX](#positiveintegerxun){#pix}: positive integer dek, &LeftFloor;pid / 10&RightFloor;, 0 to 36
     - [niX](#negativeintegerxun){#nix}: negative integer dek, &LeftFloor;nid / 10&RightFloor;, -37 to -1
@@ -257,8 +265,9 @@
     - [z&sup2;](#squarezem){#z2}: square zem, 16 square decimeters, 1.[♅]{.tool data-bs-toggle="tooltip" data-bs-title="base9 digit 7"} square feet, 256 square inches
     - [cz&sup2;](#squarecentizem){#cz2}: square centizem, a ten-thousandth of a square zem, 16 square millimeters
     - [Xz&sup2;](#squaredecazem){#Dz2}: square decazem, 16 square meters, 19.75 square yards, 100 square zem
-    - [z&sup3;](#cubiczem){#z3}: cubic zem, 1 keg, 64 SI liters, 1000 wine glasses, a million drops, half a barrel
-    - [dz&sup3;](#cubicdecizem){#dz3}: cubic decizem, 1000 drops, 64 SI milliliters, 2 ounces, 1 wine glass
+    - [z&sup3;](#cubiczem){#z3}: cubic zem, 1 keg, the weight or volume of a cubic zem of water, 64 SI kilograms or liters, 1000 eggs, a million grains or drops, half a barrel
+        - [ton]{#ton}: ton, 16 kegs, 1000 quarts, 16 megagrains or megadrops, 1024 SI kilograms or liters
+    - [dz&sup3;](#cubicdecizem){#dz3}: cubic decizem, 1000 drops, 64 SI milliliters, 2 ounces, 1 egg
     - [cz&sup3;](#cubiccentizem){#cz3}: cubic centizem, 1 drop, 64 SI microliters
     - [dz](#decizem){#dz}: decizem, a tenth of a zem, 4 centimeters
     - [cz](#centizem){#cz}: centizem, a hundredth of a zem, 4 millimeters

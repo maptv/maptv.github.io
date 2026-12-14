@@ -1826,6 +1826,7 @@ hBarr = d3.hsl(piecewiseColor(128 / 119.24 % 1)).h
 hCara = d3.hsl(piecewiseColor(192 / 200)).h
 hAvOz = d3.hsl(piecewiseColor(32 / 28.349523125  % 1)).h
 hFlOz = d3.hsl(piecewiseColor(32 / 29.5735295625 % 1)).h
+hTsp = d3.hsl(piecewiseColor(4.096 / 4.92892159375)).h
 hInch = d3.hsl(piecewiseColor(fInch)).h
 hPerS = d3.hsl(piecewiseColor(fInch / .96 % 1)).h
 hMph = d3.hsl(piecewiseColor(fMile / .96 % 1)).h
@@ -3216,6 +3217,13 @@ html`
 .colorFlOz {
   background: hsl(${hFlOz} ${colorS / 10}% ${colorL / 10}%);
   color: ${yiq(`hsl(${hFlOz}, ${colorS / 10}%, ${colorL / 10}%)`) > 0.51 ? "black" : "white"};
+  padding: 0px .5px;
+  border-radius: 4px;
+  font-weight: 400;
+}
+.colorTsp {
+  background: hsl(${hTsp} ${colorS / 10}% ${colorL / 10}%);
+  color: ${yiq(`hsl(${hTsp}, ${colorS / 10}%, ${colorL / 10}%)`) > 0.51 ? "black" : "white"};
   padding: 0px .5px;
   border-radius: 4px;
   font-weight: 400;

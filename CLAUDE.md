@@ -195,7 +195,9 @@ updated as new preferences come up; don't let it grow into a changelog.
   inverse, the inverse turn, is the Yi syllable `ꊰ` (with `.big`) or the letter `f`, both
   linked to `#f`; `[ꓕ]{.invt}` (a flipped t) is retired, though `.invt` stays in
   `asset/style.css`. The orthodrome
-  meter (om, a decazem, 10 z = 4 sim, 1e-7 t) is `ø` with `.mono` (formerly `ॐ`). The FreeMono
+  meter (om, a decazem, 10 z = 4 sim) is `o` (`#om`), and `ø` (with `.mono`, formerly `ॐ`) is
+  the general om, 1e-7 t, like `z` and `ƶ`. The octave is `x` (`#chroma`: it multiplies a
+  frequency by 2 and is like chi, for chroma) and the decioctave `dx` (`#do`), never `o`. The FreeMono
   subset family `FreeMonoSym` has the pentagon `⬠` (U+2B20, from FreeMono Bold for thicker
   strokes). The pent (5 t) is `⬠̸` (⬠ + U+0338, `#pt`), and a pentaday is ⬠, never p, and so
   are its acronyms: ⬠oX, ⬠oB, ⬠ir, do⬠ (ids stay `#p`, `#pox`, `#pob`, `#pir`, `#dop`). The sim comes from a quarter orthodrome, the zem from a tenth of one. - Stroked turn symbols: a stroke (like the crossbar of t) marks a general turn. Multiples:
@@ -218,8 +220,9 @@ updated as new preferences come up; don't let it grow into a changelog.
   z̸→z, ɏ→y, ꝗ→q are not). Mic is the micro sign plus U+0338, never Greek μ + U+0338.
   Fonts: `DecTurn` and `DecTurnMono` in `asset/style.css` (DejaVu Sans subsets; ꟍ and ꞙ
   are drawn by `.github/scripts/build_turn_fonts.py`, which rebuilds both) cover the letters Verdana and
-  Menlo lack, plus ↂ, Ȼ, ℥, ℨ, and ℈. `.github/scripts/build_symbol_fonts.py` builds the ﾵ
-  subset (Baekil family, like ﾲ) and the `Alchemy` subset (🝱 🝲 🝳, Noto Sans Symbols). `m` is the Dec minute, so it is never the meter: an SI unit is
+  Menlo lack, plus ↂ and Ȼ. `.github/scripts/build_symbol_fonts.py` builds the ﾵ
+  subset (Baekil family, like ﾲ) and the `Alchemy` subset (🝱, Noto Sans Symbols). The
+  subsets still hold ℥, ℨ, ℈, 🝲, and 🝳 from a retired apothecary set; they are unused. `m` is the Dec minute, so it is never the meter: an SI unit is
   `si` followed by its usual SI symbol, prefix included: `sim`, `sikm`, `sidm`, `sicm`,
   `sim²`, `sidm²`, `sicm³`, `sikm/h` (kilometers per Dec hour), `sig`, `sikg`, `simg`,
   `sil`, `siml`, `sis`. Glossary ids follow the symbol (`#sikm`, `#sicm3`, `#sikg`). The micro prefix is the micro sign `µ` (U+00B5, `&micro;`);
@@ -236,11 +239,22 @@ updated as new preferences come up; don't let it grow into a changelog.
   meanings: `f` inverse turn, `a` arcbeat, `z` zem, `y` year, `r` rose, `q` quotidie;
   femto, atto, zepto, yocto, ronto, quecto are only the stroked `ꞙ ⱥ z̸ ɏ ɍ ꝗ`. `n` is the nanoturn. `p` alone is the
   perbeat (the pent is `⬠`); a picotaur (pc) is a decimillizem (dmz, 10^-4 z).
-- Apothecary units: `g` is both the drop (gutta) and the grain (granum), and the egg `e`
-  is the weight of a cubic decizem (dz³) of water. 1 dz³ = 1 e = 2 ounces `℥` (or `u`,
-  `#u`) = 4 half ounces `🝳` (`#hu`, a tablespoon) = 16 drams `ℨ` (`#dr`; black-letter Z,
-  not ʒ, which looks like z) = 32 half drams `🝲` (`#hdr`) = 48 scruples `℈` (`#scr`)
-  = 1000 g. The scruple's factor of 3 (20⅚ g) is deliberate, as in the apothecaries' system.
+- Mass and volume: `g` is both the grain (granum) and the drop (gutta), and almost every
+  Dec unit measures both mass and volume (the weight or volume of that much water). Only
+  the pound (8000 g of mass) and the pint (8000 g of volume) split them. The quart (16000 g)
+  is also the kebigram and the kilotad; like grain and drop, these are synonyms. Ladder:
+  smidgen 2, pinch 4, dash 8, tad 16, barspoon 32, teaspoon 64 (each half the next), then
+  tablespoon 250, ounce `u` 500 (`#u`; never `℥`), egg `e` 1000 (dz³), cup 4000, pound or
+  pint 8000, quart 16000, gallon 64000, keg 10^6 (z³, Mg), ton 16×10^6 g. There is no tun,
+  wine glass, dram, or scruple. /dec shows them in one 3-column table (`_massvolumetable.qmd`,
+  `#tbl-massvolume`, 20 rows in grain, egg, and keg groups): the first column gives the fold
+  change against the US unit it names (US mass values for the grain, ounce, egg, pound, and
+  ton; US volume values otherwise). From the quart down the table, counts are written as
+  powers of ten (`16 &times; 10^3^`, `1.024 &times; 10^6^`).
+- Partly collapsed tables: `asset/collapse.js` (with CSS in `asset/style.css`) hides rows
+  whose first cell has `.more` in a table div with `.collapsible`, behind a "Show all"
+  button; a table partial loads it with a raw-HTML `<script>`. No table uses it now: the
+  user prefers full tables (about 20 rows) where the full list shows a pattern.
 - Audience: Dec articles are written for Dec users. Dec replaces much of the metric
   system and openly redefines units, so don't cater to readers of other systems or teach
   them the system they already use (no conversion cheat sheets). Redefined units take
@@ -250,7 +264,7 @@ updated as new preferences come up; don't let it grow into a changelog.
   US customary mile (ucm).
 - Clashes with other systems are intentional, not problems to flag: `Kg` is the kilograin
   (64 g), which Dec uses instead of the kilogram (a kilogram-sized unit is the kebigram,
-  16 kilograins); `c` is the taur, and the `c` in E = mc² is a constant, not a unit (the
+  16 kilograins, also called a quart or kilotad); `c` is the taur, and the `c` in E = mc² is a constant, not a unit (the
   speed of light is `sol`). If `c` alone is ever unclear, spell out taur or write 𝜏r.
 - The mod operator is written as a minus joined to a left floor (x − y⌊x/y⌋): in LaTeX
   `\mathbin{-\mkern-3.5mu\raise{0.073em}{\scriptstyle\lfloor}}` (binary spacing on both
@@ -273,7 +287,7 @@ updated as new preferences come up; don't let it grow into a changelog.
   meets people where they are by adjusting dom/dow to their offset, so don't present it as
   a Dec drawback.
 - Declef, the Dec music system (a later article), is built on 14.1275 p for C0 (Octave 0,
-  Decioctave 0), as in eq-octa, eq-perb, and the code that uses them. It is deliberately
+  Decioctave 0; octave `x`, decioctave `dx`), as in eq-octa, eq-perb, and the code that uses them. It is deliberately
   not 440 Hz tuning (exact value 14.1278 p): Declef closely matches C and F♯ to Decioctaves
   0 and 5, the notes in between drift, and base24 gives exact standard piano notes when
   needed. Values derived from it (e.g. 3616.64 p for C8, 113.02 p) are correct; don't flag
