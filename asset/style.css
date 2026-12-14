@@ -161,15 +161,17 @@ code span.er {
   src: url("NotoSansKR-FFB5.woff2") format("woff2");
   unicode-range: U+FFB5;
 }
-/* The alchemical symbols for month (🝱, U+1F771), half dram (🝲, U+1F772),
-   and half ounce (🝳, U+1F773) are in almost no system font. This subset of
+/* The alchemical symbols for hour (🝮, U+1F76E, the 24-per-day hour),
+   day-night (🝰, U+1F770, the day), month (🝱, U+1F771), half dram (🝲,
+   U+1F772), and half ounce (🝳, U+1F773) are in almost no system font. This subset of
    Noto Sans Symbols (OFL 1.1), instanced at weight 400, is built by
-   .github/scripts/build_symbol_fonts.py. mainfont and monofont in
+   .github/scripts/build_symbol_fonts.py, which scales 🝮 and 🝰 evenly into
+   a 0.6 em cell so that, like ॐ, they are monospaced wherever they appear. mainfont and monofont in
    _quarto.yml list the family. */
 @font-face {
   font-family: "Alchemy";
   src: url("NotoSansSymbols-alchemy.woff2") format("woff2");
-  unicode-range: U+1F771-1F773;
+  unicode-range: U+1F76E, U+1F770-1F773;
 }
 /* The theme gives headings a one-font stack (Tahoma) that drops the subset
    fonts above, so a heading drew ﾲ, ॐ, ⬠, and the pinyin vowels from a
@@ -185,11 +187,16 @@ h1, h2, h3, h4, h5, h6, .h1, .h2, .h3, .h4, .h5, .h6 {
    three-glyph subset of Noto Sans KR (OFL 1.1), instanced at weight 400,
    squeezes all three by the same factor (the widest, ㎇, to 0.54 em) and
    centers each in a 0.6 em cell, so they line up with the other monospaced
-   symbols and their letters stay the same size. */
+   symbols and their letters stay the same size. Like the turn multiples,
+   they are stroked (㎅̵ ㎆̵ ㎇̵): a browser draws a letter and its combining
+   mark from one font, so the subset also holds the short stroke overlay
+   U+0335, redrawn by .github/scripts/stroke_binary_font.py as a bar across
+   the cell at mid-height. ↂ̵ still gets its U+0335 from DecTurn, because
+   Baekil has no ↂ. */
 @font-face {
   font-family: "Baekil";
   src: url("NotoSansKR-binary.woff2") format("woff2");
-  unicode-range: U+3385-3387;
+  unicode-range: U+3385-3387, U+0335;
 }
 
 /* Pinyin vowels with a caron or with ü tone marks (ǎ ǐ ǒ ǔ ǖ ǘ ǚ ǜ and
@@ -246,12 +253,15 @@ mjx-utext[variant="normal"], mjx-utext[variant="bold"] {
    the weight of the digits beside it (⬠72); the regular pentagon looked faint.
    FreeMono Bold has no ॐ, so the om subset is FreeMono's regular glyph
    emboldened by 30 units (its outline stroked and merged with the fill) to
-   match.
+   match. The om subset also holds the short stroke overlay U+0335 for the
+   general om ॐ̵, drawn by .github/scripts/stroke_om_font.py as a bar across
+   the cell at the middle of ॐ (a browser draws a letter and its combining
+   mark from one font).
    mainfont and monofont in _quarto.yml list the family too. */
 @font-face {
   font-family: "FreeMonoSym";
   src: url("FreeMono-om.woff2") format("woff2");
-  unicode-range: U+0950;
+  unicode-range: U+0950, U+0335;
 }
 @font-face {
   font-family: "FreeMonoSym";
@@ -273,21 +283,24 @@ mjx-utext[variant="normal"], mjx-utext[variant="bold"] {
    The combining overlay in µ̸, M̸, z̸, and ⬠̸ comes from the surrounding
    font. ↂ̵ is the exception: a browser draws a letter and its combining mark
    from one font, so both subsets hold the short stroke overlay U+0335,
-   centered on ↂ (only ↂ̵ uses it); without it, ↂ̵ fell back to a
-   proportional system font and took about 1.7 monospace cells. */
+   centered on ↂ; without it, ↂ̵ fell back to a proportional system font
+   and took about 1.7 monospace cells. The min ′̵ (prime + U+0335) is the
+   other user: that mark would sit below the raised prime, so both subsets
+   hold the prime (U+2032, which the site uses nowhere else) and a ccmp
+   substitution that draws ′̵ as one glyph with the bar through its middle. */
 @font-face {
   font-family: "DecTurn";
   src: url("DejaVuSans-turn.woff2") format("woff2");
   unicode-range: U+0180, U+01B5-01B6, U+01E4, U+023C, U+0246, U+024C-024F,
     U+04FE, U+1D7D, U+2C63, U+2C65, U+A740, U+A751, U+A756-A757, U+A799,
-    U+A7A5, U+A7CD, U+023B, U+2108, U+2125, U+2128, U+2182, U+0335;
+    U+A7A5, U+A7CD, U+023B, U+2108, U+2125, U+2128, U+2182, U+0335, U+2032;
 }
 @font-face {
   font-family: "DecTurnMono";
   src: url("DejaVuSansMono-turn.woff2") format("woff2");
   unicode-range: U+01E4, U+0246, U+024E-024F, U+04FE, U+1D7D, U+2C63, U+2C65,
     U+A740, U+A751, U+A756-A757, U+A799, U+A7A5, U+A7CD, U+2108, U+2125,
-    U+2128, U+2182, U+0335;
+    U+2128, U+2182, U+0335, U+2032;
 }
 
 .mono {

@@ -15,7 +15,7 @@
     width: w,
     height: h,
     style: "font-size:19;",
-    y: {label: "Equation of time (md)"},
+    y: {label: "Equation of time (m)"},
     x: {label: "Day of year"},
     marks: [
       Plot.line(samples, {

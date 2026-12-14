@@ -127,8 +127,8 @@ updated as new preferences come up; don't let it grow into a changelog.
   and `asset/glossary.js` sends a backlink to another article when the page lacks it.
   A term that is useful in the text but isn't part of Dec (e.g. "days in month", dim)
   gets a tooltip, not a glossary entry.
-- Day/year units in Dec articles: write "d" (linked like `[d](#d){.tool …}`) for a measured
-  amount or duration after a numeral ("59 d long", "shifts by 1 to 6 d"); spell out "days"
+- Day/year units in Dec articles: write "🝰" (linked like `[🝰](#d){.tool …}`) for a measured
+  amount or duration after a numeral ("59 🝰 long", "shifts by 1 to 6 🝰"); spell out "days"
   in relative-time phrases ("N days ago", "in N days", "days since/until", "N days before")
   and when counting specific days as items ("the first 4 days of the year"); always "1 day"
   and spelled-out numbers ("a day or two"). Years follow the same rule: "y" (linked like
@@ -167,79 +167,86 @@ updated as new preferences come up; don't let it grow into a changelog.
   `…venus` glossary id (`#dohvenus`). The era stays open-ended (`doe`, `yoe`, `boe` count from
   the Dec epoch and never restart); 10000 years is a decamillennium, `ↂy`, and the digits of
   a year number are ↂKHXy (decamillennium, millennium `Ky`, century `Hy`, decade `Xy`, year).
-- Calendar periods: a day (`d`) and a year (`y`) are each one turn of the Earth (a spin and
+- Calendar periods: a day (`🝰`, the alchemical day-night U+1F770; never `d`, which is the deciday
+  (the unstroked đ, inverse of the quotidecidie `q`) and the deci prefix in `dj`, `dw`; likewise `c` is the
+  centiday and `m` the milliday, so the tod digits are dcmlb, the unstroked đȼ₥łƀ) and a year (`y`) are each one turn of the Earth (a spin and
   an orbit), so they stay lowercase. Groups of days or years are uppercase or symbols:
   pentaday `⬠`, week `W`, dek `X`, month `🝱` (the alchemical symbol for month, U+1F771,
-  because months are 28 to 31 d), bimester `B`, hect `H`, tricennium `ﾵ` (halfwidth Hangul
+  because months are 28 to 31 🝰), bimester `B`, hect `H`, tricennium `ﾵ` (halfwidth Hangul
   sios, U+FFB5; 30 lunar years), quadricentennial `Q`. Acronyms follow: `doW`, `boW`, `Woy`,
-  `Wo🝱`, `do🝱`, `bo🝱`, `🝱oy`, `y🝱d`, `doB`, `boB`, `soB`, `⬠oB`, `doQ`, `yoQ`, `Qoe`,
+  `Wo🝱`, `do🝱`, `bo🝱`, `🝱oy`, `y🝱d`, `doB`, `boB`, `soB`, `PoB`, `doQ`, `yoQ`, `Qoe`,
   `doﾵ`, `yoﾵ`; "DoW 0", "Do🝱 1", "DoB 0" at the start of a phrase (`🝱oy` and `Woy` start
   the same way). Anchors, equation and section ids, OJS identifiers, and code keep the old
   lowercase names (`#dow`, `#eq-moy`, `#sec-dom`, `dob` in code). "days in month" is
   `di🝱` (a tooltip, not a glossary entry).
 - Dek and hect (formerly xún and bǎi) are the decaturn `Ӿ` and hectoturn `Ħ`. Without the
   stroke they are the day-specific symbols: a dek of days (decaday, spelled with a c) is `X`
-  in `X`, `doX`, `piX`, `niX`, `miX`, `Xir`, `⬠oX` ("DoX 3" at the start of a phrase), and a
+  in `X`, `doX`, `piX`, `niX`, `miX`, `Xir`, `PoX` ("DoX 3" at the start of a phrase), and a
   hect of days (hectoday) is `H` in `H`, `doH`, `piH`, `niH` (formerly `x` and `ﾲ`). Case keeps
   them apart from the hour `h` and from Venusian `doh~♀~`. Prose says "day of dek", never "day
   of xún". Anchors keep the old names (`#x`, `#dox`, `#pix`, `#xun`, `#dayofxun`, `#baekil`,
   `#pibaekil`, `#nibaekil`, `#dobaekil`); xún, bǎi, and baek stay in the glossary only as
   mnemonics. OJS identifiers (`decDoxGrave`) and CSS classes (`.doxdiagram`) keep their names.
-  `h` is the Dec hour (1/25 d) and `m` the Dec minute (1/1500 d);
+  `h` is the Dec hour (1/25 🝰) and the prime `′` the Dec minute (1/1500 🝰; anchor `#m`), never `m`,
+  which is left to the milliday `m` and the milli prefix (`mw`, `mj`);
   the 24-per-day hour, minute, and second are `heh` (Hipparchian equinoctial hour), `bem`
-  (Birunian equinoctial minute), and `sis` (SI second, 1/86400 d); `s` (or sec) is the Dec
-  second (1/90000 d). Don't use `bes`, and don't distinguish seconds with and without leap
+  (Birunian equinoctial minute), and `sis` (SI second, 1/86400 🝰); `s` (or sec) is the Dec
+  second (1/90000 🝰). Don't use `bes`, and don't distinguish seconds with and without leap
   seconds: Dec handles leap seconds with offsets. `hms`, `hod`, `moh` still mean the
   conventional triplet.
 - Symbols: the turn is lowercase `t` (`[t](#t)`, anchor `#t`). Its
   inverse, the inverse turn, is the Yi syllable `ꊰ` (with `.big`) or the letter `f`, both
   linked to `#f`; `[ꓕ]{.invt}` (a flipped t) is retired, though `.invt` stays in
   `asset/style.css`. The orthodrome
-  meter (om, a decazem, 10 z = 4 sim) is `o` (`#om`), and `ø` (with `.mono`, formerly `ॐ`) is
+  meter (om, a decazem, 10 z = 4 sim) is `ॐ` (with `.mono`, `#om`; `ø` is retired), and the stroked `ॐ̵`
+  (ॐ + U+0335, from the FreeMono-om subset, whose bar `.github/scripts/stroke_om_font.py` draws) is
   the general om, 1e-7 t, like `z` and `ƶ`. The octave is `x` (`#chroma`: it multiplies a
   frequency by 2 and is like chi, for chroma) and the decioctave `dx` (`#do`), never `o`. The FreeMono
   subset family `FreeMonoSym` has the pentagon `⬠` (U+2B20, from FreeMono Bold for thicker
-  strokes). The pent (5 t) is `⬠̸` (⬠ + U+0338, `#pt`), and a pentaday is ⬠, never p, and so
-  are its acronyms: ⬠oX, ⬠oB, ⬠ir, do⬠ (ids stay `#p`, `#pox`, `#pob`, `#pir`, `#dop`). The sim comes from a quarter orthodrome, the zem from a tenth of one. - Stroked turn symbols: a stroke (like the crossbar of t) marks a general turn. Multiples:
+  strokes). The pent (5 t) is `⬠̸` (⬠ + U+0338, `#pt`), and a pentaday is ⬠, never p, but
+  its acronyms use the letter P instead, like doy (not do🝰): PoX, PoB, Pir, doP ("DoP 0" at the start
+  of a phrase; ids stay `#p`, `#pox`, `#pob`, `#pir`, `#dop`). The sim comes from a quarter orthodrome, the zem from a tenth of one. - Stroked turn symbols: a stroke (like the crossbar of t) marks a general turn. Multiples:
   pent `⬠̸`, dek `Ӿ`, hect `Ħ`, kilo `Ꝁ`, myriad `ↂ̵` (the Roman numeral ↂ, U+2182, + U+0335),
   lakh `Ł`, meg `M̸`, crore `Ȼ`, octad `Ø`, gig `Ǥ`, ter `Ŧ`, pet `Ᵽ`, exa `Ɇ`, zet `Ƶ`, yotta `Ɏ`,
-  rot `Ɍ`, quet `Ꝗ`. Submultiples: dime `đ`, cent `ȼ`,
-  mil `₥` (never "mill" or `mt`), line `ł`, sec `ꟍ` (1/90000 t), beat `ƀ`, mic `µ̸`, om `ø`,
+  rot `Ɍ`, quet `Ꝗ`. Submultiples: dime `đ`, hour `🝮` (1/24 t, the alchemical hour U+1F76E,
+  unstroked, in `tbl-sub` and the glossary `#heh` entry only; prose keeps heh), hour `ħ` (1/25 t), cent `ȼ`,
+  mil `₥` (never "mill" or `mt`), min `′̵` (prime + U+0335, 1/1500 t; a plain prime ′ is a minute of time or of a
+  coordinate), line `ł`, sec `ꟍ` (1/90000 t, not a stroked double prime), beat `ƀ`, mic `µ̸`, om `ॐ̵`,
   zem `ƶ`, nan `ꞥ`, pic `ᵽ`, femt `ꞙ`, att `ⱥ`, zept `z̸`, yoct `ɏ`, ront `ɍ`, quect `ꝗ`;
   perbeat `ꝑ`. Multiples are uppercase and submultiples lowercase, with or without the stroke.
-  Digits of a turn number: ǤØȻM̸Łↂ̵ꝀĦӾt.đȼ₥łƀµ̸øƶꞥ. Ids: `#dt`, `#ct`, `#mt`, `#l`,
+  Digits of a turn number: ǤØȻM̸Łↂ̵ꝀĦӾt.đȼ₥łƀµ̸ॐ̵ƶꞥ (ħ and ′̵ are not digits). Ids: `#dt`, `#ct`, `#mt`, `#l`,
   `#s`, `#b`, `#mic`, `#om`, `#z`, `#n`, `#k`, `#myr`, `#L`, `#M`, `#C`, `#O`, `#G`, `#T`,
   `#dek`, `#hect`, `#pt`; the large and
   small prefixes beyond these are listed only in the glossary, not in `tbl-mul`/`tbl-sub`.
   Stroked symbols stand alone and appear from Tables 2 and 3 of /dec onward; with a prefix
-  the letters are plain (md, cd, Kz, mc, µd, Kg). Plain letters are for specific units: `b`
+  the letters are plain (dm🝰, µ🝰, Kz, mo, Kg). Plain letters are for specific units: `b`
   is a centimilliday (or centimilliwěi or centimillijīng), `ƀ` a centimilliturn; `s` a
   second of a day, `z` a zem of length, `l` a line of a day. Beats and perbeats compared as
   period and frequency are `b` and `p`. The stroke may be dropped only when the bare letter
-  is not already a Dec unit (ƀ→b, Ħ→H, Ӿ→X, ⬠̸→⬠, ↂ̵→ↂ, Ł→L, M̸→M, Ȼ→C, Ø→O, Ŧ→T are fine; đ→d, ȼ→c, ₥→m, ø→o, ᵽ→p, ꞙ→f, ⱥ→a, ɍ→r,
+  is not already a Dec unit (ƀ→b, Ħ→H, Ӿ→X, ⬠̸→⬠, ↂ̵→ↂ, Ł→L, M̸→M, Ȼ→C, Ø→O, Ŧ→T, đ→d, ₥→m, ȼ→c, ॐ̵→ॐ are fine; ᵽ→p, ꞙ→f, ⱥ→a, ɍ→r,
   z̸→z, ɏ→y, ꝗ→q are not). Mic is the micro sign plus U+0338, never Greek μ + U+0338.
   Fonts: `DecTurn` and `DecTurnMono` in `asset/style.css` (DejaVu Sans subsets; ꟍ and ꞙ
   are drawn by `.github/scripts/build_turn_fonts.py`, which rebuilds both) cover the letters Verdana and
   Menlo lack, plus ↂ and Ȼ, and the short stroke overlay U+0335, centered on ↂ so that ↂ̵
   comes from one font (in `.mono`, one cell wide). `.github/scripts/build_symbol_fonts.py` builds the ﾵ
   subset (Baekil family, like ﾲ) and the `Alchemy` subset (🝱, Noto Sans Symbols). The
-  subsets still hold ℥, ℨ, ℈, 🝲, and 🝳 from a retired apothecary set; they are unused. `m` is the Dec minute, so it is never the meter: an SI unit is
+  subsets still hold ℥, ℨ, ℈, 🝲, and 🝳 from a retired apothecary set; they are unused. `m` alone is the milliday, so it is never the meter: an SI unit is
   `si` followed by its usual SI symbol, prefix included: `sim`, `sikm`, `sidm`, `sicm`,
   `sim²`, `sidm²`, `sicm³`, `sikm/h` (kilometers per Dec hour), `sig`, `sikg`, `simg`,
   `sil`, `siml`, `sis`. Glossary ids follow the symbol (`#sikm`, `#sicm3`, `#sikg`). The micro prefix is the micro sign `µ` (U+00B5, `&micro;`);
   the Greek letter `μ` (U+03BC) is reserved for the base24 digit 11.
 - Prefixes: Dec doesn't use every metric prefix or use them exactly as SI does. `Ꝁ` (or `K`) is
   kilo (a thousand turns), never keg (the keg is z³). Multiple prefixes are uppercase like
-  the multiples themselves: kilo `K` (`Kz`, `Kc`, `Kg`, `Kq`, `Kv`, `Kz²`, `Kωr`), hecto `H`
-  (hectozem `Hz`, which is not hertz: Dec uses perbeats), deca `X` (decasecond `Xs`, square
+  the multiples themselves: kilo `K` (`Kz`, `Ko`, `Kg`, `Kv`, `Kz²`, `Kωr`), hecto `H`
+  (hectoquotidecidie `Hq`, anchor `#hq`; hectozem `Hz`, which is not hertz: Dec uses perbeats), deca `X` (decasecond `Xs`, square
   decazem `Xz²`), never `k`, `ﾲ`, or `D`. Anchors keep the old names (`#kz`, `#kg`, `#bzem`,
   `#decasec`, `#Dz2`). SI units keep SI case after `si` (`sikg`, `sikm`), and a column of
   plain SI units in a comparison table (`_kegtable.qmd`) stays SI. Ter is `Ŧ` (`#T`; lowercase `t` is the turn, and the tricennium is `ﾵ`). The binary
-  prefixes kibi `㎅`, mebi `㎆`, gibi `㎇` (`#kib`, `#mib`, `#gib`) come from the Baekil
-  font subset in `asset/style.css`; there is no TB character, so no binary prefix comes after ter. Plain letters that SI uses for small prefixes keep their Dec
-  meanings: `f` inverse turn, `a` arcbeat, `z` zem, `y` year, `r` rose, `q` quotidie;
+  prefixes kibi `㎅̵`, mebi `㎆̵`, gibi `㎇̵` (`#kib`, `#mib`, `#gib`; stroked with U+0335 like ↂ̵) come from the Baekil
+  font subset in `asset/style.css`, whose U+0335 bar `.github/scripts/stroke_binary_font.py` draws; there is no TB character, so no binary prefix comes after ter. Plain letters that SI uses for small prefixes keep their Dec
+  meanings: `f` inverse turn, `a` arcbeat, `z` zem, `y` year, `r` rose, `q` quotidecidie (10 per day, 1/d; hectoquotidecidie `Hq` = 100 q, once per m; `p` = 100 Hq);
   femto, atto, zepto, yocto, ronto, quecto are only the stroked `ꞙ ⱥ z̸ ɏ ɍ ꝗ`. `n` is the nanoturn. `p` alone is the
-  perbeat (the pent is `⬠`); a picotaur (pc) is a decimillizem (dmz, 10^-4 z).
+  perbeat (the pent is `⬠`); a picotaur (po) is a decimillizem (dmz, 10^-4 z).
 - Mass and volume: `g` is both the grain (granum) and the drop (gutta), and almost every
   Dec unit measures both mass and volume (the weight or volume of that much water). Only
   the pound (8000 g of mass) and the pint (8000 g of volume) split them. The quart (16000 g)
@@ -265,8 +272,8 @@ updated as new preferences come up; don't let it grow into a changelog.
   US customary mile (ucm).
 - Clashes with other systems are intentional, not problems to flag: `Kg` is the kilograin
   (64 g), which Dec uses instead of the kilogram (a kilogram-sized unit is the kebigram,
-  16 kilograins, also called a quart or kilotad); `c` is the taur, and the `c` in E = mc² is a constant, not a unit (the
-  speed of light is `sol`). If `c` alone is ever unclear, spell out taur or write 𝜏r.
+  16 kilograins, also called a quart or kilotad); `o` is the taur (𝜏r, short for orthodrome, a full circle; anchor `#c`; never `c`),
+  and the c in E = mc² is a constant, not a unit (the speed of light is `sol`).
 - The mod operator is written as a minus joined to a left floor (x − y⌊x/y⌋): in LaTeX
   `\mathbin{-\mkern-3.5mu\raise{0.073em}{\scriptstyle\lfloor}}` (binary spacing on both
   sides; a shorter floor than a real `\lfloor`, raised so the stroke meets the middle of
@@ -277,13 +284,13 @@ updated as new preferences come up; don't let it grow into a changelog.
   parentheses imply that they are needed, which misleads when they aren't, so don't add
   or suggest them just for clarity. The usual precedence applies (3 + 5/4 = 4.25),
   and operators of the same priority apply left to right. The mod operator ranks with ×
-  and ÷, so `o ⌊- 1 × 10` (eq-note)
+  and ÷, so `x ⌊- 1 × 10` (eq-note)
   takes the mod first.
 - Dec has no negative time zone offsets: the international date line and the prime meridian
   coincide, so a negative UTC offset becomes a positive Dec offset by adding 1 day. A
   holiday tied to a Gregorian dom or dow therefore lands 1 day later in the Americas.
-  Christmas is d299 in most of the world but d300 in the Americas, and US Thanksgiving falls
-  on d267–d273, not d266–d272. When checking such dates, apply the offset before calling
+  Christmas is 🝰299 in most of the world but 🝰300 in the Americas, and US Thanksgiving falls
+  on 🝰267–🝰273, not 🝰266–🝰272. When checking such dates, apply the offset before calling
   them off by one. This mismatch comes from negative UTC offsets, not a weakness in Dec. Dec
   meets people where they are by adjusting dom/dow to their offset, so don't present it as
   a Dec drawback.
@@ -309,38 +316,38 @@ updated as new preferences come up; don't let it grow into a changelog.
   the number of horizontal strokes is the value). Zodiac signs ♈︎…♓︎⛎︎ = 0–12 (b13, Woy
   ranks in dec/date), each followed by VS15 (U+FE0E) for text presentation.
 - Dec hour minute second follows the same value rule: one b25, one b6, one b10, one b6,
-  one b10 glyph (+ a b24 sid glyph): 1 h = 1/25 d = 40 md, 1 m = 60 s = 1/1500 d,
-  1 md = 90 s.
+  one b10 glyph (+ a b24 sid glyph): 1 h = 1/25 🝰 = 40 m, 1 ′ = 60 s = 1/1500 🝰,
+  1 m = 90 s.
 - Value rule (applies everywhere): reading left to right, a glyph's place value is the
   place value of the glyph to its left divided by its own radix; the first slot after the
-  point divides 1 d. So β in the first slot = 1/24 d, and 0000☿ = 1/9 dmd = 1 Dec s.
-- Ticking tod (a live clock) uses the fixed sequence 10, 10, 10, 9, 10, 24: dd, cd, md, a
+  point divides 1 🝰. So β in the first slot = 1/24 🝰, and 0000☿ = 1/9 dm🝰 = 1 Dec s.
+- Ticking tod (a live clock) uses the fixed sequence 10, 10, 10, 9, 10, 24: d, c, m, a
   b9 digit (tens of Dec s), a Dec-second digit, and a sid digit (1/24 Dec s). Durations,
   offsets, and static tod may put b9, b10, or b24 glyphs in any slot; the fixed sequence
-  is one case of the same value rule. In these, β dd (1 heh), β00 md, and similar are fine.
+  is one case of the same value rule. In these, β d (1 heh), β00 m, and similar are fine.
 - Units: a numeral is in the unit of its last glyph's slot, and dots are optional (the user
-  prefers none). Slots step by 10: 1 dd, 2 cd, 3 md, 4 decimilliday (dmd), 5 cmd = beat,
-  6 µd. An offset starts in the dd slot, so its glyph count sets its unit, and leading
-  zeros matter: tod−δ = tod−125 (3 heh); a 1-bem offset is tod−000♄η (5 glyphs, cmd).
+  prefers none). Slots step by 10: 1 d, 2 c, 3 m, 4 decimilliday (dm🝰), 5 cm🝰 = beat,
+  6 µ🝰. An offset starts in the d slot, so its glyph count sets its unit, and leading
+  zeros matter: tod−δ = tod−125 (3 heh); a 1-bem offset is tod−000♄η (5 glyphs, cm🝰).
   The kind of glyph shows the radix, so a doy plus a tom needs only one dot:
   227.375♀7 = 227.37530. This convention is intentional; don't push back on it.
-- Examples: 1 heh = β dd = 41♄ dmd = 41.♄ md; 3 heh = δ dd = 125 md; 1 bem = ♄η cmd
-  (as a fixed tod: 000♄2ν); 1 Dec s = ☿ cmd; 1 SI s = ☿β µd.
+- Examples: 1 heh = β d = 41♄ dm🝰 = 41.♄ m; 3 heh = δ d = 125 m; 1 bem = ♄η cm🝰
+  (as a fixed tod: 000♄2ν); 1 Dec s = ☿ cm🝰; 1 SI s = ☿β µ🝰.
 - Shortcut: a glyph right after a decimal digit is worth glyph × 10 / radix of its slot's
-  unit (19υ ds = 190 + 19 ÷ 2.4 = 19 SI s; 41♄ dmd = 410 + 6 × 10/9). After another
-  non-decimal glyph, use the value rule instead: ♄η cmd = 6/9 + 6/216 md, not
-  66.67 + 2.5 cmd. Check with nonzero letters, since α and ☉ hide errors.
-- After the first non-decimal glyph, digits don't convert one for one: β00 md = 41.67 md,
-  and 375♀7 = 37530 cmd only because 27 Dec s = 30 beats (375♀8 = 37531.1 cmd). A numeral
+  unit (19υ ds = 190 + 19 ÷ 2.4 = 19 SI s; 41♄ dm🝰 = 410 + 6 × 10/9). After another
+  non-decimal glyph, use the value rule instead: ♄η cm🝰 = 6/9 + 6/216 m, not
+  66.67 + 2.5 cm🝰. Check with nonzero letters, since α and ☉ hide errors.
+- After the first non-decimal glyph, digits don't convert one for one: β00 m = 41.67 m,
+  and 375♀7 = 37530 cm🝰 only because 27 Dec s = 30 beats (375♀8 = 37531.1 cm🝰). A numeral
   that contains a letter isn't a whole number of its unit.
 - sid digit = (s − sis) × 24 mod 24 = sis mod 24 (round down for a fraction of an SI
   second). s = sis / 0.96 = ds / 10, and sis = 0.96 s = 0.096 ds.
-- Offsets are submultiples of a day: 0 ≤ offset < 1 d. An offset starts in
-  the dd slot, so by the value rule every glyph is a fraction of 1 d, and
-  even all-maximal glyphs (ω♆…, 99…) only approach 1 d. Whole-day shifts go
+- Offsets are submultiples of a day: 0 ≤ offset < 1 🝰. An offset starts in
+  the d slot, so by the value rule every glyph is a fraction of 1 🝰, and
+  even all-maximal glyphs (ω♆…, 99…) only approach 1 🝰. Whole-day shifts go
   in the doy, never the offset (hence no negative offsets: UTC−5 → +19 h).
 - To convert an offset to days, divide its value in its unit by 10^L, where
-  L is its glyph count. Read δ / 10 as δ dd (= 1.25 dd) ÷ 10 = 0.125 d, not
-  as the glyph's face value 3 ÷ 10. So δ dd = 3/24 d = 125 md: δ / 10 =
+  L is its glyph count. Read δ / 10 as δ d (= 1.25 d) ÷ 10 = 0.125 🝰, not
+  as the glyph's face value 3 ÷ 10. So δ d = 3/24 🝰 = 125 m: δ / 10 =
   125 / 1000. This is the only consistent reading; don't flag it as
   ambiguous or wrong.
