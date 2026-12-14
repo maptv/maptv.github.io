@@ -148,7 +148,8 @@ updated as new preferences come up; don't let it grow into a changelog.
 - Acronym case: acronyms Dec coins are all lowercase (doy, tod, tzo); external acronyms
   keep their standard form (UTC, HSL, HSV, RGB, ISO, JDN, BMI). This applies to link text
   and tooltips, not to anchors like `#utc`. Case can tell them apart: Dec's bpm (beats
-  per milliday) vs. the external BPM (beats per minute).
+  per milliday) vs. the external BPM (beats per bem). Beats per minute (the Dec minute)
+  are bp′ (with a prime). Don't use ‰ as a symbol: once per milliday is `Hq`.
 - Minus vs. negative: in prose, the binary minus is `&minus;` (as wide as a plus sign in
   every font) and the unary negative sign is a plain hyphen (`-365`), matching
   `\text{x} - \text{y}` vs. `\text{-y}` in LaTeX. Don't use `[-]{.mono}`.
@@ -222,8 +223,9 @@ updated as new preferences come up; don't let it grow into a changelog.
   the letters are plain (dm🝰, µ🝰, Kz, mo, Kg). Plain letters are for specific units: `b`
   is a centimilliday (or centimilliwěi or centimillijīng), `ƀ` a centimilliturn; `s` a
   second of a day, `z` a zem of length, `l` a line of a day. Beats and perbeats compared as
-  period and frequency are `b` and `p`. The stroke may be dropped only when the bare letter
-  is not already a Dec unit (ƀ→b, Ħ→H, Ӿ→X, ⬠̸→⬠, ↂ̵→ↂ, Ł→L, M̸→M, Ȼ→C, Ø→O, Ŧ→T, đ→d, ₥→m, ȼ→c, ॐ̵→ॐ are fine; ᵽ→p, ꞙ→f, ⱥ→a, ɍ→r,
+  period and frequency are `b` and `p`. The stroke may be dropped when the bare letter is
+  the same unit applied to days or is not a Dec unit, never when it is an unrelated Dec
+  unit (ƀ→b, Ħ→H, Ӿ→X, ⬠̸→⬠, ↂ̵→ↂ, Ł→L, M̸→M, Ȼ→C, Ø→O, Ŧ→T, đ→d, ₥→m, ȼ→c, ॐ̵→ॐ are fine; ᵽ→p, ꞙ→f, ⱥ→a, ɍ→r,
   z̸→z, ɏ→y, ꝗ→q are not). Mic is the micro sign plus U+0338, never Greek μ + U+0338.
   Fonts: `DecTurn` and `DecTurnMono` in `asset/style.css` (DejaVu Sans subsets; ꟍ and ꞙ
   are drawn by `.github/scripts/build_turn_fonts.py`, which rebuilds both) cover the letters Verdana and
