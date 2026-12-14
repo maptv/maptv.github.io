@@ -220,7 +220,8 @@ updated as new preferences come up; don't let it grow into a changelog.
   z̸→z, ɏ→y, ꝗ→q are not). Mic is the micro sign plus U+0338, never Greek μ + U+0338.
   Fonts: `DecTurn` and `DecTurnMono` in `asset/style.css` (DejaVu Sans subsets; ꟍ and ꞙ
   are drawn by `.github/scripts/build_turn_fonts.py`, which rebuilds both) cover the letters Verdana and
-  Menlo lack, plus ↂ and Ȼ. `.github/scripts/build_symbol_fonts.py` builds the ﾵ
+  Menlo lack, plus ↂ and Ȼ, and the short stroke overlay U+0335, centered on ↂ so that ↂ̵
+  comes from one font (in `.mono`, one cell wide). `.github/scripts/build_symbol_fonts.py` builds the ﾵ
   subset (Baekil family, like ﾲ) and the `Alchemy` subset (🝱, Noto Sans Symbols). The
   subsets still hold ℥, ℨ, ℈, 🝲, and 🝳 from a retired apothecary set; they are unused. `m` is the Dec minute, so it is never the meter: an SI unit is
   `si` followed by its usual SI symbol, prefix included: `sim`, `sikm`, `sidm`, `sicm`,

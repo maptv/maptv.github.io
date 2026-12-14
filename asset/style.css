@@ -270,21 +270,24 @@ mjx-utext[variant="normal"], mjx-utext[variant="bold"] {
    holds the glyphs Menlo lacks, squeezed into Menlo's 0.6 em cell and
    centered, like the Baekil subsets. unicode-range keeps both from touching
    any other character. mainfont and monofont in _quarto.yml list them too.
-   The combining overlay in µ̸, M̸, z̸, ⬠̸, and ↂ̵ comes from the surrounding
-   font. */
+   The combining overlay in µ̸, M̸, z̸, and ⬠̸ comes from the surrounding
+   font. ↂ̵ is the exception: a browser draws a letter and its combining mark
+   from one font, so both subsets hold the short stroke overlay U+0335,
+   centered on ↂ (only ↂ̵ uses it); without it, ↂ̵ fell back to a
+   proportional system font and took about 1.7 monospace cells. */
 @font-face {
   font-family: "DecTurn";
   src: url("DejaVuSans-turn.woff2") format("woff2");
   unicode-range: U+0180, U+01B5-01B6, U+01E4, U+023C, U+0246, U+024C-024F,
     U+04FE, U+1D7D, U+2C63, U+2C65, U+A740, U+A751, U+A756-A757, U+A799,
-    U+A7A5, U+A7CD, U+023B, U+2108, U+2125, U+2128, U+2182;
+    U+A7A5, U+A7CD, U+023B, U+2108, U+2125, U+2128, U+2182, U+0335;
 }
 @font-face {
   font-family: "DecTurnMono";
   src: url("DejaVuSansMono-turn.woff2") format("woff2");
   unicode-range: U+01E4, U+0246, U+024E-024F, U+04FE, U+1D7D, U+2C63, U+2C65,
     U+A740, U+A751, U+A756-A757, U+A799, U+A7A5, U+A7CD, U+2108, U+2125,
-    U+2128, U+2182;
+    U+2128, U+2182, U+0335;
 }
 
 .mono {
