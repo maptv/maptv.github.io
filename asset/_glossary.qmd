@@ -192,15 +192,15 @@
     - [Ᵽ]{#pet .mono}: pet, petaturn, 10^15^ turns
     - [Ŧ](#ter){#T .mono}: ter, 10^12^ turns, a trillion turns
     - [Ꞥ](#nonaturn){#Nt .mono}: nona, 10^9^ turns; N for nona, Latin for ninth, for its nine zeros
-        - [㎇̵](#gibi){#gib}: gibi, gibiturn, 1024 mebi, 1073741824 turns
+        - [nobi]{#nobi}: nona binary, 1024 hubi, 2^30^ or 1073741824 turns; no symbol yet
     - [Ƶ](#zenturn){#Zt .mono}: zen, 10^8^ turns, an ayuta of ayuta; Z for zen, short for zenzizenzizenzic, the word Robert Recorde coined in 1557 for the eighth power, and for the zem, 10^-8^ taur
     - [Ꝁ](#kotturn){#Kt .mono}: kot, 10^7^ turns; K for koṭi (कोटि), the Sanskrit crore
     - [Ħ](#huhturn){#Ht .mono}: huh, 10^6^ turns; H for Huh (Ḥeḥ), the Egyptian god whose kneeling figure was the hieroglyph for a million, and for hexa (six zeros)
-        - [㎆̵](#mebi){#mib}: mebi, mebiturn, 1024 kibi, 1048576 turns
+        - [hubi]{#hubi}: huh binary, 1024 mabi, 2^20^ or 1048576 turns; no symbol yet
     - [Ƀ](#bulkturn){#Bt .mono}: bulk, 10^5^ turns, the inverse of ƀ; B for bulk and the beat
     - [Ⱥ](#ayutaturn){#At .mono}: ayuta, 10^4^ turns, the inverse of ⱥ; A for ayuta (अयुत), the Sanskrit myriad
     - [M̸](#magnaturn){#Mt .mono}: magna, 10^3^ turns; M for magna, Latin for great, and the Roman numeral M (mille); a M̸ of days is M
-        - [㎅̵](#kibi){#kib}: kibi, kibiturn, 1024 turns
+        - [㎆̵](#mabiturn){#mabi}: mabi, magna binary, 2^10^ or 1024 turns, the binary counterpart of M̸; the square megabyte symbol ㎆ (U+3386) with a stroke
     - [Ȼ](#copiaturn){#Ct .mono}: copia, 10^2^ turns; C for copia, Latin for plenty, as in copious, and the Roman numeral C (centum); a Ȼ of days is a cop, [C](#cop)
     - [Ӿ](#xunturn){#Xt .mono}: xún, 10 turns; X with a stroke, for xún (旬), the Chinese ten-day week, and the Roman numeral X; a Ӿ of days is a xún, [X](#x)
     - [⬠̸](#pent){#pt .mono}: pent, pentaturn, five turns; a pentagon (⬠) with a combining long solidus overlay (U+0338); a pent of days is a pentaday, [⬠](#p)
