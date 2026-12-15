@@ -202,8 +202,10 @@ updated as new preferences come up; don't let it grow into a changelog.
   dime `đ`, mic `µ̸`, ॐ̵ (now ꝁ), the turn 🝮 for heh, ↂ̵, Ł, Ø, Ǥ, ‰, K and H as kilo and
   hecto, and D. The year digits are AMCXy (Ay 10^4 y, My, Cy, Xy, y). Beyond 10^±9 the
   glossary keeps ter `Ŧ`, pet `Ᵽ`, exa `Ɇ`, zet `Z̸`, yotta `Ɏ`, rot `Ɍ`, quet `Ꝗ`, pic `ᵽ`,
-  femt `ꞙ`, att `a̸`, zept `z̸`, yoct `ɏ`, ront `ɍ`, quect `ꝗ`, and the binary kibi `㎅̵`,
-  mebi `㎆̵`, gibi `㎇̵`. Anchors follow the names: a glossary entry's id is its symbol in ASCII (`#Mz`, `#ho`,
+  femt `ꞙ`, att `a̸`, zept `z̸`, yoct `ɏ`, ront `ɍ`, quect `ꝗ`, and the binary mabi `㎆̵`
+  (magna binary, 2^10 t; the megabyte symbol), hubi (huh binary, 2^20), and nobi (nona
+  binary, 2^30); hubi and nobi have no symbols and stay out of tbl-mul. Anchors follow
+  the names: a glossary entry's id is its symbol in ASCII (`#Mz`, `#ho`,
   `#xd`, `#cop`, `#parhau`), a turn multiple or submultiple is its letter + `t` (`#xt`,
   `#ct`, `#mt`, `#ht`, `#kt`, `#nt`, `#Xt`, `#Ct`, `#Mt`, `#At`, `#Bt`, `#Ht`, `#Kt`,
   `#Zt`, `#Nt`), and the first use in the text carries the spelled-out name
@@ -224,13 +226,17 @@ updated as new preferences come up; don't let it grow into a changelog.
   (a tooltip). The 24-per-day hour, minute, and second are heh, bem, and sis (1/86400 d);
   s is the Dec second (1/90000 d). Don't use bes; hms, hod, moh mean the conventional triplet.
 - Symbols and fonts: the inverse turn is the Yi syllable ꊰ (with `.big`) or f, both linked
-  to `#f`. The om (orthodrome meter, 10 z = 4 sim) is ॐ (`.mono`, `#om`). The pent (5 t) is
+  to `#f`. The ell (from elbow, 10/9 z) is l, written ℓ for readability, just as ꊰ is
+  for f. Its counterpart, leg (short for legion, L = 9 × 10^7, the number of ell in a
+  taur), is on hold. Both are units, not prefixes, and stay out of tbl-sub and tbl-mul
+  (1 l/s = 1 mv; 1 l/b ≈ 1 knot). The om (orthodrome meter, 10 z = 4 sim) is ॐ
+  (`.mono`, `#om`). The pent (5 t) is
   ⬠̸ (`#pt`). Min is ′̵ (1/1500 t), sec ꟍ (1/90000 t), perbeat ꝑ; ħ is 10^-6 t, not an hour.
   Fonts: `DecTurn` and `DecTurnMono` in `asset/style.css` (DejaVu Sans subsets built by
   `.github/scripts/build_turn_fonts.py`, which also draws ꟍ and ꞙ) must cover every stroked
   letter in the ladder; `.github/scripts/build_symbol_fonts.py` builds the ﾵ subset (Baekil
   family) and the `Alchemy` subset (🝱, 🝮, Noto Sans Symbols); FreeMonoSym has ⬠; the binary
-  prefixes come from the Baekil subset (U+0335 bar by `stroke_binary_font.py`). An SI unit is
+  prefix ㎆ comes from the Baekil subset (U+0335 bar by `stroke_binary_font.py`). An SI unit is
   `si` + its SI symbol (`sim`, `sikm`, `sicm³`, `sikm/h` per Dec hour, `sig`, `sikg`, `sil`,
   `siml`, `sis`; ids `#sikm`, `#sicm3`). SI case is kept after `si`, and the plain SI column
   of `_kegtable.qmd` stays SI. µ (U+00B5) appears only in SI units (si&micro;l); the Greek
