@@ -9,8 +9,8 @@ from fontTools import subset
 from fontTools.feaLib.builder import addOpenTypeFeaturesFromString
 
 SRC, OUT = sys.argv[1], sys.argv[2]
-PROP = "ꝀǤⱣɆƵɎɌꝖӾȼꟍƀƶꞥᵽꞙⱥɍɏꝗꝑȻↂ℥ℨ℈\u0335\u2032"   # missing from Verdana; U+0335 for ↂ̵, ′ for ′̵
-MONO = "ꝀǤⱣɆɎꝖӾꟍꞥᵽꞙⱥɏꝗꝑↂ℥ℨ℈\u0335\u2032"       # missing from Menlo; U+0335 for ↂ̵, ′ for ′̵
+PROP = "ꝀǤⱣɆƵɎɌꝖӾȼꟍƀƶꞥᵽꞙⱥɍɏꝗꝑȻↂ℥ℨ℈ӿȺɃꝁꞤꭓ\u0335\u2032"   # missing from Verdana; U+0335 for ↂ̵, ′ for ′̵
+MONO = "ꝀǤⱣɆɎꝖӾꟍꞥᵽꞙⱥɏꝗꝑↂ℥ℨ℈ӿȺɃꝁꞤꭓ\u0335\u2032"       # missing from Menlo; U+0335 for ↂ̵, ′ for ′̵
 CELL = 1233                              # Menlo/DejaVu Sans Mono advance, 2048 upm
 
 def add_glyph(f, name, cp, base, polys):   # cp None: a glyph reached only through GSUB
@@ -33,6 +33,8 @@ def build(chars, mono, out):
     add_glyph(f, "uniA7CD", 0xA7CD, "s", [[(168, -149), (915 - w, 1267), (915, 1267), (168 + w, -149)]])
     # ꞙ: f with a bar through the stem below the crossbar, as thick as the crossbar
     add_glyph(f, "uniA799", 0xA799, "f", [[(47, 390), (47, 533), (584, 533), (584, 390)]])
+    # ꭓ (octave, Latin small letter chi): DejaVu has no U+AB53, so copy the Greek chi
+    add_glyph(f, "uniAB53", 0xAB53, "chi", [])
     opts = subset.Options(); opts.flavor = "woff2"; opts.name_IDs = [0, 1, 2, 3, 4, 5, 6]
     opts.layout_features = []; opts.hinting = False
     s = subset.Subsetter(opts); s.populate(unicodes=[ord(c) for c in chars]); s.subset(f)

@@ -1,4 +1,4 @@
-# Rebuild asset/NotoSansKR-FFB5.woff2 and asset/NotoSansSymbols-alchemy.woff2.
+# Rebuild asset/NotoSansKR-FFB5.woff2 and asset/NotoSansSymbols-alchemy.woff2 (with the 🝮̵ stroke).
 # Usage: python3 build_symbol_fonts.py NotoSansKR[wght].ttf NotoSansSymbols[wght].ttf asset
 #   (needs fonttools + brotli; both fonts are SIL OFL 1.1, from github.com/google/fonts)
 # ﾵ (U+FFB5, halfwidth Hangul sios) is the tricennium symbol. Like the ﾲ subset
@@ -6,7 +6,7 @@
 # centered in a 0.6 em cell, so it is monospaced wherever it appears.
 # 🝮 🝰 🝱 🝲 🝳 (U+1F76E, U+1F770-1F773, the alchemical symbols for hour, day-night,
 # month, half dram, and half ounce) come from Noto Sans Symbols at weight 400, unchanged.
-# 🝰 is the day and 🝮 the 24-per-day hour (a 24th of a turn).
+# 🝮 is the Dec hour (1/25 day); 🝰 is retired (the day is d) but stays in the subset.
 import sys
 from fontTools.ttLib import TTFont
 from fontTools.varLib import instancer
@@ -59,4 +59,21 @@ for cp in (0x1F76E, 0x1F770):
     pen = TTGlyphPen(gs); gs[name].draw(TransformPen(pen, (k, 0, 0, k, dx, dy)))
     G[name] = pen.glyph(); G[name].recalcBounds(G)
     f["hmtx"][name] = (CELL, G[name].xMin)
+# 🝮̵ (the hour as a general turn, 1/25 t) is 🝮 + U+0335. Browsers draw a letter and its
+# combining mark from one font, so the stroke lives here, as a zero-width mark drawn
+# back over the preceding 0.6 em cell. 🝮 already has a bar through its middle, so the
+# stroke is a second bar through the upper loop, as Ħ adds a bar above H.
+name = f.getBestCmap()[0x1F76E]
+y0, y1 = G[name].yMin, G[name].yMax
+mid, half, reach = y0 + 0.77 * (y1 - y0), 22, 217   # bar as thick as 🝮's own (43 units)
+pen = TTGlyphPen(None)
+L, R = round(CELL / 2 - reach) - CELL, round(CELL / 2 + reach) - CELL
+B, T = round(mid - half), round(mid + half)
+pen.moveTo((L, B)); pen.lineTo((L, T)); pen.lineTo((R, T)); pen.lineTo((R, B)); pen.closePath()
+G["uni0335"] = pen.glyph(); G["uni0335"].recalcBounds(G)
+f["hmtx"]["uni0335"] = (0, L)
+if "vmtx" in f: f["vmtx"]["uni0335"] = (f["vmtx"][name][0], f["vmtx"][name][1] + G[name].yMax - T)
+if "uni0335" not in f.getGlyphOrder(): f.getGlyphOrder().append("uni0335")
+for t in f["cmap"].tables:
+    if t.isUnicode(): t.cmap[0x335] = "uni0335"
 save(f, OUT + "/NotoSansSymbols-alchemy.woff2")

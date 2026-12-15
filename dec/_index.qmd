@@ -2211,7 +2211,7 @@ addXAxisTo = (svg, tones, config) => {
     .attr("text-anchor", "middle")
     .attr("font-size", config.axisTitleFontSize ?? ("font-size", width < 600 ? "20px" : width < 650 ? "22px" : width < 700 ? "24px" : width < 750 ? "26px" : width < 800 ? "28px" : width < 850 ? "30px" : width < 900 ? "32px" : width < 950 ? "34px" : "36px"))
     .attr("fill", config.axisTextColor ?? axisColor)
-    .text(config.xAxisTitle ?? "Perbeat (inverse centimilliday)");
+    .text(config.xAxisTitle ?? "Perbeat (inverse beat)");
 }
 addConnectionsTo = (svg, tones, config) => {
   const connections = ToneConnections.generate(tones, config);
