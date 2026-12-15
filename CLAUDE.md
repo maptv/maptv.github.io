@@ -140,10 +140,10 @@ updated as new preferences come up; don't let it grow into a changelog.
   it never takes an "s", prefixed or not: "2 magnazem" means 2 thousand zone equatorial
   meters. Taur (𝜏r) and omegar (ωr) are readings of formulas, so they are invariable too:
   "2 magnataur" is 2000𝜏r, never "magnataurs" or "milliomegars". Transliterated foreign
-  words are also invariable: jīng, wěi, and xún never take an "s". The short names of turn
+  words are also invariable: jīng, wěi, and xiún never take an "s". The short names of turn
   multiples and submultiples are like abbreviations, so they are invariable too: cop,
-  cent, mil, sec, nan, xún, xiǎo, copia, magna, ayuta, akari, bulk, huh, hau, kot,
-  kal, zen, nona, and the rest ("4 cent", never "cents"; cop is short for copia, a
+  cent, mil, sec, nan, xiún, xiǎo, copia, magna, mag, ayuta, ayut, akari, akar, bulk, heh,
+  hau, kek, kau, zen, nona, non, and the rest ("4 cent", never "cents"; cop is short for copia, a
   hundred days). Naturalized English words with Latin or Greek roots
   (turn, beat, perbeat, degree) pluralize normally.
 - Acronym case: acronyms Dec coins are all lowercase (doy, tod, tzo); external acronyms
@@ -173,27 +173,29 @@ updated as new preferences come up; don't let it grow into a changelog.
   lowercase for the submultiple; the stroked forms are general turns and the plain
   letters are prefixes and day units:
 
-  | power | × turn | ÷ turn | × | ÷ | × name | ÷ name | mnemonic |
+  | power | × turn | ÷ turn | × | ÷ | × name (table) | ÷ name (table) | mnemonic |
   |---|---|---|---|---|---|---|---|
-  | 10^±1 | Ӿ | ӿ (U+04FF) | X | x | xún | xiǎo | 旬 ten-day week; 小 small; Roman X |
-  | 10^±2 | Ȼ | ȼ | C | c | copia | centi (cent) | Latin plenty (copious); Roman C |
-  | 10^±3 | M̸ | ₥ | M | m | magna | milli (mil) | Latin great; Roman M |
-  | 10^±4 | Ⱥ | ⱥ | A | a | ayuta | akari | Sanskrit myriad; Greek ἀκαρί, mite |
+  | 10^±1 | Ӿ | ӿ (U+04FF) | X | x | xiún | xiǎo | 旬 ten-day week; 小 small; Roman X |
+  | 10^±2 | Ȼ | ȼ | C | c | copia (cop) | centi (cent) | Latin plenty (copious); Roman C |
+  | 10^±3 | M̸ | ₥ | M | m | magna (mag) | milli (mil) | Latin great; Roman M |
+  | 10^±4 | Ⱥ | ⱥ | A | a | ayuta (ayut) | akari (akar) | Sanskrit myriad; Greek ἀκαρί, mite |
   | 10^±5 | Ƀ | ƀ | B | b | bulk | beat | |
-  | 10^±6 | Ħ | ħ | H | h | huh | hau | Huh and his consort Hauhet (Egyptian; Huh's figure was the hieroglyph for a million) |
-  | 10^±7 | Ꝁ | ꝁ | K | k | kot | kal | koṭi (crore); kalā, a small part (Sanskrit) |
+  | 10^±6 | Ħ | ħ | H | h | heh | hau | Heh and his consort Hauhet (Egyptian Ogdoad; Heh's figure was the hieroglyph for a million) |
+  | 10^±7 | Ꝁ | ꝁ | K | k | kek | kau | Kek and his consort Kauket (Egyptian Ogdoad, darkness); also koṭi (Sanskrit crore) |
   | 10^±8 | Ƶ | ƶ | Z | z | zen | zem | zenzizenzizenzic (Recorde's eighth power); zem = 10^-8 o, so zo = z |
-  | 10^±9 | Ꞥ | ꞥ | N | n | nona | nano (nan) | Latin ninth (nine zeros); Greek dwarf |
+  | 10^±9 | Ꞥ | ꞥ | N | n | nona (non) | nano (nan) | Latin ninth (nine zeros); Greek dwarf |
 
   Turn digits: ꞤƵꝀĦɃȺM̸ȻӾt.ӿȼ₥ⱥƀħꝁƶꞥ. Metric prefix names are retired except centi, milli,
   and nano. Each pair sets a big or plentiful name against a small one. A prefixed unit
   joins the name to the unit: xiǎoday (xd), hauday (hd), magnazem (Mz), copiazem (Cz),
-  xúnsecond (Xs), magnagrain (Mg), huhgrain (Hg), magnataur (Mo), nonataur (No), hautaur
+  xiúnsecond (Xs), magnagrain (Mg), hehgrain (Hg), magnataur (Mo), nonataur (No), hautaur
   (ho), magnaquotidie (Mq), beatwěi (bw); akari (ad) and beat (bd) name the day units
-  themselves. Short turn names: xiǎo (ӿ), cent (ȼ), mil (₥), akari (ⱥ), beat (ƀ), hau (ħ),
-  kal (ꝁ), zem (ƶ), nan (ꞥ); xún (Ӿ), copia (Ȼ), magna (M̸), ayuta (Ⱥ), bulk (Ƀ), huh (Ħ),
-  kot (Ꝁ), zen (Ƶ), nona (Ꞥ). Other kept names: hour, minute, second, om, the day groups
-  xún (X) and cop (C, short for copia), and parhau (parallax hauhet; also Welsh for "to
+  themselves. Short turn names, used in tbl-sub and tbl-mul (the text may use the longer
+  magna, milli, copia, centi, ayuta, akari, nona, nano): xiǎo (ӿ), cent (ȼ), mil (₥), akar
+  (ⱥ), beat (ƀ), hau (ħ), kau (ꝁ), zem (ƶ), nan (ꞥ); xiún (Ӿ), cop (Ȼ), mag (M̸), ayut (Ⱥ),
+  bulk (Ƀ), heh (Ħ), kek (Ꝁ), zen (Ƶ), non (Ꞥ). The spelling xiún (not the standard
+  pinyin xún) is deliberate: it shows that xiún and xiǎo start with the same sound, so
+  don't "correct" it. Other kept names: hour, minute, second, om, the day groups xiún (X) and cop (C, short for copia), and parhau (parallax hauhet; also Welsh for "to
   endure"). Days take explicit prefixes:
   xd, cd, md, ad, bd, hd, nd (anchors `#xd`, `#cd`, `#md`, `#ad`, `#bd`, `#hd`, `#nd`).
   Prefixed units: Xz², Xs, Cz, Mz, Mg (1000 g, an egg), Mo, Mv, Mq, Hg (10^6 g, a keg), No;
@@ -203,8 +205,8 @@ updated as new preferences come up; don't let it grow into a changelog.
   hecto, and D. The year digits are AMCXy (Ay 10^4 y, My, Cy, Xy, y). Beyond 10^±9 the
   glossary keeps ter `Ŧ`, pet `Ᵽ`, exa `Ɇ`, zet `Z̸`, yotta `Ɏ`, rot `Ɍ`, quet `Ꝗ`, pic `ᵽ`,
   femt `ꞙ`, att `a̸`, zept `z̸`, yoct `ɏ`, ront `ɍ`, quect `ꝗ`, and the binary mabi `㎆̵`
-  (magna binary, 2^10 t; the megabyte symbol), hubi (huh binary, 2^20), and nobi (nona
-  binary, 2^30); hubi and nobi have no symbols and stay out of tbl-mul. Anchors follow
+  (magna binary, 2^10 t; the megabyte symbol), hebi (heh binary, 2^20), and nobi (nona
+  binary, 2^30); hebi and nobi have no symbols and stay out of tbl-mul. Anchors follow
   the names: a glossary entry's id is its symbol in ASCII (`#Mz`, `#ho`,
   `#xd`, `#cop`, `#parhau`), a turn multiple or submultiple is its letter + `t` (`#xt`,
   `#ct`, `#mt`, `#ht`, `#kt`, `#nt`, `#Xt`, `#Ct`, `#Mt`, `#At`, `#Bt`, `#Ht`, `#Kt`,
@@ -217,7 +219,7 @@ updated as new preferences come up; don't let it grow into a changelog.
   (Latin chi U+AB53, `#chroma`; xiǎooctave xꭓ, `#xchroma`), 🝮 hour (1/25 d, U+1F76E; as a
   turn 🝮̵), ′ minute, 🝱 month, ⬠ pentaday, Đ Dec. A day and a year are each one turn of
   the Earth, so they stay lowercase; groups of days or years are uppercase or symbols:
-  pentaday ⬠ (acronyms use P: PoX, PoB, Pir, doP), week W, xún X, month 🝱, bimester B,
+  pentaday ⬠ (acronyms use P: PoX, PoB, Pir, doP), week W, xiún X, month 🝱, bimester B,
   cop C, tricennium ﾵ (halfwidth Hangul sios), quadricentennial Q. Acronyms: doW, boW, Woy,
   Wo🝱, do🝱, bo🝱, 🝱oy, y🝱d, doB, boB, soB, PoB, doQ, yoQ, Qoe, doﾵ, yoﾵ, doX, piX, niX, miX,
   Xir, doC, piC, niC ("DoW 0", "Do🝱 1", "DoX 3" at the start of a phrase). Anchors, equation

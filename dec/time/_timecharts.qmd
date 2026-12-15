@@ -160,7 +160,7 @@ barChart1 = {
   // Background bars to show where 100% lies
   svg.selectAll('.background')
     .data([
-      // 'xún', 'dotd',
+      // 'xiún', 'dotd',
       'dd', "mils", 'beats'])
     .enter()
     .append('rect')
