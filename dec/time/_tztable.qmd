@@ -1,4 +1,4 @@
-| tzo            | UTC offset            | NATO        | $\Delta$[xd]{.tool data-bs-toggle="tooltip" data-bs-title="10⁻¹ days"}       |
+| tzo            | UTC offset            | NATO        | $\Delta$[xd]{.tool data-bs-toggle="tooltip" data-bs-title="xiǎodays"}       |
 | -------------- | --------------------: | :---------: | ---------------: |
 | [0]{.color0}   | [-1.00]{.color23h}    | N           | 0.42             |
 | [0]{.color0}   | [0.00]{.color23h}     | Z           | 0.00             |

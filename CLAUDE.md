@@ -137,12 +137,13 @@ updated as new preferences come up; don't let it grow into a changelog.
 - Plurals in Dec articles: acronyms are never pluralized in the text, but their tooltip
   shows the plural expansion when the context is plural ("3 [tzo](#tzo)" with tooltip
   "time zone offsets", never "tzos"). Zem is itself an acronym (zone equatorial meter), so
-  it never takes an "s", prefixed or not: "2 kilozem" means 2 thousand zone equatorial
+  it never takes an "s", prefixed or not: "2 magnazem" means 2 thousand zone equatorial
   meters. Taur (𝜏r) and omegar (ωr) are readings of formulas, so they are invariable too:
-  "2 kilotaur" is 2000𝜏r, never "kilotaurs" or "milliomegars". Transliterated foreign
+  "2 magnataur" is 2000𝜏r, never "magnataurs" or "milliomegars". Transliterated foreign
   words are also invariable: jīng, wěi, and xún never take an "s". The short names of turn
-  multiples and submultiples are like abbreviations, so they are invariable too: dek, hect,
-  cent, mil, sec, nan, ayut, and the rest ("4 cent", never "cents"; hect is short for one
+  multiples and submultiples are like abbreviations, so they are invariable too: cop,
+  cent, mil, sec, nan, xún, xiǎo, copia, magna, ayuta, akari, bulk, huh, hau, kot,
+  kal, zen, nona, and the rest ("4 cent", never "cents"; cop is short for copia, a
   hundred days). Naturalized English words with Latin or Greek roots
   (turn, beat, perbeat, degree) pluralize normally.
 - Acronym case: acronyms Dec coins are all lowercase (doy, tod, tzo); external acronyms
@@ -172,45 +173,54 @@ updated as new preferences come up; don't let it grow into a changelog.
   lowercase for the submultiple; the stroked forms are general turns and the plain
   letters are prefixes and day units:
 
-  | power | × turn | ÷ turn | × | ÷ | mnemonic |
-  |---|---|---|---|---|---|
-  | 10^±1 | Ӿ | ӿ (U+04FF) | X | x | Roman X |
-  | 10^±2 | Ȼ | ȼ | C | c | Roman C (centum) |
-  | 10^±3 | M̸ | ₥ | M | m | Roman M (mille) |
-  | 10^±4 | Ⱥ | ⱥ | A | a | ayuta (Sanskrit myriad); arba, four zeros |
-  | 10^±5 | Ƀ | ƀ | B | b | beat |
-  | 10^±6 | Ħ | ħ | H | h | Huh (Egyptian god, hieroglyph for a million); hexa; hectomyriad |
-  | 10^±7 | Ꝁ | ꝁ | K | k | koṭi (crore); kilomyriad |
-  | 10^±8 | Ƶ | ƶ | Z | z | zem (10^-8 o, so zo = z) |
-  | 10^±9 | Ꞥ | ꞥ | N | n | nine; nano |
+  | power | × turn | ÷ turn | × | ÷ | × name | ÷ name | mnemonic |
+  |---|---|---|---|---|---|---|---|
+  | 10^±1 | Ӿ | ӿ (U+04FF) | X | x | xún | xiǎo | 旬 ten-day week; 小 small; Roman X |
+  | 10^±2 | Ȼ | ȼ | C | c | copia | centi (cent) | Latin plenty (copious); Roman C |
+  | 10^±3 | M̸ | ₥ | M | m | magna | milli (mil) | Latin great; Roman M |
+  | 10^±4 | Ⱥ | ⱥ | A | a | ayuta | akari | Sanskrit myriad; Greek ἀκαρί, mite |
+  | 10^±5 | Ƀ | ƀ | B | b | bulk | beat | |
+  | 10^±6 | Ħ | ħ | H | h | huh | hau | Huh and his consort Hauhet (Egyptian; Huh's figure was the hieroglyph for a million) |
+  | 10^±7 | Ꝁ | ꝁ | K | k | kot | kal | koṭi (crore); kalā, a small part (Sanskrit) |
+  | 10^±8 | Ƶ | ƶ | Z | z | zen | zem | zenzizenzizenzic (Recorde's eighth power); zem = 10^-8 o, so zo = z |
+  | 10^±9 | Ꞥ | ꞥ | N | n | nona | nano (nan) | Latin ninth (nine zeros); Greek dwarf |
 
-  Turn digits: ꞤƵꝀĦɃȺM̸ȻӾt.ӿȼ₥ⱥƀħꝁƶꞥ. Metric prefix names are retired except centi and
-  milli: name the others by their power of ten ("10^-1^ day", tooltip "10⁻¹ day"). Kept
-  names: cent (ȼ), mil (₥), ayut (a, 10^-4 d = 10 beats), beat (b), nan (ꞥ), hour, minute,
-  second, zem, om, and the day groups dek (X) and hect (C). Days take explicit prefixes:
-  xd, cd, md, ad, bd, hd, nd (anchors stay `#dd`, `#cd`, `#md`, `#dmd`, `#cmd`, `#ud`, `#nd`).
+  Turn digits: ꞤƵꝀĦɃȺM̸ȻӾt.ӿȼ₥ⱥƀħꝁƶꞥ. Metric prefix names are retired except centi, milli,
+  and nano. Each pair sets a big or plentiful name against a small one. A prefixed unit
+  joins the name to the unit: xiǎoday (xd), hauday (hd), magnazem (Mz), copiazem (Cz),
+  xúnsecond (Xs), magnagrain (Mg), huhgrain (Hg), magnataur (Mo), nonataur (No), hautaur
+  (ho), magnaquotidie (Mq), beatwěi (bw); akari (ad) and beat (bd) name the day units
+  themselves. Short turn names: xiǎo (ӿ), cent (ȼ), mil (₥), akari (ⱥ), beat (ƀ), hau (ħ),
+  kal (ꝁ), zem (ƶ), nan (ꞥ); xún (Ӿ), copia (Ȼ), magna (M̸), ayuta (Ⱥ), bulk (Ƀ), huh (Ħ),
+  kot (Ꝁ), zen (Ƶ), nona (Ꞥ). Other kept names: hour, minute, second, om, the day groups
+  xún (X) and cop (C, short for copia), and parhau (parallax hauhet; also Welsh for "to
+  endure"). Days take explicit prefixes:
+  xd, cd, md, ad, bd, hd, nd (anchors `#xd`, `#cd`, `#md`, `#ad`, `#bd`, `#hd`, `#nd`).
   Prefixed units: Xz², Xs, Cz, Mz, Mg (1000 g, an egg), Mo, Mv, Mq, Hg (10^6 g, a keg), No;
   xz, xj, xw, xs, xꭓ, ho, hw, hd, no. Retired symbols: 🝰 (now d), arcbeat `a` and
-  milliarcbeat `ma` (a beat of a circle is ƀ; of a wěi, bw), line `l`/`ł` (now ayut),
+  milliarcbeat `ma` (a beat of a circle is ƀ; of a wěi, bw), line `l`/`ł` and ayut (now akari),
   dime `đ`, mic `µ̸`, ॐ̵ (now ꝁ), the turn 🝮 for heh, ↂ̵, Ł, Ø, Ǥ, ‰, K and H as kilo and
   hecto, and D. The year digits are AMCXy (Ay 10^4 y, My, Cy, Xy, y). Beyond 10^±9 the
   glossary keeps ter `Ŧ`, pet `Ᵽ`, exa `Ɇ`, zet `Z̸`, yotta `Ɏ`, rot `Ɍ`, quet `Ꝗ`, pic `ᵽ`,
   femt `ꞙ`, att `a̸`, zept `z̸`, yoct `ɏ`, ront `ɍ`, quect `ꝗ`, and the binary kibi `㎅̵`,
-  mebi `㎆̵`, gibi `㎇̵`. Anchors and ids keep their old names (`#kz`, `#baekil`, `#dt`, `#k`,
-  `#M`, `#myr`, …). The stroke may be dropped when the bare letter is the same unit applied
+  mebi `㎆̵`, gibi `㎇̵`. Anchors follow the names: a glossary entry's id is its symbol in ASCII (`#Mz`, `#ho`,
+  `#xd`, `#cop`, `#parhau`), a turn multiple or submultiple is its letter + `t` (`#xt`,
+  `#ct`, `#mt`, `#ht`, `#kt`, `#nt`, `#Xt`, `#Ct`, `#Mt`, `#At`, `#Bt`, `#Ht`, `#Kt`,
+  `#Zt`, `#Nt`), and the first use in the text carries the spelled-out name
+  (`#magnazem`, `#hautaur`, `#xiaoday`, `#copia`, `#parallaxhauhet`, `#ayutaturn`). The stroke may be dropped when the bare letter is the same unit applied
   to days (ƀ→b, ӿ→x, Ȼ→C), never when it is an unrelated Dec unit (ᵽ→p).
 - Letters: d day, q quotidie (once per day, 1/d; Mq once per md; p = 1/bd = 10^5 q), b beat,
   p perbeat, o taur (orthodrome), t turn, f inverse turn, v omegar, ʌ upsilonr, z zem,
   y year, w wěi, j jīng, u ounce, g grain or drop, r rose, s second, e egg, i inch, ꭓ octave
-  (Latin chi U+AB53, `#chroma`; decioctave xꭓ, `#do`), 🝮 hour (1/25 d, U+1F76E; as a
+  (Latin chi U+AB53, `#chroma`; xiǎooctave xꭓ, `#xchroma`), 🝮 hour (1/25 d, U+1F76E; as a
   turn 🝮̵), ′ minute, 🝱 month, ⬠ pentaday, Đ Dec. A day and a year are each one turn of
   the Earth, so they stay lowercase; groups of days or years are uppercase or symbols:
-  pentaday ⬠ (acronyms use P: PoX, PoB, Pir, doP), week W, dek X, month 🝱, bimester B,
-  hect C, tricennium ﾵ (halfwidth Hangul sios), quadricentennial Q. Acronyms: doW, boW, Woy,
+  pentaday ⬠ (acronyms use P: PoX, PoB, Pir, doP), week W, xún X, month 🝱, bimester B,
+  cop C, tricennium ﾵ (halfwidth Hangul sios), quadricentennial Q. Acronyms: doW, boW, Woy,
   Wo🝱, do🝱, bo🝱, 🝱oy, y🝱d, doB, boB, soB, PoB, doQ, yoQ, Qoe, doﾵ, yoﾵ, doX, piX, niX, miX,
   Xir, doC, piC, niC ("DoW 0", "Do🝱 1", "DoX 3" at the start of a phrase). Anchors, equation
   and section ids, OJS identifiers, CSS classes, and code keep the old lowercase names
-  (`#dow`, `#eq-moy`, `#dobaekil`, `#eq-pih`, `dob`, `decDoxGrave`). "days in month" is di🝱
+  (`#dow`, `#eq-moy`, `#eq-pih`, `dob`, `decDoxGrave`). "days in month" is di🝱
   (a tooltip). The 24-per-day hour, minute, and second are heh, bem, and sis (1/86400 d);
   s is the Dec second (1/90000 d). Don't use bes; hms, hod, moh mean the conventional triplet.
 - Symbols and fonts: the inverse turn is the Yi syllable ꊰ (with `.big`) or f, both linked
@@ -228,7 +238,7 @@ updated as new preferences come up; don't let it grow into a changelog.
 - Mass and volume: `g` is both the grain (granum) and the drop (gutta), and almost every
   Dec unit measures both mass and volume (the weight or volume of that much water). Only
   the pound (8000 g of mass) and the pint (8000 g of volume) split them. The quart (16000 g)
-  is also the kebigram and the kilotad; like grain and drop, these are synonyms. Ladder:
+  is also the kebigram and the magnatad; like grain and drop, these are synonyms. Ladder:
   smidgen 2, pinch 4, dash 8, tad 16, barspoon 32, teaspoon 64 (each half the next), then
   tablespoon 250, ounce `u` 500 (`#u`; never `℥`), egg `e` 1000 (xz³, Mg), cup 4000, pound or
   pint 8000, quart 16000, gallon 64000, keg 10^6 (z³, Hg), ton 16×10^6 g. There is no tun,
@@ -250,7 +260,7 @@ updated as new preferences come up; don't let it grow into a changelog.
   US customary mile (ucm).
 - Clashes with other systems are intentional, not problems to flag: `Mg` is 1000 grains
   (an egg), not the megagram, and Dec has no kilogram (a kilogram-sized unit is the kebigram,
-  16 Mg, also called a quart or kilotad); `o` is the taur (𝜏r, short for orthodrome, a full circle; anchor `#c`; never `c`),
+  16 Mg, also called a quart or magnatad); `o` is the taur (𝜏r, short for orthodrome, a full circle; anchor `#o`; never `c`),
   and the c in E = mc² is a constant, not a unit (the speed of light is `sol`).
 - The mod operator is written as a minus joined to a left floor (x − y⌊x/y⌋): in LaTeX
   `\mathbin{-\mkern-3.5mu\raise{0.073em}{\scriptstyle\lfloor}}` (binary spacing on both
@@ -304,7 +314,7 @@ updated as new preferences come up; don't let it grow into a changelog.
   offsets, and static tod may put b9, b10, or b24 glyphs in any slot; the fixed sequence
   is one case of the same value rule. In these, β xd (1 heh), β00 md, and similar are fine.
 - Units: a numeral is in the unit of its last glyph's slot, and dots are optional (the user
-  prefers none). Slots step by 10: 1 xd, 2 cd, 3 md, 4 ad (ayut), 5 bd (beat),
+  prefers none). Slots step by 10: 1 xd, 2 cd, 3 md, 4 ad (akari), 5 bd (beat),
   6 hd. An offset starts in the xd slot, so its glyph count sets its unit, and leading
   zeros matter: tod−δ = tod−125 (3 heh); a 1-bem offset is tod−000♄η (5 glyphs, bd).
   The kind of glyph shows the radix, so a doy plus a tom needs only one dot:
