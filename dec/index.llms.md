@@ -259,22 +259,22 @@ $${\large\textsf{ꊰ}} = \textsf{t}^{\text{-1}} = \dfrac{1}{\textsf{t}} \tag{10}
 
 | name | symbol | [ꊰ](#f) |
 |----|----|---:|
-| xiǎo | [ӿ](#xt) | 10 |
+| [xiǎo](https://en.wiktionary.org/wiki/%E5%B0%8F#Definitions:~:text=%E5%B0%8F-,small%2C%20tiny%2C%20little,-antonym%C2%A0%E2%96%B2) | [ӿ](#xt) | 10 |
 | [hour](https://en.wikipedia.org/wiki/Hour#:~:text=defined%20contemporarily%20as%20exactly%203%2C600%20seconds) | [🝮̵](#h) | 25 |
 | [cent](https://en.wikipedia.org/wiki/Centi-#:~:text=a%20factor%20of%20one%20hundredth) | [ȼ](#ct) | 100 |
 | [mil](https://en.wikipedia.org/wiki/Milli-#:~:text=a%20factor%20of%20one%20thousandth) | [₥](#mt) | 1000 |
 | [min](https://en.wikipedia.org/wiki/Second#Etymology:~:text=prima%2C%20meaning%20%27-,first%20small%20part,-%27%2C%20i.e.%20first) | [′̵](#m) | 1500 |
-| akari | [ⱥ](#a) | 10000 |
+| [akar](https://en.wiktionary.org/wiki/%E1%BC%80%CE%BA%CE%B1%CF%81%CE%AF) | [ⱥ](#a) | 10000 |
 | [sec](https://en.wikipedia.org/wiki/Second#Etymology:~:text=minuta%20secunda%2C%20%27-,second%20small%20part,-%27%2C%20dividing%20again%20into) | [ꟍ](#s) | 90000 |
 | [beat](https://en.wikipedia.org/wiki/Beat#Other_uses_in_music:~:text=the%20basic%20time%20in%20music) | [ƀ](#b) | 100000 |
-| [hau](https://en.wikipedia.org/wiki/Huh_%28god%29) | [ħ](#ht) | 1000000 |
-| kal | [ꝁ](#kt) | 10000000 |
-| zem | [ƶ](#z) | 100000000 |
+| [hau](https://en.wikipedia.org/wiki/Heh_%28god%29#:~:text=his%20female%20counterpart%20%E1%B8%A4au%E1%B8%A5et) | [ħ](#ht) | 1000000 |
+| [kau](https://en.wikipedia.org/wiki/Kek_%28mythology%29#:~:text=Kek%27s%20female%20counterpart) | [ꝁ](#kt) | 10000000 |
+| [zem](https://en.wikipedia.org/wiki/History_of_the_metre#:~:text=one%20ten%2Dmillionth%20of%20the%20Earth%20quadrant) | [ƶ](#z) | 100000000 |
 | [nan](https://en.wikipedia.org/wiki/Nano-#:~:text=unit%20prefix%20meaning-,one%20billionth,-.%20Used%20primarily%20with) | [ꞥ](#nt) | 1000000000 |
 
 Table 3
 
-Apart from [🝮̵](#h), [′̵](#m), [ꟍ](#s), [ƀ](#b), and [ƶ](#z), [Table 3](#tbl-sub) also contains two units with [currency](https://en.wikipedia.org/wiki/Currency#:~:text=a%20standardized%20form%20of%20money%20used%20as%20a%20medium%20of%20exchange) names, cent ([ȼ](#ct)) and mil ([₥](#mt)), the nan ([ꞥ](#nt)), whose name recalls both nano and nine, and four units named after small things: the xiǎo ([ӿ](#xt), Chinese for small), the akari ([ⱥ](#a), Greek for mite), the hau ([ħ](#ht), short for Hauhet, an Egyptian goddess of infinity), and the kal ([ꝁ](#kt), from kalā, Sanskrit for a small part). The names in [Table 3](#tbl-sub) can replace more specific unit names. For example, mil can stand for **mil**liwěi, **mil**lijīng, **mil**liroses, **mil**litaur, **mil**lidays, or **mil**liomegar.
+Apart from [🝮̵](#h), [′̵](#m), [ꟍ](#s), [ƀ](#b), and [ƶ](#z), [Table 3](#tbl-sub) also contains two units with [currency](https://en.wikipedia.org/wiki/Currency#:~:text=a%20standardized%20form%20of%20money%20used%20as%20a%20medium%20of%20exchange) names, cent ([ȼ](#ct)) and mil ([₥](#mt)), the nan ([ꞥ](#nt)), whose name recalls both nano and nine, and four units named after small things: the xiǎo ([ӿ](#xt), Chinese for small), the akari ([ⱥ](#a), Greek for mite), the hau ([ħ](#ht), short for Hauhet, an Egyptian goddess of infinity), and the kau ([ꝁ](#kt), short for Kauket, an Egyptian goddess of darkness). The names in [Table 3](#tbl-sub) can replace more specific unit names. For example, mil can stand for **mil**liwěi, **mil**lijīng, **mil**liroses, **mil**litaur, **mil**lidays, or **mil**liomegar.
 
 In [Đ](#dec), it is easy to convert [ӿ](#xt) to [hours](#h): 1 [ӿ](#xt) = 2.5 [🝮̵](#h), [hours](#h) to [cent](#ct), [mil](#mt), or [min](#m): 1 [🝮̵](#h) = 4 [ȼ](#ct) = 40 [₥](#mt) = 60 [′̵](#m), [cent](#ct) to [hours](#h), [mil](#mt), or [min](#m): 1 [ȼ](#ct) = [0.25](https://en.wiktionary.org/wiki/quarter-hour#:~:text=quarter%20of%20an%20hour%3B%20period%20of%20time%20equal%20to%2015%20minutes) [🝮̵](#h) = 15 [′̵](#m) = 10 [₥](#mt), [mil](#mt) to [min](#m), sec, or beats: 1 [₥](#mt) = 1.5 [′̵](#m) = 90 [ꟍ](#s) = 100 [ƀ](#b), min to sec: 1 [′̵](#m) = 60 [ꟍ](#s), and sec to beats: 1 [ꟍ](#s) = 10/9 [ƀ](#b). To convert to [t](#t), we divide a [t](#t) submultiple by its [ꊰ](#f) value: [₥](#mt) / 10³ = 0. [t](#d).
 
@@ -282,25 +282,23 @@ In [Đ](#dec), it is easy to convert [ӿ](#xt) to [hours](#h): 1 [ӿ](#xt) = 2.5
 
 The [Đ](#dec) “time of day” ([tod](#tod)) can be expressed in [ƀ](#b): , [₥](#mt) and [s](#s): , or [🝮](#h), [′](#m), and [s](#s): . The five digits in the [ƀ](#b) representation of the [tod](#tod) can be summarized as [ӿ](#xt)[ȼ](#ct)[₥](#mt)[ⱥ](#a)[ƀ](#b). Changing the [tzo](#tzo) using the “Zone” range input above only affects the [ӿ](#xt) digit, one or both of the [🝮](#h) digits, and possibly the first of the two [′](#m) digits, but not the [ȼ](#ct), [₥](#mt), [ⱥ](#a), [ƀ](#b), or [s](#s) digits.
 
-[Table 4](#tbl-mul) below shows the names, symbols, and [t](#t) values of [Đ](#dec) turn [multiples](https://en.wikipedia.org/wiki/Multiple_%28mathematics%29#:~:text=the%20product%20of%20any%20quantity%20and%20an%20integer). Tables [3](#tbl-sub) and [4](#tbl-mul) are like [mirror images](https://en.wikipedia.org/wiki/Mirror_image#:~:text=a%20reflected%20duplication%20of%20an%20object%20that%20appears%20almost%20identical). Instead of most metric prefix names, [Đ](#dec) gives each power of ten one letter, uppercase for the multiple and lowercase for the submultiple, and pairs a name for something big or plentiful with a name for something small: X x (10^(±1)) are xún, the Chinese ten-day week, and xiǎo, Chinese for small; C c (10^(±2)) are copia, Latin for plenty, and centi; M m (10^(±3)) are magna, Latin for great, and milli; the letters X, C, and M are also [Roman numerals](https://en.wikipedia.org/wiki/Roman_numerals); A a (10^(±4)) are ayuta, the Sanskrit myriad, and akari, Greek for mite; B b (10^(±5)) are bulk and beat; H h (10^(±6)) are huh and hau, after Huh, the Egyptian god of infinity whose kneeling figure was the hieroglyph for a million, and his consort Hauhet; K k (10^(±7)) are kot and kal, after koṭi, the Sanskrit crore, and kalā, Sanskrit for a small part; Z z (10^(±8)) are zen and zem, after zenzizenzizenzic, Robert Recorde’s word for the eighth power, and the zem; and N n (10^(±9)) are nona, Latin for ninth, for nine zeros, and nano, Greek for dwarf. The stroke through the symbols in Tables [3](#tbl-sub) and [4](#tbl-mul) is reminiscent of the crossbar in the letter t and marks a general turn rather than a more specific unit, such as a day.
+[Table 4](#tbl-mul) below shows the names, symbols, and [t](#t) values of [Đ](#dec) turn [multiples](https://en.wikipedia.org/wiki/Multiple_%28mathematics%29#:~:text=the%20product%20of%20any%20quantity%20and%20an%20integer). Tables [3](#tbl-sub) and [4](#tbl-mul) are like [mirror images](https://en.wikipedia.org/wiki/Mirror_image#:~:text=a%20reflected%20duplication%20of%20an%20object%20that%20appears%20almost%20identical). Instead of most metric prefix names, [Đ](#dec) gives each power of ten one letter, uppercase for the multiple and lowercase for the submultiple, and pairs a name for something big or plentiful with a name for something small: X x (10^(±1)) are xiún, the Chinese ten-day week, and xiǎo, Chinese for small; C c (10^(±2)) are copia, Latin for plenty, and centi; M m (10^(±3)) are magna, Latin for great, and milli; the letters X, C, and M are also [Roman numerals](https://en.wikipedia.org/wiki/Roman_numerals); A a (10^(±4)) are ayuta, the Sanskrit myriad, and akari, Greek for mite; B b (10^(±5)) are bulk and beat; H h (10^(±6)) are heh and hau, after Heh, the Egyptian god of infinity whose kneeling figure was the hieroglyph for a million, and his consort Hauhet; K k (10^(±7)) are kek and kau, after Kek, the Egyptian god of darkness, and his consort Kauket, with K also recalling koṭi, the Sanskrit crore; Z z (10^(±8)) are zen and zem, after zenzizenzizenzic, Robert Recorde’s word for the eighth power, and the zem; and N n (10^(±9)) are nona, Latin for ninth, for nine zeros, and nano, Greek for dwarf. The stroke through the symbols in Tables [3](#tbl-sub) and [4](#tbl-mul) is reminiscent of the crossbar in the letter t and marks a general turn rather than a more specific unit, such as a day.
 
-For example, [ƀ](#b) is 10⁻⁵ turn, whereas [b](#b) can be 10⁻⁵ day, wěi, or jīng. The stroke may be dropped when the bare letter is the same unit applied to days: [ƀ](#b) can be written as b and [ӿ](#xt) as x. Prefixes do not have a stroke, as in [hd](#hd) or [Mz](#Mz). Without their strokes, [Ӿ](#Xt) and [Ȼ](#Ct) become the symbols for a dek of days ([X](#x)) and a hect of days ([C](#cop)), whereas [🝮](#h) remains the symbol for an hour.
+For example, [ƀ](#b) is 10⁻⁵ turn, whereas [b](#b) can be 10⁻⁵ day, wěi, or jīng. The stroke may be dropped when the bare letter is the same unit applied to days: [ƀ](#b) can be written as b and [ӿ](#xt) as x. Prefixes do not have a stroke, as in [hd](#hd) or [Mz](#Mz). Without their strokes, [Ӿ](#Xt) and [Ȼ](#Ct) become the symbols for a xiún of days ([X](#x)) and a cop of days ([C](#cop)), whereas [🝮](#h) remains the symbol for an hour.
 
 | name | symbol | [t](#t) |
 |----|----|---:|
 | ter | [Ŧ](#T) | 1000000000000 |
-| [gibi](https://en.wikipedia.org/wiki/Binary_prefix#gibi:~:text=gibi,-Gi) | [㎇̵](#gib) | 1073741824 |
-| nona | [Ꞥ](#Nt) | 1000000000 |
+| non | [Ꞥ](#Nt) | 1000000000 |
 | zen | [Ƶ](#Zt) | 100000000 |
-| kot | [Ꝁ](#Kt) | 10000000 |
-| [mebi](https://en.wikipedia.org/wiki/Binary_prefix#mebi:~:text=mebi,-Mi) | [㎆̵](#mib) | 1048576 |
-| huh | [Ħ](#Ht) | 1000000 |
+| [kek](https://en.wikipedia.org/wiki/Kek_%28mythology%29#:~:text=the%20deification%20of%20the%20concept%20of%20primordial%20darkness) | [Ꝁ](#Kt) | 10000000 |
+| [heh](https://en.wikipedia.org/wiki/Heh_%28god%29#:~:text=the%20personification%20of%20infinity%20or%20eternity) | [Ħ](#Ht) | 1000000 |
 | bulk | [Ƀ](#Bt) | 100000 |
-| ayuta | [Ⱥ](#At) | 10000 |
-| [kibi](https://en.wikipedia.org/wiki/Binary_prefix#kibi:~:text=10%20scientific%20notation-,kibi,-Ki) | [㎅̵](#kib) | 1024 |
-| magna | [M̸](#Mt) | 1000 |
-| copia | [Ȼ](#Ct) | 100 |
-| xún | [Ӿ](#Xt) | 10 |
+| ayut | [Ⱥ](#At) | 10000 |
+| [mabi](https://en.wikipedia.org/wiki/Binary_prefix#kibi:~:text=10%20scientific%20notation-,kibi,-Ki) | [㎆̵](#mabi) | 1024 |
+| mag | [M̸](#Mt) | 1000 |
+| cop | [Ȼ](#Ct) | 100 |
+| xiún | [Ӿ](#Xt) | 10 |
 | [pent](https://en.wikipedia.org/wiki/Numeral_prefix#Table_of_number_prefixes_in_English:~:text=%5B18%5D-,penta,-%2D) | [⬠̸](#pt) | 5 |
 
 Table 4
@@ -447,7 +445,7 @@ The length of the ruler📏depicted in the image below is 1 [xz](#xz), 1 [no](#n
 
 #### 30 Claude Boniface Collignon
 
-In 1788, [Claude Boniface Collignon](https://en.wikipedia.org/wiki/Claude_Boniface_Collignon#:~:text=a%20French%20attorney%20who%20contributed%20to%20scientific%20and%20social%20reforms%20in%20the%20time%20of%20the%20French%20Revolution) proposed measuring length in [xz](#xz) or [no](#no) and tracking time in [dek](https://en.wikipedia.org/wiki/Chinese_calendar#:~:text=into%20nine%2D%20or-,ten%2Dday%20weeks,-known%20as%20x%C3%BAn) ([X](#x)), [xd](#xd), [md](#md), [hd](#hd), and nanodays ([nd](#nd))[^3]. On 2025+039, while searching for units akin to [o](#o) and [z](#z), I noticed the definition of a zem, 1 [z](#z) = 10⁻⁸ [o](#o) = 40 [sicm](#sicm), in a table of [ten possible length units](https://www.roma1.infn.it/~dagos/history/sm/node12.html) from an [arXiv](https://arxiv.org/abs/physics/0412078) [article](https://www.roma1.infn.it/~dagos/history/sm/sm.html) entitled “Why does the meter beat the second?”[^4].
+In 1788, [Claude Boniface Collignon](https://en.wikipedia.org/wiki/Claude_Boniface_Collignon#:~:text=a%20French%20attorney%20who%20contributed%20to%20scientific%20and%20social%20reforms%20in%20the%20time%20of%20the%20French%20Revolution) proposed measuring length in [xz](#xz) or [no](#no) and tracking time in [xiún](https://en.wikipedia.org/wiki/Chinese_calendar#:~:text=into%20nine%2D%20or-,ten%2Dday%20weeks,-known%20as%20x%C3%BAn) ([X](#x)), [xd](#xd), [md](#md), [hd](#hd), and nanodays ([nd](#nd))[^3]. On 2025+039, while searching for units akin to [o](#o) and [z](#z), I noticed the definition of a zem, 1 [z](#z) = 10⁻⁸ [o](#o) = 40 [sicm](#sicm), in a table of [ten possible length units](https://www.roma1.infn.it/~dagos/history/sm/node12.html) from an [arXiv](https://arxiv.org/abs/physics/0412078) [article](https://www.roma1.infn.it/~dagos/history/sm/sm.html) entitled “Why does the meter beat the second?”[^4].
 
 #### Summary
 
@@ -557,8 +555,8 @@ In alphabetical order below, you will find a list of the [Observable](https://ob
   - [ho](#hautaur): hautaur, 10⁻⁶ taur, *h*𝜏*r*, 100 zem, 40 meters
   - [no](#nanotaur): nanotaur, 10⁻⁹ taur, *n*𝜏*r*, 100 mz, 1 xz, 4 centimeters
   - [no³](#cubicnanotaur): cubic nanotaur, *n*𝜏*r*³, 1 xz³
-- [d](#day): day, a tenth of a dek, a seventh of a week, a fifth of a pentaday, 10 xd, 24 heh, 25 hours, 100 centidays, 1000 millidays, 1440 bem, 1500 minutes, 10⁴ akari, 86400 SI seconds, 90000 seconds, 10⁵ beats; the letter q (the quotidie) flipped vertically
-  - [doX](#dayofxun): day of dek
+- [d](#day): day, a tenth of a xiún, a seventh of a week, a fifth of a pentaday, 10 xd, 24 heh, 25 hours, 100 centidays, 1000 millidays, 1440 bem, 1500 minutes, 10⁴ akari, 86400 SI seconds, 90000 seconds, 10⁵ beats; the letter q (the quotidie) flipped vertically
+  - [doX](#dayofxiun): day of xiún
   - [doP](#dayofpentaday): day of pentaday
   - [do🝱](#dayofmonth): day of month
   - do🝱_(♀): Decyther day of month, 0 to 28 in Venusian short months or 0 to 29 in Venusian long months
@@ -578,7 +576,7 @@ In alphabetical order below, you will find a list of the [Observable](https://ob
   - [nia](#negativeintervalada): negative interval ada, pia − syl, the negative of the time until the start of the next year
   - [doQ](#dayofquadricentennial): day of quadricentennial, days since the start of the current Gregorian quadricentennial, 0 to 146096
   - [doh_(♀)](#dayofhexadecimester): Decyther day of hexadecimester, days since the start of the current 467-day Decyther hexadecimester, doe −⌊ 467, 0 to 466
-  - [doC](#dayofcop): day of hect, doy −⌊ 100, the percent of a hect that has elapsed
+  - [doC](#dayofcop): day of cop, doy −⌊ 100, the percent of a cop that has elapsed
   - [doB](#dayofbimester): day of bimester, 0 to 58 in common bimesters or 0 to 59 in leap bimesters
   - doB_(♀): Decyther day of bimester, 0 to 57 in antes and the post of Q_(♀)oh_(♀) 2 or 0 to 58 in the other posts
   - [doﾵ](#dayoftricennium): day of tricennium, days since the start of the current 30-year lunar cycle, 0 to 10630
@@ -627,10 +625,10 @@ In alphabetical order below, you will find a list of the [Observable](https://ob
   - barspoon: barspoon, 32 grains or drops, half a teaspoon, 2.048 SI grams or milliliters
   - teaspoon: teaspoon, 64 grains or drops, the weight or volume of (4 cz)³ of water, 4.096 SI grams or milliliters
   - [Mg](#magnagrain): magnagrain or magnadrop, 10³ grains or drops, 1 egg, 64 SI grams or 64 SI milliliters
-  - [Hg](#huhgrain): huhgrain or huhdrop, 10⁶ grains or drops, 1 keg, 64 SI kilograms or 64 SI liters
-- [C](#copia): hect, a Dec season, 10 dek, one hundred days; C is Ȼ (copia), 10² turns in general, without its stroke, and the Roman numeral C (centum); formerly written H and, before that, ﾲ, the halfwidth Hangul letter pieup (U+FFB2), which looks like a capital H with a line at the bottom and was inspired by Baek-il (백일), the Korean celebration of the first 100 days of a baby’s life, whose first letter is pieup (ㅂ), and 百日宴 (bǎi rì yàn), the Chinese banquet for the same occasion; bǎi (百) is the Pinyin form of the Chinese character for one hundred
-  - [piC](#positiveintegercop): positive integer hect, ⌊pid / 100⌋, 0 to 3
-  - [niC](#negativeintegercop): negative integer hect, ⌊nid / 100⌋, -4 to -1
+  - [Hg](#hehgrain): hehgrain or hehdrop, 10⁶ grains or drops, 1 keg, 64 SI kilograms or 64 SI liters
+- [C](#copia): cop, short for copia, a Dec season, 10 xiún, one hundred days; C is Ȼ, 10² turns in general, without its stroke, and the Roman numeral C (centum); formerly written H and, before that, ﾲ, the halfwidth Hangul letter pieup (U+FFB2), which looks like a capital H with a line at the bottom and was inspired by Baek-il (백일), the Korean celebration of the first 100 days of a baby’s life, whose first letter is pieup (ㅂ), and 百日宴 (bǎi rì yàn), the Chinese banquet for the same occasion; bǎi (百) is the Pinyin form of the Chinese character for one hundred
+  - [piC](#positiveintegercop): positive integer cop, ⌊pid / 100⌋, 0 to 3
+  - [niC](#negativeintegercop): negative integer cop, ⌊nid / 100⌋, -4 to -1
 - [🝮](#dechour): hour, the alchemical symbol for hour (U+1F76E), a twenty-fifth of a day, 40 millidays, 60 minutes, 3600 seconds, 0.96 heh, 57.6 bem; written as one b25 digit; as a general turn, 🝮̵, a twenty-fifth of a turn, 4 cent, 40 mil
   - [heh](#hehour): Hipparchian equinoctial hour, a twenty-fourth of a day, 41.♄ millidays, 25/24 hours, 60 bem, 3600 SI seconds; as a turn, a twenty-fourth of a turn, 15 degrees
 - [hex](#hexadecimal): hexadecimal, base 16
@@ -645,15 +643,15 @@ In alphabetical order below, you will find a list of the [Observable](https://ob
 - [ly](#lightyear): light year, the distance light travels in 365.25 days, 23651826181452 Mz, about 0.23652 No
 - [′](#decminute): minute, a fifteen-hundredth of a day, a sixtieth of an hour, 60 seconds, 0.♄ millidays, 0.96 bem, 57.6 SI seconds; written as one b6 digit followed by one b10 digit; the prime (′) can be a minute of time or of a coordinate; as a general turn, ′̵, a prime with a stroke, a fifteen-hundredth of a turn, 60 sec
   - [bem](#birunianequinoctialminute): Birunian equinoctial minute, a sixtieth of a heh, a fourteen-hundred-fortieth of a day, 0.♄η millidays, 25/24 minutes, 60 SI seconds
-- [⬠](#pentaday): pentaday, a group of five days, half a dek, a pent of days; symbolized by a pentagon (⬠), which has five sides; ⬠ is ⬠̸, five turns in general, without its stroke
-  - [PoX](#pentadayofxun): pentaday of dek, 0 for DoX 0 to 4 and 1 for DoX 5 to 9
+- [⬠](#pentaday): pentaday, a group of five days, half a xiún, a pent of days; symbolized by a pentagon (⬠), which has five sides; ⬠ is ⬠̸, five turns in general, without its stroke
+  - [PoX](#pentadayofxiun): pentaday of xiún, 0 for DoX 0 to 4 and 1 for DoX 5 to 9
   - [PoB](#pentadayofbimester): pentaday of bimester, ⌊doB / 5⌋, 0 to 11
   - [Pir](#pentadayinterquintilerange): pentaday interquintile range, DoP 1 to 3, the three days between two lim
   - [lim](#liminalinterconnectingmargin): liminal interconnecting margin, the pair of days between two Pir, DoP 4 and the following DoP 0
 - [mip](#multiplicativeinversepair): multiplicative inverse pair, two units whose product is 1, such as b and p, d and q, or md and Mq, or v and ʌ
 - 🝱: month, a Gregorian calendar month, 28 to 31 days; the alchemical symbol for month (U+1F771), because a month is not a fixed number of days
 - [NOAA](#nationaloceanicandatmosphericadministration): [National Oceanic and Atmospheric Administration](https://www.noaa.gov), source of the General Solar Position Calculations document
-- [ॐ](#orthodromemeter): om, orthodrome meter, Xz, 10 zem, 4 SI meters, about a ten-millionth of an orthodrome; the Devanagari om (U+0950); a ten-millionth of a turn is ꝁ (kal)
+- [ॐ](#orthodromemeter): om, orthodrome meter, Xz, 10 zem, 4 SI meters, about a ten-millionth of an orthodrome; the Devanagari om (U+0950); a ten-millionth of a turn is ꝁ (kau)
 - [p](#perbeat): perbeat, the inverse of a beat, 1/beat, once per beat, every beat, 10⁵ quotidie (Bq); as a general inverse turn, ꝑ, 10⁵ inverse turns; the strokes are left off when beats (b) and perbeats (p) are compared as period and frequency
 - [parhau](#parallaxhauhet): parallax hauhet, the distance at which 1 astronomical unit spans a hau (ħ, 10⁻⁶ turn), 3.74 No / 𝜏, about 595.239 Ho or 2.51667 light years; parhau is also Welsh for “to continue” or “to endure”
 - [q](#quotidie): quotidie (Latin for daily), once per day, the inverse of a day, 10⁻⁵ perbeat; the letter q can be flipped vertically to produce d, the day
@@ -665,7 +663,7 @@ In alphabetical order below, you will find a list of the [Observable](https://ob
 - [rad](#radian): radian, 1/𝜏 turns, 360/𝜏 degrees, 1/𝜋 turns, 180/𝜋 degrees
 - [RGB](#redgreenblue): red green blue
 - [s](#second): second, a sixtieth of a minute, 1/90 millidays, 10/9 beats, 1 second = 0.96 SI seconds; as a general turn, sec, ꟍ, a ninety-thousandth of a turn
-  - [Xs](#xunsecond): xúnsecond, 10 seconds, 1/9 millidays, 9.6 SI seconds
+  - [Xs](#xiunsecond): xiúnsecond, 10 seconds, 1/9 millidays, 9.6 SI seconds
   - [xs](#xiaosecond): xiǎosecond, 10⁻¹ second, 1/900 millidays, 1/9 beats, 96 SI milliseconds
   - [sid](#secondintervaldifference): second interval difference, 1 SI second − 1 second, 1/24 second, 1/25 SI second, 40 SI milliseconds
   - [sis](#sisecond): SI second, a sixtieth of a bem, 25/24 seconds, 1/86.4 millidays, 1/86400 days
@@ -718,7 +716,7 @@ In alphabetical order below, you will find a list of the [Observable](https://ob
   - [naw](#nightarcwhole): night arc whole, the time from sunset to sunrise, 1 − law
   - [nah](#nightarchalf): night arc half, naw/2, the time from sunset to solar midnight or from solar midnight to sunrise
 - ﾵ: tricennium, a 30-year lunar cycle, 10631 days; the halfwidth Hangul letter sios (ㅅ, U+FFB5), which starts 삽 (sap) and 삼십 (samsip), Korean readings of 卅 (thirty), and looks like Λ, the Greek numeral 30
-- [t](#turn): turn, 360 degrees, 𝜏 or 2𝜋 radians; as a dimension, shared by quantities measured in turns, such as days (d) and omegar (v); the stroke through the symbols of turn multiples and submultiples, like the crossbar of t, marks a general turn rather than a more specific unit such as a day; multiples are uppercase and submultiples lowercase, with or without the stroke; the stroke may be dropped when the bare letter is the same unit applied to days (ƀ can be written b, and ӿ x, because the beat and the xiǎoday are the ƀ and ӿ of a day) or is not a Dec unit, but not when the bare letter is an unrelated Dec unit (ᵽ is never written p, the perbeat), and prefixes, as in hd or Mz, have no stroke; one letter serves each power of ten, uppercase for the multiple and lowercase for the submultiple, and each pair of names sets something big or plentiful against something small: X x (10^(±1), xún and xiǎo), C c (10^(±2), copia and centi), M m (10^(±3), magna and milli), whose uppercase letters are also Roman numerals; A a (10^(±4), ayuta and akari); B b (10^(±5), bulk and beat); H h (10^(±6), huh and hau); K k (10^(±7), kot and kal); Z z (10^(±8), zen and zem); N n (10^(±9), nona and nano); these names are invariable, like dek and cent
+- [t](#turn): turn, 360 degrees, 𝜏 or 2𝜋 radians; as a dimension, shared by quantities measured in turns, such as days (d) and omegar (v); the stroke through the symbols of turn multiples and submultiples, like the crossbar of t, marks a general turn rather than a more specific unit such as a day; multiples are uppercase and submultiples lowercase, with or without the stroke; the stroke may be dropped when the bare letter is the same unit applied to days (ƀ can be written b, and ӿ x, because the beat and the xiǎoday are the ƀ and ӿ of a day) or is not a Dec unit, but not when the bare letter is an unrelated Dec unit (ᵽ is never written p, the perbeat), and prefixes, as in hd or Mz, have no stroke; one letter serves each power of ten, uppercase for the multiple and lowercase for the submultiple, and each pair of names sets something big or plentiful against something small: X x (10^(±1), xiún and xiǎo), C c (10^(±2), copia and centi), M m (10^(±3), magna and milli), whose uppercase letters are also Roman numerals; A a (10^(±4), ayuta and akari); B b (10^(±5), bulk and beat); H h (10^(±6), heh and hau); K k (10^(±7), kek and kau); Z z (10^(±8), zen and zem); N n (10^(±9), nona and nano); these names are invariable, like cent and mil
   - [ꊰ](#inverseturn): inverse turn, 1/t, also written f; ꊰ is a Yi syllable; the dimension shared by quotidie, perbeat, and upsilonr
   - Ꝗ: quet, quettaturn, 10³⁰ turns
   - Ɍ: rot, ronnaturn, 10²⁷ turns
@@ -728,23 +726,23 @@ In alphabetical order below, you will find a list of the [Observable](https://ob
   - Ᵽ: pet, petaturn, 10¹⁵ turns
   - [Ŧ](#ter): ter, 10¹² turns, a trillion turns
   - [Ꞥ](#nonaturn): nona, 10⁹ turns; N for nona, Latin for ninth, for its nine zeros
-    - [㎇̵](#gibi): gibi, gibiturn, 1024 mebi, 1073741824 turns
+    - nobi: nona binary, 1024 hubi, 2³⁰ or 1073741824 turns; no symbol yet
   - [Ƶ](#zenturn): zen, 10⁸ turns, an ayuta of ayuta; Z for zen, short for zenzizenzizenzic, the word Robert Recorde coined in 1557 for the eighth power, and for the zem, 10⁻⁸ taur
-  - [Ꝁ](#kotturn): kot, 10⁷ turns; K for koṭi (कोटि), the Sanskrit crore
-  - [Ħ](#huhturn): huh, 10⁶ turns; H for Huh (Ḥeḥ), the Egyptian god whose kneeling figure was the hieroglyph for a million, and for hexa (six zeros)
-    - [㎆̵](#mebi): mebi, mebiturn, 1024 kibi, 1048576 turns
+  - [Ꝁ](#kekturn): kek, 10⁷ turns; K for Kek, the Egyptian god of primordial darkness, and for koṭi (कोटि), the Sanskrit crore
+  - [Ħ](#hehturn): heh, 10⁶ turns; H for Heh (Ḥeḥ, also Huh), the Egyptian god whose kneeling figure was the hieroglyph for a million, and for hexa (six zeros)
+    - hubi: heh binary, 1024 mabi, 2²⁰ or 1048576 turns; no symbol yet
   - [Ƀ](#bulkturn): bulk, 10⁵ turns, the inverse of ƀ; B for bulk and the beat
   - [Ⱥ](#ayutaturn): ayuta, 10⁴ turns, the inverse of ⱥ; A for ayuta (अयुत), the Sanskrit myriad
   - [M̸](#magnaturn): magna, 10³ turns; M for magna, Latin for great, and the Roman numeral M (mille); a M̸ of days is M
-    - [㎅̵](#kibi): kibi, kibiturn, 1024 turns
-  - [Ȼ](#copiaturn): copia, 10² turns; C for copia, Latin for plenty, as in copious, and the Roman numeral C (centum); a Ȼ of days is a hect, [C](#cop)
-  - [Ӿ](#xunturn): xún, 10 turns; X with a stroke, for xún (旬), the Chinese ten-day week, and the Roman numeral X; a Ӿ of days is a dek, [X](#x)
+    - [㎆̵](#mabiturn): mabi, magna binary, 2¹⁰ or 1024 turns, the binary counterpart of M̸; the square megabyte symbol ㎆ (U+3386) with a stroke
+  - [Ȼ](#copiaturn): copia, 10² turns; C for copia, Latin for plenty, as in copious, and the Roman numeral C (centum); a Ȼ of days is a cop, [C](#cop)
+  - [Ӿ](#xiunturn): xiún, 10 turns; X with a stroke, for xiún (旬), the Chinese ten-day week, and the Roman numeral X; a Ӿ of days is a xiún, [X](#x)
   - [⬠̸](#pent): pent, pentaturn, five turns; a pentagon (⬠) with a combining long solidus overlay (U+0338); a pent of days is a pentaday, [⬠](#p)
   - [ӿ](#xiaoturn): xiǎo, 10⁻¹ turn, 36 degrees, 𝜏/10 or 𝜋/5 radians; the Cyrillic x with a stroke (U+04FF); x for xiǎo (小), Chinese for small
   - [ȼ](#centiturn): cent, centiturn, a hundredth of a turn, 3.6 degrees, 𝜏/100 or 𝜋/50 radians
   - [₥](#milliturn): mil, milliturn, a thousandth of a turn, 0.36 degrees, 𝜏/1000 or 𝜋/500 radians
-  - [ħ](#hauturn): hau, 10⁻⁶ turn; h for Hauhet, the consort of Huh and an Egyptian goddess of infinity
-  - ꝁ: kal, 10⁻⁷ turn; k for kalā (कला), Sanskrit for a small part and a Hindu unit of time
+  - [ħ](#hauturn): hau, 10⁻⁶ turn; h for Hauhet, the consort of Heh and an Egyptian goddess of infinity
+  - ꝁ: kau, 10⁻⁷ turn; k for Kauket, the consort of Kek and an Egyptian goddess of darkness, and for koṭi (कोटि), the Sanskrit crore
   - [ꞥ](#nanoturn): nan, 10⁻⁹ turn; n for nano, Greek for dwarf, and nine
   - ᵽ: pic, picoturn, 10⁻¹² turns
   - ꞙ: femt, femtoturn, 10⁻¹⁵ turns
@@ -771,11 +769,11 @@ In alphabetical order below, you will find a list of the [Observable](https://ob
   - [hw](#hauwei): hauwěi, 10⁻⁶ wěi (纬), a millionth of a parallel
 - [ꭓ](#octave): octave, a twofold change in frequency; going up one octave multiplies the frequency by 2, going down one octave multiplies the frequency by 0.5, and ꭓ (Latin chi, U+AB53) looks like the multiplication sign and like chi (χ), the first letter in chroma
   - [xꭓ](#xiaooctave): xiǎooctave, 10⁻¹ octave
-- [X](#xun): dek, a group of ten days, 2 pentadays; X is Ӿ (xún), ten turns in general, without its stroke, and is reminiscent of xún (旬), the Chinese ten-day week, and the Roman numeral X
-  - [piX](#positiveintegerxun): positive integer dek, ⌊pid / 10⌋, 0 to 36
-  - [niX](#negativeintegerxun): negative integer dek, ⌊nid / 10⌋, -37 to -1
-  - [miX](#mixedintegerxun): mixed integer dek, the first two digits of an niC mid: a negative niC digit under a vinculum followed by the dek elapsed in that hect, which together equal an niX, e.g. 2̄3 = -20 + 3 = -17
-  - [Xir](#xuninterdecilerange): dek interdecile range, DoX 1 to 8, the days between DoX 0 and 9
+- [X](#xiun): xiún (旬), the Chinese ten-day week, a group of ten days, 2 pentadays; X is Ӿ, ten turns in general, without its stroke, and the Roman numeral X
+  - [piX](#positiveintegerxiun): positive integer xiún, ⌊pid / 10⌋, 0 to 36
+  - [niX](#negativeintegerxiun): negative integer xiún, ⌊nid / 10⌋, -37 to -1
+  - [miX](#mixedintegerxiun): mixed integer xiún, the first two digits of an niC mid: a negative niC digit under a vinculum followed by the xiún elapsed in that cop, which together equal an niX, e.g. 2̄3 = -20 + 3 = -17
+  - [Xir](#xiuninterdecilerange): xiún interdecile range, DoX 1 to 8, the days between DoX 0 and 9
 - [y](#year): year
   - Ay: an ayuta of years, 10⁴ years; the digits of a year number count 10⁴ years (Ay), millennia (My), centuries (Cy), decades (Xy), and years (y): AMCXy
   - [my](#milliyear): milliyear, a thousandth of a year
@@ -798,7 +796,7 @@ In alphabetical order below, you will find a list of the [Observable](https://ob
   - [Mz](#magnazem): magnazem, 1000 zem, 400 meters, a quarter mile
   - [z²](#squarezem): square zem, 16 square decimeters, 1.♅ square feet, 256 square inches
   - [cz²](#squarecentizem): square centizem, a ten-thousandth of a square zem, 16 square millimeters
-  - [Xz²](#squarexunzem): square xúnzem, 16 square meters, 19.75 square yards, 100 square zem
+  - [Xz²](#squarexiunzem): square xiúnzem, 16 square meters, 19.75 square yards, 100 square zem
   - [z³](#cubiczem): cubic zem, 1 keg, the weight or volume of a cubic zem of water, 64 SI kilograms or liters, 1000 eggs, a million grains or drops, half a barrel
     - ton: ton, 16 kegs, 1000 quarts, 16 Hg, 1024 SI kilograms or liters
   - [xz³](#cubicxiaozem): cubic xiǎozem, 1000 drops, 64 SI milliliters, 2 ounces, 1 egg

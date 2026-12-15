@@ -12,9 +12,9 @@ Introducing Dec, a measurement system that combines metric prefixes with units b
 
 |            |              |
 |------------|--------------|
-| Word Count | 10,441 words |
+| Word Count | 10,449 words |
 
-1797367043
+1797374260
 
 ![](../asset/cal16.svg)
 
@@ -28,7 +28,7 @@ Introducing Decalendar, a solar calendar which measures time in years and days w
 |------------|--------------|
 | Word Count | 54,208 words |
 
-1797369167
+1797374260
 
 ![](../asset/daywide.svg)
 
@@ -42,7 +42,7 @@ Introducing Declock, a timekeeping system that displays time in decimal days and
 |------------|--------------|
 | Word Count | 11,067 words |
 
-1797366129
+1797374260
 
 ![](../asset/1939ww2europe.svg)
 
