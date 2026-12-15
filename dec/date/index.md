@@ -1,14 +1,15 @@
 # Decalendar
 Martin Laptev
-2026+242
+2026+285
 
 - [Decalendar](#decalendar)
 - [Day of year (doy)](#sec-doy)
-- [Day of xún (dox)](#sec-dox)
+- [Day of dek (doX)](#sec-dox)
   - [Schedule <span class="color14by32 tool" data-bs-toggle="tooltip"
     data-bs-title="duotrigesimal L is decimal 14 or binary 01110">L</span>
-    (Dox <span class="color0">0</span> to
+    (DoX <span class="color0">0</span> to
     <span class="color9">9</span>)](#schedule-l-dox-0-to-9)
+- [Liminal interconnecting margin (lim)](#sec-lim)
   - [Schedule <span class="color14by32 tool" data-bs-toggle="tooltip"
     data-bs-title="duotrigesimal L is decimal 14 or binary 01110">L</span>
     (⬠<span class="color360by365">72</span> and
@@ -25,33 +26,44 @@ Martin Laptev
     data-bs-title="day">d</span><span class="color005by365">5</span>)](#schedule-l-d360-to-d365-and-d0-to-d5)
   - [Schedule <span class="color14by32 tool" data-bs-toggle="tooltip"
     data-bs-title="duotrigesimal L is decimal 14 or binary 01110">L</span>
-    (Dox <span class="color1">1</span> to
+    (DoX <span class="color1">1</span> to
     <span class="color0">0</span>)](#schedule-l-dox-1-to-0)
   - [Schedule <span class="color28by32 tool" data-bs-toggle="tooltip"
     data-bs-title="duotrigesimal X is decimal 28 or binary 11100">X</span>
-    (Dox <span class="color0">0</span> to
+    (DoX <span class="color0">0</span> to
     <span class="color9">9</span>)](#schedule-x-dox-0-to-9)
   - [Schedule <span class="color07by32 tool" data-bs-toggle="tooltip"
     data-bs-title="duotrigesimal F is decimal 7 or binary 00111">F</span>
-    (Dox <span class="color0">0</span> to
+    (DoX <span class="color0">0</span> to
     <span class="color9">9</span>)](#schedule-f-dox-0-to-9)
+- [Mixed integer doy (mid)](#sec-mid)
   - [Common year examples of doy with or without an acute accent or a
     vinculum](#common-year-examples-of-doy-with-or-without-an-acute-accent-or-a-vinculum)
   - [Leap year examples of doy with or without a double acute accent or
     a vinculum and a grave
     accent](#leap-year-examples-of-doy-with-or-without-a-double-acute-accent-or-a-vinculum-and-a-grave-accent)
   - [Base32](#b32)
-- [Day of hectoday (doﾲ)](#sec-doh)
+- [Federal holiday observance](#sec-fho)
+- [Day of hect (doC)](#sec-doh)
+- [Segmented regression model](#sec-srm)
+- [Segmented regression model](#sec-srm)
+- [Segmented regression model](#sec-srm)
 - [Day of era (doe)](#sec-doe)
 - [Year of era (yoe)](#sec-yoe)
-- [Day of week (dow)](#sec-dow)
-- [Day of month (dom)](#sec-dom)
-  - [Object Oriented Programming](#oop)
+- [Civil from days](#sec-cfd)
+- [Day of week (doW)](#sec-dow)
+  - [Playing card suit](#sec-pcs)
+- [Day of month (do🝱)](#sec-dom)
+- [Month of year (🝱oy)](#sec-moy)
+  - [Object Oriented Programming](#sec-oop)
 - [Misaligned unit difference (mud)](#sec-mud)
-- [Day of bimester (dob)](#sec-dob)
-- [Moon](#moon)
-- [Mars](#mars)
+- [Day of bimester (doB)](#sec-dob)
+- [Lunar year length (lyl)](#sec-lyl)
+- [Lunar intercalation difference (lid)](#sec-lid)
+- [Spin orbit interval (soi)](#sec-soi)
+- [Decarean year length](#sec-dyl)
 - [Venus](#venus)
+  - [Venusian extracalation difference (ved)](#sec-ved)
 - [Summary](#tldr)
 - [Next](#next)
 - [Cite](#cite)
@@ -183,10 +195,14 @@ span
 
 My website serves as a demonstration of both the
 [Quarto](https://quarto.org) publishing📤system and the [Dec](../../dec)
-measurement📐system. I use several clever hacks to get Quarto to display
-all of the dates on my website in the Dec year+day format. Knowing the
-basics of the Dec calendar🗓️(Decalendar) will help you to understand the
-[filter](https://quarto.org/docs/extensions/filters.html) and
+measurement📐system
+(<a href="#dec" id="decmeasurementsystem" class="tool"
+data-bs-toggle="tooltip" data-bs-title="Dec measurement system">Đ</a>).
+I use several clever hacks to get Quarto to display all of the dates on
+my website in the <a href="#dec" class="tool" data-bs-toggle="tooltip"
+data-bs-title="Dec measurement system">Đ</a> year+day format. Knowing
+the basics of the Dec calendar🗓️(Decalendar) will help you to understand
+the [filter](https://quarto.org/docs/extensions/filters.html) and
 [include](https://quarto.org/docs/output-formats/html-basics.html#includes)
 articles in the [Quarto section](../../quarto) of my site.
 
@@ -230,13 +246,18 @@ data-bs-title="day">d</a>${march1doyColor} to
 <a href="#d" class="tool" data-bs-toggle="tooltip"
 data-bs-title="day">d</a>${december31doyColor}, in the [Gregorian
 calendar](https://en.wikipedia.org/wiki/Gregorian_calendar#:~:text=the%20calendar%20used%20in%20most%20parts%20of%20the%20world)
-by 1 day, but does not change the order of any Dec dates, because
+by 1 day, but does not change the order of any
+<a href="#dec" class="tool" data-bs-toggle="tooltip"
+data-bs-title="Dec measurement system">Đ</a> dates, because
 <a href="#d" class="tool" data-bs-toggle="tooltip"
 data-bs-title="day">d</a><span class="color365by366">365</span> is the
-last day of any Dec leap year and is always followed by
-<a href="#d" class="tool" data-bs-toggle="tooltip"
+last day of any <a href="#dec" class="tool" data-bs-toggle="tooltip"
+data-bs-title="Dec measurement system">Đ</a> leap year and is always
+followed by <a href="#d" class="tool" data-bs-toggle="tooltip"
 data-bs-title="day">d</a><span class="color0">0</span> of the subsequent
-Dec year (<a href="#y" id="year" class="tool" data-bs-toggle="tooltip"
+<a href="#dec" class="tool" data-bs-toggle="tooltip"
+data-bs-title="Dec measurement system">Đ</a> year
+(<a href="#y" id="year" class="tool" data-bs-toggle="tooltip"
 data-bs-title="year">y</a>+1). The “Year length” radio input also
 changes the value of the negative “Day of year” range input by 1 day.
 
@@ -256,38 +277,44 @@ will also rotate the Dec colors🎨(Decolors) inside the
 [cells](https://observablehq.com/plot/marks/cell) of both calendar plots
 by 1 day.
 
-From the perspective of Dec, month Decolors are only useful if we want
-to compare the Dec and Gregorian calendars. In contrast, day Decolors
-can help us organize days into groups of 100 called <span class="tool"
-data-bs-toggle="tooltip"
-data-bs-title="hundreds of days">hectodays</span>
+From the perspective of
+<a href="#dec" class="tool" data-bs-toggle="tooltip"
+data-bs-title="Dec measurement system">Đ</a>, month Decolors are only
+useful if we want to compare the
+<a href="#dec" class="tool" data-bs-toggle="tooltip"
+data-bs-title="Dec measurement system">Đ</a> and Gregorian calendars. In
+contrast, day Decolors can help us organize days into groups of 100
+called <span class="tool" data-bs-toggle="tooltip"
+data-bs-title="hundreds of days">hect</span>
 (<a href="#baekil" id="hectoday" class="tool" data-bs-toggle="tooltip"
-data-bs-title="groups of one hundred days">ﾲ</a>) and groups of 10 named
-[xún](https://en.wikipedia.org/wiki/Chinese_calendar#:~:text=into%20nine%2D%20or-,ten%2Dday%20weeks,-known%20as%20x%C3%BAn)
-(<a href="#x" id="xun" class="tool" data-bs-toggle="tooltip"
-data-bs-title="groups of ten days">x</a>). Dec defines [meteorological
+data-bs-title="groups of one hundred days">C</a>) and groups of 10 named
+dek (<a href="#x" id="xun" class="tool" data-bs-toggle="tooltip"
+data-bs-title="groups of ten days">X</a>), after the Chinese
+[xún](https://en.wikipedia.org/wiki/Chinese_calendar#:~:text=into%20nine%2D%20or-,ten%2Dday%20weeks,-known%20as%20x%C3%BAn).
+<a href="#dec" class="tool" data-bs-toggle="tooltip"
+data-bs-title="Dec measurement system">Đ</a> defines [meteorological
 seasons](https://en.wikipedia.org/wiki/Season#Meteorological:~:text=reckoned%20by%20temperature)
 in terms of <a href="#baekil" class="tool" data-bs-toggle="tooltip"
-data-bs-title="groups of one hundred days">ﾲ</a> and uses
+data-bs-title="groups of one hundred days">C</a> and uses
 <a href="#x" class="tool" data-bs-toggle="tooltip"
-data-bs-title="groups of ten days">x</a> in place of Gregorian calendar
+data-bs-title="groups of ten days">X</a> in place of Gregorian calendar
 months and weeks.
 
 The “Plot layout” radio input pivots the calendar plots by a quarter
 [turn](https://en.wikipedia.org/wiki/Turn_%28angle%29#:~:text=the%20Greek%20letter,to%20one%20turn),
 interchanging the horizontal (↔) and vertical (↕) axes. The axis labels
 indicate that <a href="#x" class="tool" data-bs-toggle="tooltip"
-data-bs-title="groups of ten days">x</a> and “days of xún”
+data-bs-title="groups of ten days">X</a> and “days of dek”
 (<a href="#dox" id="dayofxun" class="tool" data-bs-toggle="tooltip"
-data-bs-title="days of xún">dox</a>) are analogous to weeks and “days of
+data-bs-title="days of dek">doX</a>) are analogous to weeks and “days of
 week”
 (<a href="#dow" id="dayofweek" class="tool" data-bs-toggle="tooltip"
-data-bs-title="day of week">dow</a>). If we multiply an
+data-bs-title="day of week">doW</a>). If we multiply an
 <a href="#x" class="tool" data-bs-toggle="tooltip"
-data-bs-title="group of ten days">x</a> ${layoInput ? “↔” : “↕”} axis
+data-bs-title="group of ten days">X</a> ${layoInput ? “↔” : “↕”} axis
 label by ten and add it to a
 <a href="#dox" class="tool" data-bs-toggle="tooltip"
-data-bs-title="days of xún">dox</a> ${layoInput ? “↕” : “↔”} axis label,
+data-bs-title="day of dek">doX</a> ${layoInput ? “↕” : “↔”} axis label,
 we get a “positive integer
 <a href="#doy" class="tool" data-bs-toggle="tooltip"
 data-bs-title="day of year">doy</a>”
@@ -357,15 +384,15 @@ decPlot = Plot.plot({
   marginBottom: coloInput && layoInput ? 34 : !coloInput && layoInput ? 37 : 32,
   y: layoInput ? {
     tickSize: 0,
-    label: "Day of xún    ",
+    label: "Day of dek    ",
     domain: [-1, 0, 1, 2, 3, 4, 5, 6, 7, 8, 9],
     ticks: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9],
     tickPadding: -7,
     labelOffset: 25,
-  } : {interval: 1, ticks: 18, label: "Xún", type: "band", tickSize: 0, tickPadding: -2, labelOffset: 32},
-  x: layoInput ? {interval: 1, ticks: 18, label: "Xún", type: "band", tickSize: 0, labelOffset: 32} : {
+  } : {interval: 1, ticks: 18, label: "Dek", type: "band", tickSize: 0, tickPadding: -2, labelOffset: 32},
+  x: layoInput ? {interval: 1, ticks: 18, label: "Dek", type: "band", tickSize: 0, labelOffset: 32} : {
     tickSize: 0,
-    label: "       Day of xún",
+    label: "       Day of dek",
     domain: [-1, 0, 1, 2, 3, 4, 5, 6, 7, 8, 9],
     ticks: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9],
     tickPadding: -2,
@@ -565,7 +592,7 @@ grePlot = Plot.plot({
 </div>
 
 <span class="radiotitle">First <span class="tool"
-data-bs-toggle="tooltip" data-bs-title="day of week">dow</span> of the
+data-bs-toggle="tooltip" data-bs-title="day of week">doW</span> of the
 Gregorian calendar year</span>
 
 ``` {ojs}
@@ -604,7 +631,7 @@ data-bs-title="end of year">eoy</a>), which can be either
 <div id="equationgroup00" class="equationgroup">
 
 <span id="eq-pid">
-pid = x × 10 + dox   (1)
+pid = X × 10 + doX   (1)
 </span>
 
 <span id="eq-nid">
@@ -637,10 +664,13 @@ can be used to obtain specific array elements individually via indexing
 or in groups via [array
 slicing](https://en.wikipedia.org/wiki/Array_slicing#:~:text=an%20operation%20that%20extracts%20a%20subset%20of%20elements%20from%20an%20array).
 
-The year+day Dec date format is short for
+The year+day <a href="#dec" class="tool" data-bs-toggle="tooltip"
+data-bs-title="Dec measurement system">Đ</a> date format is short for
 <span class="nowrap">year+day/<a href="#eoy" class="tool" data-bs-toggle="tooltip"
-data-bs-title="end of year">eoy</a></span>. Dec truncates dates because
-the <a href="#eoy" class="tool" data-bs-toggle="tooltip"
+data-bs-title="end of year">eoy</a></span>.
+<a href="#dec" class="tool" data-bs-toggle="tooltip"
+data-bs-title="Dec measurement system">Đ</a> truncates dates because the
+<a href="#eoy" class="tool" data-bs-toggle="tooltip"
 data-bs-title="end of year">eoy</a> is not needed to specify a date,
 remains constant for 366, 1095, or 2555
 <a href="#d" class="tool" data-bs-toggle="tooltip"
@@ -756,7 +786,8 @@ leap(2020)
 
 </div>
 
-Dec categorizes each date as a
+<a href="#dec" class="tool" data-bs-toggle="tooltip"
+data-bs-title="Dec measurement system">Đ</a> categorizes each date as a
 [countdown](https://en.wikipedia.org/wiki/Countdown#:~:text=a%20sequence%20of%20backward%20counting%20to%20indicate%20the%20time%20remaining%20before%20an%20event%20is%20scheduled%20to%20occur)
 or countup date, depending on whether the date counts **up** the days
 **since** Year <a href="#y" class="tool" data-bs-toggle="tooltip"
@@ -810,10 +841,10 @@ Inputs.bind(Inputs.range([-365 - leapInput, -1], {step: 1, label: "Day of year"}
 Every <a href="#doy" class="tool" data-bs-toggle="tooltip"
 data-bs-title="day of year">doy</a>,
 <a href="#x" class="tool" data-bs-toggle="tooltip"
-data-bs-title="groups of ten days">x</a>, and
+data-bs-title="group of ten days">X</a>, and
 <a href="#dox" class="tool" data-bs-toggle="tooltip"
-data-bs-title="days of xún">dox</a> has an associated Decolor that can
-be expressed as a
+data-bs-title="day of dek">doX</a> has an associated Decolor that can be
+expressed as a
 [hexadecimal](https://en.wikipedia.org/wiki/Web_colors#Hex_triplet:~:text=hexadecimal%20number%20used%20in%20HTML%2C%20CSS%2C%20SVG%2C%20and%20other%20computing%20applications%20to%20represent%20colors)
 (<a href="#hex" id="hexadecimal" class="tool" data-bs-toggle="tooltip"
 data-bs-title="hexadecimal">hex</a>), “[hue saturation
@@ -827,11 +858,11 @@ data-bs-title="hue saturation lightness">HSL</a>), or
 data-bs-title="red green blue">RGB</a>) triplet. Use the “Day of year”
 range inputs above to choose from the ${nDaysInput}
 <a href="#doy" class="tool" data-bs-toggle="tooltip"
-data-bs-title="day of year">doy</a>, 37
+data-bs-title="days of year">doy</a>, 37
 <a href="#x" class="tool" data-bs-toggle="tooltip"
-data-bs-title="groups of ten days">x</a>, and 10
+data-bs-title="groups of ten days">X</a>, and 10
 <a href="#dox" class="tool" data-bs-toggle="tooltip"
-data-bs-title="days of xún">dox</a> that can be displayed in
+data-bs-title="days of dek">doX</a> that can be displayed in
 <a href="#tbl-color" class="quarto-xref">Table 1</a> below and compare
 their corresponding
 [hue](https://en.wikipedia.org/wiki/Hue#:~:text=an%20angular%20position%20around%20a%20central%20or%20neutral%20point%20or%20axis%20on%20a%20color%20space%20coordinate%20diagram)
@@ -878,7 +909,7 @@ data-bs-title="day of year">doy</a></td>
 </tr>
 <tr>
 <td><a href="#x" class="tool" data-bs-toggle="tooltip"
-data-bs-title="groups of ten days">x</a></td>
+data-bs-title="groups of ten days">X</a></td>
 <td>${dotyInputDekColor1}</td>
 <td>${dotyInputDekColor2}</td>
 <td>${dotyInputDekColor3}</td>
@@ -888,7 +919,7 @@ data-bs-title="groups of ten days">x</a></td>
 </tr>
 <tr>
 <td><a href="#dox" class="tool" data-bs-toggle="tooltip"
-data-bs-title="days of xún">dox</a></td>
+data-bs-title="days of dek">doX</a></td>
 <td>${dotyInputDodColor1}</td>
 <td>${dotyInputDodColor2}</td>
 <td>${dotyInputDodColor3}</td>
@@ -902,65 +933,67 @@ data-bs-title="days of xún">dox</a></td>
 The [radio](https://observablehq.com/@observablehq/input-radio) input
 beneath the plots selects the
 <a href="#dow" class="tool" data-bs-toggle="tooltip"
-data-bs-title="day of week">dow</a> for
+data-bs-title="day of week">doW</a> for
 <a href="#d" class="tool" data-bs-toggle="tooltip"
 data-bs-title="day">d</a>${january1doyColor()}, the first day of the
 Gregorian calendar year. Changing the
 <a href="#d" class="tool" data-bs-toggle="tooltip"
 data-bs-title="day">d</a>${january1doyColor()}
 <a href="#dow" class="tool" data-bs-toggle="tooltip"
-data-bs-title="day of week">dow</a> shifts every Gregorian calendar date
+data-bs-title="day of week">doW</a> shifts every Gregorian calendar date
 by 1 to 6 <a href="#d" class="tool" data-bs-toggle="tooltip"
 data-bs-title="days">d</a> without affecting Decalendar. A leap year
 that begins on the last
 <a href="#dow" class="tool" data-bs-toggle="tooltip"
-data-bs-title="day of week">dow</a>,
+data-bs-title="day of week">doW</a>,
 <a href="#dow" class="tool" data-bs-toggle="tooltip"
-data-bs-title="day of week">Dow</a> <span class="color6by7">6</span>,
+data-bs-title="day of week">DoW</a> <span class="color6by7">6</span>,
 has an extra “week of year”
 (<a href="#woy" id="weekofyear" class="tool" data-bs-toggle="tooltip"
-data-bs-title="week of year">woy</a>), but its first and last
+data-bs-title="week of year">Woy</a>), but its first and last
 <a href="#woy" class="tool" data-bs-toggle="tooltip"
-data-bs-title="week of year">woy</a>, Weeks 0 and 53, each contribute
+data-bs-title="week of year">Woy</a>, Weeks 0 and 53, each contribute
 only 1 day to the year.
 
 Even though weeks determine the shape of the Gregorian calendar plot,
 its cell values are “days of month”
 (<a href="#dom" id="dayofmonth" class="tool" data-bs-toggle="tooltip"
-data-bs-title="days of month">dom</a>). We can uniquely identify🪪a
+data-bs-title="days of month">do🝱</a>). We can uniquely identify🪪a
 specific day in any year with a
 <a href="#pid" class="tool" data-bs-toggle="tooltip"
 data-bs-title="positive integer day of year">pid</a>, rather than a
 month and a <a href="#dom" class="tool" data-bs-toggle="tooltip"
-data-bs-title="day of month">dom</a>. Except for
+data-bs-title="day of month">do🝱</a>. Except for
 <a href="#d" class="tool" data-bs-toggle="tooltip"
 data-bs-title="day">d</a><span class="color365by366">365</span> in leap
 years, every year has the same
 <a href="#x" class="tool" data-bs-toggle="tooltip"
-data-bs-title="groups of ten days">x</a>,
+data-bs-title="groups of ten days">X</a>,
 <a href="#baekil" class="tool" data-bs-toggle="tooltip"
-data-bs-title="groups of one hundred days">ﾲ</a>, and months, but not
+data-bs-title="groups of one hundred days">C</a>, and months, but not
 the same weeks. It takes 5, 6, 7, 11, or 12 years for a
 <a href="#d" class="tool" data-bs-toggle="tooltip"
 data-bs-title="day">d</a>${january1doyColor()}
 <a href="#dow" class="tool" data-bs-toggle="tooltip"
-data-bs-title="day of week">dow</a> to recur.
+data-bs-title="day of week">doW</a> to recur.
 
 The number of forms that the Gregorian calendar can take, 14, is the
 product of 7 <a href="#dow" class="tool" data-bs-toggle="tooltip"
-data-bs-title="days of week">dow</a> and 2 year lengths. If we set aside
+data-bs-title="days of week">doW</a> and 2 year lengths. If we set aside
 an extra copy of a printed🖨️Gregorian calendar on
 <a href="#d" class="tool" data-bs-toggle="tooltip"
 data-bs-title="day">d</a>${january1doyColor()}, we would have to wait 6,
 11, 12, 28, or 40 years to use it. We can make the leap year form of
-Decalendar apply to any year by putting an [multiplication
+Decalendar apply to any year by putting a [multiplication
 sign](https://en.wikipedia.org/wiki/Multiplication_sign) above the
 <a href="#dox" class="tool" data-bs-toggle="tooltip"
-data-bs-title="days of xún">dox</a> in
+data-bs-title="day of dek">doX</a> in
 <span class="color0">36<span class="acutegrave">5̽</span></span>.
 
-In Dec, <span class="color0">36<span class="acutegrave">5̽</span></span>
-stands for <span class="color0">365</span>×`leap`, where `leap` is the
+In <a href="#dec" class="tool" data-bs-toggle="tooltip"
+data-bs-title="Dec measurement system">Đ</a>,
+<span class="color0">36<span class="acutegrave">5̽</span></span> stands
+for <span class="color0">365</span>×`leap`, where `leap` is the
 [left-hand
 side](https://en.wikipedia.org/wiki/Sides_of_an_equation#:~:text=the%20expression%20on%20the%20left%20of%20the%20%22%3D%22%20is%20the%20left%20side%20of%20the%20equation)
 of <a href="#eq-leap" class="quarto-xref">Equation 4</a>. If `leap` is
@@ -982,22 +1015,22 @@ year forms of Decalendar into a [perennial
 calendar](https://en.wikipedia.org/wiki/Perennial_calendar#:~:text=a%20calendar%20that%20applies%20to%20any%20year%2C%20keeping%20the%20same%20dates)
 that can be reused♻️every year.
 
-# Day of xún (dox)
+# Day of dek (doX)
 
 As opposed to a week, an
 <a href="#x" class="tool" data-bs-toggle="tooltip"
-data-bs-title="group of ten days">x</a> can be split evenly into either
-5 pairs of days or 2 equal halves called “pentadays of xún”
+data-bs-title="group of ten days">X</a> can be split evenly into either
+5 pairs of days or 2 equal halves called “pentadays of dek”
 (<a href="#pox" id="pentadayofxun" class="tool" data-bs-toggle="tooltip"
-data-bs-title="pentadays of xún">⬠ox</a>). Likewise, a common year can
+data-bs-title="pentadays of dek">PoX</a>). Likewise, a common year can
 be divided evenly into 73 groups of 5 days called “pentadays”
 (<a href="#p" id="pentaday" class="tool" data-bs-toggle="tooltip"
 data-bs-title="pentadays">⬠</a>):
 <a href="#p" class="tool" data-bs-toggle="tooltip"
 data-bs-title="pentadays">⬠</a><span class="color0">0</span> to
 <a href="#p" class="tool" data-bs-toggle="tooltip"
-data-bs-title="pentadays">⬠</a><span class="color360by365">72</span>.
-The last <a href="#p" class="tool" data-bs-toggle="tooltip"
+data-bs-title="pentaday">⬠</a><span class="color360by365">72</span>. The
+last <a href="#p" class="tool" data-bs-toggle="tooltip"
 data-bs-title="pentaday">⬠</a> of a leap year,
 <a href="#p" class="tool" data-bs-toggle="tooltip"
 data-bs-title="pentaday">⬠</a><span class="color365by366">73</span>,
@@ -1019,7 +1052,7 @@ succeeding year. To obtain the current
 <a href="#p" class="tool" data-bs-toggle="tooltip"
 data-bs-title="pentaday">⬠</a>, we divide the current
 <a href="#pid" class="tool" data-bs-toggle="tooltip"
-data-bs-title="positive integer days of year">pid</a> by 5 and then use
+data-bs-title="positive integer day of year">pid</a> by 5 and then use
 the [floor
 function](https://en.wikipedia.org/wiki/Floor_and_ceiling_functions#:~:text=the%20function%20that%20takes%20a%20real%20number%20x%20as%20input%20and%20returns%20the%20greatest%20integer%20less%20than%20or%20equal%20to%20x)
 as in <a href="#eq-poy" class="quarto-xref">Equation 10</a> to discard
@@ -1027,16 +1060,16 @@ the [fractional
 part](https://en.wikipedia.org/wiki/Fractional_part#:~:text=the%20excess%20beyond%20that%20number%27s%20integer%20part)
 of the quotient: ${decPentColor} = <a
 href="https://en.wikipedia.org/wiki/Fractional_part#:~:text=the%20excess%20beyond%20that%20number%27s%20integer%20part"
-class="nounder">⌊</a>${decDotyColor()} ÷ 5<a
+class="nounder">⌊</a>${decDotyColor()} / 5<a
 href="https://en.wikipedia.org/wiki/Fractional_part#:~:text=the%20excess%20beyond%20that%20number%27s%20integer%20part"
 class="nounder">⌋</a>. If we divide a
 <a href="#pid" class="tool" data-bs-toggle="tooltip"
 data-bs-title="positive integer day of year">pid</a> or a
 <a href="#dox" class="tool" data-bs-toggle="tooltip"
-data-bs-title="days of xún">dox</a> by 5, the remainder will be its
+data-bs-title="day of dek">doX</a> by 5, the remainder will be its
 corresponding “day of pentaday”
 (<a href="#dop" id="dayofpentaday" class="tool" data-bs-toggle="tooltip"
-data-bs-title="days of pentaday">do⬠</a>): ${decDotpColor} =
+data-bs-title="day of pentaday">doP</a>): ${decDotpColor} =
 ${decDotyColor()}
 [<span class="hyphen">−⌊</span>](https://en.wikipedia.org/wiki/Modulo#:~:text=returns%20the%20remainder)
 5.
@@ -1044,74 +1077,79 @@ ${decDotyColor()}
 <div id="equationgroup03" class="equationgroup">
 
 <span id="eq-xun">
-$$\text{x} = \left\lfloor\dfrac{\text{pid}}{10}\right\rfloor \qquad(7)$$
+$$\text{X} = \left\lfloor\dfrac{\text{pid}}{10}\right\rfloor \qquad(7)$$
 </span> <span id="eq-dox">
-$$\text{dox} = \text{pid} \href{https://en.wikipedia.org/wiki/Modulo#:~:text=returns%20the%20remainder%20or%20signed%20remainder%20of%20a%20division}{\mathbin{-\mkern-3.5mu\raise{0.073em}{\scriptstyle\lfloor}}} 10 \qquad(8)$$
+$$\text{doX} = \text{pid} \href{https://en.wikipedia.org/wiki/Modulo#:~:text=returns%20the%20remainder%20or%20signed%20remainder%20of%20a%20division}{\mathbin{-\mkern-3.5mu\raise{0.073em}{\scriptstyle\lfloor}}} 10 \qquad(8)$$
 </span> <span id="eq-pox">
-$$\text{⬠ox} = \href{https://en.wikipedia.org/wiki/Iverson_bracket#:~:text=is%20defined%20to%20take%20the%20value%201%20for%20the%20values%20of%20the%20variables%20for%20which%20the%20statement%20is%20true%2C%20and%20takes%20the%20value%200%20otherwise}{\[}\text{dox} \> 4\href{https://en.wikipedia.org/wiki/Iverson_bracket#:~:text=is%20defined%20to%20take%20the%20value%201%20for%20the%20values%20of%20the%20variables%20for%20which%20the%20statement%20is%20true%2C%20and%20takes%20the%20value%200%20otherwise}{\]} \qquad(9)$$
+$$\text{PoX} = \href{https://en.wikipedia.org/wiki/Iverson_bracket#:~:text=is%20defined%20to%20take%20the%20value%201%20for%20the%20values%20of%20the%20variables%20for%20which%20the%20statement%20is%20true%2C%20and%20takes%20the%20value%200%20otherwise}{\[}\text{doX} \> 4\href{https://en.wikipedia.org/wiki/Iverson_bracket#:~:text=is%20defined%20to%20take%20the%20value%201%20for%20the%20values%20of%20the%20variables%20for%20which%20the%20statement%20is%20true%2C%20and%20takes%20the%20value%200%20otherwise}{\]} \qquad(9)$$
 </span> <span id="eq-poy">
 $$\text{⬠} = \left\lfloor\dfrac{\text{pid}}{5}\right\rfloor \qquad(10)$$
 </span> <span id="eq-dop">
-$$\text{do⬠ = dox} \href{https://en.wikipedia.org/wiki/Modulo#:~:text=returns%20the%20remainder%20or%20signed%20remainder%20of%20a%20division}{\mathbin{-\mkern-3.5mu\raise{0.073em}{\scriptstyle\lfloor}}} 5 \qquad(11)$$
+$$\text{doP = doX} \href{https://en.wikipedia.org/wiki/Modulo#:~:text=returns%20the%20remainder%20or%20signed%20remainder%20of%20a%20division}{\mathbin{-\mkern-3.5mu\raise{0.073em}{\scriptstyle\lfloor}}} 5 \qquad(11)$$
 </span>
 
 </div>
 
 In <a href="#fig-zero" class="quarto-xref">Diagram 1</a> below, each row
 is a <a href="#pox" class="tool" data-bs-toggle="tooltip"
-data-bs-title="pentaday of xún">⬠ox</a> and each square node is a
+data-bs-title="pentaday of dek">PoX</a> and each square node is a
 <a href="#dox" class="tool" data-bs-toggle="tooltip"
-data-bs-title="days of xún">dox</a>.
+data-bs-title="day of dek">doX</a>.
 <a href="#fig-zero" class="quarto-xref">Diagram 1</a> visualizes
 Schedule <span class="color14by32 tool" data-bs-toggle="tooltip"
 data-bs-title="duotrigesimal L is decimal 14 or binary 01110">L</span>,
-a Dec schedule that plans for exactly 219 work days per year, which is
-about an <a href="#x" class="tool" data-bs-toggle="tooltip"
-data-bs-title="group of ten days">x</a> more than the 208 to 210 work
+a <a href="#dec" class="tool" data-bs-toggle="tooltip"
+data-bs-title="Dec measurement system">Đ</a> schedule that plans for
+exactly 219 work days per year, which is about an
+<a href="#x" class="tool" data-bs-toggle="tooltip"
+data-bs-title="group of ten days">X</a> more than the 208 to 210 work
 days per year provisioned by a [four-day
 workweek](https://en.wikipedia.org/wiki/Four-day_workweek#:~:text=an%20arrangement%20where%20a%20workplace%20or%20place%20of%20education%20has%20its%20employees%20or%20students%20work%20or%20attend%20school%2C%20college%20or%20university%20over%20the%20course%20of%20four%20days%20per%20week).
 Schedule <span class="color14by32 tool" data-bs-toggle="tooltip"
 data-bs-title="duotrigesimal L is decimal 14 or binary 01110">L</span>
 designates <a href="#dox" class="tool" data-bs-toggle="tooltip"
-data-bs-title="days of xún">Dox</a> <span class="color1">1</span>,
+data-bs-title="days of dek">DoX</a> <span class="color1">1</span>,
 <span class="color2">2</span>, <span class="color3">3</span>,
 <span class="color6">6</span>, <span class="color7">7</span>, and
 <span class="color8">8</span> as work days and
 <a href="#dox" class="tool" data-bs-toggle="tooltip"
-data-bs-title="days of xún">Dox</a> <span class="color0">0</span>,
+data-bs-title="days of dek">DoX</a> <span class="color0">0</span>,
 <span class="color4">4</span>, <span class="color5">5</span>, and
 <span class="color9">9</span> as rest days.
 
 <div class="centered">
 
 ### Schedule <span class="color14by32 tool" data-bs-toggle="tooltip" data-bs-title="duotrigesimal L is decimal 14 or binary 01110">L</span> (<a href="#dox" class="tool" data-bs-toggle="tooltip"
-data-bs-title="days of xún">Dox</a> <span class="color0">0</span> to <span class="color9">9</span>)
+data-bs-title="days of dek">DoX</a> <span class="color0">0</span> to <span class="color9">9</span>)
 
 </div>
 
 <img src="index_files/figure-commonmark/mermaid-figure-8.svg"
-style="width:8.25in;height:4.41in" loading="lazy" />
+style="width:9.35in;height:8.37in" loading="lazy" />
 
-Dec identifies groups of days between
-<a href="#dop" class="tool" data-bs-toggle="tooltip"
-data-bs-title="day of pentaday">Do⬠</a> <span class="color0">0</span>
+# Liminal interconnecting margin (lim)
+
+<a href="#dec" class="tool" data-bs-toggle="tooltip"
+data-bs-title="Dec measurement system">Đ</a> identifies groups of days
+between <a href="#dop" class="tool" data-bs-toggle="tooltip"
+data-bs-title="days of pentaday">DoP</a> <span class="color0">0</span>
 and <span class="color8">4</span> as “pentaday interquintile ranges”
 (<a href="#pir" id="pentadayinterquintilerange" class="tool"
 data-bs-toggle="tooltip"
-data-bs-title="pentaday interquintile ranges">⬠ir</a>):
+data-bs-title="pentaday interquintile ranges">Pir</a>):
 <a href="#dop" class="tool" data-bs-toggle="tooltip"
-data-bs-title="day of pentaday">Do⬠</a> <span class="color2">1</span>,
+data-bs-title="days of pentaday">DoP</a> <span class="color2">1</span>,
 <span class="color4">2</span>, and <span class="color6">3</span>.
 Similarly, the days betwixt
 <a href="#dox" class="tool" data-bs-toggle="tooltip"
-data-bs-title="days of xún">Dox</a> <span class="color0">0</span> and
-<span class="color9">9</span> are “xún interdecile ranges”
+data-bs-title="days of dek">DoX</a> <span class="color0">0</span> and
+<span class="color9">9</span> are “dek interdecile ranges”
 (<a href="#xir" id="xuninterdecilerange" class="tool"
-data-bs-toggle="tooltip" data-bs-title="xún interdecile ranges">xir</a>).
+data-bs-toggle="tooltip" data-bs-title="dek interdecile ranges">Xir</a>).
 The names for <a href="#pir" class="tool" data-bs-toggle="tooltip"
-data-bs-title="pentaday interquintile range">⬠ir</a> and
+data-bs-title="pentaday interquintile range">Pir</a> and
 <a href="#xir" class="tool" data-bs-toggle="tooltip"
-data-bs-title="xún interdecile range">xir</a> are inspired by the terms
+data-bs-title="dek interdecile range">Xir</a> are inspired by the terms
 [quintile](https://en.wiktionary.org/wiki/quintile#:~:text=quantiles%20which%20divide%20an%20ordered%20sample%20population%20into%20five%20equally%20numerous%20subsets),
 [decile](https://en.wikipedia.org/wiki/Decile#:~:text=nine%20values%20that%20divide%20the%20sorted%20data%20into%20ten%20equal%20parts),
 and [interquartile
@@ -1120,17 +1158,17 @@ If we follow Schedule <span class="color14by32 tool"
 data-bs-toggle="tooltip"
 data-bs-title="duotrigesimal L is decimal 14 or binary 01110">L</span>,
 a <a href="#pir" class="tool" data-bs-toggle="tooltip"
-data-bs-title="pentaday interquintile range">⬠ir</a> is to a
+data-bs-title="pentaday interquintile range">Pir</a> is to a
 [workweek](https://en.wikipedia.org/wiki/Workweek_and_weekend#:~:text=the%20part%20of%20the%20seven%2Dday%20week%20devoted%20to%20working)
 as a <a href="#p" class="tool" data-bs-toggle="tooltip"
 data-bs-title="pentaday">⬠</a> is to a week and as an
 <a href="#x" class="tool" data-bs-toggle="tooltip"
-data-bs-title="group of ten days">x</a> is to a
+data-bs-title="group of ten days">X</a> is to a
 [fortnight](https://en.wikipedia.org/wiki/Fortnight#:~:text=a%20unit%20of%20time%20equal%20to%2014%20days).
 
 The pair of days between two
 <a href="#pir" class="tool" data-bs-toggle="tooltip"
-data-bs-title="pentaday interquintile ranges">⬠ir</a> is called a
+data-bs-title="pentaday interquintile ranges">Pir</a> is called a
 “[liminal](https://en.wikipedia.org/wiki/Liminality#:~:text=the%20quality%20of%20ambiguity%20or%20disorientation%20that%20occurs%20in%20the%20middle%20stage%20of%20a%20rite%20of%20passage)
 interconnecting margin”
 (<a href="#lim" id="liminalinterconnectingmargin" class="tool"
@@ -1172,16 +1210,16 @@ data-bs-title="liminal interconnecting margin">Lim</a>
 <a href="#lim" class="tool" data-bs-toggle="tooltip"
 data-bs-title="liminal interconnecting margin">lim</a> is the border
 that separates two <a href="#xir" class="tool" data-bs-toggle="tooltip"
-data-bs-title="xún interdecile ranges">xir</a>. With the exception of
+data-bs-title="dek interdecile ranges">Xir</a>. With the exception of
 <a href="#lim" class="tool" data-bs-toggle="tooltip"
 data-bs-title="liminal interconnecting margin">Lim</a>
 <span class="color364by365">73</span>, every odd-numbered
 <a href="#lim" class="tool" data-bs-toggle="tooltip"
 data-bs-title="liminal interconnecting margin">lim</a> is flanked by the
 two <a href="#pir" class="tool" data-bs-toggle="tooltip"
-data-bs-title="pentaday interquintile ranges">⬠ir</a> within each
+data-bs-title="pentaday interquintile ranges">Pir</a> within each
 <a href="#xir" class="tool" data-bs-toggle="tooltip"
-data-bs-title="xún interdecile range">xir</a>.
+data-bs-title="dek interdecile range">Xir</a>.
 <a href="#fig-zerocomm" class="quarto-xref">Diagram 2</a> below shows
 the final five <a href="#doy" class="tool" data-bs-toggle="tooltip"
 data-bs-title="days of year">doy</a> of a common year and the first five
@@ -1192,13 +1230,13 @@ include the last day of
 data-bs-title="liminal interconnecting margin">Lim</a>
 <span class="color359by365">72</span>,
 <a href="#pir" class="tool" data-bs-toggle="tooltip"
-data-bs-title="pentaday interquintile range">⬠ir</a>
+data-bs-title="pentaday interquintile range">Pir</a>
 <span class="color361by365">72</span>,
 <a href="#lim" class="tool" data-bs-toggle="tooltip"
 data-bs-title="liminal interconnecting margin">Lim</a>
 <span class="color364by365">0</span>,
 <a href="#pir" class="tool" data-bs-toggle="tooltip"
-data-bs-title="pentaday interquintile range">⬠ir</a>
+data-bs-title="pentaday interquintile range">Pir</a>
 <span class="color001">0</span>, and the first day of
 <a href="#lim" class="tool" data-bs-toggle="tooltip"
 data-bs-title="liminal interconnecting margin">Lim</a>
@@ -1213,23 +1251,23 @@ data-bs-title="pentaday">⬠</a><span class="color0">0</span>)
 </div>
 
 <img src="index_files/figure-commonmark/mermaid-figure-18.svg"
-style="width:10.36in;height:4.09in" loading="lazy" />
+style="width:11.14in;height:7.95in" loading="lazy" />
 
 The diagrams above illustrate that the transition from a common year
 preserves the alternating pattern of two-day
 <a href="#lim" class="tool" data-bs-toggle="tooltip"
-data-bs-title="liminal interconnecting margin">lim</a> and three-day
+data-bs-title="liminal interconnecting margins">lim</a> and three-day
 <a href="#pir" class="tool" data-bs-toggle="tooltip"
-data-bs-title="pentaday interquintile ranges">⬠ir</a>. After 4 or 8
+data-bs-title="pentaday interquintile ranges">Pir</a>. After 4 or 8
 years, this pattern is interrupted by
 <a href="#lim" class="tool" data-bs-toggle="tooltip"
-data-bs-title="liminal interconnecting margin">Lim</a>
+data-bs-title="liminal interconnecting margins">Lim</a>
 <span class="color364by366">73</span> and
 <span class="color365by366">74</span> at the end of a leap year. In
 <a href="#fig-zeroleap" class="quarto-xref">Diagram 3</a> below, this
 interruption manifests as an extra
 <a href="#doy" class="tool" data-bs-toggle="tooltip"
-data-bs-title="days of year">doy</a> per row which puts
+data-bs-title="day of year">doy</a> per row which puts
 <a href="#d" class="tool" data-bs-toggle="tooltip"
 data-bs-title="day">d</a><span class="color364by366">364</span>
 alongside <a href="#d" class="tool" data-bs-toggle="tooltip"
@@ -1253,28 +1291,29 @@ According to Schedule <span class="color14by32 tool"
 data-bs-toggle="tooltip"
 data-bs-title="duotrigesimal L is decimal 14 or binary 01110">L</span>,
 <a href="#pir" class="tool" data-bs-toggle="tooltip"
-data-bs-title="pentaday interquintile ranges">⬠ir</a> only contain work
+data-bs-title="pentaday interquintile ranges">Pir</a> only contain work
 days and <a href="#lim" class="tool" data-bs-toggle="tooltip"
 data-bs-title="liminal interconnecting margins">lim</a> are solely made
 up of rest days. When we follow Schedule <span class="color14by32 tool"
 data-bs-toggle="tooltip"
 data-bs-title="duotrigesimal L is decimal 14 or binary 01110">L</span>,
 a <a href="#lim" class="tool" data-bs-toggle="tooltip"
-data-bs-title="liminal interconnecting margin">lim</a> is the Dec analog
-of a weekend. To make
-<a href="#lim" class="tool" data-bs-toggle="tooltip"
-data-bs-title="liminal interconnecting margin">lim</a> appear more like
+data-bs-title="liminal interconnecting margin">lim</a> is the
+<a href="#dec" class="tool" data-bs-toggle="tooltip"
+data-bs-title="Dec measurement system">Đ</a> analog of a weekend. To
+make <a href="#lim" class="tool" data-bs-toggle="tooltip"
+data-bs-title="liminal interconnecting margins">lim</a> appear more like
 weekends we can start from
 <a href="#dox" class="tool" data-bs-toggle="tooltip"
-data-bs-title="days of xún">Dox</a> <span class="color1">1</span>
-instead of <a href="#dox" class="tool" data-bs-toggle="tooltip"
-data-bs-title="days of xún">Dox</a> <span class="color0">0</span> as in
+data-bs-title="day of dek">DoX</a> <span class="color1">1</span> instead
+of <a href="#dox" class="tool" data-bs-toggle="tooltip"
+data-bs-title="day of dek">DoX</a> <span class="color0">0</span> as in
 <a href="#fig-one" class="quarto-xref">Diagram 4</a> below, which
 displays its <a href="#lim" class="tool" data-bs-toggle="tooltip"
 data-bs-title="liminal interconnecting margin">lim</a> as a two-by-two
 square on the right like
 <a href="#lim" class="tool" data-bs-toggle="tooltip"
-data-bs-title="liminal interconnecting margin">Lim</a>
+data-bs-title="liminal interconnecting margins">Lim</a>
 <span class="color364by366">73</span> and
 <span class="color004">1</span> in
 <a href="#fig-zeroleap" class="quarto-xref">Diagram 3</a> above.
@@ -1282,32 +1321,34 @@ data-bs-title="liminal interconnecting margin">Lim</a>
 <div class="centered">
 
 ### Schedule <span class="color14by32 tool" data-bs-toggle="tooltip" data-bs-title="duotrigesimal L is decimal 14 or binary 01110">L</span> (<a href="#dox" class="tool" data-bs-toggle="tooltip"
-data-bs-title="days of xún">Dox</a> <span class="color1">1</span> to <span class="color0">0</span>)
+data-bs-title="days of dek">DoX</a> <span class="color1">1</span> to <span class="color0">0</span>)
 
 </div>
 
 <img src="index_files/figure-commonmark/mermaid-figure-14.svg"
-style="width:8.25in;height:4.41in" loading="lazy" />
+style="width:9.35in;height:5.28in" loading="lazy" />
 
 The order of <a href="#dox" class="tool" data-bs-toggle="tooltip"
-data-bs-title="days of xún">dox</a> in
+data-bs-title="days of dek">doX</a> in
 <a href="#fig-one" class="quarto-xref">Diagram 4</a> is different from
 all of the previous diagrams, but all of the diagrams above show
 Schedule <span class="color14by32 tool" data-bs-toggle="tooltip"
 data-bs-title="duotrigesimal L is decimal 14 or binary 01110">L</span>
 because the categorization of
 <a href="#dox" class="tool" data-bs-toggle="tooltip"
-data-bs-title="days of xún">dox</a> as work or rest days remains
+data-bs-title="days of dek">doX</a> as work or rest days remains
 unchanged. If we left
 [rotate](https://en.wikipedia.org/wiki/Circular_shift#:~:text=moving%20the%20final%20entry%20to%20the%20first%20position%2C%20while%20shifting%20all%20other%20entries%20to%20the%20next%20position%2C%20or%20by%20performing%20the%20inverse%20operation)
 (↺) the <a href="#dox" class="tool" data-bs-toggle="tooltip"
-data-bs-title="days of xún">dox</a> categories of Schedule
+data-bs-title="days of dek">doX</a> categories of Schedule
 <span class="color14by32 tool" data-bs-toggle="tooltip"
 data-bs-title="duotrigesimal L is decimal 14 or binary 01110">L</span>
 by 1 day, we get the Schedule <span class="color28by32 tool"
 data-bs-toggle="tooltip"
 data-bs-title="duotrigesimal X is decimal 28 or binary 11100">X</span>
-Dec schedule: <span class="color14by32 tool" data-bs-toggle="tooltip"
+<a href="#dec" class="tool" data-bs-toggle="tooltip"
+data-bs-title="Dec measurement system">Đ</a> schedule:
+<span class="color14by32 tool" data-bs-toggle="tooltip"
 data-bs-title="duotrigesimal L is decimal 14 or binary 01110">L</span> ↺
 1 = <span class="color28by32 tool" data-bs-toggle="tooltip"
 data-bs-title="duotrigesimal X is decimal 28 or binary 11100">X</span>.
@@ -1320,12 +1361,12 @@ data-bs-title="pentaday">⬠</a>.
 <div class="centered">
 
 ### Schedule <span class="color28by32 tool" data-bs-toggle="tooltip" data-bs-title="duotrigesimal X is decimal 28 or binary 11100">X</span> (<a href="#dox" class="tool" data-bs-toggle="tooltip"
-data-bs-title="days of xún">Dox</a> <span class="color0">0</span> to <span class="color9">9</span>)
+data-bs-title="days of dek">DoX</a> <span class="color0">0</span> to <span class="color9">9</span>)
 
 </div>
 
 <img src="index_files/figure-commonmark/mermaid-figure-12.svg"
-style="width:8.25in;height:4.41in" loading="lazy" />
+style="width:9.35in;height:5.28in" loading="lazy" />
 
 If we adhere to Schedule <span class="color28by32 tool"
 data-bs-toggle="tooltip"
@@ -1354,27 +1395,30 @@ work days per year.
 <div class="centered">
 
 ### Schedule <span class="color07by32 tool" data-bs-toggle="tooltip" data-bs-title="duotrigesimal F is decimal 7 or binary 00111">F</span> (<a href="#dox" class="tool" data-bs-toggle="tooltip"
-data-bs-title="days of xún">Dox</a> <span class="color0">0</span> to <span class="color9">9</span>)
+data-bs-title="days of dek">DoX</a> <span class="color0">0</span> to <span class="color9">9</span>)
 
 </div>
 
 <img src="index_files/figure-commonmark/mermaid-figure-10.svg"
 style="width:8.25in;height:4.41in" loading="lazy" />
 
-There are 32 Dec schedules which can be expressed as a five-bit
-(<span class="tool" data-bs-toggle="tooltip"
+There are 32 <a href="#dec" class="tool" data-bs-toggle="tooltip"
+data-bs-title="Dec measurement system">Đ</a> schedules which can be
+expressed as a five-bit (<span class="tool" data-bs-toggle="tooltip"
 data-bs-title="five-bit">5b</span>)
 [binary](https://en.wikipedia.org/wiki/Binary_number#:~:text=only%20two%20symbols%20for%20the%20natural%20numbers%3A%20typically%200%20%28zero%29%20and%201%20%28one%29)
 (<span class="tool" data-bs-toggle="tooltip"
 data-bs-title="binary">[base](https://en.wikipedia.org/wiki/Radix#:~:text=the%20number%20of%20unique%20digits)2</span>)
 sequence. Of these 32 binary sequences, 8 are
 [palindromes](https://en.wikipedia.org/wiki/Palindrome#:~:text=reads%20the%20same%20backwards%20as%20forwards).
-If a Dec schedule can be represented by a <span class="tool"
-data-bs-toggle="tooltip" data-bs-title="five-bit">5b</span> palindrome
-such as <span class="color14by32">01110</span>, we can identify its work
-and rest days by the last digit of an
+If a <a href="#dec" class="tool" data-bs-toggle="tooltip"
+data-bs-title="Dec measurement system">Đ</a> schedule can be represented
+by a <span class="tool" data-bs-toggle="tooltip"
+data-bs-title="five-bit">5b</span> palindrome such as
+<span class="color14by32">01110</span>, we can identify its work and
+rest days by the last digit of an
 <a href="#nid" class="tool" data-bs-toggle="tooltip"
-data-bs-title="negative integer days of year">nid</a> with an [acute
+data-bs-title="negative integer day of year">nid</a> with an [acute
 accent](https://en.wikipedia.org/wiki/Acute_accent#:~:text=a%20diacritic%20used%20in%20many%20modern%20written%20languages%20with%20alphabets%20based%20on%20the%20Latin%2C%20Cyrillic%2C%20and%20Greek%20scripts)
 (<a href="#nid" class="tool" data-bs-toggle="tooltip"
 data-bs-title="negative integer day of year">ni<span
@@ -1382,6 +1426,8 @@ class="acute">d́</span></a>) in common years or a double acute accent
 (<a href="#nid" class="tool" data-bs-toggle="tooltip"
 data-bs-title="negative integer day of year">ni<span
 class="doubleacute">d̋</span></a>) in leap years.
+
+# Mixed integer doy (mid)
 
 We can sum an <a href="#nid" class="tool" data-bs-toggle="tooltip"
 data-bs-title="negative integer day of year">nid</a> with 1 to get an
@@ -1405,21 +1451,23 @@ data-bs-title="negative integer day of year">nid</a> + 2.
 the <a href="#pid" class="tool" data-bs-toggle="tooltip"
 data-bs-title="positive integer days of year">pid</a>,
 <a href="#nid" class="tool" data-bs-toggle="tooltip"
-data-bs-title="negative integer day of year">nid</a>,
+data-bs-title="negative integer days of year">nid</a>,
 <a href="#nid" class="tool" data-bs-toggle="tooltip"
-data-bs-title="negative integer day of year">ni<span
+data-bs-title="negative integer days of year">ni<span
 class="acute">d́</span></a>, and “mixed integer
 <a href="#doy" class="tool" data-bs-toggle="tooltip"
-data-bs-title="day of year">doy</a>”
+data-bs-title="days of year">doy</a>”
 (<a href="#mid" id="mixedintegerdoy" class="tool"
 data-bs-toggle="tooltip"
-data-bs-title="mixed integer day of year">mid</a>) of the first and last
-11 days of a common year. We can use the last digit of any
+data-bs-title="mixed integer days of year">mid</a>) of the first and
+last 11 days of a common year. We can use the last digit of any
 <a href="#mid" class="tool" data-bs-toggle="tooltip"
 data-bs-title="mixed integer day of year">mid</a> that is derived from
 an <a href="#nid" class="tool" data-bs-toggle="tooltip"
 data-bs-title="negative integer day of year">nid</a> to discern between
-the work and rest days of any of the 32 Dec <span class="tool"
+the work and rest days of any of the 32
+<a href="#dec" class="tool" data-bs-toggle="tooltip"
+data-bs-title="Dec measurement system">Đ</a> <span class="tool"
 data-bs-toggle="tooltip" data-bs-title="five-bit">5b</span> schedules in
 common years.
 
@@ -1429,8 +1477,10 @@ data-bs-title="mixed integer day of year"><span
 class="overline">m̅i̅</span>d</a> in
 <a href="#tbl-vincommon" class="quarto-xref">Table 2</a> is called a
 [vinculum](https://en.wikipedia.org/wiki/Vinculum_(symbol)#:~:text=a%20horizontal%20line%20used%20in%20mathematical%20notation%20for%20various%20purposes).
-In Dec, a vinculum negates any digit beneath it. A negated zero is equal
-to zero: <span class="color0">-0</span> =
+In <a href="#dec" class="tool" data-bs-toggle="tooltip"
+data-bs-title="Dec measurement system">Đ</a>, a vinculum negates any
+digit beneath it. A negated zero is equal to zero:
+<span class="color0">-0</span> =
 <span class="color0"><span class="overline">0̅</span></span> =
 <span class="color0">0</span>. Day
 <span class="color364by365">-1</span>,
@@ -1438,12 +1488,16 @@ to zero: <span class="color0">-0</span> =
 data-bs-title="day">d</a><span class="color364by365"><span class="overline">1̅</span></span>,
 and <a href="#d" class="tool" data-bs-toggle="tooltip"
 data-bs-title="day">d</a><span class="color364by365"><span class="overline">1̅</span>9</span>
-all denote the last day of the Dec year:
+all denote the last day of the
+<a href="#dec" class="tool" data-bs-toggle="tooltip"
+data-bs-title="Dec measurement system">Đ</a> year:
 <span class="color364by365">-1</span> =
 <span class="color364by365"><span class="overline">1̅</span></span> =
 <span class="color364by365"><span class="overline">1̅</span>9</span> =
--10 + 9. The current Dec countdown date can be written as
-${nextYearColor()}−${TminusPaddedColor()},
+-10 + 9. The current
+<a href="#dec" class="tool" data-bs-toggle="tooltip"
+data-bs-title="Dec measurement system">Đ</a> countdown date can be
+written as ${nextYearColor()}−${TminusPaddedColor()},
 ${nextYearColor()}+<span class="overline">${TminusPaddedColor()}</span>,
 ${nextYearColor()}+<span class="overline">${decNixAbsColor()}</span>${decDoxNidMidColor()},
 or
@@ -1470,12 +1524,12 @@ data-bs-title="day of year">doy</a> with or without an acute accent or a vinculu
 <th><a href="#pid" class="tool" data-bs-toggle="tooltip"
 data-bs-title="positive integer days of year">pid</a></th>
 <th><a href="#nid" class="tool" data-bs-toggle="tooltip"
-data-bs-title="negative integer day of year">nid</a></th>
+data-bs-title="negative integer days of year">nid</a></th>
 <th><a href="#nid" class="tool" data-bs-toggle="tooltip"
-data-bs-title="negative integer day of year">ni<span
+data-bs-title="negative integer days of year">ni<span
 class="acute">d́</span></a></th>
 <th><a href="#mid" class="tool" data-bs-toggle="tooltip"
-data-bs-title="mixed integer day of year"><span
+data-bs-title="mixed integer days of year"><span
 class="overline">m̅i̅</span>d</a></th>
 </tr>
 </thead>
@@ -1707,22 +1761,22 @@ class="color9">9</span></span></td>
 <th><a href="#pid" class="tool" data-bs-toggle="tooltip"
 data-bs-title="positive integer days of year">pid</a></th>
 <th><a href="#nid" class="tool" data-bs-toggle="tooltip"
-data-bs-title="negative integer day of year">nid</a></th>
+data-bs-title="negative integer days of year">nid</a></th>
 <th><a href="#nid" class="tool" data-bs-toggle="tooltip"
-data-bs-title="negative integer day of year">ni<span
+data-bs-title="negative integer days of year">ni<span
 class="acute">d́</span></a></th>
 <th><a href="#mid" class="tool" data-bs-toggle="tooltip"
-data-bs-title="mixed integer day of year"><span
+data-bs-title="mixed integer days of year"><span
 class="overline">m̅i̅</span>d</a></th>
 <th><a href="#pid" class="tool" data-bs-toggle="tooltip"
 data-bs-title="positive integer days of year">pid</a></th>
 <th><a href="#nid" class="tool" data-bs-toggle="tooltip"
-data-bs-title="negative integer day of year">nid</a></th>
+data-bs-title="negative integer days of year">nid</a></th>
 <th><a href="#nid" class="tool" data-bs-toggle="tooltip"
-data-bs-title="negative integer day of year">ni<span
+data-bs-title="negative integer days of year">ni<span
 class="acute">d́</span></a></th>
 <th><a href="#mid" class="tool" data-bs-toggle="tooltip"
-data-bs-title="mixed integer day of year"><span
+data-bs-title="mixed integer days of year"><span
 class="overline">m̅i̅</span>d</a></th>
 </tr>
 </thead>
@@ -1904,7 +1958,7 @@ In a common year, the last digits of
 <a href="#pid" class="tool" data-bs-toggle="tooltip"
 data-bs-title="positive integer days of year">pid</a> and
 <a href="#nid" class="tool" data-bs-toggle="tooltip"
-data-bs-title="negative integer day of year">ni<span
+data-bs-title="negative integer days of year">ni<span
 class="acute">d́</span></a> run antiparallel to each other like
 complementary strands of [deoxyribonucleic
 acid](https://en.wikipedia.org/wiki/DNA#:~:text=a%20polymer%20composed%20of%20two%20polynucleotide%20chains%20that%20coil%20around%20each%20other%20to%20form%20a%20double%20helix)🧬,
@@ -1951,38 +2005,39 @@ class="overline">m̅i̅</span>d</a> are misaligned by 4
 <a href="#d" class="tool" data-bs-toggle="tooltip"
 data-bs-title="days">d</a> in leap years and by 5
 <a href="#d" class="tool" data-bs-toggle="tooltip"
-data-bs-title="days">d</a> in common years. Dec maintains the appearance
-of a misalignment of 5
-<a href="#d" class="tool" data-bs-toggle="tooltip"
+data-bs-title="days">d</a> in common years.
+<a href="#dec" class="tool" data-bs-toggle="tooltip"
+data-bs-title="Dec measurement system">Đ</a> maintains the appearance of
+a misalignment of 5 <a href="#d" class="tool" data-bs-toggle="tooltip"
 data-bs-title="days">d</a> in leap years by adding 1 to each
 <a href="#mid" class="tool" data-bs-toggle="tooltip"
-data-bs-title="mixed integer days of year"><span
+data-bs-title="mixed integer day of year"><span
 class="overline">m̅i̅</span>d</a> and placing a [grave
 accent](https://en.wikipedia.org/wiki/Grave_accent#:~:text=a%20diacritical%20mark%20used%20to%20varying%20degrees%20in%20French%2C%20Dutch%2C%20Portuguese%2C%20Italian%2C%20Catalan%20and%20many%20other%20Western%20European%20languages)
 over its final digit:
 <a href="#mid" class="tool" data-bs-toggle="tooltip"
-data-bs-title="mixed integer days of year"><span
+data-bs-title="mixed integer day of year"><span
 class="overline">m̅i̅</span>d</a> + 1 =
 <a href="#mid" class="tool" data-bs-toggle="tooltip"
-data-bs-title="mixed integer days of year"><span
+data-bs-title="mixed integer day of year"><span
 class="overline">m̅i̅</span><span class="grave">d̀</span></a>. In general,
 actual <a href="#doy" class="tool" data-bs-toggle="tooltip"
 data-bs-title="days of year">doy</a> such as
 <a href="#nid" class="tool" data-bs-toggle="tooltip"
-data-bs-title="negative integer day of year">nid</a> or
+data-bs-title="negative integer days of year">nid</a> or
 <a href="#mid" class="tool" data-bs-toggle="tooltip"
 data-bs-title="mixed integer days of year"><span
 class="overline">m̅i̅</span>d</a> are 1 or 2 less than their apparent
 <a href="#doy" class="tool" data-bs-toggle="tooltip"
 data-bs-title="days of year">doy</a> counterparts:
 <a href="#nid" class="tool" data-bs-toggle="tooltip"
-data-bs-title="negative integer day of year">ni<span
+data-bs-title="negative integer days of year">ni<span
 class="acute">d́</span></a>,
 <a href="#nid" class="tool" data-bs-toggle="tooltip"
-data-bs-title="negative integer day of year">ni<span
+data-bs-title="negative integer days of year">ni<span
 class="doubleacute">d̋</span></a>, or
 <a href="#mid" class="tool" data-bs-toggle="tooltip"
-data-bs-title="mixed integer day of year"><span
+data-bs-title="mixed integer days of year"><span
 class="overline">m̅i̅</span><span class="grave">d̀</span></a>.
 
 <div class="centered">
@@ -2006,12 +2061,12 @@ data-bs-title="day of year">doy</a> with or without a double acute accent or a v
 <th><a href="#pid" class="tool" data-bs-toggle="tooltip"
 data-bs-title="positive integer days of year">pid</a></th>
 <th><a href="#nid" class="tool" data-bs-toggle="tooltip"
-data-bs-title="negative integer day of year">nid</a></th>
+data-bs-title="negative integer days of year">nid</a></th>
 <th><a href="#nid" class="tool" data-bs-toggle="tooltip"
-data-bs-title="negative integer day of year">ni<span
+data-bs-title="negative integer days of year">ni<span
 class="doubleacute">d̋</span></a></th>
 <th><a href="#mid" class="tool" data-bs-toggle="tooltip"
-data-bs-title="mixed integer day of year"><span
+data-bs-title="mixed integer days of year"><span
 class="overline">m̅i̅</span><span class="grave">d̀</span></a></th>
 </tr>
 </thead>
@@ -2243,22 +2298,22 @@ class="grave">0̀</span></span></span></td>
 <th><a href="#pid" class="tool" data-bs-toggle="tooltip"
 data-bs-title="positive integer days of year">pid</a></th>
 <th><a href="#nid" class="tool" data-bs-toggle="tooltip"
-data-bs-title="negative integer day of year">nid</a></th>
+data-bs-title="negative integer days of year">nid</a></th>
 <th><a href="#nid" class="tool" data-bs-toggle="tooltip"
-data-bs-title="negative integer day of year">ni<span
+data-bs-title="negative integer days of year">ni<span
 class="doubleacute">d̋</span></a></th>
 <th><a href="#mid" class="tool" data-bs-toggle="tooltip"
-data-bs-title="mixed integer day of year"><span
+data-bs-title="mixed integer days of year"><span
 class="overline">m̅i̅</span><span class="grave">d̀</span></a></th>
 <th><a href="#pid" class="tool" data-bs-toggle="tooltip"
 data-bs-title="positive integer days of year">pid</a></th>
 <th><a href="#nid" class="tool" data-bs-toggle="tooltip"
-data-bs-title="negative integer day of year">nid</a></th>
+data-bs-title="negative integer days of year">nid</a></th>
 <th><a href="#nid" class="tool" data-bs-toggle="tooltip"
-data-bs-title="negative integer day of year">ni<span
+data-bs-title="negative integer days of year">ni<span
 class="doubleacute">d̋</span></a></th>
 <th><a href="#mid" class="tool" data-bs-toggle="tooltip"
-data-bs-title="mixed integer day of year"><span
+data-bs-title="mixed integer days of year"><span
 class="overline">m̅i̅</span><span class="grave">d̀</span></a></th>
 </tr>
 </thead>
@@ -2444,7 +2499,9 @@ class="grave">0̀</span></span></span></td>
 
 </div>
 
-Dec accents are first in the [order of
+<a href="#dec" class="tool" data-bs-toggle="tooltip"
+data-bs-title="Dec measurement system">Đ</a> accents are first in the
+[order of
 operations](https://en.wikipedia.org/wiki/Order_of_operations#:~:text=a%20collection%20of%20conventions%20about%20which%20arithmetic%20operations%20to%20perform%20first%20in%20order%20to%20evaluate%20a%20given%20mathematical%20expression).
 The absolute value of an
 <a href="#nid" class="tool" data-bs-toggle="tooltip"
@@ -2457,12 +2514,14 @@ data-bs-title="negative integer day of year">ni<span
 class="grave">d̀</span></a>), but the opposite is true for
 <a href="#mid" class="tool" data-bs-toggle="tooltip"
 data-bs-title="mixed integer days of year"><span
-class="overline">m̅i̅</span>d</a>. The main purpose of Dec accents is to
-change the appearance of the final digit of an
+class="overline">m̅i̅</span>d</a>. The main purpose of
+<a href="#dec" class="tool" data-bs-toggle="tooltip"
+data-bs-title="Dec measurement system">Đ</a> accents is to change the
+appearance of the final digit of an
 <a href="#nid" class="tool" data-bs-toggle="tooltip"
 data-bs-title="negative integer day of year">nid</a> or
 <a href="#mid" class="tool" data-bs-toggle="tooltip"
-data-bs-title="mixed integer days of year"><span
+data-bs-title="mixed integer day of year"><span
 class="overline">m̅i̅</span>d</a> so that it can be used just like the
 last digit of a <a href="#pid" class="tool" data-bs-toggle="tooltip"
 data-bs-title="positive integer day of year">pid</a> for
@@ -2473,7 +2532,7 @@ data-bs-title="duotrigesimal L is decimal 14 or binary 01110">L</span>
 rule for categorization of work and rest days can be summarized as <a
 href="https://en.wikipedia.org/wiki/Iverson_bracket#:~:text=is%20defined%20to%20take%20the%20value%201%20for%20the%20values%20of%20the%20variables%20for%20which%20the%20statement%20is%20true%2C%20and%20takes%20the%20value%200%20otherwise"
 class="nounder">[</a><a href="#dop" class="tool" data-bs-toggle="tooltip"
-data-bs-title="day of pentaday">do⬠</a> ∈
+data-bs-title="day of pentaday">doP</a> ∈
 {<span class="color2">1</span>,<span class="color4">2</span>,<span class="color6">3</span>}<a
 href="https://en.wikipedia.org/wiki/Iverson_bracket#:~:text=is%20defined%20to%20take%20the%20value%201%20for%20the%20values%20of%20the%20variables%20for%20which%20the%20statement%20is%20true%2C%20and%20takes%20the%20value%200%20otherwise"
 class="nounder">]</a>, where ∈ means “is an element of” and
@@ -2484,7 +2543,7 @@ a
 [set](https://en.wikipedia.org/wiki/Set_(mathematics)#:~:text=a%20set%20is-,a%20collection%20of%20different%20things,-%5B1%5D)
 which contains all of the
 <a href="#dop" class="tool" data-bs-toggle="tooltip"
-data-bs-title="days of pentaday">do⬠</a> that are Schedule
+data-bs-title="days of pentaday">doP</a> that are Schedule
 <span class="color14by32 tool" data-bs-toggle="tooltip"
 data-bs-title="duotrigesimal L is decimal 14 or binary 01110">L</span>
 work days. The Schedule <span class="color14by32 tool"
@@ -2494,20 +2553,21 @@ rule applies to the last digit of the <span class="tool"
 data-bs-toggle="tooltip"
 data-bs-title="mixed integer day of year"><span class="overline">m̅i̅</span>d</span>
 or <span class="tool" data-bs-toggle="tooltip"
-data-bs-title="mixed integer day of year">ni<span class="acute">d́</span></span>
+data-bs-title="negative integer day of year">ni<span class="acute">d́</span></span>
 in common years, of the <span class="tool" data-bs-toggle="tooltip"
 data-bs-title="mixed integer day of year"><span class="overline">m̅i̅</span><span class="grave">d̀</span></span>
 or <span class="tool" data-bs-toggle="tooltip"
-data-bs-title="mixed integer day of year">ni<span class="doubleacute">d̋</span></span>
+data-bs-title="negative integer day of year">ni<span class="doubleacute">d̋</span></span>
 in leap years, or of the
 <a href="#pid" class="tool" data-bs-toggle="tooltip"
-data-bs-title="positive integer days of year">pid</a> in all years.
+data-bs-title="positive integer day of year">pid</a> in all years.
 
 ## Base32
 
 Schedule <span class="color14by32 tool" data-bs-toggle="tooltip"
 data-bs-title="duotrigesimal L is decimal 14 or binary 01110">L</span>
-can be expressed in Dec
+can be expressed in <a href="#dec" class="tool" data-bs-toggle="tooltip"
+data-bs-title="Dec measurement system">Đ</a>
 [duotrigesimal](https://en.wiktionary.org/wiki/duotrigesimal#:~:text=Based%20upon%20the%20number%20thirty%2Dtwo)
 (<span class="tool" data-bs-toggle="tooltip"
 data-bs-title="duotrigesimal">base32</span>) as
@@ -2520,9 +2580,13 @@ data-bs-title="decimal">base10</span>) as
 <span class="color14by32">14</span>, or in <span class="tool"
 data-bs-toggle="tooltip" data-bs-title="binary">base2</span> as
 <span class="color14by32">01110</span>, where 0 is a rest day and 1 is a
-work day. Any of the 32 Dec <span class="tool" data-bs-toggle="tooltip"
-data-bs-title="five-bit">5b</span> schedules can be represented by a
-single letter of the Dec base32 (<span class="tool"
+work day. Any of the 32
+<a href="#dec" class="tool" data-bs-toggle="tooltip"
+data-bs-title="Dec measurement system">Đ</a> <span class="tool"
+data-bs-toggle="tooltip" data-bs-title="five-bit">5b</span> schedules
+can be represented by a single letter of the
+<a href="#dec" class="tool" data-bs-toggle="tooltip"
+data-bs-title="Dec measurement system">Đ</a> base32 (<span class="tool"
 data-bs-toggle="tooltip" data-bs-title="Dec base32">b32</span>)
 alphabet. All 32 of the <span class="tool" data-bs-toggle="tooltip"
 data-bs-title="Dec base32">b32</span> letters are listed in
@@ -2822,9 +2886,9 @@ and combines the 6
 <span class="color0">A</span>, <span class="color05by32">E</span>,
 <span class="color10by32">I</span>, <span class="color17by32">O</span>,
 <span class="color24by32">U</span>, and
-<span class="color29by32">Y</span>, with acute accents ( ́) to create 6
-additional accented letters,
-<span class="color01by32"><span class="acute">Á</span></span>,
+<span class="color29by32">Y</span>, with acute accents
+( <span class="acuteexample">́</span>) to create 6 additional accented
+letters, <span class="color01by32"><span class="acute">Á</span></span>,
 <span class="color06by32"><span class="acute">É</span></span>,
 <span class="color11by32"><span class="acute">Í</span></span>,
 <span class="color18by32"><span class="acute">Ó</span></span>,
@@ -2853,6 +2917,8 @@ their unaccented antecedents as per the order of the English alphabet.
 
 </div>
 
+# Federal holiday observance
+
 If we need more work days than those provided by Schedule
 <span class="color14by32 tool" data-bs-toggle="tooltip"
 data-bs-title="duotrigesimal L is decimal 14 or binary 01110">L</span>,
@@ -2861,9 +2927,11 @@ data-bs-toggle="tooltip"
 data-bs-title="duotrigesimal L is decimal 14 or binary 01110">L</span><span class="color15by32 tool"
 data-bs-toggle="tooltip"
 data-bs-title="duotrigesimal M is decimal 15 or binary 01111">M</span>
-Dec ten-bit (<span class="tool" data-bs-toggle="tooltip"
-data-bs-title="ten-bit">10b</span>) schedule by following Schedule
-<span class="color14by32 tool" data-bs-toggle="tooltip"
+<a href="#dec" class="tool" data-bs-toggle="tooltip"
+data-bs-title="Dec measurement system">Đ</a> ten-bit (<span class="tool"
+data-bs-toggle="tooltip" data-bs-title="ten-bit">10b</span>) schedule by
+following Schedule <span class="color14by32 tool"
+data-bs-toggle="tooltip"
 data-bs-title="duotrigesimal L is decimal 14 or binary 01110">L</span>
 on even-numbered <a href="#p" class="tool" data-bs-toggle="tooltip"
 data-bs-title="pentadays">⬠</a> and Schedule
@@ -2877,68 +2945,74 @@ data-bs-toggle="tooltip"
 data-bs-title="duotrigesimal M is decimal 15 or binary 01111">M</span>
 provides 1 extra work day per
 <a href="#x" class="tool" data-bs-toggle="tooltip"
-data-bs-title="group of ten days">x</a> and 36 additional work days per
+data-bs-title="group of ten days">X</a> and 36 additional work days per
 year without modifying the yearly transition shown in Diagrams
 <a href="#fig-zerocomm" class="quarto-xref">2</a> and
 <a href="#fig-zeroleap" class="quarto-xref">3</a> above.
 
-In contrast to weekly schedules, Dec schedules like
+In contrast to weekly schedules,
+<a href="#dec" class="tool" data-bs-toggle="tooltip"
+data-bs-title="Dec measurement system">Đ</a> schedules like
 <span class="color14by32 tool" data-bs-toggle="tooltip"
-data-bs-title="L in base32 is 14 in base10 and 01110 in base2">L</span>
+data-bs-title="duotrigesimal L is decimal 14 or binary 01110">L</span>
 and <span class="color14by32 tool" data-bs-toggle="tooltip"
-data-bs-title="L in base32 is 14 in base10 and 01110 in base2">L</span><span class="color15by32 tool"
+data-bs-title="duotrigesimal L is decimal 14 or binary 01110">L</span><span class="color15by32 tool"
 data-bs-toggle="tooltip"
-data-bs-title="M in base32 is 15 in base10 and 01111 in base2">M</span>
+data-bs-title="duotrigesimal M is decimal 15 or binary 01111">M</span>
 produce a consistent🎯number of work days every year. While Days
 <span class="color364by365">364</span>,
 <span class="color365by366">365</span>, and
 <span class="color0">0</span> can be work or rest days in the Gregorian
 calendar, these days are always rest days if we comply with Schedule
 <span class="color14by32 tool" data-bs-toggle="tooltip"
-data-bs-title="L in base32 is 14 in base10 and 01110 in base2">L</span>
+data-bs-title="duotrigesimal L is decimal 14 or binary 01110">L</span>
 or <span class="color14by32 tool" data-bs-toggle="tooltip"
-data-bs-title="L in base32 is 14 in base10 and 01110 in base2">L</span><span class="color15by32 tool"
+data-bs-title="duotrigesimal L is decimal 14 or binary 01110">L</span><span class="color15by32 tool"
 data-bs-toggle="tooltip"
-data-bs-title="M in base32 is 15 in base10 and 01111 in base2">M</span>.
+data-bs-title="duotrigesimal M is decimal 15 or binary 01111">M</span>.
 Therefore, Schedules <span class="color14by32 tool"
 data-bs-toggle="tooltip"
-data-bs-title="L in base32 is 14 in base10 and 01110 in base2">L</span>
+data-bs-title="duotrigesimal L is decimal 14 or binary 01110">L</span>
 and <span class="color14by32 tool" data-bs-toggle="tooltip"
-data-bs-title="L in base32 is 14 in base10 and 01110 in base2">L</span><span class="color15by32 tool"
+data-bs-title="duotrigesimal L is decimal 14 or binary 01110">L</span><span class="color15by32 tool"
 data-bs-toggle="tooltip"
-data-bs-title="M in base32 is 15 in base10 and 01111 in base2">M</span>
+data-bs-title="duotrigesimal M is decimal 15 or binary 01111">M</span>
 do not require any holidays to smooth the transition between years.
 
 There are 11 United States (US) [Federal
 holidays](https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/).
 US Federal holidays that fall on a Gregorian calendar rest day,
 <a href="#dow" class="tool" data-bs-toggle="tooltip"
-data-bs-title="day of week">Dow</a> <span class="color0 tool"
+data-bs-title="day of week">DoW</a> <span class="color0 tool"
 data-bs-toggle="tooltip" data-bs-title="Sunday">0</span> or
 <a href="#dow" class="tool" data-bs-toggle="tooltip"
-data-bs-title="day of week">Dow</a> <span class="color6by7 tool"
+data-bs-title="day of week">DoW</a> <span class="color6by7 tool"
 data-bs-toggle="tooltip" data-bs-title="Saturday">6</span>, are observed
 on the nearest Gregorian calendar work day:
 <a href="#dow" class="tool" data-bs-toggle="tooltip"
-data-bs-title="day of week">Dow</a> <span class="color1by7 tool"
+data-bs-title="day of week">DoW</a> <span class="color1by7 tool"
 data-bs-toggle="tooltip" data-bs-title="Monday">1</span> or
 <a href="#dow" class="tool" data-bs-toggle="tooltip"
-data-bs-title="day of week">Dow</a> <span class="color5by7 tool"
+data-bs-title="day of week">DoW</a> <span class="color5by7 tool"
 data-bs-toggle="tooltip" data-bs-title="Friday">5</span>. Rather than
 apply this rule to Schedule <span class="color14by32 tool"
 data-bs-toggle="tooltip"
 data-bs-title="duotrigesimal L is decimal 14 or binary 01110">L</span>
 and move holidays from
 <a href="#dox" class="tool" data-bs-toggle="tooltip"
-data-bs-title="days of xún">Dox</a> <span class="color0">0</span> to
+data-bs-title="days of dek">DoX</a> <span class="color0">0</span> to
 <span class="color1">1</span>, <span class="color4">4</span> to
 <span class="color3">3</span>, <span class="color5">5</span> to
 <span class="color6">6</span>, or <span class="color9">9</span> to
-<span class="color8">8</span>, we can switch between Dec schedules as
-needed.
+<span class="color8">8</span>, we can switch between
+<a href="#dec" class="tool" data-bs-toggle="tooltip"
+data-bs-title="Dec measurement system">Đ</a> schedules as needed.
 
-Over the course of a Dec quadricentennial, which consists of 400 years,
-20871 weeks, or 146097
+Over the course of a
+<a href="#dec" class="tool" data-bs-toggle="tooltip"
+data-bs-title="Dec measurement system">Đ</a> quadricentennial, which
+consists of 400 <a href="#y" class="tool" data-bs-toggle="tooltip"
+data-bs-title="years">y</a>, 20871 weeks, or 146097
 <a href="#d" class="tool" data-bs-toggle="tooltip"
 data-bs-title="days">d</a>, a five-day workweek provides an average of
 260.8875 work days per year. If we round 260.8875 to 261 and then
@@ -2985,37 +3059,41 @@ solstice](https://en.wikipedia.org/wiki/December_solstice#:~:text=the%20solstice
 and <a href="#d" class="tool" data-bs-toggle="tooltip"
 data-bs-title="day">d</a><span class="color316by365">316</span> is the
 coldest <a href="#doy" class="tool" data-bs-toggle="tooltip"
-data-bs-title="days of year">doy</a> globally on average.
+data-bs-title="day of year">doy</a> globally on average.
 
 The last US Federal holiday of the Gregorian calendar year is
 [Christmas](https://en.wikipedia.org/wiki/Christmas#:~:text=annual%20festival%20commemorating%20the%20birth%20of%20Jesus%20Christ)🎄.
 Although it occurs on <a href="#d" class="tool" data-bs-toggle="tooltip"
 data-bs-title="day">d</a><span class="color299by365">299</span>, which
 is the last day of <span class="tool" data-bs-toggle="tooltip"
-data-bs-title="hundreds of days">Hectoday</span>
+data-bs-title="hundred days">Hect</span>
 <span class="color200by365">2</span>
 (<a href="#baekil" class="tool" data-bs-toggle="tooltip"
-data-bs-title="groups of one hundred days">ﾲ</a><span class="color200by365">2</span>),
+data-bs-title="group of one hundred days">C</a><span class="color200by365">2</span>),
 Christmas is likely to be celebrated on
 <a href="#d" class="tool" data-bs-toggle="tooltip"
 data-bs-title="day">d</a><span class="color300by365">300</span>, the
 first day of <span class="tool" data-bs-toggle="tooltip"
-data-bs-title="hundreds of days">Hectoday</span>
+data-bs-title="hundred days">Hect</span>
 <span class="color300by365">3</span>
 (<a href="#baekil" class="tool" data-bs-toggle="tooltip"
-data-bs-title="groups of one hundred days">ﾲ</a><span class="color300by365">3</span>),
-by people who do not use Dec and live in a
+data-bs-title="group of one hundred days">C</a><span class="color300by365">3</span>),
+by people who do not use
+<a href="#dec" class="tool" data-bs-toggle="tooltip"
+data-bs-title="Dec measurement system">Đ</a> and live in a
 <a href="#utc" class="tool" data-bs-toggle="tooltip"
 data-bs-title="Coordinated Universal Time">UTC</a> time zone with a
-negative offset. The Dec analog of the [holiday
+negative offset. The
+<a href="#dec" class="tool" data-bs-toggle="tooltip"
+data-bs-title="Dec measurement system">Đ</a> analog of the [holiday
 season](https://en.wikipedia.org/wiki/Christmas_and_holiday_season#:~:text=an%20annual%20period%20generally%20spanning%20from%20November%20or%20December%20to%20early%20January%20incorporating%20Christmas%20Day%20and%20New%20Year%27s%20Day)
 is <span class="tool" data-bs-toggle="tooltip"
-data-bs-title="hundreds of days">Hectoday</span>
+data-bs-title="hundred days">Hect</span>
 <span class="color265by365">-1</span>
 (<a href="#baekil" class="tool" data-bs-toggle="tooltip"
-data-bs-title="groups of one hundred days">ﾲ</a><span class="color265by365"><span class="overline">1̅</span></span>).
+data-bs-title="group of one hundred days">C</a><span class="color265by365"><span class="overline">1̅</span></span>).
 
-# Day of hectoday (doﾲ)
+# Day of hect (doC)
 
 [Astronomical
 seasons](https://en.wikipedia.org/wiki/Season#Astronomical) vary in
@@ -3024,13 +3102,13 @@ duration. The length of a meteorological season is 2 months in the
 calendar](https://en.wikipedia.org/wiki/Hindu_calendar#Solar_months_and_seasons:~:text=approximate%20correspondence%20to-,Hindu%20seasons,-%28%E1%B9%9Atu%29%20and),
 3 months in the Gregorian calendar, 3 months, 9
 <a href="#x" class="tool" data-bs-toggle="tooltip"
-data-bs-title="groups of ten days">x</a>, or 90
+data-bs-title="groups of ten days">X</a>, or 90
 <a href="#d" class="tool" data-bs-toggle="tooltip"
 data-bs-title="days">d</a> in the [French
 Revolutionary](https://en.wikipedia.org/wiki/French_Republican_calendar#Design:~:text=There%20were%20twelve%20months%2C%20each%20divided%20into%20three%2010%2Dday%20weeks%20called%20d%C3%A9cades)
 calendar, 4 months, 12
 <a href="#x" class="tool" data-bs-toggle="tooltip"
-data-bs-title="groups of ten days">x</a>, or 120
+data-bs-title="groups of ten days">X</a>, or 120
 <a href="#d" class="tool" data-bs-toggle="tooltip"
 data-bs-title="days">d</a> in the
 [Egyptian](https://en.wikipedia.org/wiki/Egyptian_calendar#:~:text=Each%20season%20was%20divided%20into%20four%20months%20of%2030%20days.%20These%20twelve%20months%20were%20initially%20numbered%20within%20each%20season%20but%20came%20to%20also%20be%20known%20by%20the%20names%20of%20their%20principal%20festivals.%20Each%20month%20was%20divided%20into%20three%2010%2Dday%20periods%20known%20as%20decans%20or%20decades)
@@ -3039,159 +3117,163 @@ calendar, 13 weeks or 91
 data-bs-title="days">d</a> in the [World Season
 Calendar](https://en.wikipedia.org/wiki/Isaac_Asimov#Calendar:~:text=divides%20the%20year%20into%20four%20seasons%20%28named%20A%E2%80%93D%29%20of%2013%20weeks%20%2891%20days%29%20each),
 and 1 <a href="#baekil" class="tool" data-bs-toggle="tooltip"
-data-bs-title="group of one hundred days">ﾲ</a>, 10
+data-bs-title="group of one hundred days">C</a>, 10
 <a href="#x" class="tool" data-bs-toggle="tooltip"
-data-bs-title="groups of ten days">x</a>, 20
+data-bs-title="groups of ten days">X</a>, 20
 <a href="#p" class="tool" data-bs-toggle="tooltip"
 data-bs-title="pentadays">⬠</a>, or 100
 <a href="#d" class="tool" data-bs-toggle="tooltip"
 data-bs-title="days">d</a> in Decalendar.
 
-As opposed to seasons in other calendars, the 4 Dec seasons are chosen
-from 2 overlapping sets of 4 consecutive
+As opposed to seasons in other calendars, the 4
+<a href="#dec" class="tool" data-bs-toggle="tooltip"
+data-bs-title="Dec measurement system">Đ</a> seasons are chosen from 2
+overlapping sets of 4 consecutive
 <a href="#baekil" class="tool" data-bs-toggle="tooltip"
-data-bs-title="groups of one hundred days">ﾲ</a>, called “positive
-integer hectodays”
+data-bs-title="groups of one hundred days">C</a>, called “positive
+integer hect”
 (<a href="#pibaekil" id="positiveintegerhectoday" class="tool"
-data-bs-toggle="tooltip"
-data-bs-title="positive integer hectodays">piﾲ</a>) and “negative
-integer hectodays”
+data-bs-toggle="tooltip" data-bs-title="positive integer hect">piC</a>)
+and “negative integer hect”
 (<a href="#nibaekil" id="negativeintegerhectoday" class="tool"
-data-bs-toggle="tooltip"
-data-bs-title="negative integer hectodays">niﾲ</a>), to match [daily
-global mean temperature](https://pulse.climate.copernicus.eu) patterns.
-Every <a href="#doy" class="tool" data-bs-toggle="tooltip"
-data-bs-title="days of year">doy</a> is simultaneously a member of a
+data-bs-toggle="tooltip" data-bs-title="negative integer hect">niC</a>),
+to match [daily global mean
+temperature](https://pulse.climate.copernicus.eu) patterns. Every
+<a href="#doy" class="tool" data-bs-toggle="tooltip"
+data-bs-title="day of year">doy</a> is simultaneously a member of a
 <a href="#pibaekil" class="tool" data-bs-toggle="tooltip"
-data-bs-title="positive integer hectoday">piﾲ</a>,
+data-bs-title="positive integer hect">piC</a>,
 <a href="#nibaekil" class="tool" data-bs-toggle="tooltip"
-data-bs-title="negative integer hectoday">niﾲ</a>, “positive integer
-xún” (<a href="#pix" id="positiveintegerxun" class="tool"
-data-bs-toggle="tooltip" data-bs-title="positive integer xún">pix</a>),
-and “negative integer xún”
+data-bs-title="negative integer hect">niC</a>, “positive integer dek”
+(<a href="#pix" id="positiveintegerxun" class="tool"
+data-bs-toggle="tooltip" data-bs-title="positive integer dek">piX</a>),
+and “negative integer dek”
 (<a href="#nix" id="negativeintegerxun" class="tool"
-data-bs-toggle="tooltip" data-bs-title="negative integer xún">nix</a>).
+data-bs-toggle="tooltip" data-bs-title="negative integer dek">niX</a>).
 
 <div id="equationgroup04" class="equationgroup">
 
 <span id="eq-pih">
-$$\text{piﾲ} = \left\lfloor\dfrac{\text{pid}}{100}\right\rfloor \qquad(12)$$
+$$\textsf{piC} = \left\lfloor\dfrac{\textsf{pid}}{100}\right\rfloor \qquad(12)$$
 </span> <span id="eq-nih">
-$$\text{niﾲ} = \left\lfloor\dfrac{\text{nid}}{100}\right\rfloor \qquad(13)$$
+$$\textsf{niC} = \left\lfloor\dfrac{\textsf{nid}}{100}\right\rfloor \qquad(13)$$
 </span> <span id="eq-pix">
-$$\text{pix} = \left\lfloor\dfrac{\text{pid}}{10}\right\rfloor \qquad(14)$$
+$$\textsf{piX} = \left\lfloor\dfrac{\textsf{pid}}{10}\right\rfloor \qquad(14)$$
 </span> <span id="eq-nix">
-$$\text{nix} = \left\lfloor\dfrac{\text{nid}}{10}\right\rfloor \qquad(15)$$
+$$\textsf{niX} = \left\lfloor\dfrac{\textsf{nid}}{10}\right\rfloor \qquad(15)$$
 </span>
 
 </div>
 
 Day <span class="color0">0</span> is in
 <a href="#baekil" class="tool" data-bs-toggle="tooltip"
-data-bs-title="group of one hundred days">ﾲ</a><span class="color0">0</span>,
+data-bs-title="group of one hundred days">C</a><span class="color0">0</span>,
 <a href="#x" class="tool" data-bs-toggle="tooltip"
-data-bs-title="group of ten days">x</a><span class="color0">0</span>,
+data-bs-title="group of ten days">X</a><span class="color0">0</span>,
 <a href="#baekil" class="tool" data-bs-toggle="tooltip"
-data-bs-title="group of one hundred days">ﾲ</a><span class="color330by365"><span class="overline">4̅</span></span>,
+data-bs-title="group of one hundred days">C</a><span class="color330by365"><span class="overline">4̅</span></span>,
 and <a href="#x" class="tool" data-bs-toggle="tooltip"
-data-bs-title="group of ten days">x</a><span class="color360by365"><span class="overline">3̅7̅</span></span>.
+data-bs-title="group of ten days">X</a><span class="color360by365"><span class="overline">3̅7̅</span></span>.
 Days <span class="color364by365">364</span> and
 <span class="color365by366">365</span> are in
 <a href="#baekil" class="tool" data-bs-toggle="tooltip"
-data-bs-title="group of one hundred days">ﾲ</a><span class="color300by365">3</span>,
+data-bs-title="group of one hundred days">C</a><span class="color300by365">3</span>,
 <a href="#x" class="tool" data-bs-toggle="tooltip"
-data-bs-title="group of ten days">x</a><span class="color360by365">36</span>,
+data-bs-title="group of ten days">X</a><span class="color360by365">36</span>,
 <a href="#baekil" class="tool" data-bs-toggle="tooltip"
-data-bs-title="group of one hundred days">ﾲ</a><span class="color265by365"><span class="overline">1̅</span></span>,
+data-bs-title="group of one hundred days">C</a><span class="color265by365"><span class="overline">1̅</span></span>,
 and <a href="#x" class="tool" data-bs-toggle="tooltip"
-data-bs-title="group of ten days">x</a><span class="color355by365"><span class="overline">1̅</span></span>.
+data-bs-title="group of ten days">X</a><span class="color355by365"><span class="overline">1̅</span></span>.
 While <a href="#baekil" class="tool" data-bs-toggle="tooltip"
-data-bs-title="group of one hundred days">ﾲ</a><span class="color0">0</span>
+data-bs-title="group of one hundred days">C</a><span class="color0">0</span>
 and <a href="#x" class="tool" data-bs-toggle="tooltip"
-data-bs-title="group of ten days">x</a><span class="color0">0</span>
+data-bs-title="group of ten days">X</a><span class="color0">0</span>
 start at the “beginning of year”
 (<a href="#boy" id="beginningofyear" class="tool"
 data-bs-toggle="tooltip" data-bs-title="beginning of year">boy</a>),
 both <a href="#baekil" class="tool" data-bs-toggle="tooltip"
-data-bs-title="group of one hundred days">ﾲ</a><span class="color300by365">3</span>
+data-bs-title="group of one hundred days">C</a><span class="color300by365">3</span>
 and <a href="#x" class="tool" data-bs-toggle="tooltip"
-data-bs-title="group of ten days">x</a><span class="color360by365">36</span>
+data-bs-title="group of ten days">X</a><span class="color360by365">36</span>
 extend beyond the <a href="#eoy" class="tool" data-bs-toggle="tooltip"
 data-bs-title="end of year">eoy</a>. In contrast,
 <a href="#baekil" class="tool" data-bs-toggle="tooltip"
-data-bs-title="group of one hundred days">ﾲ</a><span class="color330by365"><span class="overline">4̅</span></span>
+data-bs-title="group of one hundred days">C</a><span class="color330by365"><span class="overline">4̅</span></span>
 and <a href="#x" class="tool" data-bs-toggle="tooltip"
-data-bs-title="group of ten days">x</a><span class="color360by365"><span class="overline">3̅7̅</span></span>
+data-bs-title="group of ten days">X</a><span class="color360by365"><span class="overline">3̅7̅</span></span>
 begin before the <a href="#boy" class="tool" data-bs-toggle="tooltip"
 data-bs-title="beginning of year">boy</a> but
 <a href="#baekil" class="tool" data-bs-toggle="tooltip"
-data-bs-title="group of one hundred days">ﾲ</a><span class="color265by365"><span class="overline">1̅</span></span>
+data-bs-title="group of one hundred days">C</a><span class="color265by365"><span class="overline">1̅</span></span>
 and <a href="#x" class="tool" data-bs-toggle="tooltip"
-data-bs-title="group of ten days">x</a><span class="color355by365"><span class="overline">1̅</span></span>
+data-bs-title="group of ten days">X</a><span class="color355by365"><span class="overline">1̅</span></span>
 do not continue past the
 <a href="#eoy" class="tool" data-bs-toggle="tooltip"
-data-bs-title="end of year">eoy</a>. Each group of days has the same
-Decolor as its first
+data-bs-title="end of year">eoy</a>. In
+<a href="#dec" class="tool" data-bs-toggle="tooltip"
+data-bs-title="Dec measurement system">Đ</a>, each group of days has the
+same Decolor as its earliest
 <a href="#doy" class="tool" data-bs-toggle="tooltip"
-data-bs-title="days of year">doy</a>, regardless of its length.
+data-bs-title="day of year">doy</a>, regardless of its length.
 
 For example, <a href="#baekil" class="tool" data-bs-toggle="tooltip"
-data-bs-title="group of one hundred days">ﾲ</a><span class="color200by365">2</span>,
+data-bs-title="group of one hundred days">C</a><span class="color200by365">2</span>,
 <a href="#x" class="tool" data-bs-toggle="tooltip"
-data-bs-title="group of ten days">x</a><span class="color200by365">20</span>,
+data-bs-title="group of ten days">X</a><span class="color200by365">20</span>,
 and <a href="#d" class="tool" data-bs-toggle="tooltip"
 data-bs-title="day">d</a><span class="color200by365">200</span> all have
 the same Decolor even though their lengths vary by [powers of
 ten](https://en.wikipedia.org/wiki/Power_of_10#:~:text=any%20of%20the%20integer%20powers%20of%20the%20number%20ten).
 Day <span class="color365by366">365</span> does not affect
 <a href="#pibaekil" class="tool" data-bs-toggle="tooltip"
-data-bs-title="positive integer hectoday">piﾲ</a> and
+data-bs-title="positive integer hect">piC</a> and
 <a href="#pix" class="tool" data-bs-toggle="tooltip"
-data-bs-title="positive integer xún">pix</a> Decolors but shifts
+data-bs-title="positive integer dek">piX</a> Decolors but shifts
 <a href="#nibaekil" class="tool" data-bs-toggle="tooltip"
-data-bs-title="negative integer hectodays">niﾲ</a> and
+data-bs-title="negative integer hect">niC</a> and
 <a href="#nix" class="tool" data-bs-toggle="tooltip"
-data-bs-title="negative integer xún">nix</a> Decolors by 1 day. If the
+data-bs-title="negative integer dek">niX</a> Decolors by 1 day. If the
 <a href="#eoy" class="tool" data-bs-toggle="tooltip"
 data-bs-title="end of year">eoy</a> is unknown,
 <a href="#nibaekil" class="tool" data-bs-toggle="tooltip"
-data-bs-title="negative integer hectoday">niﾲ</a> and
+data-bs-title="negative integer hect">niC</a> and
 <a href="#nix" class="tool" data-bs-toggle="tooltip"
-data-bs-title="negative integer xún">nix</a> have common year Decolors.
+data-bs-title="negative integer dek">niX</a> have common year Decolors.
 Depending on the year,
 <a href="#woy" class="tool" data-bs-toggle="tooltip"
-data-bs-title="week of year">woy</a> Decolors can differ by 1 to 6
+data-bs-title="week of year">Woy</a> Decolors can differ by 1 to 6
 <a href="#d" class="tool" data-bs-toggle="tooltip"
 data-bs-title="days">d</a>. If the year is unknown,
 <a href="#woy" class="tool" data-bs-toggle="tooltip"
-data-bs-title="week of year">woy</a> are Decolorless.
+data-bs-title="weeks of year">Woy</a> are Decolorless.
 
 The [line](https://observablehq.com/plot/marks/line) chart below labels
-the 4 Dec seasons,
+the 4 <a href="#dec" class="tool" data-bs-toggle="tooltip"
+data-bs-title="Dec measurement system">Đ</a> seasons,
 <a href="#baekil" class="tool" data-bs-toggle="tooltip"
-data-bs-title="groups of one hundred days">ﾲ</a><span class="color0">0</span>,
+data-bs-title="groups of one hundred days">C</a><span class="color0">0</span>,
 <a href="#baekil" class="tool" data-bs-toggle="tooltip"
-data-bs-title="groups of one hundred days">ﾲ</a><span class="color100">1</span>,
+data-bs-title="groups of one hundred days">C</a><span class="color100">1</span>,
 <a href="#baekil" class="tool" data-bs-toggle="tooltip"
-data-bs-title="groups of one hundred days">ﾲ</a><span class="color200by365">2</span>,
+data-bs-title="groups of one hundred days">C</a><span class="color200by365">2</span>,
 and <a href="#baekil" class="tool" data-bs-toggle="tooltip"
-data-bs-title="groups of one hundred days">ﾲ</a><span class="color265by365"><span class="overline">1̅</span></span>,
+data-bs-title="groups of one hundred days">C</a><span class="color265by365"><span class="overline">1̅</span></span>,
 with their respective colors: <span class="color0">red</span>,
 <span class="color100">chartreuse</span>,
 <span class="color200by365">blue</span>, and
 <span class="color265by365">violet</span>. The
 <span class="color200by365">blue</span> area denoting
 <a href="#baekil" class="tool" data-bs-toggle="tooltip"
-data-bs-title="groups of one hundred days">ﾲ</a><span class="color200by365">2</span>
+data-bs-title="group of one hundred days">C</a><span class="color200by365">2</span>
 is truncated to hide its overlap with the
 <span class="color265by365">violet</span> area signifying
 <a href="#baekil" class="tool" data-bs-toggle="tooltip"
-data-bs-title="groups of one hundred days">ﾲ</a><span class="color265by365"><span class="overline">1̅</span></span>.
+data-bs-title="group of one hundred days">C</a><span class="color265by365"><span class="overline">1̅</span></span>.
 Coincidentally, the
 <a href="#baekil" class="tool" data-bs-toggle="tooltip"
-data-bs-title="groups of one hundred days">ﾲ</a><span class="color200by365">2</span>
+data-bs-title="groups of one hundred days">C</a><span class="color200by365">2</span>
 and <a href="#baekil" class="tool" data-bs-toggle="tooltip"
-data-bs-title="groups of one hundred days">ﾲ</a><span class="color265by365"><span class="overline">1̅</span></span>
+data-bs-title="group of one hundred days">C</a><span class="color265by365"><span class="overline">1̅</span></span>
 overlap begins 1 or 2 days before the soonest possible date of
 [Thanksgiving](https://en.wikipedia.org/wiki/Thanksgiving#:~:text=Thanksgiving%20is-,a%20national%20holiday,-celebrated%20on%20various)🦃and
 ends with
@@ -3425,7 +3507,9 @@ shows
 for every <a href="#doy" class="tool" data-bs-toggle="tooltip"
 data-bs-title="day of year">doy</a>. If we think of the method for
 assigning <a href="#doy" class="tool" data-bs-toggle="tooltip"
-data-bs-title="days of year">doy</a> to Dec seasons in
+data-bs-title="days of year">doy</a> to
+<a href="#dec" class="tool" data-bs-toggle="tooltip"
+data-bs-title="Dec measurement system">Đ</a> seasons in
 <a href="#eq-season" class="quarto-xref">Equation 16</a> as a
 [classification](https://en.wikipedia.org/wiki/Classification#:~:text=the%20activity%20of%20assigning%20objects%20to%20some%20pre%2Dexisting%20classes%20or%20categories)
 [model](https://en.wikipedia.org/wiki/Statistical_model#:~:text=a%20mathematical%20model%20that%20embodies%20a%20set%20of%20statistical%20assumptions%20concerning%20the%20generation%20of%20sample%20data),
@@ -3433,18 +3517,18 @@ its “[goodness of
 fit](https://en.wikipedia.org/wiki/Goodness_of_fit#:~:text=a%20statistical%20model%20describes%20how%20well%20it%20fits%20a%20set%20of%20observations)”
 is supported by the fact that the hottest
 <a href="#doy" class="tool" data-bs-toggle="tooltip"
-data-bs-title="days of year">doy</a> on average,
+data-bs-title="day of year">doy</a> on average,
 <a href="#d" class="tool" data-bs-toggle="tooltip"
 data-bs-title="day">d</a><span class="color149by365">149</span>, is near
 the middle of <a href="#baekil" class="tool" data-bs-toggle="tooltip"
-data-bs-title="groups of one hundred days">ﾲ</a><span class="color100">1</span>
+data-bs-title="groups of one hundred days">C</a><span class="color100">1</span>
 and the coldest <a href="#doy" class="tool" data-bs-toggle="tooltip"
-data-bs-title="days of year">doy</a> on average,
+data-bs-title="day of year">doy</a> on average,
 <a href="#d" class="tool" data-bs-toggle="tooltip"
 data-bs-title="day">d</a><span class="color316by365">316</span>, is
 close to the center of
 <a href="#baekil" class="tool" data-bs-toggle="tooltip"
-data-bs-title="groups of one hundred days">ﾲ</a><span class="color265by365"><span class="overline">1̅</span></span>:
+data-bs-title="group of one hundred days">C</a><span class="color265by365"><span class="overline">1̅</span></span>:
 <span class="color316by365">316</span> − 365 =
 <span class="color316by365">-49</span>.
 
@@ -3455,6 +3539,12 @@ $$\text{season} = \left\lfloor\dfrac{\text{pid} - \text{eoy} \* \href{https://en
 </span>
 
 </div>
+
+# Segmented regression model
+
+# Segmented regression model
+
+# Segmented regression model
 
 In the line chart, background Decolors indicate season, line Decolors
 denote the year in which the data was collected, and the thin line that
@@ -3479,8 +3569,9 @@ model would increase to almost 98% and the mean absolute error would
 drop to less than 0.18
 <a href="#degc" class="tool" data-bs-toggle="tooltip"
 data-bs-title="degrees Celsius">°C</a>, but the goal of the model is to
-demonstrate that Dec seasons can capture daily global mean temperature
-patterns regardless of the year.
+demonstrate that <a href="#dec" class="tool" data-bs-toggle="tooltip"
+data-bs-title="Dec measurement system">Đ</a> seasons can satisfactorily
+capture daily global mean temperature patterns regardless of the year.
 
 The leftmost plot below shows that the model trained only on
 <a href="#doy" class="tool" data-bs-toggle="tooltip"
@@ -3515,32 +3606,33 @@ id="segme-2" loading="lazy" width="720" height="360" />
 
 In general, the hottest days are in
 <a href="#baekil" class="tool" data-bs-toggle="tooltip"
-data-bs-title="group of one hundred days">ﾲ</a><span class="color100">1</span>,
+data-bs-title="group of one hundred days">C</a><span class="color100">1</span>,
 the coldest days are in
 <a href="#baekil" class="tool" data-bs-toggle="tooltip"
-data-bs-title="group of one hundred days">ﾲ</a><span class="color265by365"><span class="overline">1̅</span></span>,
+data-bs-title="group of one hundred days">C</a><span class="color265by365"><span class="overline">1̅</span></span>,
 temperatures increase with time in
 <a href="#baekil" class="tool" data-bs-toggle="tooltip"
-data-bs-title="group of one hundred days">ﾲ</a><span class="color0">0</span>,
+data-bs-title="group of one hundred days">C</a><span class="color0">0</span>,
 and temperatures decrease with time in
 <a href="#baekil" class="tool" data-bs-toggle="tooltip"
-data-bs-title="group of one hundred days">ﾲ</a><span class="color200by365">2</span>.
+data-bs-title="group of one hundred days">C</a><span class="color200by365">2</span>.
 Therefore, we can refer to
 <a href="#baekil" class="tool" data-bs-toggle="tooltip"
-data-bs-title="group of one hundred days">ﾲ</a><span class="color0">0</span>,
+data-bs-title="group of one hundred days">C</a><span class="color0">0</span>,
 <a href="#baekil" class="tool" data-bs-toggle="tooltip"
-data-bs-title="group of one hundred days">ﾲ</a><span class="color100">1</span>,
+data-bs-title="group of one hundred days">C</a><span class="color100">1</span>,
 <a href="#baekil" class="tool" data-bs-toggle="tooltip"
-data-bs-title="group of one hundred days">ﾲ</a><span class="color200by365">2</span>,
+data-bs-title="group of one hundred days">C</a><span class="color200by365">2</span>,
 and <a href="#baekil" class="tool" data-bs-toggle="tooltip"
-data-bs-title="groups of one hundred days">ﾲ</a><span class="color265by365"><span class="overline">1̅</span></span>
+data-bs-title="group of one hundred days">C</a><span class="color265by365"><span class="overline">1̅</span></span>
 as the rise📈,
 [crest](https://en.wikipedia.org/wiki/Crest_and_trough#:~:text=is%20the%20highest%20point%20of%20the%20wave)🔥,
 fall📉, and
 [trough](https://en.wikipedia.org/wiki/Crest_and_trough#:~:text=lowest%20point%20of%20the%20wave)❄️,
 respectively, of global mean temperatures.
-<a href="#tbl-hoy" class="quarto-xref">Table 5</a> below shows the Dec
-season names in the
+<a href="#tbl-hoy" class="quarto-xref">Table 5</a> below shows the
+<a href="#dec" class="tool" data-bs-toggle="tooltip"
+data-bs-title="Dec measurement system">Đ</a> season names in the
 [Northern](https://en.wikipedia.org/wiki/Northern_Hemisphere#:~:text=half%20of%20Earth%20that%20is%20north%20of%20the%20equator)
 and
 [Southern](https://en.wikipedia.org/wiki/Southern_Hemisphere#:~:text=Earth%20that%20is-,south%20of%20the%20equator,-.%20It%20contains%20all)
@@ -3558,16 +3650,16 @@ and
 <tr>
 <th>Hemisphere</th>
 <th><a href="#baekil" class="tool" data-bs-toggle="tooltip"
-data-bs-title="group of one hundred days">ﾲ</a><span
+data-bs-title="group of one hundred days">C</a><span
 class="color0">0</span></th>
 <th><a href="#baekil" class="tool" data-bs-toggle="tooltip"
-data-bs-title="group of one hundred days">ﾲ</a><span
+data-bs-title="group of one hundred days">C</a><span
 class="color100">1</span></th>
 <th><a href="#baekil" class="tool" data-bs-toggle="tooltip"
-data-bs-title="group of one hundred days">ﾲ</a><span
+data-bs-title="group of one hundred days">C</a><span
 class="color200by365">2</span></th>
 <th><a href="#baekil" class="tool" data-bs-toggle="tooltip"
-data-bs-title="group of one hundred days">ﾲ</a><span
+data-bs-title="group of one hundred days">C</a><span
 class="color265by365"><span class="overline">1̅</span></span></th>
 </tr>
 </thead>
@@ -3591,61 +3683,63 @@ class="color265by365"><span class="overline">1̅</span></span></th>
 
 When we keep the remainder after dividing a
 <a href="#doy" class="tool" data-bs-toggle="tooltip"
-data-bs-title="day of year">doy</a> by 100, we obtain a “day of
-hectoday” (<a href="#dobaekil" id="dayofhectoday" class="tool"
-data-bs-toggle="tooltip" data-bs-title="day of hectoday">doﾲ</a>), which
-is the percent of an
+data-bs-title="day of year">doy</a> by 100, we obtain a “day of hect”
+(<a href="#dobaekil" id="dayofhectoday" class="tool"
+data-bs-toggle="tooltip" data-bs-title="day of hect">doC</a>), which is
+the percent of an
 <a href="#baekil" class="tool" data-bs-toggle="tooltip"
-data-bs-title="group of one hundred days">ﾲ</a> that has elapsed. If the
+data-bs-title="group of one hundred days">C</a> that has elapsed. If the
 <a href="#doy" class="tool" data-bs-toggle="tooltip"
 data-bs-title="day of year">doy</a> is a
 <a href="#pid" class="tool" data-bs-toggle="tooltip"
 data-bs-title="positive integer day of year">pid</a>, the
 <a href="#baekil" class="tool" data-bs-toggle="tooltip"
-data-bs-title="group of one hundred days">ﾲ</a> is a
+data-bs-title="group of one hundred days">C</a> is a
 <a href="#pibaekil" class="tool" data-bs-toggle="tooltip"
-data-bs-title="positive integer hectoday">piﾲ</a>: ${decDotyColor()}
+data-bs-title="positive integer hect">piC</a>: ${decDotyColor()}
 <span class="hyphen">−⌊</span> 100 = ${decDohPidColor()}, but if it is
 an <a href="#nid" class="tool" data-bs-toggle="tooltip"
 data-bs-title="negative integer day of year">nid</a>, the
 <a href="#baekil" class="tool" data-bs-toggle="tooltip"
-data-bs-title="group of one hundred days">ﾲ</a> is an
+data-bs-title="group of one hundred days">C</a> is an
 <a href="#nibaekil" class="tool" data-bs-toggle="tooltip"
-data-bs-title="negative integer hectoday">niﾲ</a>:
+data-bs-title="negative integer hect">niC</a>:
 <span class="overline">${TminusColor()}</span>
 <span class="hyphen">−⌊</span> 100 = ${decDohNidMidColor()}. The [radix
 complement](https://en.wikipedia.org/wiki/Method_of_complements#:~:text=The%20radix%20complement%20of,is%20defined%20as)
 of the <a href="#dobaekil" class="tool" data-bs-toggle="tooltip"
-data-bs-title="day of hectoday">doﾲ</a>
+data-bs-title="day of hect">doC</a>
 (100−<a href="#dobaekil" class="tool" data-bs-toggle="tooltip"
-data-bs-title="day of hectoday">doﾲ</a>) is the percent of the
+data-bs-title="day of hect">doC</a>) is the percent of the
 <a href="#pibaekil" class="tool" data-bs-toggle="tooltip"
-data-bs-title="positive integer hectoday">piﾲ</a>, 100 −
-${decDohPidColor()} = ${decDohPidMidColor()}, or the
+data-bs-title="positive integer hect">piC</a>, 100 − ${decDohPidColor()}
+= ${decDohPidMidColor()}, or the
 <a href="#nibaekil" class="tool" data-bs-toggle="tooltip"
-data-bs-title="negative integer hectoday">niﾲ</a>, 100 −
+data-bs-title="negative integer hect">niC</a>, 100 −
 ${decDohNidMidColor()} = ${decDohNidColor()}, that is left.
 
 <div id="equationgroup06" class="equationgroup">
 
 <span id="eq-doh">
-$$\text{doﾲ} = \text{doy} \href{https://en.wikipedia.org/wiki/Modulo#:~:text=returns%20the%20remainder%20or%20signed%20remainder%20of%20a%20division}{\mathbin{-\mkern-3.5mu\raise{0.073em}{\scriptstyle\lfloor}}} 100 \qquad(17)$$
+$$\text{doC} = \text{doy} \href{https://en.wikipedia.org/wiki/Modulo#:~:text=returns%20the%20remainder%20or%20signed%20remainder%20of%20a%20division}{\mathbin{-\mkern-3.5mu\raise{0.073em}{\scriptstyle\lfloor}}} 100 \qquad(17)$$
 </span>
 
 </div>
 
 Similarly, a <a href="#dox" class="tool" data-bs-toggle="tooltip"
-data-bs-title="days of xún">dox</a> is the number of days in an
+data-bs-title="day of dek">doX</a> is the number of days in an
 <a href="#x" class="tool" data-bs-toggle="tooltip"
-data-bs-title="group of ten days">x</a> that have passed and the radix
+data-bs-title="group of ten days">X</a> that have passed and the radix
 complement of a <a href="#dox" class="tool" data-bs-toggle="tooltip"
-data-bs-title="days of xún">dox</a>
+data-bs-title="day of dek">doX</a>
 (10−<a href="#dox" class="tool" data-bs-toggle="tooltip"
-data-bs-title="days of xún">dox</a>) is the number of days in the
+data-bs-title="day of dek">doX</a>) is the number of days in the
 <a href="#x" class="tool" data-bs-toggle="tooltip"
-data-bs-title="group of ten days">x</a> that remain. The
+data-bs-title="group of ten days">X</a> that remain. The
 <a href="#doy" class="tool" data-bs-toggle="tooltip"
-data-bs-title="day of year">doy</a> in a year+day Dec date is [zero
+data-bs-title="day of year">doy</a> in a year+day
+<a href="#dec" class="tool" data-bs-toggle="tooltip"
+data-bs-title="Dec measurement system">Đ</a> date is [zero
 padded](https://en.wikipedia.org/wiki/Padding_(cryptography)#Zero_padding:~:text=be%20padded%20are-,padded%20with%20zero,-.%20The%20zero%20padding)
 to three digits. If the three-digit
 <a href="#doy" class="tool" data-bs-toggle="tooltip"
@@ -3654,115 +3748,118 @@ data-bs-title="day of year">doy</a> is a
 data-bs-title="positive integer day of year">pid</a>:
 ${decDotyPadColor()}, its first digit is a
 <a href="#pibaekil" class="tool" data-bs-toggle="tooltip"
-data-bs-title="positive integer hectoday">piﾲ</a>: ${decPih}, its last
-two digits are a
-<a href="#dobaekil" class="tool" data-bs-toggle="tooltip"
-data-bs-title="day of hectoday">doﾲ</a>: ${decDohPidColor()}, its first
-two digits are a <a href="#pix" class="tool" data-bs-toggle="tooltip"
-data-bs-title="positive integer xún">pix</a>: ${decDekColor}, and its
+data-bs-title="positive integer hect">piC</a>: ${decPih}, its last two
+digits are a <a href="#dobaekil" class="tool" data-bs-toggle="tooltip"
+data-bs-title="day of hect">doC</a>: ${decDohPidColor()}, its first two
+digits are a <a href="#pix" class="tool" data-bs-toggle="tooltip"
+data-bs-title="positive integer dek">piX</a>: ${decDekColor}, and its
 final digit is a <a href="#dox" class="tool" data-bs-toggle="tooltip"
-data-bs-title="days of xún">dox</a>: ${decDotdColor}.
+data-bs-title="day of dek">doX</a>: ${decDotdColor}.
 
 Whereas a <a href="#pid" class="tool" data-bs-toggle="tooltip"
 data-bs-title="positive integer day of year">pid</a> gives us
 information on the current
 <a href="#pix" class="tool" data-bs-toggle="tooltip"
-data-bs-title="positive integer xún">pix</a> and
+data-bs-title="positive integer dek">piX</a> and
 <a href="#pibaekil" class="tool" data-bs-toggle="tooltip"
-data-bs-title="positive integer hectoday">piﾲ</a>, an
+data-bs-title="positive integer hect">piC</a>, an
 <a href="#nid" class="tool" data-bs-toggle="tooltip"
 data-bs-title="negative integer day of year">nid</a> tells us about the
 <a href="#nix" class="tool" data-bs-toggle="tooltip"
-data-bs-title="negative integer xún">nix</a> and
+data-bs-title="negative integer dek">niX</a> and
 <a href="#nibaekil" class="tool" data-bs-toggle="tooltip"
-data-bs-title="negative integer hectoday">niﾲ</a> that either are coming
-up next or began today. The three-digit
+data-bs-title="negative integer hect">niC</a> that either are coming up
+next or began today. The three-digit
 <a href="#nid" class="tool" data-bs-toggle="tooltip"
-data-bs-title="negative integer day of year">nid</a> in a year+day Dec
-date, <span class="overline">${TminusColor()}</span>, presents an
+data-bs-title="negative integer day of year">nid</a> in a year+day
+<a href="#dec" class="tool" data-bs-toggle="tooltip"
+data-bs-title="Dec measurement system">Đ</a> date,
+<span class="overline">${TminusColor()}</span>, presents an
 <a href="#nibaekil" class="tool" data-bs-toggle="tooltip"
-data-bs-title="negative integer hectoday">niﾲ</a> with its first digit:
+data-bs-title="negative integer hect">niC</a> with its first digit:
 <span class="overline">${decNihPlus1Color()}</span>, the days until that
 <a href="#nibaekil" class="tool" data-bs-toggle="tooltip"
-data-bs-title="negative integer hectoday">niﾲ</a> with its last two
-digits: <span class="overline">${decDohNidPadColor()}</span>, an
+data-bs-title="negative integer hect">niC</a> with its last two digits:
+<span class="overline">${decDohNidPadColor()}</span>, an
 <a href="#nix" class="tool" data-bs-toggle="tooltip"
-data-bs-title="negative integer xún">nix</a> with its first two digits:
+data-bs-title="negative integer dek">niX</a> with its first two digits:
 <span class="overline">${decNixPlus1Color()}</span>, and the days until
 that <a href="#nix" class="tool" data-bs-toggle="tooltip"
-data-bs-title="negative integer xún">nix</a> with its final digit:
+data-bs-title="negative integer dek">niX</a> with its final digit:
 <span class="overline">${decDoxNidColor}</span>.
 
 An <a href="#nibaekil" class="tool" data-bs-toggle="tooltip"
-data-bs-title="negative integer hectoday">niﾲ</a>
+data-bs-title="negative integer hect">niC</a>
 <a href="#mid" class="tool" data-bs-toggle="tooltip"
 data-bs-title="mixed integer day of year">mid</a>,
 <span class="overline">${decNihAbsColor()}</span>${decDohNidMidPadColor()},
-shows the current
-<a href="#nibaekil" class="tool" data-bs-toggle="tooltip"
-data-bs-title="negative integer hectoday">niﾲ</a> with its first digit:
+shows the <a href="#nibaekil" class="tool" data-bs-toggle="tooltip"
+data-bs-title="negative integer hect">niC</a> with its first digit:
 <span class="overline">${decNihAbsColor()}</span>, a
 <a href="#dobaekil" class="tool" data-bs-toggle="tooltip"
-data-bs-title="day of hectoday">doﾲ</a> with its final two digits:
+data-bs-title="day of hect">doC</a> with its final two digits:
 ${decDohNidMidPadColor()}, an
 <a href="#nibaekil" class="tool" data-bs-toggle="tooltip"
-data-bs-title="negative integer hectoday">niﾲ</a> “mixed integer xún”
+data-bs-title="negative integer hect">niC</a> “mixed integer dek”
 (<a href="#mix" id="mixedintegerxun" class="tool"
-data-bs-toggle="tooltip" data-bs-title="mixed integer xún">mix</a>) with
+data-bs-toggle="tooltip" data-bs-title="mixed integer dek">miX</a>) with
 its first two digits:
 <span class="overline">${decNihAbsColor()}</span>${decDohNidMidFirstColor()},
 and a <a href="#dox" class="tool" data-bs-toggle="tooltip"
-data-bs-title="days of xún">dox</a> with its last digit:
+data-bs-title="day of dek">doX</a> with its last digit:
 ${decDoxNidMidColor()}. During
 <a href="#baekil" class="tool" data-bs-toggle="tooltip"
-data-bs-title="group of one hundred days">ﾲ</a><span class="color265by365"><span class="overline">1̅</span></span>,
-Dec recommends using
+data-bs-title="group of one hundred days">C</a><span class="color265by365"><span class="overline">1̅</span></span>,
+<a href="#dec" class="tool" data-bs-toggle="tooltip"
+data-bs-title="Dec measurement system">Đ</a> suggests using
 <a href="#nibaekil" class="tool" data-bs-toggle="tooltip"
-data-bs-title="negative integer hectoday">niﾲ</a>
+data-bs-title="negative integer hect">niC</a>
 <a href="#mid" class="tool" data-bs-toggle="tooltip"
 data-bs-title="mixed integer day of year">mid</a> in lieu of
 <a href="#pid" class="tool" data-bs-toggle="tooltip"
 data-bs-title="positive integer day of year">pid</a> for personal
 timekeeping because
 <a href="#nibaekil" class="tool" data-bs-toggle="tooltip"
-data-bs-title="negative integer hectodays">niﾲ</a>
+data-bs-title="negative integer hect">niC</a>
 <a href="#mid" class="tool" data-bs-toggle="tooltip"
-data-bs-title="mixed integer day of year">mid</a> take into account the
+data-bs-title="mixed integer days of year">mid</a> take into account the
 <a href="#eoy" class="tool" data-bs-toggle="tooltip"
 data-bs-title="end of year">eoy</a> and thus avoid any uncertainty
 regarding when the year will end.
 
 Conversion of an
 <a href="#nibaekil" class="tool" data-bs-toggle="tooltip"
-data-bs-title="negative integer hectoday">niﾲ</a>
+data-bs-title="negative integer hect">niC</a>
 <a href="#mix" class="tool" data-bs-toggle="tooltip"
-data-bs-title="mixed integer xún">mix</a> to an
+data-bs-title="mixed integer dek">miX</a> to an
 <a href="#nix" class="tool" data-bs-toggle="tooltip"
-data-bs-title="negative integer xún">nix</a> only requires simple
+data-bs-title="negative integer dek">niX</a> only requires simple
 arithmetic:
 <span class="overline">${decNihAbsColor()}</span>${decDohNidMidFirstColor()}
 = -${decNihAbsColor()}<span class="color0">0</span> +
 ${decDohNidMidFirstColor()} =
 <span class="overline">${decNixAbsColor()}</span>. If we then append a
 <a href="#dox" class="tool" data-bs-toggle="tooltip"
-data-bs-title="days of xún">dox</a>, we get an
+data-bs-title="days of dek">doX</a>, we get an
 <a href="#nix" class="tool" data-bs-toggle="tooltip"
-data-bs-title="negative integer xún">nix</a>
+data-bs-title="negative integer dek">niX</a>
 <a href="#mid" class="tool" data-bs-toggle="tooltip"
 data-bs-title="mixed integer day of year">mid</a> like those in
 <a href="#tbl-vincommon" class="quarto-xref">Table 2</a>:
 <span class="overline">${decNixAbsColor()}</span>${decDoxNidMidColor()}.
 During a leap year, we should put a grave accent above the
 <a href="#dox" class="tool" data-bs-toggle="tooltip"
-data-bs-title="days of xún">dox</a> in
+data-bs-title="days of dek">doX</a> in
 <a href="#nibaekil" class="tool" data-bs-toggle="tooltip"
-data-bs-title="negative integer hectoday">niﾲ</a> and
+data-bs-title="negative integer hect">niC</a> and
 <a href="#nix" class="tool" data-bs-toggle="tooltip"
-data-bs-title="negative integer xún">nix</a>
+data-bs-title="negative integer dek">niX</a>
 <a href="#mid" class="tool" data-bs-toggle="tooltip"
 data-bs-title="mixed integer days of year">mid</a> as in
 <a href="#tbl-vinculeap" class="quarto-xref">Table 3</a> to facilitate
-classification of work and rest days according to Dec schedules:
+classification of work and rest days according to
+<a href="#dec" class="tool" data-bs-toggle="tooltip"
+data-bs-title="Dec measurement system">Đ</a> schedules:
 <span class="overline">${decNihGraveColor}</span>${decDohGraveFirstColor}<span class="grave">${decDoxGraveColor()}</span>
 =
 <span class="overline">${decNixGraveColor}</span><span class="grave">${decDoxGraveColor()}</span>
@@ -3772,84 +3869,87 @@ classification of work and rest days according to Dec schedules:
 <span class="overline">${decNixAbsColor()}</span>${decDoxNidMidColor()}.
 
 We can see that <a href="#baekil" class="tool" data-bs-toggle="tooltip"
-data-bs-title="group of one hundred days">ﾲ</a>${decPihColor} is
+data-bs-title="group of one hundred days">C</a>${decPihColor} is
 ${decDohPidColor()}% done from the current
 <a href="#pid" class="tool" data-bs-toggle="tooltip"
 data-bs-title="positive integer day of year">pid</a>: ${decDotyColor()},
 <a href="#baekil" class="tool" data-bs-toggle="tooltip"
-data-bs-title="group of one hundred days">ﾲ</a>${decPihPlus1Color()}
+data-bs-title="group of one hundred days">C</a>${decPihPlus1Color()}
 will begin after the remaining ${decDohPidMidColor()}% of
 <a href="#baekil" class="tool" data-bs-toggle="tooltip"
-data-bs-title="group of one hundred days">ﾲ</a>${decPih} expires from
+data-bs-title="group of one hundred days">C</a>${decPih} expires from
 the current <a href="#pibaekil" class="tool" data-bs-toggle="tooltip"
-data-bs-title="positive integer hectoday">piﾲ</a>
+data-bs-title="positive integer hect">piC</a>
 <a href="#mid" class="tool" data-bs-toggle="tooltip"
 data-bs-title="mixed integer day of year">mid</a>:
 ${decPihPlus1Color()}<span class="overline">${decDohPidMidPadColor}</span>,
 <a href="#baekil" class="tool" data-bs-toggle="tooltip"
-data-bs-title="group of one hundred days">ﾲ</a><span class="overline">${decNihPlus1Color()}</span>
+data-bs-title="group of one hundred days">C</a><span class="overline">${decNihPlus1Color()}</span>
 will start once the residual ${decDohNidColor()}% of
 <a href="#baekil" class="tool" data-bs-toggle="tooltip"
-data-bs-title="group of one hundred days">ﾲ</a><span class="overline">${decNihAbsColor()}</span>
+data-bs-title="group of one hundred days">C</a><span class="overline">${decNihAbsColor()}</span>
 elapses from the current
 <a href="#nid" class="tool" data-bs-toggle="tooltip"
 data-bs-title="negative integer day of year">nid</a>:
 <span class="overline">${TminusColor()}</span>, and
 <a href="#baekil" class="tool" data-bs-toggle="tooltip"
-data-bs-title="group of one hundred days">ﾲ</a><span class="overline">${decNihAbsColor()}</span>
+data-bs-title="group of one hundred days">C</a><span class="overline">${decNihAbsColor()}</span>
 is ${decDohNidMidPadColor()}% finished from the current
 <a href="#nibaekil" class="tool" data-bs-toggle="tooltip"
-data-bs-title="negative integer hectoday">niﾲ</a>
+data-bs-title="negative integer hect">niC</a>
 <a href="#mid" class="tool" data-bs-toggle="tooltip"
 data-bs-title="mixed integer day of year">mid</a>:
 <span class="overline">${decNihAbsColor()}</span>${decDohNidMidPadColor()}.
 The last digit of the
 <a href="#dobaekil" class="tool" data-bs-toggle="tooltip"
-data-bs-title="days of hectoday">doﾲ</a> is the
+data-bs-title="day of hect">doC</a> is the
 <a href="#dox" class="tool" data-bs-toggle="tooltip"
-data-bs-title="days of xún">dox</a> and the final digit of the
+data-bs-title="day of dek">doX</a> and the final digit of the
 100−<a href="#dobaekil" class="tool" data-bs-toggle="tooltip"
-data-bs-title="days of hectoday">doﾲ</a> is (10 −
+data-bs-title="day of hect">doC</a> is (10 −
 <a href="#dox" class="tool" data-bs-toggle="tooltip"
-data-bs-title="days of xún">dox</a>)
+data-bs-title="day of dek">doX</a>)
 [<span class="hyphen">−⌊</span>](https://en.wikipedia.org/wiki/Modulo#:~:text=returns%20the%20remainder)
 10.
 
 <div id="equationgroup07" class="equationgroup">
 
 <span id="eq-doh2dox">
-$$\text{dox} = \text{doﾲ} \href{https://en.wikipedia.org/wiki/Modulo#:~:text=returns%20the%20remainder%20or%20signed%20remainder%20of%20a%20division}{\mathbin{-\mkern-3.5mu\raise{0.073em}{\scriptstyle\lfloor}}} 10 \qquad(18)$$
+$$\text{doX} = \text{doC} \href{https://en.wikipedia.org/wiki/Modulo#:~:text=returns%20the%20remainder%20or%20signed%20remainder%20of%20a%20division}{\mathbin{-\mkern-3.5mu\raise{0.073em}{\scriptstyle\lfloor}}} 10 \qquad(18)$$
 </span>
 
 </div>
 
 Any kind of <a href="#doy" class="tool" data-bs-toggle="tooltip"
-data-bs-title="days of year">doy</a> can be split into either an
+data-bs-title="day of year">doy</a> can be split into either an
 <a href="#x" class="tool" data-bs-toggle="tooltip"
-data-bs-title="group of ten days">x</a> and
+data-bs-title="group of ten days">X</a> and
 <a href="#dox" class="tool" data-bs-toggle="tooltip"
-data-bs-title="days of xún">dox</a> or an
+data-bs-title="day of dek">doX</a> or an
 <a href="#baekil" class="tool" data-bs-toggle="tooltip"
-data-bs-title="group of one hundred days">ﾲ</a> and
+data-bs-title="group of one hundred days">C</a> and
 <a href="#dobaekil" class="tool" data-bs-toggle="tooltip"
-data-bs-title="days of hectoday">doﾲ</a>, but the vinculum in a
+data-bs-title="day of hect">doC</a>, but the vinculum in a
 <a href="#mid" class="tool" data-bs-toggle="tooltip"
 data-bs-title="mixed integer day of year">mid</a> can be used to
 emphasize one of these two options. If we want to categorize work and
 rest days based on <a href="#dow" class="tool" data-bs-toggle="tooltip"
-data-bs-title="days of week">dow</a> as in the Gregorian calendar
+data-bs-title="days of week">doW</a> as in the Gregorian calendar
 instead of <a href="#dox" class="tool" data-bs-toggle="tooltip"
-data-bs-title="days of xún">dox</a> as in Decalendar, we can translate
+data-bs-title="days of dek">doX</a> as in Decalendar, we can translate
 the “day of
 [era](https://en.wikipedia.org/wiki/Calendar_era#:~:text=the%20period%20of%20time%20elapsed%20since%20one%20epoch%20of%20a%20calendar)”
 (<a href="#doe" id="dayofera" class="tool" data-bs-toggle="tooltip"
-data-bs-title="day of era">doe</a>) equivalent of a year+day Dec date
-into a <a href="#dow" class="tool" data-bs-toggle="tooltip"
-data-bs-title="day of week">dow</a>.
+data-bs-title="day of era">doe</a>) equivalent of a year+day
+<a href="#dec" class="tool" data-bs-toggle="tooltip"
+data-bs-title="Dec measurement system">Đ</a> date into a
+<a href="#dow" class="tool" data-bs-toggle="tooltip"
+data-bs-title="day of week">doW</a>.
 
 # Day of era (doe)
 
-Dec refers to midnight on
+<a href="#dec" class="tool" data-bs-toggle="tooltip"
+data-bs-title="Dec measurement system">Đ</a> refers to midnight on
 <a href="#d" class="tool" data-bs-toggle="tooltip"
 data-bs-title="day">d</a><span class="color0">0</span> as the
 <a href="#boy" class="tool" data-bs-toggle="tooltip"
@@ -3884,7 +3984,8 @@ data-bs-title="beginning of era">boe</a>, which is midnight on
 data-bs-title="day">d</a><span class="color0">0</span> of Year
 <span class="color0">0</span> (y<span class="color0">0</span>).
 
-Each of the ten Dec time zones has its own
+Each of the ten <a href="#dec" class="tool" data-bs-toggle="tooltip"
+data-bs-title="Dec measurement system">Đ</a> time zones has its own
 <a href="#boe" class="tool" data-bs-toggle="tooltip"
 data-bs-title="beginning of era">boe</a>,
 <a href="#doe" class="tool" data-bs-toggle="tooltip"
@@ -3895,7 +3996,11 @@ data-bs-title="beginning of year">boy</a>, and
 data-bs-title="day of year">doy</a>. The
 <a href="#boe" class="tool" data-bs-toggle="tooltip"
 data-bs-title="beginning of era">boe</a> of the Zone
-<span class="color0">0</span> Dec time zone is called the Dec
+<span class="color0">0</span>
+<a href="#dec" class="tool" data-bs-toggle="tooltip"
+data-bs-title="Dec measurement system">Đ</a> time zone is called the
+<a href="#dec" class="tool" data-bs-toggle="tooltip"
+data-bs-title="Dec measurement system">Đ</a>
 [epoch](https://en.wikipedia.org/wiki/Epoch#:~:text=an%20instant%20in%20time%20chosen%20as%20the%20origin%20of%20a%20particular%20calendar%20era).
 We can convert [Julian day
 numbers](https://en.wikipedia.org/wiki/Julian_day#:~:text=a%20continuous%20count%20of%20days%20from%20the%20beginning%20of%20the%20Julian%20period)
@@ -3906,30 +4011,33 @@ Zone <span class="color0">0</span>
 data-bs-title="days of era">doe</a> by subtracting the number of full
 days in between the start of the [Julian
 period](https://en.wikipedia.org/wiki/Julian_day#Terminology:~:text=a%20chronological%20interval%20of%207980%C2%A0years)
-and the Dec epoch, which is 1721120 if the Zone
-<span class="color0">0</span> time is later than noon and 1721119
-otherwise.
+and the <a href="#dec" class="tool" data-bs-toggle="tooltip"
+data-bs-title="Dec measurement system">Đ</a> epoch, which is 1721120 if
+the Zone <span class="color0">0</span> time is later than noon and
+1721119 otherwise.
 
-Dec uses <a href="#doe" class="tool" data-bs-toggle="tooltip"
+<a href="#dec" class="tool" data-bs-toggle="tooltip"
+data-bs-title="Dec measurement system">Đ</a> uses
+<a href="#doe" class="tool" data-bs-toggle="tooltip"
 data-bs-title="days of era">doe</a> for [calendrical
 calculations](https://en.wikipedia.org/wiki/Calendrical_calculation#:~:text=a%20calculation%20concerning%20calendar%20dates),
 such as finding the
 [POSIX](https://en.wikipedia.org/wiki/POSIX#:~:text=a%20family%20of%20standards%20specified%20by%20the%20IEEE%20Computer%20Society%20for%20maintaining%20compatibility%20between%20operating%20systems)
 [zero-based <span class="tool" data-bs-toggle="tooltip"
-data-bs-title="day of week">dow</span>](https://pubs.opengroup.org/onlinepubs/007904875/utilities/date.html#:~:text=weekday%20as%20a%20decimal%20number%20%5B0%2C6%5D%20(0%3Dsunday))
+data-bs-title="day of week">doW</span>](https://pubs.opengroup.org/onlinepubs/007904875/utilities/date.html#:~:text=weekday%20as%20a%20decimal%20number%20%5B0%2C6%5D%20(0%3Dsunday))
 of a date. This year, the
 <a href="#dow" class="tool" data-bs-toggle="tooltip"
-data-bs-title="day of week">dow</a> of Christmas is ${xmasDotwColor()}
+data-bs-title="day of week">doW</a> of Christmas is ${xmasDotwColor()}
 according to <a href="#eq-dow" class="quarto-xref">Equation 19</a>:
 (${xmasDote} + ${3 - nOffInput})
 [<span class="hyphen">−⌊</span>](https://en.wikipedia.org/wiki/Modulo#:~:text=returns%20the%20remainder)
 7 = ${xmasDotwColor()}. Unlike
 <a href="#dow" class="tool" data-bs-toggle="tooltip"
-data-bs-title="days of week">dow</a>,
+data-bs-title="days of week">doW</a>,
 <a href="#dox" class="tool" data-bs-toggle="tooltip"
-data-bs-title="days of xún">dox</a> can be found without much effort.
+data-bs-title="days of dek">doX</a> can be found without much effort.
 The <a href="#dox" class="tool" data-bs-toggle="tooltip"
-data-bs-title="days of xún">dox</a> is the last digit of the
+data-bs-title="day of dek">doX</a> is the last digit of the
 <a href="#pid" class="tool" data-bs-toggle="tooltip"
 data-bs-title="positive integer day of year">pid</a> or equivalently the
 remainder after dividing the
@@ -3943,7 +4051,7 @@ data-bs-title="positive integer day of year">pid</a> by 10 as per
 <div id="equationgroup08" class="equationgroup">
 
 <span id="eq-dow">
-$$\text{dow} = (\text{doe} + 3 - \href{https://en.wikipedia.org/wiki/Iverson_bracket#:~:text=is%20defined%20to%20take%20the%20value%201%20for%20the%20values%20of%20the%20variables%20for%20which%20the%20statement%20is%20true%2C%20and%20takes%20the%20value%200%20otherwise}{\[}\text{UTC offset} \< 0\href{https://en.wikipedia.org/wiki/Iverson_bracket#:~:text=is%20defined%20to%20take%20the%20value%201%20for%20the%20values%20of%20the%20variables%20for%20which%20the%20statement%20is%20true%2C%20and%20takes%20the%20value%200%20otherwise}{\]}) \href{https://en.wikipedia.org/wiki/Modulo#:~:text=returns%20the%20remainder%20or%20signed%20remainder%20of%20a%20division}{\mathbin{-\mkern-3.5mu\raise{0.073em}{\scriptstyle\lfloor}}} 7 \qquad(19)$$
+$$\text{doW} = (\text{doe} + 3 - \href{https://en.wikipedia.org/wiki/Iverson_bracket#:~:text=is%20defined%20to%20take%20the%20value%201%20for%20the%20values%20of%20the%20variables%20for%20which%20the%20statement%20is%20true%2C%20and%20takes%20the%20value%200%20otherwise}{\[}\text{UTC offset} \< 0\href{https://en.wikipedia.org/wiki/Iverson_bracket#:~:text=is%20defined%20to%20take%20the%20value%201%20for%20the%20values%20of%20the%20variables%20for%20which%20the%20statement%20is%20true%2C%20and%20takes%20the%20value%200%20otherwise}{\]}) \href{https://en.wikipedia.org/wiki/Modulo#:~:text=returns%20the%20remainder%20or%20signed%20remainder%20of%20a%20division}{\mathbin{-\mkern-3.5mu\raise{0.073em}{\scriptstyle\lfloor}}} 7 \qquad(19)$$
 </span>
 
 </div>
@@ -3951,15 +4059,17 @@ $$\text{dow} = (\text{doe} + 3 - \href{https://en.wikipedia.org/wiki/Iverson_bra
 <a href="#eq-dow" class="quarto-xref">Equation 19</a> is adapted from
 [Howard Hinnant](https://howardhinnant.github.io)’s
 [`weekday_from_days`](https://howardhinnant.github.io/date_algorithms.html#weekday_from_days)
-algorithm (2021+185). The Dec epoch
+algorithm (2021+185). The
+<a href="#dec" class="tool" data-bs-toggle="tooltip"
+data-bs-title="Dec measurement system">Đ</a> epoch
 <a href="#dow" class="tool" data-bs-toggle="tooltip"
-data-bs-title="day of week">dow</a> is <span class="color3by7">3</span>
+data-bs-title="day of week">doW</a> is <span class="color3by7">3</span>
 = (0 + 3)
 [<span class="hyphen">−⌊</span>](https://en.wikipedia.org/wiki/Modulo#:~:text=returns%20the%20remainder)
 7. The [UNIX
 epoch](https://en.wikipedia.org/wiki/Unix_time#:~:text=00%3A00%3A00%20UTC%20on%201%C2%A0January%201970)
 <a href="#dow" class="tool" data-bs-toggle="tooltip"
-data-bs-title="day of week">dow</a> is <span class="color4by7">4</span>
+data-bs-title="day of week">doW</a> is <span class="color4by7">4</span>
 = (719468 + 3)
 [<span class="hyphen">−⌊</span>](https://en.wikipedia.org/wiki/Modulo#:~:text=returns%20the%20remainder)
 7. Depending on how
@@ -3969,12 +4079,12 @@ is
 a negative <a href="#doe" class="tool" data-bs-toggle="tooltip"
 data-bs-title="day of era">doe</a> could yield a negative
 <a href="#dow" class="tool" data-bs-toggle="tooltip"
-data-bs-title="day of week">dow</a>. We can add 7 to a negative
+data-bs-title="day of week">doW</a>. We can add 7 to a negative
 <a href="#dow" class="tool" data-bs-toggle="tooltip"
-data-bs-title="day of week">dow</a> in the bottom row of
+data-bs-title="day of week">doW</a> in the bottom row of
 <a href="#tbl-dow" class="quarto-xref">Table 6</a> to obtain the
 positive <a href="#dow" class="tool" data-bs-toggle="tooltip"
-data-bs-title="day of week">dow</a> above it.
+data-bs-title="day of week">doW</a> above it.
 
 <table>
 <colgroup>
@@ -4028,7 +4138,7 @@ Christmas is an anchored⚓️holiday because it occurs on the same
 data-bs-title="positive integer day of year">pid</a> every year. In
 contrast, floating🛟holidays like Thanksgiving are always planned for
 the same <a href="#dow" class="tool" data-bs-toggle="tooltip"
-data-bs-title="day of week">dow</a> and therefore can fall on various
+data-bs-title="day of week">doW</a> and therefore can fall on various
 <a href="#pid" class="tool" data-bs-toggle="tooltip"
 data-bs-title="positive integer days of year">pid</a>. We can use
 <a href="#eq-dowdif" class="quarto-xref">Equation 20</a>, which is
@@ -4039,40 +4149,40 @@ algorithm (2021+185), to find the floating holiday date in a given year.
 <div id="equationgroup09" class="equationgroup">
 
 <span id="eq-dowdif">
-$$\text{dow}\_\Delta = (\text{dow}\_\text{M} - \text{dow}\_\text{S} + 7) \href{https://en.wikipedia.org/wiki/Modulo#:~:text=returns%20the%20remainder%20or%20signed%20remainder%20of%20a%20division}{\mathbin{-\mkern-3.5mu\raise{0.073em}{\scriptstyle\lfloor}}} 7 \qquad(20)$$
+$$\text{doW}\_\Delta = (\text{doW}\_\text{M} - \text{doW}\_\text{S} + 7) \href{https://en.wikipedia.org/wiki/Modulo#:~:text=returns%20the%20remainder%20or%20signed%20remainder%20of%20a%20division}{\mathbin{-\mkern-3.5mu\raise{0.073em}{\scriptstyle\lfloor}}} 7 \qquad(20)$$
 </span>
 
 </div>
 
 In <a href="#eq-dowdif" class="quarto-xref">Equation 20</a>,
 <a href="#dow" class="tool" data-bs-toggle="tooltip"
-data-bs-title="day of week">dow</a><sub>M</sub> is the
+data-bs-title="day of week">doW</a><sub>M</sub> is the
 [minuend](https://en.wiktionary.org/wiki/minuend#:~:text=A%20number%20or%20quantity%20from%20which%20another%20is%20to%20be%20subtracted),
 <a href="#dow" class="tool" data-bs-toggle="tooltip"
-data-bs-title="day of week">dow</a><sub>S</sub> is the
+data-bs-title="day of week">doW</a><sub>S</sub> is the
 [subtrahend](https://en.wikipedia.org/wiki/Subtraction#:~:text=number%20being%20subtracted),
 and <a href="#dow" class="tool" data-bs-toggle="tooltip"
-data-bs-title="day of week">dow</a><sub>Δ</sub> is the
+data-bs-title="day of week">doW</a><sub>Δ</sub> is the
 [difference](https://en.wikipedia.org/wiki/Subtraction#Notation_and_terminology:~:text=The%20result%20is%20the%20difference)
 between them that ranges from <span class="color0">0</span> to
 <span class="color6by7">6</span>. To obtain the
 <a href="#pid" class="tool" data-bs-toggle="tooltip"
 data-bs-title="positive integer day of year">pid</a> of the first
 <a href="#dow" class="tool" data-bs-toggle="tooltip"
-data-bs-title="day of week">Dow</a> <span class="color4by7 tool"
+data-bs-title="day of week">DoW</a> <span class="color4by7 tool"
 data-bs-toggle="tooltip" data-bs-title="Thursday">4</span> after
 <a href="#d" class="tool" data-bs-toggle="tooltip"
 data-bs-title="day">d</a><span class="color266by365">266</span>, which
 is Thanksgiving in the United States🇺🇸and Brazil🇧🇷, we plug
 <span class="color4by7">4</span> as
 <a href="#dow" class="tool" data-bs-toggle="tooltip"
-data-bs-title="day of week">dow</a><sub>M</sub> and the
+data-bs-title="day of week">doW</a><sub>M</sub> and the
 <a href="#dow" class="tool" data-bs-toggle="tooltip"
-data-bs-title="day of week">dow</a> of
+data-bs-title="day of week">doW</a> of
 <a href="#d" class="tool" data-bs-toggle="tooltip"
 data-bs-title="day">d</a><span class="color267by365">267</span> as
 <a href="#dow" class="tool" data-bs-toggle="tooltip"
-data-bs-title="day of week">dow</a><sub>S</sub> into
+data-bs-title="day of week">doW</a><sub>S</sub> into
 <a href="#eq-dowdif" class="quarto-xref">Equation 20</a>,
 ${day266dotwDiffColor()} = (<span class="color4by7">4</span> −
 ${day266dotwColor} + 7)
@@ -4087,9 +4197,9 @@ ${day266dotwDiffColor()} + <span class="color267by365">267</span>.
 > [**Deck**aday the
 > halls](https://en.wikipedia.org/wiki/Deck_the_Halls#:~:text=a%20traditional%20Christmas%20carol.)
 > with <span class="tool" data-bs-toggle="tooltip"
-> data-bs-title="days of week">**dow<sub>S</sub>**</span> of holly! Fa +
+> data-bs-title="days of week">**doW<sub>S</sub>**</span> of holly! Fa +
 > la × 8! ’Tis the **<span class="tool" data-bs-toggle="tooltip"
-> data-bs-title="hundred days">hectoday</span>** to be jolly! Aren’t you
+> data-bs-title="hundred days">hect</span>** to be jolly! Aren’t you
 > thankful that I couldn’t *thank* of a Thanksgiving pun?
 
 </div>
@@ -4122,7 +4232,9 @@ ${nextYearColor()}+<span class="color299by365">299</span>−${xmasNextColor}.
 To obtain a <a href="#doe" class="tool" data-bs-toggle="tooltip"
 data-bs-title="day of era">doe</a> that we can plug into
 <a href="#eq-dow" class="quarto-xref">Equation 19</a>, we can use the
-two components of a Dec year+day date, namely a “year of era”
+two components of a <a href="#dec" class="tool" data-bs-toggle="tooltip"
+data-bs-title="Dec measurement system">Đ</a> year+day date, namely a
+“year of era”
 (<a href="#yoe" id="yearofera" class="tool" data-bs-toggle="tooltip"
 data-bs-title="year of era">yoe</a>) and a
 <a href="#pid" class="tool" data-bs-toggle="tooltip"
@@ -4142,19 +4254,19 @@ Algorithms](https://howardhinnant.github.io/date_algorithms.html)
 <div id="equationgroup10" class="equationgroup">
 
 <span id="eq-yoe2qoe">
-$$\text{qoe} = \biggl \lfloor \frac{\text{yoe}-399\times\href{https://en.wikipedia.org/wiki/Iverson_bracket#:~:text=is%20defined%20to%20take%20the%20value%201%20for%20the%20values%20of%20the%20variables%20for%20which%20the%20statement%20is%20true%2C%20and%20takes%20the%20value%200%20otherwise}{\[}\text{yoe} \geq 0\href{https://en.wikipedia.org/wiki/Iverson_bracket#:~:text=is%20defined%20to%20take%20the%20value%201%20for%20the%20values%20of%20the%20variables%20for%20which%20the%20statement%20is%20true%2C%20and%20takes%20the%20value%200%20otherwise}{\]}}{400} \biggr \rfloor \qquad(21)$$
+$$\text{Qoe} = \biggl \lfloor \frac{\text{yoe}-399\times\href{https://en.wikipedia.org/wiki/Iverson_bracket#:~:text=is%20defined%20to%20take%20the%20value%201%20for%20the%20values%20of%20the%20variables%20for%20which%20the%20statement%20is%20true%2C%20and%20takes%20the%20value%200%20otherwise}{\[}\text{yoe} \geq 0\href{https://en.wikipedia.org/wiki/Iverson_bracket#:~:text=is%20defined%20to%20take%20the%20value%201%20for%20the%20values%20of%20the%20variables%20for%20which%20the%20statement%20is%20true%2C%20and%20takes%20the%20value%200%20otherwise}{\]}}{400} \biggr \rfloor \qquad(21)$$
 </span>
 
 <span id="eq-yoe2yoq">
-yoq = yoe − qoe × 400   (22)
+yoQ = yoe − Qoe × 400   (22)
 </span>
 
 <span id="eq-date2doq">
-$$\text{doq} = \text{yoq} \times 365 + \left\lfloor\frac{\text{yoq}}{4}\right\rfloor - \left\lfloor\frac{\text{yoq}}{100}\right\rfloor + \text{pid} \qquad(23)$$
+$$\text{doQ} = \text{yoQ} \times 365 + \left\lfloor\frac{\text{yoQ}}{4}\right\rfloor - \left\lfloor\frac{\text{yoQ}}{100}\right\rfloor + \text{pid} \qquad(23)$$
 </span>
 
 <span id="eq-doe">
-doe = qoe × 146097 + doq   (24)
+doe = Qoe × 146097 + doQ   (24)
 </span>
 
 </div>
@@ -4235,6 +4347,8 @@ doe()
 
 </div>
 
+# Civil from days
+
 Equations <a href="#eq-doe2qoe" class="quarto-xref">25</a>,
 <a href="#eq-doe2doq" class="quarto-xref">26</a>,
 <a href="#eq-doe2yoq" class="quarto-xref">27</a>,
@@ -4242,52 +4356,52 @@ Equations <a href="#eq-doe2qoe" class="quarto-xref">25</a>,
 <a href="#eq-doe2pid" class="quarto-xref">29</a> below are based on
 [Howard Hinnant](https://howardhinnant.github.io)’s <a
 href="https://howardhinnant.github.io/date_algorithms.html#civil_from_days"
-class="mono"><code>civil_from_days</code></a> algorithm and useful for
-obtaining Dec dates from
+class="mono"><code>civil_from_days</code></a> algorithm (2021+185) and
+are useful for obtaining
+<a href="#dec" class="tool" data-bs-toggle="tooltip"
+data-bs-title="Dec measurement system">Đ</a> dates from
 <a href="#doe" class="tool" data-bs-toggle="tooltip"
 data-bs-title="days of era">doe</a>, [UNIX
 timestamps](https://en.wikipedia.org/wiki/Unix_time#:~:text=the%20number%20of%20seconds%20that%20have%20elapsed%20since%2000%3A00%3A00%20UTC%20on%201%C2%A0January%201970),
 and <a href="#jdn" class="tool" data-bs-toggle="tooltip"
-data-bs-title="Julian day numbers">JDN</a> (2021+185). Regardless of
-whether we convert a
+data-bs-title="Julian day numbers">JDN</a>. While transforming a
+<a href="#doe" class="tool" data-bs-toggle="tooltip"
+data-bs-title="day of era">doe</a> into a
 <a href="#yoe" class="tool" data-bs-toggle="tooltip"
 data-bs-title="year of era">yoe</a> and
 <a href="#pid" class="tool" data-bs-toggle="tooltip"
-data-bs-title="positive integer day of year">pid</a> to a
-<a href="#doe" class="tool" data-bs-toggle="tooltip"
-data-bs-title="day of era">doe</a> or *vice versa*, along the way we
-calculate the
+data-bs-title="positive integer day of year">pid</a>, we generate a
 “[quadricentennial](https://en.wikipedia.org/wiki/Solar_cycle_(calendar)#:~:text=the%20Gregorian%20cycle%20of%20400%20years%20has%20exactly%20146%2C097%20days%2C%20i.e.%20exactly%2020%2C871%20weeks%2C%20one%20can%20say%20that%20the%20Gregorian%20so%2Dcalled%20solar%20cycle%20lasts%20400%20years)
 of era” (<a href="#qoe" id="quadricentennialofera" class="tool"
-data-bs-toggle="tooltip" data-bs-title="quadricentennial of era">qoe</a>),
+data-bs-toggle="tooltip" data-bs-title="quadricentennial of era">Qoe</a>),
 “year of quadricentennial”
 (<a href="#yoq" id="yearofquadricentennial" class="tool"
 data-bs-toggle="tooltip"
-data-bs-title="year of quadricentennial">yoq</a>), and “day of
+data-bs-title="year of quadricentennial">yoQ</a>), and “day of
 quadricentennial”
 (<a href="#doq" id="dayofquadricentennial" class="tool"
-data-bs-toggle="tooltip" data-bs-title="day of quadricentennial">doq</a>).
+data-bs-toggle="tooltip" data-bs-title="day of quadricentennial">doQ</a>).
 
 <div id="equationgroup11" class="equationgroup">
 
 <span id="eq-doe2qoe">
-$$\text{qoe} = \left \lfloor \frac{\text{doe}-146096\times\href{https://en.wikipedia.org/wiki/Iverson_bracket#:~:text=is%20defined%20to%20take%20the%20value%201%20for%20the%20values%20of%20the%20variables%20for%20which%20the%20statement%20is%20true%2C%20and%20takes%20the%20value%200%20otherwise}{\[}\text{doe} \geq 0\href{https://en.wikipedia.org/wiki/Iverson_bracket#:~:text=is%20defined%20to%20take%20the%20value%201%20for%20the%20values%20of%20the%20variables%20for%20which%20the%20statement%20is%20true%2C%20and%20takes%20the%20value%200%20otherwise}{\]}}{146097} \right \rfloor \qquad(25)$$
+$$\text{Qoe} = \left \lfloor \frac{\text{doe}-146096\times\href{https://en.wikipedia.org/wiki/Iverson_bracket#:~:text=is%20defined%20to%20take%20the%20value%201%20for%20the%20values%20of%20the%20variables%20for%20which%20the%20statement%20is%20true%2C%20and%20takes%20the%20value%200%20otherwise}{\[}\text{doe} \geq 0\href{https://en.wikipedia.org/wiki/Iverson_bracket#:~:text=is%20defined%20to%20take%20the%20value%201%20for%20the%20values%20of%20the%20variables%20for%20which%20the%20statement%20is%20true%2C%20and%20takes%20the%20value%200%20otherwise}{\]}}{146097} \right \rfloor \qquad(25)$$
 </span>
 
 <span id="eq-doe2doq">
-doq = doe − qoe × 146097   (26)
+doQ = doe − Qoe × 146097   (26)
 </span>
 
 <span id="eq-doe2yoq">
-$$\text{yoq} = \Biggl \lfloor \frac{\text{doq} - \left\lfloor \dfrac{\text{doq}}{1460} \right\rfloor + \left\lfloor \dfrac{\text{doq}}{36524} \right\rfloor - \left\lfloor \dfrac{\text{doq}}{146096} \right\rfloor}{365} \Biggr \rfloor \qquad(27)$$
+$$\text{yoQ} = \Biggl \lfloor \frac{\text{doQ} - \left\lfloor \dfrac{\text{doQ}}{1460} \right\rfloor + \left\lfloor \dfrac{\text{doQ}}{36524} \right\rfloor - \left\lfloor \dfrac{\text{doQ}}{146096} \right\rfloor}{365} \Biggr \rfloor \qquad(27)$$
 </span>
 
 <span id="eq-yoe">
-yoe = yoq + qoe × 400   (28)
+yoe = yoQ + Qoe × 400   (28)
 </span>
 
 <span id="eq-doe2pid">
-$$\text{pid} = \text{doq} - \text{yoq} \times 365 - \left \lfloor \frac{\text{yoq}}{4} \right \rfloor + \left \lfloor \frac{\text{yoq}}{100} \right \rfloor \qquad(29)$$
+$$\text{pid} = \text{doQ} - \text{yoQ} \times 365 - \left \lfloor \frac{\text{yoQ}}{4} \right \rfloor + \left \lfloor \frac{\text{yoQ}}{100} \right \rfloor \qquad(29)$$
 </span>
 
 </div>
@@ -4414,7 +4528,8 @@ Dates generated by Equations
 the standard <a href="#yoe" class="tool" data-bs-toggle="tooltip"
 data-bs-title="year of era">yoe</a>+<a href="#pid" class="tool" data-bs-toggle="tooltip"
 data-bs-title="positive integer day of year">pid</a> format. Therefore,
-we can standardize Dec dates by converting them to
+we can standardize <a href="#dec" class="tool" data-bs-toggle="tooltip"
+data-bs-title="Dec measurement system">Đ</a> dates by converting them to
 <a href="#doe" class="tool" data-bs-toggle="tooltip"
 data-bs-title="days of era">doe</a> and then back to dates again. A
 [round-trip](https://en.wikipedia.org/wiki/Round-trip_format_conversion#:~:text=converting%20from%20any%20data%20representation%20and%20back%20again)
@@ -4432,117 +4547,127 @@ data-bs-title="positive integer day of year">pid</a> \<
 <a href="#eoy" class="tool" data-bs-toggle="tooltip"
 data-bs-title="end of year">eoy</a>.
 
-# Day of week (dow)
+# Day of week (doW)
 
 Even though Decalendar functions best with
 <a href="#x" class="tool" data-bs-toggle="tooltip"
-data-bs-title="groups of ten days">x</a>, Dec dates can display
+data-bs-title="groups of ten days">X</a>,
+<a href="#dec" class="tool" data-bs-toggle="tooltip"
+data-bs-title="Dec measurement system">Đ</a> dates can display
 <a href="#dow" class="tool" data-bs-toggle="tooltip"
-data-bs-title="days of week">dow</a> by expanding a
+data-bs-title="days of week">doW</a> by expanding a
 <a href="#pid" class="tool" data-bs-toggle="tooltip"
 data-bs-title="positive integer day of year">pid</a> into a “beginning
 of week” (<a href="#bow" id="beginningofweek" class="tool"
-data-bs-toggle="tooltip" data-bs-title="beginning of week">bow</a>) and
+data-bs-toggle="tooltip" data-bs-title="beginning of week">boW</a>) and
 a POSIX zero-based <a href="#dow" class="tool" data-bs-toggle="tooltip"
-data-bs-title="day of week">dow</a>. To calculate the
+data-bs-title="day of week">doW</a>. To calculate the
 <a href="#bow" class="tool" data-bs-toggle="tooltip"
-data-bs-title="beginning of week">bow</a>, we subtract the
+data-bs-title="beginning of week">boW</a>, we subtract the
 <a href="#dow" class="tool" data-bs-toggle="tooltip"
-data-bs-title="day of week">dow</a> from the
+data-bs-title="day of week">doW</a> from the
 <a href="#pid" class="tool" data-bs-toggle="tooltip"
 data-bs-title="positive integer day of year">pid</a>:
 <a href="#bow" class="tool" data-bs-toggle="tooltip"
-data-bs-title="beginning of week">bow</a> =
+data-bs-title="beginning of week">boW</a> =
 <a href="#pid" class="tool" data-bs-toggle="tooltip"
 data-bs-title="positive integer day of year">pid</a> −
 <a href="#dow" class="tool" data-bs-toggle="tooltip"
-data-bs-title="day of week">dow</a>. According to the current Zone
+data-bs-title="day of week">doW</a>. According to the current Zone
 <span class="color0">0</span>
 <span class="nowrap"><a href="#yoe" class="tool" data-bs-toggle="tooltip"
 data-bs-title="year of era">yoe</a>+<a href="#bow" class="tool" data-bs-toggle="tooltip"
-data-bs-title="beginning of week">bow</a>+<a href="#dow" class="tool" data-bs-toggle="tooltip"
-data-bs-title="day of week">dow</a></span> date,
+data-bs-title="beginning of week">boW</a>+<a href="#dow" class="tool" data-bs-toggle="tooltip"
+data-bs-title="day of week">doW</a></span> date,
 <span class="nowrap">${decYearColor()}<span class="mono">${dotw0sign}</span>${dotw0dotyPadColor()}+${dotwColor()}</span>,
 the most recent <a href="#dow" class="tool" data-bs-toggle="tooltip"
-data-bs-title="days of week">Dow</a> <span class="color0">0</span> was
-on <a href="#d" class="tool" data-bs-toggle="tooltip"
+data-bs-title="day of week">DoW</a> <span class="color0">0</span> was on
+<a href="#d" class="tool" data-bs-toggle="tooltip"
 data-bs-title="day">d</a>${dotw0dotyColor()} and today is
 <a href="#dow" class="tool" data-bs-toggle="tooltip"
-data-bs-title="days of week">Dow</a> ${dotwColor()}.
+data-bs-title="day of week">DoW</a> ${dotwColor()}.
 
 <div id="equationgroup12" class="equationgroup">
 
 <span id="eq-bow">
-$$\text{yoe} + \frac{\text{pid}}{\text{eoy}} = \text{yoe} + \frac{\text{bow + dow}}{\text{eoy}} \qquad(30)$$
+$$\text{yoe} + \frac{\text{pid}}{\text{eoy}} = \text{yoe} + \frac{\text{boW + doW}}{\text{eoy}} \qquad(30)$$
 </span>
 
 </div>
 
-A Dec <a href="#bow" class="tool" data-bs-toggle="tooltip"
-data-bs-title="beginning of week">bow</a> date can have a countup or a
+A <a href="#dec" class="tool" data-bs-toggle="tooltip"
+data-bs-title="Dec measurement system">Đ</a>
+<a href="#bow" class="tool" data-bs-toggle="tooltip"
+data-bs-title="beginning of week">boW</a> date can have a countup or a
 countdown <a href="#bow" class="tool" data-bs-toggle="tooltip"
-data-bs-title="beginning of week">bow</a>. The countdown equivalent of
+data-bs-title="beginning of week">boW</a>. The countdown equivalent of
 <span class="nowrap">${decYearColor()}<span class="mono">${dotw0sign}</span>${dotw0dotyPadColor()}+${dotwColor()}</span>
 is
 <span class="nowrap">${nextYearColor()}−${dotw0dotyNegColor}+${dotwColor()}</span>.
 Like <a href="#nid" class="tool" data-bs-toggle="tooltip"
 data-bs-title="negative integer day of year">nid</a>, countdown
 <a href="#bow" class="tool" data-bs-toggle="tooltip"
-data-bs-title="beginning of week">bow</a> can be useful. We can add up
+data-bs-title="beginning of week">boW</a> can be useful. We can add up
 to 52 weeks to any countdown
 <a href="#bow" class="tool" data-bs-toggle="tooltip"
-data-bs-title="beginning of week">bow</a> without having to take into
+data-bs-title="beginning of week">boW</a> without having to take into
 account the length of the year. The sum of 52 weeks and the last
 <a href="#bow" class="tool" data-bs-toggle="tooltip"
-data-bs-title="beginning of week">bow</a>+<a href="#dow" class="tool" data-bs-toggle="tooltip"
-data-bs-title="days of week">dow</a> of this year is 52 × 7 +
+data-bs-title="beginning of week">boW</a>+<a href="#dow" class="tool" data-bs-toggle="tooltip"
+data-bs-title="days of week">doW</a> of this year is 52 × 7 +
 ${decYearLastBowNegColor} + ${decYearLastDowColor()} =
 ${decYearLastBowSumColor} + ${decYearLastDowColor()}.
 
-Based on the calculation above, the Dec
+Based on the calculation above, the
+<a href="#dec" class="tool" data-bs-toggle="tooltip"
+data-bs-title="Dec measurement system">Đ</a>
 <a href="#bow" class="tool" data-bs-toggle="tooltip"
-data-bs-title="beginning of week">bow</a> date which is 52 weeks after
+data-bs-title="beginning of week">boW</a> date which is 52 weeks after
 <span class="nowrap">${nextYearColor()}−${decYearLastBowNegColor1}<span class="mono">+</span>${decYearLastDowColor()}</span>
 is
 <span class="nowrap">${nextYearColor()}<span class="mono">+</span>${decYearLastBowSumColor1}<span class="mono">+</span>${decYearLastDowColor()}</span>.
 When we see the same
 <a href="#dow" class="tool" data-bs-toggle="tooltip"
-data-bs-title="days of week">dow</a> in two dates, we know that their
+data-bs-title="day of week">doW</a> in two dates, we know that their
 difference is a multiple of 7. The
 <a href="#bow" class="tool" data-bs-toggle="tooltip"
-data-bs-title="beginning of week">bow</a> can be used to identify a
+data-bs-title="beginning of week">boW</a> can be used to identify a
 <a href="#woy" class="tool" data-bs-toggle="tooltip"
-data-bs-title="week of year">woy</a> in phrases like “the week of
+data-bs-title="week of year">Woy</a> in phrases like “the week of
 <a href="#d" class="tool" data-bs-toggle="tooltip"
 data-bs-title="day">d</a>${dotw0dotyPadColor()}” or “the week that
 begins on <a href="#d" class="tool" data-bs-toggle="tooltip"
 data-bs-title="day">d</a>${dotw0dotyPadColor()}”. Years with the same
 <a href="#boy" class="tool" data-bs-toggle="tooltip"
 data-bs-title="beginning of year">boy</a><a href="#dow" class="tool" data-bs-toggle="tooltip"
-data-bs-title="day of week">dow</a> also have matching
+data-bs-title="day of week">doW</a> also have matching
 <a href="#bow" class="tool" data-bs-toggle="tooltip"
-data-bs-title="beginnings of week">bow</a>.
+data-bs-title="beginnings of week">boW</a>.
 
 The <a href="#boy" class="tool" data-bs-toggle="tooltip"
 data-bs-title="beginning of year">boy</a><a href="#dow" class="tool" data-bs-toggle="tooltip"
-data-bs-title="day of week">dow</a> is the
+data-bs-title="day of week">doW</a> is the
 <a href="#dow" class="tool" data-bs-toggle="tooltip"
-data-bs-title="day of week">dow</a> of the first day of the Dec year. To
-obtain the current <a href="#woy" class="tool" data-bs-toggle="tooltip"
-data-bs-title="week of year">woy</a>, we sum the
+data-bs-title="day of week">doW</a> of the first day of the
+<a href="#dec" class="tool" data-bs-toggle="tooltip"
+data-bs-title="Dec measurement system">Đ</a> year. To obtain the current
+<a href="#woy" class="tool" data-bs-toggle="tooltip"
+data-bs-title="week of year">Woy</a>, we sum the
 <a href="#boy" class="tool" data-bs-toggle="tooltip"
 data-bs-title="beginning of year">boy</a><a href="#dow" class="tool" data-bs-toggle="tooltip"
-data-bs-title="day of week">dow</a> with the
+data-bs-title="day of week">doW</a> with the
 <a href="#bow" class="tool" data-bs-toggle="tooltip"
-data-bs-title="beginning of week">bow</a> then divide by 7 as in
+data-bs-title="beginning of week">boW</a> then divide by 7 as in
 <a href="#eq-woy" class="quarto-xref">Equation 31</a>: ${woyColor()} =
-(${doty0dotwColor} + ${dotw0dotyPadColor()}) ÷ 7. Like the
+(${doty0dotwColor} + ${dotw0dotyPadColor()}) / 7. Like the
 <a href="#eoy" class="tool" data-bs-toggle="tooltip"
 data-bs-title="end of year">eoy</a>, the
 <a href="#boy" class="tool" data-bs-toggle="tooltip"
 data-bs-title="beginning of year">boy</a><a href="#dow" class="tool" data-bs-toggle="tooltip"
-data-bs-title="day of week">dow</a> is omitted from Dec dates, because
-we can specify dates without it and derive it from the
+data-bs-title="day of week">doW</a> is omitted from
+<a href="#dec" class="tool" data-bs-toggle="tooltip"
+data-bs-title="Dec measurement system">Đ</a> dates, because we can
+specify dates without it and derive it from the
 <a href="#yoe" class="tool" data-bs-toggle="tooltip"
 data-bs-title="year of era">yoe</a>. The result of turning a
 <a href="#yoe" class="tool" data-bs-toggle="tooltip"
@@ -4550,87 +4675,90 @@ data-bs-title="year of era">yoe</a> first into a
 <a href="#doe" class="tool" data-bs-toggle="tooltip"
 data-bs-title="day of era">doe</a> and then into a
 <a href="#dow" class="tool" data-bs-toggle="tooltip"
-data-bs-title="day of week">dow</a> is a
+data-bs-title="day of week">doW</a> is a
 <a href="#boy" class="tool" data-bs-toggle="tooltip"
 data-bs-title="beginning of year">boy</a><a href="#dow" class="tool" data-bs-toggle="tooltip"
-data-bs-title="day of week">dow</a>.
+data-bs-title="day of week">doW</a>.
 
 <div id="equationgroup13" class="equationgroup">
 
 <span id="eq-woy">
-$$\text{woy} = \dfrac{\text{bow}+\text{boydow}}{7} \qquad(31)$$
+$$\text{Woy} = \dfrac{\text{boW}+\text{boydoW}}{7} \qquad(31)$$
 </span>
 
 </div>
 
 We can also convert a
 <a href="#bow" class="tool" data-bs-toggle="tooltip"
-data-bs-title="beginning of week">bow</a> into a
+data-bs-title="beginning of week">boW</a> into a
 <a href="#boy" class="tool" data-bs-toggle="tooltip"
 data-bs-title="beginning of year">boy</a><a href="#dow" class="tool" data-bs-toggle="tooltip"
-data-bs-title="day of week">dow</a> using
+data-bs-title="day of week">doW</a> using
 <a href="#eq-boydow" class="quarto-xref">Equation 32</a>. If
 <a href="#dow" class="tool" data-bs-toggle="tooltip"
-data-bs-title="days of week">dow</a> were like
+data-bs-title="days of week">doW</a> were like
 <a href="#doy" class="tool" data-bs-toggle="tooltip"
 data-bs-title="days of year">doy</a> and reset at every
 <a href="#boy" class="tool" data-bs-toggle="tooltip"
 data-bs-title="beginning of year">boy</a>, we would not need the
 <a href="#boy" class="tool" data-bs-toggle="tooltip"
 data-bs-title="beginning of year">boy</a><a href="#dow" class="tool" data-bs-toggle="tooltip"
-data-bs-title="day of week">dow</a> because it would always be zero and
+data-bs-title="day of week">doW</a> because it would always be zero and
 conversion between <a href="#woy" class="tool" data-bs-toggle="tooltip"
-data-bs-title="week of year">woy</a> and
+data-bs-title="week of year">Woy</a> and
 <a href="#bow" class="tool" data-bs-toggle="tooltip"
-data-bs-title="beginning of week">bow</a> dates would be
+data-bs-title="beginning of week">boW</a> dates would be
 straightforward, but the reality is that the
 <a href="#boy" class="tool" data-bs-toggle="tooltip"
 data-bs-title="beginning of year">boy</a><a href="#dow" class="tool" data-bs-toggle="tooltip"
-data-bs-title="day of week">dow</a> can be any integer from zero to six
+data-bs-title="day of week">doW</a> can be any integer from zero to six
 and is required to convert between
 <a href="#woy" class="tool" data-bs-toggle="tooltip"
-data-bs-title="week of year">woy</a> and
+data-bs-title="week of year">Woy</a> and
 <a href="#bow" class="tool" data-bs-toggle="tooltip"
-data-bs-title="beginning of week">bow</a> dates.
+data-bs-title="beginning of week">boW</a> dates.
 
 <div id="equationgroup14" class="equationgroup">
 
 <span id="eq-boydow">
-$$\text{boydow} = (7 - \text{bow}\href{https://en.wikipedia.org/wiki/Modulo#:~:text=returns%20the%20remainder%20or%20signed%20remainder%20of%20a%20division}{\mathbin{-\mkern-3.5mu\raise{0.073em}{\scriptstyle\lfloor}}}7)\href{https://en.wikipedia.org/wiki/Modulo#:~:text=returns%20the%20remainder%20or%20signed%20remainder%20of%20a%20division}{\mathbin{-\mkern-3.5mu\raise{0.073em}{\scriptstyle\lfloor}}}7 \qquad(32)$$
+$$\text{boydoW} = (7 - \text{boW}\href{https://en.wikipedia.org/wiki/Modulo#:~:text=returns%20the%20remainder%20or%20signed%20remainder%20of%20a%20division}{\mathbin{-\mkern-3.5mu\raise{0.073em}{\scriptstyle\lfloor}}}7)\href{https://en.wikipedia.org/wiki/Modulo#:~:text=returns%20the%20remainder%20or%20signed%20remainder%20of%20a%20division}{\mathbin{-\mkern-3.5mu\raise{0.073em}{\scriptstyle\lfloor}}}7 \qquad(32)$$
 </span>
 
 </div>
 
 By rearranging <a href="#eq-woy" class="quarto-xref">Equation 31</a>, we
 can see that <a href="#bow" class="tool" data-bs-toggle="tooltip"
-data-bs-title="beginnings of week">bow</a> should expand to
+data-bs-title="beginnings of week">boW</a> should expand to
 <span class="nowrap">7×<a href="#woy" class="tool" data-bs-toggle="tooltip"
-data-bs-title="week of year">woy</a>−<a href="#boy" class="tool" data-bs-toggle="tooltip"
+data-bs-title="week of year">Woy</a>−<a href="#boy" class="tool" data-bs-toggle="tooltip"
 data-bs-title="beginning of year">boy</a><a href="#dow" class="tool" data-bs-toggle="tooltip"
-data-bs-title="day of week">dow</a></span>, but
+data-bs-title="day of week">doW</a></span>, but
 <a href="#bow" class="tool" data-bs-toggle="tooltip"
-data-bs-title="beginnings of week">bow</a> and
+data-bs-title="beginnings of week">boW</a> and
 <a href="#woy" class="tool" data-bs-toggle="tooltip"
-data-bs-title="weeks of year">woy</a> are interchangeable in Dec dates
-as if they were equivalent:
-<a href="#bow" class="tool" data-bs-toggle="tooltip"
-data-bs-title="beginning of week">bow</a> =
+data-bs-title="weeks of year">Woy</a> are interchangeable in
+<a href="#dec" class="tool" data-bs-toggle="tooltip"
+data-bs-title="Dec measurement system">Đ</a> dates as if they were
+equivalent: <a href="#bow" class="tool" data-bs-toggle="tooltip"
+data-bs-title="beginning of week">boW</a> =
 <span class="nowrap"><s>7×</s><a href="#woy" class="tool" data-bs-toggle="tooltip"
-data-bs-title="week of year">woy</a><s>−<a href="#boy" class="tool" data-bs-toggle="tooltip"
+data-bs-title="week of year">Woy</a><s>−<a href="#boy" class="tool" data-bs-toggle="tooltip"
 data-bs-title="beginning of year">boy</a><a href="#dow" class="tool" data-bs-toggle="tooltip"
-data-bs-title="day of week">dow</a></s></span>. To make sure that we can
+data-bs-title="day of week">doW</a></s></span>. To make sure that we can
 tell <a href="#bow" class="tool" data-bs-toggle="tooltip"
-data-bs-title="beginnings of week">bow</a> and
+data-bs-title="beginnings of week">boW</a> and
 <a href="#woy" class="tool" data-bs-toggle="tooltip"
-data-bs-title="weeks of year">woy</a> dates apart, Dec pads the left
-sides of <a href="#woy" class="tool" data-bs-toggle="tooltip"
-data-bs-title="weeks of year">woy</a> and
+data-bs-title="weeks of year">Woy</a> dates apart,
+<a href="#dec" class="tool" data-bs-toggle="tooltip"
+data-bs-title="Dec measurement system">Đ</a> pads the left sides of
+<a href="#woy" class="tool" data-bs-toggle="tooltip"
+data-bs-title="weeks of year">Woy</a> and
 <a href="#bow" class="tool" data-bs-toggle="tooltip"
-data-bs-title="beginnings of week">bow</a> in dates with zeros up to two
+data-bs-title="beginnings of week">boW</a> in dates with zeros up to two
 digits for <a href="#woy" class="tool" data-bs-toggle="tooltip"
-data-bs-title="weeks of year">woy</a> and up to three digits for
+data-bs-title="weeks of year">Woy</a> and up to three digits for
 <a href="#bow" class="tool" data-bs-toggle="tooltip"
-data-bs-title="beginnings of week">bow</a>.
+data-bs-title="beginnings of week">boW</a>.
 
 <table style="width:100%;">
 <colgroup>
@@ -4668,7 +4796,7 @@ data-bs-title="beginnings of week">bow</a>.
 
 <a href="#tbl-dice" class="quarto-xref">Table 7</a> above displays how
 any <a href="#dow" class="tool" data-bs-toggle="tooltip"
-data-bs-title="day of week">dow</a> can be expressed as a half
+data-bs-title="day of week">doW</a> can be expressed as a half
 [domino](https://en.wikipedia.org/wiki/Dominoes#:~:text=a%20rectangular%20tile%2C%20usually%20with%20a%20line%20dividing%20its%20face%20into%20two%20square%20ends)
 in
 [septenary](https://en.wikipedia.org/wiki/List_of_numeral_systems#Standard_positional_numeral_systems:~:text=Septimal%2C-,septenary,-8)
@@ -4676,7 +4804,7 @@ in
 data-bs-title="septenary">base7</span>). Likewise,
 <a href="#tbl-woy" class="quarto-xref">Table 8</a> below shows the first
 and last eleven <a href="#woy" class="tool" data-bs-toggle="tooltip"
-data-bs-title="week of year">woy</a> as <span class="tool"
+data-bs-title="weeks of year">Woy</a> as <span class="tool"
 data-bs-toggle="tooltip" data-bs-title="base10">b10</span> integers:
 ${decYearColor()}<span class="mono">+</span>${woyPadColor()}<span class="mono">+</span>${dotwColor()},
 quadraquinquagesimal (<span class="tool" data-bs-toggle="tooltip"
@@ -4694,10 +4822,7 @@ and
 [tridecimal](https://en.wikipedia.org/wiki/List_of_numeral_systems#Standard_positional_numeral_systems:~:text=Tredecimal%2C-,tridecimal,-%5B40%5D)
 (<span class="tool" data-bs-toggle="tooltip"
 data-bs-title="tridecimal">base13</span>) [zodiac
-signs](https://en.wikipedia.org/wiki/Astrological_sign) (with
-[Ophiuchus](https://en.wikipedia.org/wiki/Ophiuchus_(astrology)) as the
-thirteenth
-sign)%20long%2C%20that%20were%20used%20by%20mathematicians%20for%20calculation%20in%20ancient%20East%20Asia):
+signs](https://en.wikipedia.org/wiki/Astrological_sign):
 ${decYearColor()}<span class="playingcardsuit">${woySuitColor}</span><span class="zodiacsign">${woySignColor}</span><span class="halfdomino">${dotwDiceColor()}</span>.
 
 <div class="d-block d-xl-none">
@@ -4756,25 +4881,25 @@ data-bs-title="tridecimal">b13</span></th>
 <td>5</td>
 <td><span class="bigcard">🂦</span></td>
 <td>♤</td>
-<td><span class="bigsign">𝍮</span></td>
+<td><span class="bigsign">♍︎</span></td>
 </tr>
 <tr>
 <td>6</td>
 <td><span class="bigcard">🂧</span></td>
 <td>♤</td>
-<td><span class="bigsign">𝍯</span></td>
+<td><span class="bigsign">♎︎</span></td>
 </tr>
 <tr>
 <td>7</td>
 <td><span class="bigcard">🂨</span></td>
 <td>♤</td>
-<td><span class="bigsign">𝍰</span></td>
+<td><span class="bigsign">♏︎</span></td>
 </tr>
 <tr>
 <td>8</td>
 <td><span class="bigcard">🂩</span></td>
 <td>♤</td>
-<td><span class="bigsign">𝍱</span></td>
+<td><span class="bigsign">♐︎</span></td>
 </tr>
 <tr>
 <td>9</td>
@@ -4804,25 +4929,25 @@ data-bs-title="tridecimal">b13</span></th>
 <td>44</td>
 <td><span class="bigcard">🃖</span></td>
 <td>♧</td>
-<td><span class="bigsign">𝍮</span></td>
+<td><span class="bigsign">♍︎</span></td>
 </tr>
 <tr>
 <td>45</td>
 <td><span class="bigcard">🃗</span></td>
 <td>♧</td>
-<td><span class="bigsign">𝍯</span></td>
+<td><span class="bigsign">♎︎</span></td>
 </tr>
 <tr>
 <td>46</td>
 <td><span class="bigcard">🃘</span></td>
 <td>♧</td>
-<td><span class="bigsign">𝍰</span></td>
+<td><span class="bigsign">♏︎</span></td>
 </tr>
 <tr>
 <td>47</td>
 <td><span class="bigcard">🃙</span></td>
 <td>♧</td>
-<td><span class="bigsign">𝍱</span></td>
+<td><span class="bigsign">♐︎</span></td>
 </tr>
 <tr>
 <td>48</td>
@@ -4917,7 +5042,7 @@ data-bs-title="tridecimal">b13</span></th>
 <td>44</td>
 <td><span class="bigcard">🃖</span></td>
 <td>♧</td>
-<td><span class="bigsign">𝍮</span></td>
+<td><span class="bigsign">♍︎</span></td>
 </tr>
 <tr>
 <td>2</td>
@@ -4927,7 +5052,7 @@ data-bs-title="tridecimal">b13</span></th>
 <td>45</td>
 <td><span class="bigcard">🃗</span></td>
 <td>♧</td>
-<td><span class="bigsign">𝍯</span></td>
+<td><span class="bigsign">♎︎</span></td>
 </tr>
 <tr>
 <td>3</td>
@@ -4937,7 +5062,7 @@ data-bs-title="tridecimal">b13</span></th>
 <td>46</td>
 <td><span class="bigcard">🃘</span></td>
 <td>♧</td>
-<td><span class="bigsign">𝍰</span></td>
+<td><span class="bigsign">♏︎</span></td>
 </tr>
 <tr>
 <td>4</td>
@@ -4947,13 +5072,13 @@ data-bs-title="tridecimal">b13</span></th>
 <td>47</td>
 <td><span class="bigcard">🃙</span></td>
 <td>♧</td>
-<td><span class="bigsign">𝍱</span></td>
+<td><span class="bigsign">♐︎</span></td>
 </tr>
 <tr>
 <td>5</td>
 <td><span class="bigcard">🂦</span></td>
 <td>♤</td>
-<td><span class="bigsign">𝍮</span></td>
+<td><span class="bigsign">♍︎</span></td>
 <td>48</td>
 <td><span class="bigcard">🃚</span></td>
 <td>♧</td>
@@ -4963,7 +5088,7 @@ data-bs-title="tridecimal">b13</span></th>
 <td>6</td>
 <td><span class="bigcard">🂧</span></td>
 <td>♤</td>
-<td><span class="bigsign">𝍯</span></td>
+<td><span class="bigsign">♎︎</span></td>
 <td>49</td>
 <td><span class="bigcard">🃛</span></td>
 <td>♧</td>
@@ -4973,7 +5098,7 @@ data-bs-title="tridecimal">b13</span></th>
 <td>7</td>
 <td><span class="bigcard">🂨</span></td>
 <td>♤</td>
-<td><span class="bigsign">𝍰</span></td>
+<td><span class="bigsign">♏︎</span></td>
 <td>50</td>
 <td><span class="bigcard">🃝</span></td>
 <td>♧</td>
@@ -4983,7 +5108,7 @@ data-bs-title="tridecimal">b13</span></th>
 <td>8</td>
 <td><span class="bigcard">🂩</span></td>
 <td>♤</td>
-<td><span class="bigsign">𝍱</span></td>
+<td><span class="bigsign">♐︎</span></td>
 <td>51</td>
 <td><span class="bigcard">🃞</span></td>
 <td>♧</td>
@@ -5014,12 +5139,14 @@ data-bs-title="tridecimal">b13</span></th>
 
 </div>
 
+## Playing card suit
+
 With the exception of Weeks 52 and 53, <span class="tool"
 data-bs-toggle="tooltip"
 data-bs-title="quadraquinquagesimal">base54</span> (<span class="tool"
 data-bs-toggle="tooltip" data-bs-title="base54">b54</span>) and mixed
 radix <a href="#woy" class="tool" data-bs-toggle="tooltip"
-data-bs-title="week of year">woy</a> have the same <span class="tool"
+data-bs-title="weeks of year">Woy</a> have the same <span class="tool"
 data-bs-toggle="tooltip" data-bs-title="quinary">base5</span>
 (<span class="tool" data-bs-toggle="tooltip"
 data-bs-title="quinary">b5</span>) playing card suit, <span class="tool"
@@ -5027,7 +5154,7 @@ data-bs-toggle="tooltip" data-bs-title="base54">b54</span> [playing card
 ranks](https://en.wikipedia.org/wiki/Standard_52-card_deck#Composition:~:text=A%20standard%2052%2Dcard%20French%2Dsuited%20deck%20comprises%2013%20ranks)
 are represented in mixed radix
 <a href="#woy" class="tool" data-bs-toggle="tooltip"
-data-bs-title="week of year">woy</a> by <span class="tool"
+data-bs-title="weeks of year">Woy</a> by <span class="tool"
 data-bs-toggle="tooltip" data-bs-title="tridecimal">base13</span>
 (<span class="tool" data-bs-toggle="tooltip"
 data-bs-title="tridecimal">b13</span>) zodiac signs: ♔ = ⛎︎, and
@@ -5066,26 +5193,26 @@ shown by <a href="#tbl-suit" class="quarto-xref">Table 9</a> below.
 
 To create a mixed radix
 <a href="#woy" class="tool" data-bs-toggle="tooltip"
-data-bs-title="week of year">woy</a> and
+data-bs-title="week of year">Woy</a> and
 <a href="#dow" class="tool" data-bs-toggle="tooltip"
-data-bs-title="day of week">dow</a>, we expand a
+data-bs-title="day of week">doW</a>, we expand a
 <a href="#pid" class="tool" data-bs-toggle="tooltip"
 data-bs-title="positive integer day of year">pid</a> into a
 <span class="nowrap">7×<a href="#woy" class="tool" data-bs-toggle="tooltip"
-data-bs-title="week of year">woy</a>−<a href="#boy" class="tool" data-bs-toggle="tooltip"
+data-bs-title="week of year">Woy</a>−<a href="#boy" class="tool" data-bs-toggle="tooltip"
 data-bs-title="beginning of year">boy</a><a href="#dow" class="tool" data-bs-toggle="tooltip"
-data-bs-title="day of week">dow</a>+<a href="#dow" class="tool" data-bs-toggle="tooltip"
-data-bs-title="day of week">dow</a></span>, discard everything except
+data-bs-title="day of week">doW</a>+<a href="#dow" class="tool" data-bs-toggle="tooltip"
+data-bs-title="day of week">doW</a></span>, discard everything except
 <a href="#woy" class="tool" data-bs-toggle="tooltip"
-data-bs-title="week of year">woy</a>+<a href="#dow" class="tool" data-bs-toggle="tooltip"
-data-bs-title="day of week">dow</a>, convert the
+data-bs-title="week of year">Woy</a>+<a href="#dow" class="tool" data-bs-toggle="tooltip"
+data-bs-title="day of week">doW</a>, convert the
 <a href="#dow" class="tool" data-bs-toggle="tooltip"
-data-bs-title="day of week">dow</a> to <span class="tool"
+data-bs-title="day of week">doW</a> to <span class="tool"
 data-bs-toggle="tooltip" data-bs-title="septenary">base7</span>
 (<span class="tool" data-bs-toggle="tooltip"
 data-bs-title="base7">b7</span>), and split the
 <a href="#woy" class="tool" data-bs-toggle="tooltip"
-data-bs-title="week of year">woy</a> into a <span class="tool"
+data-bs-title="week of year">Woy</a> into a <span class="tool"
 data-bs-toggle="tooltip" data-bs-title="quinary">b5</span> suit and a
 <span class="tool" data-bs-toggle="tooltip"
 data-bs-title="tridecimal">b13</span> sign. The result is similar to a
@@ -5093,7 +5220,7 @@ data-bs-title="tridecimal">b13</span> sign. The result is similar to a
 data-bs-title="positive integer day of year">pid</a> in that the first
 of its three digits represents a season, its second digit tallies weeks
 instead of <a href="#x" class="tool" data-bs-toggle="tooltip"
-data-bs-title="groups of ten days">x</a>, and its final digit counts
+data-bs-title="groups of ten days">X</a>, and its final digit counts
 days.
 
 Decolors can help us understand unfamiliar date formats and [numeral
@@ -5102,51 +5229,53 @@ Equivalent <span class="tool" data-bs-toggle="tooltip"
 data-bs-title="base10">b10</span> and <span class="tool"
 data-bs-toggle="tooltip" data-bs-title="base54">b54</span>
 <a href="#woy" class="tool" data-bs-toggle="tooltip"
-data-bs-title="week of year">woy</a> have the same Decolor. To assign a
+data-bs-title="weeks of year">Woy</a> have the same Decolor. To assign a
 Decolor to a <a href="#woy" class="tool" data-bs-toggle="tooltip"
-data-bs-title="week of year">woy</a>, we need the
+data-bs-title="week of year">Woy</a>, we need the
 <a href="#boy" class="tool" data-bs-toggle="tooltip"
 data-bs-title="beginning of year">boy</a><a href="#dow" class="tool" data-bs-toggle="tooltip"
-data-bs-title="day of week">dow</a>. When the
+data-bs-title="day of week">doW</a>. When the
 <a href="#boy" class="tool" data-bs-toggle="tooltip"
 data-bs-title="beginning of year">boy</a><a href="#dow" class="tool" data-bs-toggle="tooltip"
-data-bs-title="day of week">dow</a> is unknown and cannot be obtained,
+data-bs-title="day of week">doW</a> is unknown and cannot be obtained,
 it is best to forgo Decolor labeling entirely, as in
 <a href="#tbl-woy" class="quarto-xref">Table 8</a> above, instead of
 randomly choosing 1 of the 7 possible Decolors.
 
-# Day of month (dom)
+# Day of month (do🝱)
 
-Dec year+day dates can be expanded to display the “beginning of month”
+<a href="#dec" class="tool" data-bs-toggle="tooltip"
+data-bs-title="Dec measurement system">Đ</a> year+day dates can be
+expanded to display the “beginning of month”
 (<a href="#bom" id="beginningofmonth" class="tool"
-data-bs-toggle="tooltip" data-bs-title="beginning of month">bom</a>) and
+data-bs-toggle="tooltip" data-bs-title="beginning of month">bo🝱</a>) and
 “[International Organization for
 Standardization](https://en.wikipedia.org/wiki/International_Organization_for_Standardization#:~:text=an%20independent%2C%20non%2Dgovernmental%2C%20international%20standard%20development%20organization)”
 (<a href="#iso" id="internationalorganizationforstandardization"
 class="tool" data-bs-toggle="tooltip"
 data-bs-title="International Organization for Standardization">ISO</a>)
 <a href="#dom" class="tool" data-bs-toggle="tooltip"
-data-bs-title="day of month">dom</a>. We can think of the
+data-bs-title="day of month">do🝱</a>. We can think of the
 <a href="#bom" class="tool" data-bs-toggle="tooltip"
-data-bs-title="beginning of month">bom</a> as
+data-bs-title="beginning of month">bo🝱</a> as
 <a href="#dom" class="tool" data-bs-toggle="tooltip"
-data-bs-title="days of month">Dom</a> 0 even though no such
+data-bs-title="day of month">Do🝱</a> 0 even though no such
 <a href="#iso" class="tool" data-bs-toggle="tooltip"
 data-bs-title="International Organization for Standardization">ISO</a>
 <a href="#dom" class="tool" data-bs-toggle="tooltip"
-data-bs-title="days of month">dom</a> exists. The
+data-bs-title="day of month">do🝱</a> exists. The
 <a href="#bom" class="tool" data-bs-toggle="tooltip"
-data-bs-title="beginning of month">bom</a> is the day before the first
+data-bs-title="beginning of month">bo🝱</a> is the day before the first
 <a href="#dom" class="tool" data-bs-toggle="tooltip"
-data-bs-title="days of month">dom</a> because
+data-bs-title="day of month">do🝱</a> because
 <a href="#iso" class="tool" data-bs-toggle="tooltip"
 data-bs-title="International Organization for Standardization">ISO</a>
 <a href="#dom" class="tool" data-bs-toggle="tooltip"
-data-bs-title="days of month">dom</a> are one-based. To obtain a
+data-bs-title="days of month">do🝱</a> are one-based. To obtain a
 <a href="#bom" class="tool" data-bs-toggle="tooltip"
-data-bs-title="beginning of month">bom</a>, we can subtract a
+data-bs-title="beginning of month">bo🝱</a>, we can subtract a
 <a href="#dom" class="tool" data-bs-toggle="tooltip"
-data-bs-title="day of month">dom</a> from a
+data-bs-title="day of month">do🝱</a> from a
 <a href="#pid" class="tool" data-bs-toggle="tooltip"
 data-bs-title="positive integer day of year">pid</a>:
 ${monthNumberColor} = ${dotyInputColor7} − ${dayofmonthColor()}.
@@ -5163,14 +5292,16 @@ Inputs.bind(Inputs.range([-365 - leapInput, -1], {step: 1, label: "Day of year"}
 <div id="equationgroup15" class="equationgroup">
 
 <span id="eq-bom">
-bom = pid − dom   (33)
+bo🝱 = pid − do🝱   (33)
 </span>
 
 </div>
 
+# Month of year (🝱oy)
+
 We can find every possible
 <a href="#bom" class="tool" data-bs-toggle="tooltip"
-data-bs-title="beginning of month">bom</a> by counting index☝️and
+data-bs-title="beginning of month">bo🝱</a> by counting index☝️and
 ring💍fingers as 30 <a href="#d" class="tool" data-bs-toggle="tooltip"
 data-bs-title="days">d</a> and other fingers as 31
 <a href="#d" class="tool" data-bs-toggle="tooltip"
@@ -5179,20 +5310,14 @@ positive <a href="#utc" class="tool" data-bs-toggle="tooltip"
 data-bs-title="Coordinated Universal Time">UTC</a> offsets, we start
 counting from -1, which is the
 <a href="#doy" class="tool" data-bs-toggle="tooltip"
-data-bs-title="days of year">doy</a> that precedes the first “month of
+data-bs-title="day of year">doy</a> that precedes the first “month of
 year”
 (<a href="#moy" id="monthofyear" class="tool" data-bs-toggle="tooltip"
-data-bs-title="month of year">moy</a>):
+data-bs-title="month of year">🝱oy</a>):
 <a href="#moy" class="tool" data-bs-toggle="tooltip"
-data-bs-title="month of year">Moy</a> <span class="color0">0</span>.
-Starting the year in March restores the meaning of the last four month
-names: September, from the Latin *septem* (seven), is the seventh month,
-<a href="#moy" class="tool" data-bs-toggle="tooltip"
-data-bs-title="month of year">Moy</a> 6, and December, from *decem*
-(ten), is the tenth,
-<a href="#moy" class="tool" data-bs-toggle="tooltip"
-data-bs-title="month of year">Moy</a> 9. To cover 12 months with only 10
-fingers, the first and last finger each represent 2 months.
+data-bs-title="month of year">🝱oy</a> <span class="color0">0</span>. To
+cover twelve months with only ten fingers, the first and last finger
+each represent two months.
 
 <div class="hand">
 
@@ -5217,9 +5342,9 @@ tables,
 or [mental
 calculations](https://en.wikipedia.org/wiki/Mental_calculation#:~:text=arithmetical%20calculations%20made%20by%20the%20mind%2C%20within%20the%20brain%2C%20with%20no%20help%20from%20any%20supplies)
 to use <a href="#baekil" class="tool" data-bs-toggle="tooltip"
-data-bs-title="groups of one hundred days">ﾲ</a> or
+data-bs-title="groups of one hundred days">C</a> or
 <a href="#x" class="tool" data-bs-toggle="tooltip"
-data-bs-title="groups of ten days">x</a>, because all of the required
+data-bs-title="groups of ten days">X</a>, because all of the required
 information is plainly visible in the
 <a href="#pid" class="tool" data-bs-toggle="tooltip"
 data-bs-title="positive integer day of year">pid</a>.
@@ -5229,7 +5354,7 @@ data-bs-title="positive integer day of year">pid</a> to or from an
 <a href="#iso" class="tool" data-bs-toggle="tooltip"
 data-bs-title="International Organization for Standardization">ISO</a>
 month and <a href="#dom" class="tool" data-bs-toggle="tooltip"
-data-bs-title="day of month">dom</a>, we can use parts of the <a
+data-bs-title="day of month">do🝱</a>, we can use parts of the <a
 href="https://howardhinnant.github.io/date_algorithms.html#civil_from_days"
 class="mono under"><code>civil_from_days</code></a> and <a
 href="https://howardhinnant.github.io/date_algorithms.html#days_from_civil"
@@ -5238,19 +5363,19 @@ class="mono under"><code>days_from_civil</code></a> algorithms (Hinnant
 data-bs-title="International Organization for Standardization">ISO</a>
 months are one-based and
 <a href="#moy" class="tool" data-bs-toggle="tooltip"
-data-bs-title="months of year">moy</a> are zero-based.
+data-bs-title="months of year">🝱oy</a> are zero-based.
 <a href="#iso" class="tool" data-bs-toggle="tooltip"
 data-bs-title="International Organization for Standardization">ISO</a>
 Month 1 is <a href="#moy" class="tool" data-bs-toggle="tooltip"
-data-bs-title="month of year">Moy</a>
+data-bs-title="month of year">🝱oy</a>
 <span class="color306by365">10</span> and
 <a href="#moy" class="tool" data-bs-toggle="tooltip"
-data-bs-title="month of year">Moy</a> <span class="color0">0</span> is
+data-bs-title="month of year">🝱oy</a> <span class="color0">0</span> is
 <a href="#iso" class="tool" data-bs-toggle="tooltip"
 data-bs-title="International Organization for Standardization">ISO</a>
 Month 3. We can obtain a
 <a href="#moy" class="tool" data-bs-toggle="tooltip"
-data-bs-title="month of year">moy</a> by plugging a
+data-bs-title="month of year">🝱oy</a> by plugging a
 <a href="#pid" class="tool" data-bs-toggle="tooltip"
 data-bs-title="positive integer day of year">pid</a> into
 <a href="#eq-pid2moy" class="quarto-xref">Equation 34</a> or an
@@ -5261,23 +5386,23 @@ month into <a href="#eq-month2moy" class="quarto-xref">Equation 35</a>.
 <div id="equationgroup16" class="equationgroup">
 
 <span id="eq-pid2moy">
-$$\text{moy} = \left\lfloor\dfrac{\text{pid} \times 5 + 2}{153}\right\rfloor \qquad(34)$$
+$$\text{🝱oy} = \left\lfloor\dfrac{\text{pid} \times 5 + 2}{153}\right\rfloor \qquad(34)$$
 </span>
 
 <span id="eq-month2moy">
-$$\text{moy} = (\text{isomonth} + 9) \href{https://en.wikipedia.org/wiki/Modulo#:~:text=returns%20the%20remainder%20or%20signed%20remainder%20of%20a%20division}{\mathbin{-\mkern-3.5mu\raise{0.073em}{\scriptstyle\lfloor}}} 12 \qquad(35)$$
+$$\text{🝱oy} = (\text{isomonth} + 9) \href{https://en.wikipedia.org/wiki/Modulo#:~:text=returns%20the%20remainder%20or%20signed%20remainder%20of%20a%20division}{\mathbin{-\mkern-3.5mu\raise{0.073em}{\scriptstyle\lfloor}}} 12 \qquad(35)$$
 </span>
 
 <span id="eq-moy2month">
-$$\text{isomonth} = (\text{moy} + 2) \href{https://en.wikipedia.org/wiki/Modulo#:~:text=returns%20the%20remainder%20or%20signed%20remainder%20of%20a%20division}{\mathbin{-\mkern-3.5mu\raise{0.073em}{\scriptstyle\lfloor}}} 12 + 1 \qquad(36)$$
+$$\text{isomonth} = (\text{🝱oy} + 2) \href{https://en.wikipedia.org/wiki/Modulo#:~:text=returns%20the%20remainder%20or%20signed%20remainder%20of%20a%20division}{\mathbin{-\mkern-3.5mu\raise{0.073em}{\scriptstyle\lfloor}}} 12 + 1 \qquad(36)$$
 </span>
 
 <span id="eq-moy2bom">
-$$\text{bom} = \left\lfloor\dfrac{\text{moy} \times 153 + 2}{5}\right\rfloor - \href{https://en.wikipedia.org/wiki/Iverson_bracket#:~:text=is%20defined%20to%20take%20the%20value%201%20for%20the%20values%20of%20the%20variables%20for%20which%20the%20statement%20is%20true%2C%20and%20takes%20the%20value%200%20otherwise}{\[}\text{UTC offset} \ge 0\href{https://en.wikipedia.org/wiki/Iverson_bracket#:~:text=is%20defined%20to%20take%20the%20value%201%20for%20the%20values%20of%20the%20variables%20for%20which%20the%20statement%20is%20true%2C%20and%20takes%20the%20value%200%20otherwise}{\]} \qquad(37)$$
+$$\text{bo🝱} = \left\lfloor\dfrac{\text{🝱oy} \times 153 + 2}{5}\right\rfloor - \href{https://en.wikipedia.org/wiki/Iverson_bracket#:~:text=is%20defined%20to%20take%20the%20value%201%20for%20the%20values%20of%20the%20variables%20for%20which%20the%20statement%20is%20true%2C%20and%20takes%20the%20value%200%20otherwise}{\[}\text{UTC offset} \ge 0\href{https://en.wikipedia.org/wiki/Iverson_bracket#:~:text=is%20defined%20to%20take%20the%20value%201%20for%20the%20values%20of%20the%20variables%20for%20which%20the%20statement%20is%20true%2C%20and%20takes%20the%20value%200%20otherwise}{\]} \qquad(37)$$
 </span>
 
 <span id="eq-dom">
-dom = pid − bom   (38)
+do🝱 = pid − bo🝱   (38)
 </span>
 
 </div>
@@ -5285,8 +5410,9 @@ dom = pid − bom   (38)
 <a href="#iso" class="tool" data-bs-toggle="tooltip"
 data-bs-title="International Organization for Standardization">ISO</a>
 months and <a href="#moy" class="tool" data-bs-toggle="tooltip"
-data-bs-title="months of year">moy</a> are shifted in relation to each
-other because the Dec epoch,
+data-bs-title="months of year">🝱oy</a> are shifted in relation to each
+other because the <a href="#dec" class="tool" data-bs-toggle="tooltip"
+data-bs-title="Dec measurement system">Đ</a> epoch,
 <span class="color0">0000</span>+<span class="color0">000</span>,
 occurred 2 months or 60
 <a href="#d" class="tool" data-bs-toggle="tooltip"
@@ -5301,7 +5427,7 @@ data-bs-title="years of era">yoe</a> and “[common
 era](https://en.wikipedia.org/wiki/Common_Era#:~:text=conventions%20used%20in%20the%20Gregorian%20or%20Julian%20calendar%20to%20specify%20whether%20the%20year%20is%20before%20or%20after%20the%20epoch)
 years”
 (<a href="#cey" id="commonerayear" class="tool" data-bs-toggle="tooltip"
-data-bs-title="common era year">cey</a>), we add 1 to the
+data-bs-title="common era years">cey</a>), we add 1 to the
 <a href="#yoe" class="tool" data-bs-toggle="tooltip"
 data-bs-title="year of era">yoe</a> or subtract 1 from the
 <a href="#cey" class="tool" data-bs-toggle="tooltip"
@@ -5310,7 +5436,7 @@ data-bs-title="common era year">cey</a> if the
 data-bs-title="positive integer day of year">pid</a> is greater than
 <span class="color305by365">305</span>, the
 <a href="#moy" class="tool" data-bs-toggle="tooltip"
-data-bs-title="month of year">moy</a> is greater than
+data-bs-title="month of year">🝱oy</a> is greater than
 <span class="color275by365">9</span>, or the
 <a href="#iso" class="tool" data-bs-toggle="tooltip"
 data-bs-title="International Organization for Standardization">ISO</a>
@@ -5323,7 +5449,7 @@ $$
 \text{cey}=\text{yoe}+\begin{cases}
   1&{\begin{aligned}
     &\text{ if } \text{pid} \\\\\\\\\gt 305\\
-    &\href{https://en.wikipedia.org/wiki/Logical_disjunction}{\lor}\text{moy}\\\\\\\gt 9\\
+    &\href{https://en.wikipedia.org/wiki/Logical_disjunction}{\lor}\text{🝱oy}\\\\\\\gt 9\\
     &\href{https://en.wikipedia.org/wiki/Logical_disjunction}{\lor}\text{isomonth}\lt 3\end{aligned}}\\\\
   0&{\text{ otherwise}}\end{cases}
  \qquad(39)$$
@@ -5333,8 +5459,10 @@ $$
 
 A similar adjustment is needed when dealing with negative
 <a href="#utc" class="tool" data-bs-toggle="tooltip"
-data-bs-title="Coordinated Universal Time">UTC</a> offsets. Dec does not
-permit “time zone offsets”
+data-bs-title="Coordinated Universal Time">UTC</a> offsets.
+<a href="#dec" class="tool" data-bs-toggle="tooltip"
+data-bs-title="Dec measurement system">Đ</a> does not permit “time zone
+offsets”
 (<a href="#tzo" id="timezoneoffset" class="tool" data-bs-toggle="tooltip"
 data-bs-title="time zone offsets">tzo</a>) to be negative and therefore
 adds one day to every negative
@@ -5345,10 +5473,10 @@ account the possibility of a negative
 <a href="#utc" class="tool" data-bs-toggle="tooltip"
 data-bs-title="Coordinated Universal Time">UTC</a> offset and adjusts
 the <a href="#bom" class="tool" data-bs-toggle="tooltip"
-data-bs-title="beginning of month">bom</a> accordingly. Starting from
+data-bs-title="beginning of month">bo🝱</a> accordingly. Starting from
 zero, we can count every adjusted
 <a href="#bom" class="tool" data-bs-toggle="tooltip"
-data-bs-title="beginning of month">bom</a> on our fingers.
+data-bs-title="beginning of month">bo🝱</a> on our fingers.
 
 <div class="hand">
 
@@ -5361,7 +5489,7 @@ loading="lazy" />
 <span class="handlabel">[Wikimedia](https://commons.wikimedia.org/wiki/File:Typing-colour_for-finger-positions.svg)</span>
 
 The adjusted <a href="#bom" class="tool" data-bs-toggle="tooltip"
-data-bs-title="beginnings of month">bom</a> pictured above are identical
+data-bs-title="beginnings of month">bo🝱</a> pictured above are identical
 to the values in the rightmost column of the first table under the
 heading “[Computing day-of-year from month and
 day-of-month](https://howardhinnant.github.io/date_algorithms.html#Computing%20day-of-year%20from%20month%20and%20day-of-month)”
@@ -5369,64 +5497,73 @@ in [<span class="mono under">`chrono`</span>-Compatible Low-Level Date
 Algorithms](https://howardhinnant.github.io/date_algorithms.html)
 (Hinnant 2021+185). If
 <a href="#dom" class="tool" data-bs-toggle="tooltip"
-data-bs-title="day of month">dom</a> were zero-based rather than
+data-bs-title="days of month">do🝱</a> were zero-based rather than
 one-based, we would add one to the right-hand side of
 <a href="#eq-moy2bom" class="quarto-xref">Equation 37</a>.
 
 According to <a href="#eq-moy2bom" class="quarto-xref">Equation 37</a>,
 a <a href="#bom" class="tool" data-bs-toggle="tooltip"
-data-bs-title="beginning of month">bom</a> should expand to
+data-bs-title="beginning of month">bo🝱</a> should expand to
 ⌊(<a href="#moy" class="tool" data-bs-toggle="tooltip"
-data-bs-title="months of year">moy</a>×153+2)÷5⌋, but in Dec dates we
-can interchange <a href="#bom" class="tool" data-bs-toggle="tooltip"
-data-bs-title="beginnings of month">bom</a> and
-<a href="#moy" class="tool" data-bs-toggle="tooltip"
-data-bs-title="months of year">moy</a> as if they were equivalent:
+data-bs-title="month of year">🝱oy</a>×153+2)/5⌋, but in
+<a href="#dec" class="tool" data-bs-toggle="tooltip"
+data-bs-title="Dec measurement system">Đ</a> dates we can interchange
 <a href="#bom" class="tool" data-bs-toggle="tooltip"
-data-bs-title="beginnings of month">bom</a> =
+data-bs-title="beginnings of month">bo🝱</a> and
+<a href="#moy" class="tool" data-bs-toggle="tooltip"
+data-bs-title="months of year">🝱oy</a> as if they were equivalent:
+<a href="#bom" class="tool" data-bs-toggle="tooltip"
+data-bs-title="beginning of month">bo🝱</a> =
 <s>⌊(</s><a href="#moy" class="tool" data-bs-toggle="tooltip"
-data-bs-title="months of year">moy</a><s>×153+2)÷5⌋</s>. By prepending
+data-bs-title="month of year">🝱oy</a><s>×153+2)/5⌋</s>. By prepending
 zeros until it reaches a set number of digits for
 <a href="#bow" class="tool" data-bs-toggle="tooltip"
-data-bs-title="beginnings of week">bow</a>: 3,
+data-bs-title="beginnings of week">boW</a>: 3,
 <a href="#bom" class="tool" data-bs-toggle="tooltip"
-data-bs-title="beginnings of month">bom</a>: 3,
+data-bs-title="beginnings of month">bo🝱</a>: 3,
 <a href="#dom" class="tool" data-bs-toggle="tooltip"
-data-bs-title="day of month">dom</a>: 2,
+data-bs-title="days of month">do🝱</a>: 2,
 <a href="#woy" class="tool" data-bs-toggle="tooltip"
-data-bs-title="week of year">woy</a>: 2, and
+data-bs-title="weeks of year">Woy</a>: 2, and
 <a href="#moy" class="tool" data-bs-toggle="tooltip"
-data-bs-title="months of year">moy</a>: 2, Dec helps us discern between
+data-bs-title="months of year">🝱oy</a>: 2,
+<a href="#dec" class="tool" data-bs-toggle="tooltip"
+data-bs-title="Dec measurement system">Đ</a> helps us discern between
 various expanded date types.
 
 ## Object Oriented Programming
 
-Dec dates can be described in the context of [object oriented
+<a href="#dec" class="tool" data-bs-toggle="tooltip"
+data-bs-title="Dec measurement system">Đ</a> dates can be described in
+the context of [object oriented
 programming](https://en.wikipedia.org/wiki/Object-oriented_programming#:~:text=a%20programming%20paradigm%20based%20on%20objects).
 In this analogy, a
 [class](https://en.wikipedia.org/wiki/Class_(programming)#:~:text=a%20syntactic%20entity%20structure%20used%20to%20create%20objects)
-is a blueprint for Dec dates and an
+is a blueprint for <a href="#dec" class="tool" data-bs-toggle="tooltip"
+data-bs-title="Dec measurement system">Đ</a> dates and an
 [object](https://en.wikipedia.org/wiki/Instance_(computer_science)#:~:text=a%20specific%20occurrence%20of%20a%20software%20element%20that%20is%20based%20on%20a%20type%20definition)
-represents a specific Dec date. When we create an object, we can specify
-the date that it will represent by providing either a
-<a href="#yoe" class="tool" data-bs-toggle="tooltip"
+represents a specific
+<a href="#dec" class="tool" data-bs-toggle="tooltip"
+data-bs-title="Dec measurement system">Đ</a> date. When we create an
+object, we can specify the date that it will represent by providing
+either a <a href="#yoe" class="tool" data-bs-toggle="tooltip"
 data-bs-title="year of era">yoe</a> and
 <a href="#pid" class="tool" data-bs-toggle="tooltip"
-data-bs-title="positive integer days of year">pid</a> for it to store or
+data-bs-title="positive integer day of year">pid</a> for it to store or
 a <a href="#cey" class="tool" data-bs-toggle="tooltip"
 data-bs-title="common era year">cey</a>, month, and
 <a href="#dom" class="tool" data-bs-toggle="tooltip"
-data-bs-title="day of month">dom</a> for it to transform into a
+data-bs-title="day of month">do🝱</a> for it to transform into a
 <a href="#yoe" class="tool" data-bs-toggle="tooltip"
 data-bs-title="year of era">yoe</a> and
 <a href="#pid" class="tool" data-bs-toggle="tooltip"
-data-bs-title="positive integer days of year">pid</a>.
+data-bs-title="positive integer day of year">pid</a>.
 
 Regardless of the input, only a
 <a href="#yoe" class="tool" data-bs-toggle="tooltip"
 data-bs-title="year of era">yoe</a> and
 <a href="#pid" class="tool" data-bs-toggle="tooltip"
-data-bs-title="positive integer days of year">pid</a> are stored as
+data-bs-title="positive integer day of year">pid</a> are stored as
 [instance
 variables](https://en.wikipedia.org/wiki/Instance_variable#:~:text=each%20instantiated%20object%20of%20the%20class%20has%20a%20separate%20copy).
 Our class must define one [instance
@@ -5441,43 +5578,45 @@ a method based on Equations
 <a href="#pid" class="tool" data-bs-toggle="tooltip"
 data-bs-title="positive integer day of year">pid</a> into a month and
 <a href="#dom" class="tool" data-bs-toggle="tooltip"
-data-bs-title="day of month">dom</a>.
+data-bs-title="day of month">do🝱</a>.
 
 <a href="#fig-conv" class="quarto-xref">Diagram 7</a> below visualizes
 how an object that represents the UNIX epoch would convert its
 <a href="#yoe" class="tool" data-bs-toggle="tooltip"
 data-bs-title="year of era">yoe</a> and
 <a href="#pid" class="tool" data-bs-toggle="tooltip"
-data-bs-title="positive integer days of year">pid</a> into a
+data-bs-title="positive integer day of year">pid</a> into a
 <a href="#cey" class="tool" data-bs-toggle="tooltip"
 data-bs-title="common era year">cey</a>, month,
 <a href="#dom" class="tool" data-bs-toggle="tooltip"
-data-bs-title="day of month">dom</a>, and
+data-bs-title="day of month">do🝱</a>, and
 <a href="#dow" class="tool" data-bs-toggle="tooltip"
-data-bs-title="day of week">dow</a>. For simplicity,
+data-bs-title="day of week">doW</a>. For simplicity,
 <a href="#fig-conv" class="quarto-xref">Diagram 7</a> omits the
 <a href="#qoe" class="under tool" data-bs-toggle="tooltip"
-data-bs-title="quadricentennial of era">qoe</a>,
+data-bs-title="quadricentennial of era">Qoe</a>,
 <a href="#yoq" class="tool" data-bs-toggle="tooltip"
-data-bs-title="year of quadricentennial">yoq</a>, and
+data-bs-title="year of quadricentennial">yoQ</a>, and
 <a href="#doq" class="tool" data-bs-toggle="tooltip"
-data-bs-title="day of quadricentennial">doq</a> needed to convert a Dec
-date into a <a href="#doe" class="tool" data-bs-toggle="tooltip"
+data-bs-title="day of quadricentennial">doQ</a> needed to convert a
+<a href="#dec" class="tool" data-bs-toggle="tooltip"
+data-bs-title="Dec measurement system">Đ</a> date into a
+<a href="#doe" class="tool" data-bs-toggle="tooltip"
 data-bs-title="day of era">doe</a>, the
 <a href="#moy" class="tool" data-bs-toggle="tooltip"
-data-bs-title="months of year">moy</a> and
+data-bs-title="month of year">🝱oy</a> and
 <a href="#bom" class="tool" data-bs-toggle="tooltip"
-data-bs-title="beginning of month">bom</a> required to split a
+data-bs-title="beginning of month">bo🝱</a> required to split a
 <a href="#doy" class="tool" data-bs-toggle="tooltip"
 data-bs-title="day of year">doy</a> into a month and a
 <a href="#dom" class="tool" data-bs-toggle="tooltip"
-data-bs-title="day of month">dom</a>, and the negative
+data-bs-title="day of month">do🝱</a>, and the negative
 <a href="#utc" class="tool" data-bs-toggle="tooltip"
 data-bs-title="Coordinated Universal Time">UTC</a> offset adjustment for
 <a href="#bom" class="tool" data-bs-toggle="tooltip"
-data-bs-title="beginnings of month">bom</a> and
+data-bs-title="beginnings of month">bo🝱</a> and
 <a href="#dow" class="tool" data-bs-toggle="tooltip"
-data-bs-title="days of week">dow</a>.
+data-bs-title="days of week">doW</a>.
 
 <svg width="538.828125" xmlns="http://www.w3.org/2000/svg" xlink="http://www.w3.org/1999/xlink" class="flowchart fig-conv-svg" viewbox="0 0 538.828125 652" role="graphics-document document" aria-roledescription="flowchart-v2" height="652">
 
@@ -5741,38 +5880,39 @@ dow<br>4
 # Misaligned unit difference (mud)
 
 Unlike weeks, Gregorian calendar months differ in length and therefore
-are not amenable to Dec date expansion. With a constant number of “days
-in month” (<span class="tool" data-bs-toggle="tooltip"
-data-bs-title="days in month">dim</span>), we could expand
-<a href="#bom" class="tool" data-bs-toggle="tooltip"
-data-bs-title="beginnings of month">bom</a> into <span class="tool"
+are not amenable to <a href="#dec" class="tool" data-bs-toggle="tooltip"
+data-bs-title="Dec measurement system">Đ</a> date expansion. With a
+constant number of “days in month” (<span class="tool"
+data-bs-toggle="tooltip" data-bs-title="days in month">di🝱</span>), we
+could expand <a href="#bom" class="tool" data-bs-toggle="tooltip"
+data-bs-title="beginnings of month">bo🝱</a> into <span class="tool"
 data-bs-toggle="tooltip"
-data-bs-title="days in month">dim</span>×<a href="#moy" class="tool" data-bs-toggle="tooltip"
-data-bs-title="months of year">moy</a>. If <span class="tool"
-data-bs-toggle="tooltip" data-bs-title="days in month">dim</span> were a
+data-bs-title="days in month">di🝱</span>×<a href="#moy" class="tool" data-bs-toggle="tooltip"
+data-bs-title="months of year">🝱oy</a>. If <span class="tool"
+data-bs-toggle="tooltip" data-bs-title="days in month">di🝱</span> were a
 multiple of 7 and <a href="#dow" class="tool" data-bs-toggle="tooltip"
-data-bs-title="day of week">dow</a> reset at the
+data-bs-title="day of week">doW</a> reset at the
 <a href="#boy" class="tool" data-bs-toggle="tooltip"
 data-bs-title="beginning of year">boy</a>, we could use a “week of
 month”
 (<a href="#wom" id="weekofmonth" class="tool" data-bs-toggle="tooltip"
-data-bs-title="week of month">wom</a>) to expand
+data-bs-title="week of month">Wo🝱</a>) to expand
 <a href="#bow" class="tool" data-bs-toggle="tooltip"
-data-bs-title="beginnings of week">bow</a> into
+data-bs-title="beginnings of week">boW</a> into
 <a href="#bom" class="tool" data-bs-toggle="tooltip"
-data-bs-title="beginning of month">bom</a>+<a href="#wom" class="tool" data-bs-toggle="tooltip"
-data-bs-title="week of month">wom</a>×7 or
+data-bs-title="beginning of month">bo🝱</a>+<a href="#wom" class="tool" data-bs-toggle="tooltip"
+data-bs-title="week of month">Wo🝱</a>×7 or
 <a href="#dom" class="tool" data-bs-toggle="tooltip"
-data-bs-title="days of month">dom</a> into
+data-bs-title="days of month">do🝱</a> into
 <a href="#wom" class="tool" data-bs-toggle="tooltip"
-data-bs-title="week of month">wom</a>×7+<a href="#dow" class="tool" data-bs-toggle="tooltip"
-data-bs-title="days of week">dow</a>.
+data-bs-title="week of month">Wo🝱</a>×7+<a href="#dow" class="tool" data-bs-toggle="tooltip"
+data-bs-title="days of week">doW</a>.
 
 With a <span class="tool" data-bs-toggle="tooltip"
-data-bs-title="days in month">dim</span> of 28, months would align with
+data-bs-title="days in month">di🝱</span> of 28, months would align with
 weeks and would be very close to aligning with a year: 364 = 13 × 28. A
 <span class="tool" data-bs-toggle="tooltip"
-data-bs-title="days in month">dim</span> of 35 would align months with
+data-bs-title="days in month">di🝱</span> of 35 would align months with
 both weeks and <a href="#p" class="tool" data-bs-toggle="tooltip"
 data-bs-title="pentadays">⬠</a>: 35 = 7 × 5. Sadly, the Gregorian
 calendar avoids all aligned alternatives, slams shut the perennial
@@ -5780,8 +5920,10 @@ paradise pearly gates, and condemns its users to
 [Sisyphean](https://en.wikipedia.org/wiki/Sisyphus#:~:text=tasks%20that%20are%20laborious%2C%20futile%2C%20and%20never%2Dending%20are%20therefore%20often%20described%20as%20Sisyphean)
 struggle against misalignment.
 
-Dec confronts measurement unit misalignment with “misaligned unit
-differences” (<a href="#mud" id="misalignedunitdifference" class="tool"
+<a href="#dec" class="tool" data-bs-toggle="tooltip"
+data-bs-title="Dec measurement system">Đ</a> confronts measurement unit
+misalignment with “misaligned unit differences”
+(<a href="#mud" id="misalignedunitdifference" class="tool"
 data-bs-toggle="tooltip"
 data-bs-title="misaligned unit differences">mud</a>). Instead of
 redefining misaligned units to bring them into alignment, we can express
@@ -5806,9 +5948,9 @@ counts.
 <span id="eq-mud">
 $$
 \begin{aligned}
-\text{mud} &= \text{pid} - \text{dom} - \text{dow} \\
-           &= \text{bom} - \text{dow} \\
-           &= \text{bow} - \text{dom}
+\text{mud} &= \text{pid} - \text{do🝱} - \text{doW} \\
+           &= \text{bo🝱} - \text{doW} \\
+           &= \text{boW} - \text{do🝱}
 \end{aligned}
  \qquad(40)$$
 </span>
@@ -5819,14 +5961,15 @@ In Decalendar, a count is the number of days that have passed since an
 onset. <a href="#tbl-unit" class="quarto-xref">Table 10</a> gives
 examples of count and onset pairs. We do not see the
 <a href="#boy" class="tool" data-bs-toggle="tooltip"
-data-bs-title="beginnings of year">boy</a> in Dec dates because it is
-always zero. Ignoring
-<a href="#utc" class="tool" data-bs-toggle="tooltip"
+data-bs-title="beginning of year">boy</a> in
+<a href="#dec" class="tool" data-bs-toggle="tooltip"
+data-bs-title="Dec measurement system">Đ</a> dates because it is always
+zero. Ignoring <a href="#utc" class="tool" data-bs-toggle="tooltip"
 data-bs-title="Coordinated Universal Time">UTC</a> offsets, there are 12
 possible <a href="#bom" class="tool" data-bs-toggle="tooltip"
-data-bs-title="beginnings of month">bom</a>. There are 372 rather than
+data-bs-title="beginnings of month">bo🝱</a>. There are 372 rather than
 54 possible <a href="#bow" class="tool" data-bs-toggle="tooltip"
-data-bs-title="beginnings of week">bow</a>, because weeks are misaligned
+data-bs-title="beginnings of week">boW</a>, because weeks are misaligned
 with not only months but also years.
 
 <table>
@@ -5853,42 +5996,43 @@ data-bs-title="days of year">doy</a></td>
 <tr>
 <td>Month</td>
 <td><a href="#bom" class="tool" data-bs-toggle="tooltip"
-data-bs-title="beginning of month">bom</a></td>
+data-bs-title="beginning of month">bo🝱</a></td>
 <td><a href="#dom" class="tool" data-bs-toggle="tooltip"
-data-bs-title="days of month">dom</a></td>
+data-bs-title="days of month">do🝱</a></td>
 </tr>
 <tr>
 <td>Week</td>
 <td><a href="#bow" class="tool" data-bs-toggle="tooltip"
-data-bs-title="beginning of week">bow</a></td>
+data-bs-title="beginning of week">boW</a></td>
 <td><a href="#dow" class="tool" data-bs-toggle="tooltip"
-data-bs-title="day of week">dow</a></td>
+data-bs-title="day of week">doW</a></td>
 </tr>
 </tbody>
 </table>
 
-Dec date expansion has only one rule, namely that each expanded date
-should always
+<a href="#dec" class="tool" data-bs-toggle="tooltip"
+data-bs-title="Dec measurement system">Đ</a> date expansion has only one
+rule, namely that each expanded date should always
 [simplify](https://en.wikipedia.org/wiki/Simplification#:~:text=the%20process%20of%20replacing%20a%20mathematical%20expression%20by%20an%20equivalent%20one%20that%20is%20simpler)
 to its equivalent year+day date. As shown in
 <a href="#fig-mud" class="quarto-xref">Diagram 8</a> below,
 <a href="#bow" class="tool" data-bs-toggle="tooltip"
-data-bs-title="beginning of week">bow</a>+<a href="#dow" class="tool" data-bs-toggle="tooltip"
-data-bs-title="days of week">dow</a>,
+data-bs-title="beginning of week">boW</a>+<a href="#dow" class="tool" data-bs-toggle="tooltip"
+data-bs-title="day of week">doW</a>,
 <a href="#bom" class="tool" data-bs-toggle="tooltip"
-data-bs-title="beginning of month">bom</a>+<a href="#dom" class="tool" data-bs-toggle="tooltip"
-data-bs-title="days of month">dom</a>, and
+data-bs-title="beginning of month">bo🝱</a>+<a href="#dom" class="tool" data-bs-toggle="tooltip"
+data-bs-title="day of month">do🝱</a>, and
 <a href="#mud" class="tool" data-bs-toggle="tooltip"
 data-bs-title="misaligned unit difference">mud</a>+<a href="#dom" class="tool" data-bs-toggle="tooltip"
-data-bs-title="days of month">dom</a>+<a href="#dow" class="tool" data-bs-toggle="tooltip"
-data-bs-title="days of week">dow</a> all simplify to
+data-bs-title="day of month">do🝱</a>+<a href="#dow" class="tool" data-bs-toggle="tooltip"
+data-bs-title="day of week">doW</a> all simplify to
 <a href="#pid" class="tool" data-bs-toggle="tooltip"
-data-bs-title="positive integer days of year">pid</a> in compliance with
+data-bs-title="positive integer day of year">pid</a> in compliance with
 the date expansion rule. In contrast,
 <a href="#woy" class="tool" data-bs-toggle="tooltip"
-data-bs-title="week of year">woy</a> and
+data-bs-title="week of year">Woy</a> and
 <a href="#moy" class="tool" data-bs-toggle="tooltip"
-data-bs-title="months of year">moy</a> dates are expected to exclude
+data-bs-title="months of year">🝱oy</a> dates are expected to exclude
 information needed for simplification.
 
 <svg width="651.328125" xmlns="http://www.w3.org/2000/svg" xlink="http://www.w3.org/1999/xlink" class="flowchart fig-mud-svg" viewbox="0 0 651.328125 294" role="graphics-document document" aria-roledescription="flowchart-v2" height="294">
@@ -5995,42 +6139,43 @@ mud+dom+dow<br>301+01+4
 </svg>
 
 By allowing <a href="#woy" class="tool" data-bs-toggle="tooltip"
-data-bs-title="week of year">woy</a> and
+data-bs-title="week of year">Woy</a> and
 <a href="#moy" class="tool" data-bs-toggle="tooltip"
-data-bs-title="month of year">moy</a> dates to be exempt from the date
-expansion rule, Dec facilitates the comparison of
-<a href="#woy" class="tool" data-bs-toggle="tooltip"
-data-bs-title="week of year">woy</a> dates to
+data-bs-title="month of year">🝱oy</a> dates to be exempt from the date
+expansion rule, <a href="#dec" class="tool" data-bs-toggle="tooltip"
+data-bs-title="Dec measurement system">Đ</a> facilitates the comparison
+of <a href="#woy" class="tool" data-bs-toggle="tooltip"
+data-bs-title="week of year">Woy</a> dates to
 <a href="#bow" class="tool" data-bs-toggle="tooltip"
-data-bs-title="beginning of week">bow</a> or
+data-bs-title="beginning of week">boW</a> or
 <a href="#iso" class="tool" data-bs-toggle="tooltip"
 data-bs-title="International Organization for Standardization">ISO</a>
 [week
 dates](https://en.wikipedia.org/wiki/ISO_week_date#:~:text=a%20leap%20week%20calendar%20system%20that%20is%20part%20of%20the%20ISO%208601%20date%20and%20time%20standard%20issued%20by%20the%20International%20Organization%20for%20Standardization):
 1970-W01-4, <a href="#moy" class="tool" data-bs-toggle="tooltip"
-data-bs-title="month of year">moy</a> dates to
+data-bs-title="month of year">🝱oy</a> dates to
 <a href="#bom" class="tool" data-bs-toggle="tooltip"
-data-bs-title="beginning of month">bom</a> or
+data-bs-title="beginning of month">bo🝱</a> or
 <a href="#iso" class="tool" data-bs-toggle="tooltip"
 data-bs-title="International Organization for Standardization">ISO</a>
 [month
 dates](https://en.wikipedia.org/wiki/ISO_8601#Calendar_dates:~:text=Calendar%20dates-,YYYY%2DMM%2DDD,YYYY%2DMM,-%28but%20not):
 1970-01-01, <a href="#moy" class="tool" data-bs-toggle="tooltip"
-data-bs-title="months of year">moy</a>+<a href="#dom" class="tool" data-bs-toggle="tooltip"
-data-bs-title="days of month">dom</a> to “[Hypertext Markup
+data-bs-title="month of year">🝱oy</a>+<a href="#dom" class="tool" data-bs-toggle="tooltip"
+data-bs-title="day of month">do🝱</a> to “[Hypertext Markup
 Language](https://en.wikipedia.org/wiki/HTML#:~:text=the%20standard%20markup%20language%5Ba%5D%20for%20documents%20designed%20to%20be%20displayed%20in%20a%20web%20browser)”
 (<span class="tool" data-bs-toggle="tooltip"
 data-bs-title="Hypertext Markup Language">HTML</span>) [yearless
 dates](https://html.spec.whatwg.org/dev/common-microsyntaxes.html#yearless-dates:~:text=A%20yearless%20date%20consists%20of%20a%20Gregorian%20month%20and%20a%20day%20within%20that%20month%2C%20but%20with%20no%20associated%20year):
 01-01, and <a href="#moy" class="tool" data-bs-toggle="tooltip"
-data-bs-title="months of year">moy</a> or
+data-bs-title="month of year">🝱oy</a> or
 <a href="#woy" class="tool" data-bs-toggle="tooltip"
-data-bs-title="weeks of year">woy</a> dates to
+data-bs-title="week of year">Woy</a> dates to
 <a href="#yoe" class="tool" data-bs-toggle="tooltip"
-data-bs-title="years of era">yoe</a>+<a href="#mud" class="tool" data-bs-toggle="tooltip"
-data-bs-title="misaligned unit differences">mud</a>+<a href="#dom" class="tool" data-bs-toggle="tooltip"
-data-bs-title="days of month">dom</a>+<a href="#dow" class="tool" data-bs-toggle="tooltip"
-data-bs-title="days of week">dow</a>:
+data-bs-title="year of era">yoe</a>+<a href="#mud" class="tool" data-bs-toggle="tooltip"
+data-bs-title="misaligned unit difference">mud</a>+<a href="#dom" class="tool" data-bs-toggle="tooltip"
+data-bs-title="day of month">do🝱</a>+<a href="#dow" class="tool" data-bs-toggle="tooltip"
+data-bs-title="day of week">doW</a>:
 <span class="color69by100">1969</span>+<span class="color301by365">301</span>+<span class="color0">01</span>+<span class="color4by7">4</span>.
 
 From a [network
@@ -6041,17 +6186,17 @@ as
 [hubs](https://en.wikipedia.org/wiki/Hub_%28network_science%29#:~:text=a%20node%20with%20a%20number%20of%20links%20that%20greatly%20exceeds%20the%20average)
 that provide access to
 <a href="#dom" class="tool" data-bs-toggle="tooltip"
-data-bs-title="days of month">dom</a> and
+data-bs-title="days of month">do🝱</a> and
 <a href="#dow" class="tool" data-bs-toggle="tooltip"
-data-bs-title="days of week">dow</a> directly,
+data-bs-title="days of week">doW</a> directly,
 <a href="#bow" class="tool" data-bs-toggle="tooltip"
-data-bs-title="beginning of week">bow</a>,
+data-bs-title="beginnings of week">boW</a>,
 <a href="#bom" class="tool" data-bs-toggle="tooltip"
-data-bs-title="beginning of month">bom</a>, and
+data-bs-title="beginnings of month">bo🝱</a>, and
 <a href="#pid" class="tool" data-bs-toggle="tooltip"
 data-bs-title="positive integer days of year">pid</a> via
 simplification, and <a href="#moy" class="tool" data-bs-toggle="tooltip"
-data-bs-title="months of year">moy</a> per
+data-bs-title="months of year">🝱oy</a> per
 <a href="#eq-mud2moy" class="quarto-xref">Equation 41</a> below. Instead
 of adding 7 to <a href="#mud" class="tool" data-bs-toggle="tooltip"
 data-bs-title="misaligned unit difference">mud</a> as in
@@ -6059,13 +6204,13 @@ data-bs-title="misaligned unit difference">mud</a> as in
 <a href="#mud" class="tool" data-bs-toggle="tooltip"
 data-bs-title="misaligned unit difference">mud</a> with
 <a href="#dow" class="tool" data-bs-toggle="tooltip"
-data-bs-title="days of week">dow</a> to get
+data-bs-title="day of week">doW</a> to get
 <a href="#bom" class="tool" data-bs-toggle="tooltip"
-data-bs-title="beginnings of month">bom</a> for
+data-bs-title="beginning of month">bo🝱</a> for
 <a href="#eq-bom2moy" class="quarto-xref">Equation 42</a>. Either
 approach is easier than obtaining
 <a href="#moy" class="tool" data-bs-toggle="tooltip"
-data-bs-title="months of year">moy</a> from
+data-bs-title="months of year">🝱oy</a> from
 <a href="#pid" class="tool" data-bs-toggle="tooltip"
 data-bs-title="positive integer days of year">pid</a> using
 <a href="#eq-pid2moy" class="quarto-xref">Equation 34</a>.
@@ -6074,11 +6219,11 @@ data-bs-title="positive integer days of year">pid</a> using
 
 <span id="eq-mud2moy">
 $$
-\text{moy} = \left\lfloor\dfrac{\text{mud+7}}{30}\right\rfloor
+\text{🝱oy} = \left\lfloor\dfrac{\text{mud+7}}{30}\right\rfloor
  \qquad(41)$$
 </span> <span id="eq-bom2moy">
 $$
-\text{moy} = \left\lfloor\dfrac{\text{bom}}{30}\right\rfloor
+\text{🝱oy} = \left\lfloor\dfrac{\text{bo🝱}}{30}\right\rfloor
  \qquad(42)$$
 </span>
 
@@ -6088,16 +6233,18 @@ The line chart below shows how
 <a href="#doy" class="tool" data-bs-toggle="tooltip"
 data-bs-title="days of year">doy</a>,
 <a href="#bow" class="tool" data-bs-toggle="tooltip"
-data-bs-title="beginnings of week">bow</a>,
+data-bs-title="beginnings of week">boW</a>,
 <a href="#bom" class="tool" data-bs-toggle="tooltip"
-data-bs-title="beginnings of month">bom</a>,
+data-bs-title="beginnings of month">bo🝱</a>,
 <a href="#mud" class="tool" data-bs-toggle="tooltip"
 data-bs-title="misaligned unit differences">mud</a>,
 <a href="#dom" class="tool" data-bs-toggle="tooltip"
-data-bs-title="days of month">dom</a>, and
+data-bs-title="days of month">do🝱</a>, and
 <a href="#dow" class="tool" data-bs-toggle="tooltip"
-data-bs-title="days of week">dow</a> change over the course of a Dec
-year. Whereas <a href="#doy" class="tool" data-bs-toggle="tooltip"
+data-bs-title="days of week">doW</a> change over the course of a
+<a href="#dec" class="tool" data-bs-toggle="tooltip"
+data-bs-title="Dec measurement system">Đ</a> year. Whereas
+<a href="#doy" class="tool" data-bs-toggle="tooltip"
 data-bs-title="days of year">doy</a> increase linearly, the others look
 like
 [step](https://en.wikipedia.org/wiki/Step_function#:~:text=a%20finite%20linear%20combination%20of%20indicator%20functions%20of%20intervals)
@@ -6107,21 +6254,21 @@ or
 functions](https://en.wikipedia.org/wiki/Piecewise_linear_function#Examples:~:text=other%20examples%20of-,piecewise%20linear%20functions,-%3A).
 Changing the <a href="#boy" class="tool" data-bs-toggle="tooltip"
 data-bs-title="beginnings of year">boy</a><a href="#dow" class="tool" data-bs-toggle="tooltip"
-data-bs-title="days of week">dow</a> with the input beneath the plot
+data-bs-title="days of week">doW</a> with the input beneath the plot
 shifts <a href="#bow" class="tool" data-bs-toggle="tooltip"
-data-bs-title="beginnings of week">bow</a>,
+data-bs-title="beginnings of week">boW</a>,
 <a href="#mud" class="tool" data-bs-toggle="tooltip"
 data-bs-title="misaligned unit differences">mud</a>, and
 <a href="#dow" class="tool" data-bs-toggle="tooltip"
-data-bs-title="days of week">dow</a>, but does not affect
+data-bs-title="days of week">doW</a>, but does not affect
 <a href="#mud" class="tool" data-bs-toggle="tooltip"
-data-bs-title="misaligned unit differences">mud</a> to
+data-bs-title="misaligned unit difference">mud</a> to
 <a href="#moy" class="tool" data-bs-toggle="tooltip"
-data-bs-title="month of year">moy</a> conversion:
+data-bs-title="month of year">🝱oy</a> conversion:
 <a href="#moy" class="tool" data-bs-toggle="tooltip"
-data-bs-title="month of year">moy</a> =
+data-bs-title="month of year">🝱oy</a> =
 ⌊(<a href="#mud" class="tool" data-bs-toggle="tooltip"
-data-bs-title="misaligned unit differences">mud</a> + 7) ÷ 30⌋.
+data-bs-title="misaligned unit difference">mud</a> + 7) / 30⌋.
 
 ``` {ojs}
 //| echo: false
@@ -6133,7 +6280,10 @@ Plot.plot({
   marginBottom: 41,
   marginTop: 1,
   style: {
-    fontSize: "18px"
+    fontSize: "18px",
+    fontFamily: "Alchemy, system-ui, sans-serif",
+    fontFamily: "Alchemy, system-ui, sans-serif",
+    fontFamily: "Alchemy, system-ui, sans-serif"
   },
   x: {
     label: "Day of year",
@@ -6143,7 +6293,7 @@ Plot.plot({
     label: null
   },
   color: {
-    domain: ["doy", "bow", "bom", "dom", "dow", "mud"],
+    domain: ["doy", "boW", "bo🝱", "do🝱", "doW", "mud"],
     range: ["#2ca02c", "#d62728", "#1f77b4", "#9467bd", "#ff7f0e", "#8c564b"],
     legend: true,
     className: "lineplotlegend"
@@ -6162,11 +6312,11 @@ Plot.plot({
       y: x => x < 200 ? 360 : x < 300 ? 30 : 100,
       title: x => [
         `doy: ${doy[x]}`,
-        `bow: ${bow[x]}`,
-        `bom: ${bom[x]}`,
+        `boW: ${bow[x]}`,
+        `bo🝱: ${bom[x]}`,
         `mud: ${mud[x]}`,
-        `dom: ${dom[x]}`,
-        `dow: ${dow[x]}`
+        `do🝱: ${dom[x]}`,
+        `doW: ${dow[x]}`
       ].join("\n")
     })),
     Plot.line(doy, {
@@ -6178,13 +6328,13 @@ Plot.plot({
     Plot.line(doy, {
       x: x => x,
       y: x => bow[x],
-      stroke: () => "bow",
+      stroke: () => "boW",
       strokeWidth: 3
     }),
     Plot.line(doy, {
       x: x => x,
       y: x => bom[x],
-      stroke: () => "bom",
+      stroke: () => "bo🝱",
       strokeWidth: 3
     }),
     Plot.line(doy, {
@@ -6196,13 +6346,13 @@ Plot.plot({
     Plot.line(doy, {
       x: x => x,
       y: x => dom[x],
-      stroke: () => "dom",
+      stroke: () => "do🝱",
       strokeWidth: 3
     }),
     Plot.line(doy, {
       x: x => x,
       y: x => dow[x],
-      stroke: () => "dow",
+      stroke: () => "doW",
       strokeWidth: 3
     }),
     Plot.dot(doy, Plot.pointerX({
@@ -6214,13 +6364,13 @@ Plot.plot({
     Plot.dot(doy, Plot.pointerX({
       x: x => x,
       y: x => bow[x],
-      fill: () => "bow",
+      fill: () => "boW",
       r: 6
     })),
     Plot.dot(doy, Plot.pointerX({
       x: x => x,
       y: x => bom[x],
-      fill: () => "bom",
+      fill: () => "bo🝱",
       r: 6
     })),
     Plot.dot(doy, Plot.pointerX({
@@ -6232,13 +6382,13 @@ Plot.plot({
     Plot.dot(doy, Plot.pointerX({
       x: x => x,
       y: x => dom[x],
-      fill: () => "dom",
+      fill: () => "do🝱",
       r: 6
     })),
     Plot.dot(doy, Plot.pointerX({
       x: x => x,
       y: x => dow[x],
-      fill: () => "dow",
+      fill: () => "doW",
       r: 6
     })),
   ]
@@ -6246,7 +6396,7 @@ Plot.plot({
 ```
 
 <span class="radiotitle">First <span class="tool"
-data-bs-toggle="tooltip" data-bs-title="day of week">dow</span> of the
+data-bs-toggle="tooltip" data-bs-title="day of week">doW</span> of the
 Decalendar year</span>
 
 ``` {ojs}
@@ -6262,10 +6412,10 @@ viewof mudInput = Inputs.radio(
 After we turn a <a href="#mud" class="tool" data-bs-toggle="tooltip"
 data-bs-title="misaligned unit difference">mud</a> into a
 <a href="#moy" class="tool" data-bs-toggle="tooltip"
-data-bs-title="month of year">moy</a>, we can find the zero-based index
+data-bs-title="month of year">🝱oy</a>, we can find the zero-based index
 of its corresponding Gregorian calendar season:
 ⌊<a href="#moy" class="tool" data-bs-toggle="tooltip"
-data-bs-title="month of year">moy</a> ÷ 3⌋. Even though a month is about
+data-bs-title="month of year">🝱oy</a> / 3⌋. Even though a month is about
 as long as a
 [lunation](https://en.wikipedia.org/wiki/Lunar_month#Synodic_month:~:text=the%20average%20period%20of%20the%20Moon%27s%20orbit%20with%20respect%20to%20the%20line%20joining%20the%20Sun%20and%20Earth)
 and a week is almost as long as one of the four major [lunar
@@ -6275,38 +6425,42 @@ and therefore cannot estimate
 [moonlight](https://en.wikipedia.org/wiki/Moonlight#:~:text=light%20from%20the%20surface%20of%20the%20Moon%2C%20consisting%20mostly%20of%20reflected%20sunlight%2C%20and%20some%20earthlight)
 levels.
 
-# Day of bimester (dob)
+# Day of bimester (doB)
 
 We can get a sense of how much of the surface of the Moon🌙is
 illuminated by expanding a
 <a href="#pid" class="tool" data-bs-toggle="tooltip"
 data-bs-title="positive integer day of year">pid</a> into a “beginning
 of bimester” (<a href="#bob" id="beginningofbimester" class="tool"
-data-bs-toggle="tooltip" data-bs-title="beginning of bimester">bob</a>)
+data-bs-toggle="tooltip" data-bs-title="beginning of bimester">boB</a>)
 and “day of bimester”
 (<a href="#dob" id="dayofbimester" class="tool" data-bs-toggle="tooltip"
-data-bs-title="day of bimester">dob</a>) instead of a
+data-bs-title="day of bimester">doB</a>) instead of a
 <a href="#bom" class="tool" data-bs-toggle="tooltip"
-data-bs-title="beginning of month">bom</a> and
+data-bs-title="beginning of month">bo🝱</a> and
 <a href="#dom" class="tool" data-bs-toggle="tooltip"
-data-bs-title="day of month">dom</a>, a
+data-bs-title="day of month">do🝱</a>, a
 <a href="#bow" class="tool" data-bs-toggle="tooltip"
-data-bs-title="beginning of week">bow</a> and
+data-bs-title="beginning of week">boW</a> and
 <a href="#dow" class="tool" data-bs-toggle="tooltip"
-data-bs-title="days of week">dow</a>, or a
+data-bs-title="day of week">doW</a>, or a
 <a href="#mud" class="tool" data-bs-toggle="tooltip"
 data-bs-title="misaligned unit difference">mud</a>,
 <a href="#dom" class="tool" data-bs-toggle="tooltip"
-data-bs-title="day of month">dom</a>, and
+data-bs-title="day of month">do🝱</a>, and
 <a href="#dow" class="tool" data-bs-toggle="tooltip"
-data-bs-title="days of week">dow</a>. A Dec common bimester is 59
+data-bs-title="day of week">doW</a>. A
+<a href="#dec" class="tool" data-bs-toggle="tooltip"
+data-bs-title="Dec measurement system">Đ</a> common bimester is 59
 <a href="#d" class="tool" data-bs-toggle="tooltip"
 data-bs-title="days">d</a> long, which is roughly a tenth of a percent
 shorter than two lunations: 59.0612 = 2 ×
 [29.5306](https://en.wikipedia.org/wiki/Lunar_calendar#cite_note-ESAA-2:~:text=synodic%20month%20as-,29.53059%20days,-or%2029%20days).
 
 To obtain a <a href="#dob" class="tool" data-bs-toggle="tooltip"
-data-bs-title="day of bimester">dob</a>, Dec employs an algorithm based
+data-bs-title="day of bimester">doB</a>,
+<a href="#dec" class="tool" data-bs-toggle="tooltip"
+data-bs-title="Dec measurement system">Đ</a> employs an algorithm based
 on the
 [`from_days`](https://github.com/HowardHinnant/date/blob/7875f43aa9288d176191c83e8284d61acdd5ab7c/include/date/islamic.h#L2252)
 [method](https://en.wikipedia.org/wiki/Method_%28computer_programming%29#:~:text=a%20procedure%20associated%20with%20an%20object)
@@ -6322,44 +6476,44 @@ Equations <a href="#eq-dot" class="quarto-xref">43</a>,
 <a href="#eq-dob" class="quarto-xref">47</a> below produce a “day of
 [tricennium](https://en.wiktionary.org/wiki/tricennium#:~:text=A%20period%20of%20thirty%20years)”
 (<a href="#dot" id="dayoftricennium" class="tool"
-data-bs-toggle="tooltip" data-bs-title="day of tricennium">dot</a>), a
+data-bs-toggle="tooltip" data-bs-title="day of tricennium">doﾵ</a>), a
 “year of tricennium” (<a href="#yot" id="yearoftricennium" class="tool"
-data-bs-toggle="tooltip" data-bs-title="year of tricennium">yot</a>),
+data-bs-toggle="tooltip" data-bs-title="year of tricennium">yoﾵ</a>),
 and the lunar year version of a
 <a href="#pid" class="tool" data-bs-toggle="tooltip"
 data-bs-title="positive integer day of year">pid</a> along the way to
 transforming a <a href="#doe" class="tool" data-bs-toggle="tooltip"
 data-bs-title="day of era">doe</a> into a
 <a href="#dob" class="tool" data-bs-toggle="tooltip"
-data-bs-title="day of bimester">dob</a>.
+data-bs-title="day of bimester">doB</a>.
 
 <div id="equationgroup20" class="equationgroup">
 
 <span id="eq-dot">
 $$
-\text{dot} = (\text{doe} + 8) \mathbin{-\mkern-3.5mu\raise{0.073em}{\scriptstyle\lfloor}} 10631
+\text{doﾵ} = (\text{doe} + 8) \mathbin{-\mkern-3.5mu\raise{0.073em}{\scriptstyle\lfloor}} 10631
  \qquad(43)$$
 </span>
 
 <span id="eq-yot">
 $$
-\text{yot} = \left\lfloor\dfrac{30\times\text{dot}+15}{10631}\right\rfloor
+\text{yoﾵ} = \left\lfloor\dfrac{30\times\text{doﾵ}+15}{10631}\right\rfloor
  \qquad(44)$$
 </span>
 
 <span id="eq-leapcount">
 $$
-\text{leapcount} = \left\lfloor\dfrac{11\times\text{yot} + 14}{30}\right\rfloor
+\text{leapcount} = \left\lfloor\dfrac{11\times\text{yoﾵ} + 14}{30}\right\rfloor
  \qquad(45)$$
 </span>
 
 <span id="eq-lunarpid">
-lunarpid = dot − 354 × yot − leapcount   (46)
+lunarpid = doﾵ − 354 × yoﾵ − leapcount   (46)
 </span>
 
 <span id="eq-dob">
 $$
-\text{dob} = \text{lunarpid} - 59 \times \left\lfloor\dfrac{5\times\text{lunarpid} + 5}{296}\right\rfloor
+\text{doB} = \text{lunarpid} - 59 \times \left\lfloor\dfrac{5\times\text{lunarpid} + 5}{296}\right\rfloor
  \qquad(47)$$
 </span>
 
@@ -6437,68 +6591,70 @@ months): 10631 = 19 × 354 + 11 × 355 = 169 × 59 + 11 × 60 = 169 × 29 +
 
 Given that a common bimester is slightly shorter than 2 lunations, lunar
 phases and <a href="#dob" class="tool" data-bs-toggle="tooltip"
-data-bs-title="day of bimester">dob</a> slowly drift apart over the 2 or
-3 lunar years in between lunar leap days
+data-bs-title="days of bimester">doB</a> slowly drift apart over the 2
+or 3 lunar years in between lunar leap days
 (<a href="#dob" class="tool" data-bs-toggle="tooltip"
-data-bs-title="days of bimester">Dob</a>
+data-bs-title="days of bimester">DoB</a>
 <span class="color59by60">59</span>). Nevertheless, we should typically
 observe a new🌑moon on
 <a href="#dob" class="tool" data-bs-toggle="tooltip"
-data-bs-title="day of bimester">Dob</a> <span class="color0">0</span>
+data-bs-title="days of bimester">DoB</a> <span class="color0">0</span>
 and <span class="color30by59">30</span>, first quarter🌓moon on
 <a href="#dob" class="tool" data-bs-toggle="tooltip"
-data-bs-title="day of bimester">Dob</a>
+data-bs-title="days of bimester">DoB</a>
 <span class="color07by59">7</span> and
 <span class="color37by59">37</span>, full🌕moon on
 <a href="#dob" class="tool" data-bs-toggle="tooltip"
-data-bs-title="day of bimester">Dob</a>
+data-bs-title="days of bimester">DoB</a>
 <span class="color14by59">14</span> and
 <span class="color44by59">44</span>, and last quarter🌗moon on
 <span class="tool" data-bs-toggle="tooltip"
-data-bs-title="day of bimester">Dob</span>
+data-bs-title="days of bimester">DoB</span>
 <span class="color22by59">22</span> and
 <span class="color52by59">52</span>.
 
 According to the current Zone <span class="color0">0</span>
 <a href="#yoe" class="tool" data-bs-toggle="tooltip"
-data-bs-title="years of era">yoe</a>+<a href="#bob" class="tool" data-bs-toggle="tooltip"
-data-bs-title="beginning of bimester">bob</a>+<a href="#dob" class="tool" data-bs-toggle="tooltip"
-data-bs-title="day of bimester">dob</a> Dec date:
+data-bs-title="year of era">yoe</a>+<a href="#bob" class="tool" data-bs-toggle="tooltip"
+data-bs-title="beginning of bimester">boB</a>+<a href="#dob" class="tool" data-bs-toggle="tooltip"
+data-bs-title="day of bimester">doB</a>
+<a href="#dec" class="tool" data-bs-toggle="tooltip"
+data-bs-title="Dec measurement system">Đ</a> date:
 ${decYearColor()}<span class="mono">${decBobSign}</span>${decBobColor()}<span class="mono">+</span>${decDobColor()},
 the current bimester began ${decDobColor()} ${decDobDays} ago on Day
 <span class="mono">${decBobSign1}</span>${decBobColor()}. A common
 bimester is made up of
 <a href="#dob" class="tool" data-bs-toggle="tooltip"
-data-bs-title="days of bimester">Dob</a> <span class="color0">0</span>
+data-bs-title="days of bimester">DoB</a> <span class="color0">0</span>
 to <span class="color58by59">58</span> and can be divided into a lunar
 long month followed by a lunar short month: 30 + 29 = 59. A leap
 bimester is composed of
 <a href="#dob" class="tool" data-bs-toggle="tooltip"
-data-bs-title="days of bimester">Dob</a> <span class="color0">0</span>
+data-bs-title="days of bimester">DoB</a> <span class="color0">0</span>
 to <span class="color59by60">59</span> and can be split into 2 lunar
 long months: 2 × 30 = 60.
 
 Each moon diagram in the [small
 multiple](https://en.wikipedia.org/wiki/Small_multiple#:~:text=a%20series%20of%20similar%20graphs%20or%20charts%20using%20the%20same%20scale%20and%20axes)
 grid below has a <a href="#dob" class="tool" data-bs-toggle="tooltip"
-data-bs-title="day of bimester">dob</a> above it. When the “Layout”
+data-bs-title="day of bimester">doB</a> above it. When the “Layout”
 radio input beneath the grid is set to “Lunar”, the grid portrays a
 lunar year, its rows depict lunar months, its row labels are zero-based
 lunar <a href="#pid" class="tool" data-bs-toggle="tooltip"
 data-bs-title="positive integer days of year">pid</a>, and each of its
 columns contains <a href="#dob" class="tool" data-bs-toggle="tooltip"
-data-bs-title="days of bimester">dob</a> that have identical final
+data-bs-title="days of bimester">doB</a> that have identical final
 digits and moon diagrams that represent the same lunar phase.
 
 When we instead set the “Layout” radio input to “Solar”, the values
 above the moon diagrams are still
 <a href="#dob" class="tool" data-bs-toggle="tooltip"
-data-bs-title="day of bimester">dob</a>, but the grid depicts a solar
+data-bs-title="days of bimester">doB</a>, but the grid depicts a solar
 year, its rows are Gregorian calendar months, its row labels are
 zero-based solar <a href="#pid" class="tool" data-bs-toggle="tooltip"
 data-bs-title="positive integer days of year">pid</a>, and its columns
 group days by <a href="#dow" class="tool" data-bs-toggle="tooltip"
-data-bs-title="day of week">dow</a>. Use the “Year” [number
+data-bs-title="day of week">doW</a>. Use the “Year” [number
 input](https://github.com/observablehq/inputs/blob/main/README.md#inputsnumberextent-options)
 to see how the lunation patterns of the two layouts change over time.
 
@@ -6616,98 +6772,105 @@ year to the next and the “Solar” layout varies wildly across solar
 years. To be fair, we would also see wild variation in the lunation
 pattern if the “Solar” layout used
 <a href="#dox" class="tool" data-bs-toggle="tooltip"
-data-bs-title="days of xún">dox</a> instead of
+data-bs-title="days of dek">doX</a> instead of
 <a href="#dow" class="tool" data-bs-toggle="tooltip"
-data-bs-title="day of week">dow</a> and
+data-bs-title="days of week">doW</a> and
 <a href="#x" class="tool" data-bs-toggle="tooltip"
-data-bs-title="groups of ten days">x</a> instead of Gregorian calendar
+data-bs-title="groups of ten days">X</a> instead of Gregorian calendar
 months. All solar calendar units are entirely out of step with the lunar
 phases.
 
-Dec dates in the
+<a href="#dec" class="tool" data-bs-toggle="tooltip"
+data-bs-title="Dec measurement system">Đ</a> dates in the
 year+<a href="#bob" class="tool" data-bs-toggle="tooltip"
-data-bs-title="beginning of bimester">bob</a>+<a href="#dob" class="tool" data-bs-toggle="tooltip"
-data-bs-title="day of bimester">dob</a> format allow us to track the
+data-bs-title="beginning of bimester">boB</a>+<a href="#dob" class="tool" data-bs-toggle="tooltip"
+data-bs-title="day of bimester">doB</a> format allow us to track the
 lunar phases and then sum the
 <a href="#bob" class="tool" data-bs-toggle="tooltip"
-data-bs-title="beginning of bimester">bob</a> and
+data-bs-title="beginning of bimester">boB</a> and
 <a href="#dob" class="tool" data-bs-toggle="tooltip"
-data-bs-title="day of bimester">dob</a> to identify dates using
+data-bs-title="day of bimester">doB</a> to identify dates using
 <a href="#pid" class="tool" data-bs-toggle="tooltip"
-data-bs-title="positive integer day of year">pid</a>, identify seasons
+data-bs-title="positive integer days of year">pid</a>, identify seasons
 using <a href="#baekil" class="tool" data-bs-toggle="tooltip"
-data-bs-title="groups of one hundred days">ﾲ</a>, gauge progress through
+data-bs-title="groups of one hundred days">C</a>, gauge progress through
 the seasons using
 <a href="#dobaekil" class="tool" data-bs-toggle="tooltip"
-data-bs-title="days of hectoday">doﾲ</a>, or classify days as work or
-rest days using <a href="#dox" class="tool" data-bs-toggle="tooltip"
-data-bs-title="days of xún">dox</a>. Just as we can split a solar common
+data-bs-title="days of hect">doC</a>, or classify days as work or rest
+days using <a href="#dox" class="tool" data-bs-toggle="tooltip"
+data-bs-title="days of dek">doX</a>. Just as we can split a solar common
 year into 73 <a href="#p" class="tool" data-bs-toggle="tooltip"
 data-bs-title="pentadays">⬠</a>, we can also divide a bimester into 12
 “pentadays of bimester”
 (<a href="#pob" id="pentadayofbimester" class="tool"
-data-bs-toggle="tooltip" data-bs-title="pentadays of bimester">⬠ob</a>).
+data-bs-toggle="tooltip" data-bs-title="pentadays of bimester">PoB</a>).
 
 <div id="equationgroup21" class="equationgroup">
 
 <span id="eq-pob">
-$$\text{⬠ob} = \left\lfloor\dfrac{\text{dob}}{5}\right\rfloor \qquad(48)$$
+$$\text{PoB} = \left\lfloor\dfrac{\text{doB}}{5}\right\rfloor \qquad(48)$$
 </span>
 
 </div>
 
 In general, the moon goes from new moon to waxing crescent in
 <a href="#pob" class="tool" data-bs-toggle="tooltip"
-data-bs-title="pentaday of bimester">⬠ob</a>
+data-bs-title="pentadays of bimester">PoB</a>
 <span class="color0">0</span> and <span class="color30by59">6</span>,
 from waxing crescent to waxing gibbous in
 <a href="#pob" class="tool" data-bs-toggle="tooltip"
-data-bs-title="pentaday of bimester">⬠ob</a>
+data-bs-title="pentadays of bimester">PoB</a>
 <span class="color05by59">1</span> and
 <span class="color35by59">7</span>, from waxing gibbous to full moon in
 <a href="#pob" class="tool" data-bs-toggle="tooltip"
-data-bs-title="pentaday of bimester">⬠ob</a>
+data-bs-title="pentadays of bimester">PoB</a>
 <span class="color10by59">2</span> and
 <span class="color40by59">8</span>, from full moon to waning gibbous in
 <a href="#pob" class="tool" data-bs-toggle="tooltip"
-data-bs-title="pentaday of bimester">⬠ob</a>
+data-bs-title="pentadays of bimester">PoB</a>
 <span class="color15by59">3</span> and
 <span class="color45by59">9</span>, from waning gibbous to waning
 crescent in <a href="#pob" class="tool" data-bs-toggle="tooltip"
-data-bs-title="pentaday of bimester">⬠ob</a>
+data-bs-title="pentadays of bimester">PoB</a>
 <span class="color20by59">4</span> and
 <span class="color50by59">10</span>, and finally from waning crescent to
 new moon in <a href="#pob" class="tool" data-bs-toggle="tooltip"
-data-bs-title="pentaday of bimester">⬠ob</a>
+data-bs-title="pentadays of bimester">PoB</a>
 <span class="color25by59">5</span> and
 <span class="color55by59">11</span>.
 
 The first quarter moon occurs around the middle of
 <a href="#pob" class="tool" data-bs-toggle="tooltip"
-data-bs-title="pentaday of bimester">⬠ob</a>
+data-bs-title="pentadays of bimester">PoB</a>
 <span class="color05by59">1</span> and
 <span class="color35by59">7</span>, while the last quarter moon appears
 near the center of <a href="#pob" class="tool" data-bs-toggle="tooltip"
-data-bs-title="pentaday of bimester">⬠ob</a>
+data-bs-title="pentadays of bimester">PoB</a>
 <span class="color20by59">4</span> and
 <span class="color50by59">10</span>. Solar common years, lunar leap
 years, lunar long months, and <span class="tool"
-data-bs-toggle="tooltip" data-bs-title="groups of ten days">x</span> can
+data-bs-toggle="tooltip" data-bs-title="groups of ten days">X</span> can
 be divided evenly into
 <a href="#p" class="tool" data-bs-toggle="tooltip"
 data-bs-title="pentadays">⬠</a>. Solar leap years, lunar common years,
 lunar short months, and common bimesters are all only 1 day off from
 being evenly divisible by 5.
 
-Dec lunar years and months are based on the [Lunar
+# Lunar year length (lyl)
+
+<a href="#dec" class="tool" data-bs-toggle="tooltip"
+data-bs-title="Dec measurement system">Đ</a> lunar years and months are
+based on the [Lunar
 Hijri](https://en.wikipedia.org/wiki/Islamic_calendar#:~:text=a%20lunar%20calendar%20consisting%20of%2012%20lunar%20months%20in%20a%20year%20of%20354%20or%20355%20days)
 calendar. Whereas Lunar Hijri calendar dates consist of lunar years,
 months, and <a href="#dom" class="tool" data-bs-toggle="tooltip"
-data-bs-title="days of month">dom</a>, the analogous Dec dates comprise
-solar years, <a href="#bob" class="tool" data-bs-toggle="tooltip"
-data-bs-title="beginnings of bimester">bob</a>, and
+data-bs-title="days of month">do🝱</a>, the analogous
+<a href="#dec" class="tool" data-bs-toggle="tooltip"
+data-bs-title="Dec measurement system">Đ</a> dates comprise solar years,
+<a href="#bob" class="tool" data-bs-toggle="tooltip"
+data-bs-title="beginnings of bimester">boB</a>, and
 <a href="#dob" class="tool" data-bs-toggle="tooltip"
-data-bs-title="days of bimester">dob</a>. It is easier to calculate the
+data-bs-title="days of bimester">doB</a>. It is easier to calculate the
 <a href="#eoy" class="tool" data-bs-toggle="tooltip"
 data-bs-title="end of year">eoy</a> for a solar year, which is called a
 “solar year length” (<a href="#syl" id="solaryearlength" class="tool"
@@ -6721,7 +6884,7 @@ data-bs-toggle="tooltip" data-bs-title="lunar year length">lyl</a>).
 
 <span id="eq-lunarleap">
 $$
-\text{lunarleap} = \href{https://en.wikipedia.org/wiki/Iverson_bracket#:~:text=is%20defined%20to%20take%20the%20value%201%20for%20the%20values%20of%20the%20variables%20for%20which%20the%20statement%20is%20true%2C%20and%20takes%20the%20value%200%20otherwise}{\[}(11 \times \text{yot} + 14) \mathbin{-\mkern-3.5mu\raise{0.073em}{\scriptstyle\lfloor}} 30 \ge 19\href{https://en.wikipedia.org/wiki/Iverson_bracket#:~:text=is%20defined%20to%20take%20the%20value%201%20for%20the%20values%20of%20the%20variables%20for%20which%20the%20statement%20is%20true%2C%20and%20takes%20the%20value%200%20otherwise}{\]}
+\text{lunarleap} = \href{https://en.wikipedia.org/wiki/Iverson_bracket#:~:text=is%20defined%20to%20take%20the%20value%201%20for%20the%20values%20of%20the%20variables%20for%20which%20the%20statement%20is%20true%2C%20and%20takes%20the%20value%200%20otherwise}{\[}(11 \times \text{yoﾵ} + 14) \mathbin{-\mkern-3.5mu\raise{0.073em}{\scriptstyle\lfloor}} 30 \ge 19\href{https://en.wikipedia.org/wiki/Iverson_bracket#:~:text=is%20defined%20to%20take%20the%20value%201%20for%20the%20values%20of%20the%20variables%20for%20which%20the%20statement%20is%20true%2C%20and%20takes%20the%20value%200%20otherwise}{\]}
  \qquad(49)$$
 </span>
 
@@ -6780,7 +6943,7 @@ $$
 
 <span id="eq-bimester2month">
 $$
-\text{lunarmonth} = 2\times\text{bimester} + \href{https://en.wikipedia.org/wiki/Iverson_bracket#:~:text=is%20defined%20to%20take%20the%20value%201%20for%20the%20values%20of%20the%20variables%20for%20which%20the%20statement%20is%20true%2C%20and%20takes%20the%20value%200%20otherwise}{\[}\text{dob} \ge 30\href{https://en.wikipedia.org/wiki/Iverson_bracket#:~:text=is%20defined%20to%20take%20the%20value%201%20for%20the%20values%20of%20the%20variables%20for%20which%20the%20statement%20is%20true%2C%20and%20takes%20the%20value%200%20otherwise}{\]}
+\text{lunarmonth} = 2\times\text{bimester} + \href{https://en.wikipedia.org/wiki/Iverson_bracket#:~:text=is%20defined%20to%20take%20the%20value%201%20for%20the%20values%20of%20the%20variables%20for%20which%20the%20statement%20is%20true%2C%20and%20takes%20the%20value%200%20otherwise}{\[}\text{doB} \ge 30\href{https://en.wikipedia.org/wiki/Iverson_bracket#:~:text=is%20defined%20to%20take%20the%20value%201%20for%20the%20values%20of%20the%20variables%20for%20which%20the%20statement%20is%20true%2C%20and%20takes%20the%20value%200%20otherwise}{\]}
  \qquad(55)$$
 </span>
 
@@ -6802,11 +6965,15 @@ Lunar Month 11 is 325. The length of Lunar Month 11 is 325 less than the
 <a href="#lyl" class="tool" data-bs-toggle="tooltip"
 data-bs-title="lunar year length">lyl</a>.
 
+# Lunar intercalation difference (lid)
+
 Unlike lunar months, bimesters maintain a constant length for 2 × 354 −
 59 = 649 or 3 × 354 − 59 = 1003
 <a href="#d" class="tool" data-bs-toggle="tooltip"
 data-bs-title="days">d</a>. To indicate when the bimester length will
-change, Dec provides “lunar intercalation differences”
+change, <a href="#dec" class="tool" data-bs-toggle="tooltip"
+data-bs-title="Dec measurement system">Đ</a> provides “lunar
+intercalation differences”
 (<a href="#lid" id="lunarintercalationdifference" class="tool"
 data-bs-toggle="tooltip"
 data-bs-title="lunar intercalation differences">lid</a>), which are like
@@ -6836,7 +7003,7 @@ can use Equations <a href="#eq-dot" class="quarto-xref">43</a>,
 <a href="#doe" class="tool" data-bs-toggle="tooltip"
 data-bs-title="days of era">doe</a> into
 <a href="#lid" class="tool" data-bs-toggle="tooltip"
-data-bs-title="lunar intercalation difference">lid</a>. A
+data-bs-title="lunar intercalation differences">lid</a>. A
 <a href="#lid" class="tool" data-bs-toggle="tooltip"
 data-bs-title="lunar intercalation difference">lid</a> date consists of
 a <a href="#lid" class="tool" data-bs-toggle="tooltip"
@@ -6850,7 +7017,7 @@ lunar leap day: ${decDob59yColor}+${decDob59dColor}−${decLidColor}.
 
 <span id="eq-lid">
 $$
-\text{lid} = \text{dot} - \text{leapcount} - 354\times\left\lfloor\dfrac{30\times\text{leapcount} + 15}{11}\right\rfloor - 355
+\text{lid} = \text{doﾵ} - \text{leapcount} - 354\times\left\lfloor\dfrac{30\times\text{leapcount} + 15}{11}\right\rfloor - 355
  \qquad(56)$$
 </span>
 
@@ -6861,14 +7028,19 @@ $$
 
 </div>
 
-Tracking lunar phases is a great example of how Dec date expansion
-allows Decalendar to do things that the Gregorian calendar cannot. Even
-without Dec date expansion, Decalendar is objectively better than the
-Gregorian calendar in every way, but what really sets Decalendar apart
-from other calendars is the seemingly limitless flexibility of Dec date
-expansion.
+Tracking lunar phases is a great example of how
+<a href="#dec" class="tool" data-bs-toggle="tooltip"
+data-bs-title="Dec measurement system">Đ</a> date expansion allows
+Decalendar to do things that the Gregorian calendar cannot. Even without
+<a href="#dec" class="tool" data-bs-toggle="tooltip"
+data-bs-title="Dec measurement system">Đ</a> date expansion, Decalendar
+is objectively better than the Gregorian calendar in every way, but what
+really sets Decalendar apart from other calendars is the seemingly
+limitless flexibility of
+<a href="#dec" class="tool" data-bs-toggle="tooltip"
+data-bs-title="Dec measurement system">Đ</a> date expansion.
 
-# Moon
+# Spin orbit interval (soi)
 
 “The sky is the limit” is an understatement, because Decalendar can be
 adapted for people living on the Moon and other celestial bodies. Rather
@@ -6887,7 +7059,7 @@ of the Moon around the Earth.
 
 <span id="eq-soi">
 $$
-\dfrac{1}{1\div\href{https://en.wikipedia.org/wiki/Day#:~:text=4.09%20seconds%28%2C%20or-,0.99726968,-of%20a%20solar}{0.99726968}-1\div\href{https://en.wikipedia.org/wiki/Lunar_month#:~:text=stars%20%28Latin:%20sidera%29:-,27.321661,-days%20%2827%20d%29}{27.321661}} = 1.03505011
+\dfrac{1}{1/\href{https://en.wikipedia.org/wiki/Day#:~:text=4.09%20seconds%28%2C%20or-,0.99726968,-of%20a%20solar}{0.99726968}-1/\href{https://en.wikipedia.org/wiki/Lunar_month#:~:text=stars%20%28Latin:%20sidera%29:-,27.321661,-days%20%2827%20d%29}{27.321661}} = 1.03505011
  \qquad(58)$$
 </span>
 
@@ -6898,7 +7070,7 @@ data-bs-title="spin orbit intervals">soi</a> per mean [tropical
 year](https://en.wikipedia.org/wiki/Tropical_year#:~:text=the%20time%20that%20the%20Sun%20takes%20to%20return%20to%20the%20same%20position%20in%20the%20sky)
 is
 [365.2421897](https://en.wikipedia.org/wiki/Tropical_year#:~:text=1%2C%202000%2C%20was-,365.2421897,-or%20365%C2%A0ephemeris)
-÷ 1.03505011 = 352.87391999. We can match this quite closely by setting
+/ 1.03505011 = 352.87391999. We can match this quite closely by setting
 the lunar Decalendar (Decalunar)
 <a href="#syl" class="tool" data-bs-toggle="tooltip"
 data-bs-title="solar year length">syl</a> to 352
@@ -6906,8 +7078,8 @@ data-bs-title="solar year length">syl</a> to 352
 data-bs-title="spin orbit intervals">soi</a> if the year is evenly
 divisible by 8 and to 353
 <a href="#soi" class="tool" data-bs-toggle="tooltip"
-data-bs-title="spin orbit intervals">soi</a> otherwise: 7 ÷ 8 −
-0.87391999 = 0.00108001 ≈ 1 ÷ 926. For greater precision, the Decalunar
+data-bs-title="spin orbit intervals">soi</a> otherwise: 7 / 8 −
+0.87391999 = 0.00108001 ≈ 1 / 926. For greater precision, the Decalunar
 <a href="#syl" class="tool" data-bs-toggle="tooltip"
 data-bs-title="solar year length">syl</a> could be calculated as in
 <a href="#eq-lunarsyl" class="quarto-xref">Equation 59</a>.
@@ -6966,15 +7138,15 @@ data-bs-title="days">d</a>. Decalunar monitors lunations by expanding a
 <a href="#pid" class="tool" data-bs-toggle="tooltip"
 data-bs-title="positive integer day of year">pid</a> into a
 <a href="#bob" class="tool" data-bs-toggle="tooltip"
-data-bs-title="beginning of bimester">bob</a> and
+data-bs-title="beginning of bimester">boB</a> and
 “<a href="#soi" class="tool" data-bs-toggle="tooltip"
 data-bs-title="spin orbit interval">soi</a> of bimester”
 (<a href="#sob" id="soiofbimester" class="tool" data-bs-toggle="tooltip"
-data-bs-title="soi of bimester">sob</a>) rather than a
+data-bs-title="soi of bimester">soB</a>) rather than a
 <a href="#bob" class="tool" data-bs-toggle="tooltip"
-data-bs-title="beginning of bimester">bob</a> and
+data-bs-title="beginning of bimester">boB</a> and
 <a href="#dob" class="tool" data-bs-toggle="tooltip"
-data-bs-title="day of bimester">dob</a>.
+data-bs-title="day of bimester">doB</a>.
 
 A Decalunar lunar common year can be split evenly into 6 bimesters or 3
 [quadrimesters](https://en.wiktionary.org/wiki/quadrimester#:~:text=A%20period%20of%20four%20months%20or%20about%20four%20months):
@@ -6989,7 +7161,7 @@ data-bs-title="spin orbit intervals">soi</a>:
 [<span class="hyphen">−⌊</span>](https://en.wikipedia.org/wiki/Modulo#:~:text=returns%20the%20remainder)
 1 ≈ 354.367
 [<span class="hyphen">−⌊</span>](https://en.wikipedia.org/wiki/Modulo#:~:text=returns%20the%20remainder)
-1 ≈ 354.367 ÷ 1.03505
+1 ≈ 354.367 / 1.03505
 [<span class="hyphen">−⌊</span>](https://en.wikipedia.org/wiki/Modulo#:~:text=returns%20the%20remainder)
 1 ≈ 342.367
 [<span class="hyphen">−⌊</span>](https://en.wikipedia.org/wiki/Modulo#:~:text=returns%20the%20remainder)
@@ -7001,38 +7173,38 @@ data-bs-title="solar year length">syl</a> as Decalendar for precise
 timekeeping over long periods, and therefore can adapt whenever the
 <a href="#lyl" class="tool" data-bs-toggle="tooltip"
 data-bs-title="lunar year length">lyl</a> diverges from observed
-lunations. If needed, we can move a day or two between the
-<a href="#bob" class="tool" data-bs-toggle="tooltip"
-data-bs-title="beginning of bimester">bob</a> and
+lunations. According to Equations
+<a href="#eq-sob" class="quarto-xref">60</a> and
+<a href="#eq-bobplusdob" class="quarto-xref">61</a>, we can move a day
+or two between the <a href="#bob" class="tool" data-bs-toggle="tooltip"
+data-bs-title="beginning of bimester">boB</a> and
 <a href="#dob" class="tool" data-bs-toggle="tooltip"
-data-bs-title="day of bimester">dob</a> or a
+data-bs-title="day of bimester">doB</a> or a
 <a href="#soi" class="tool" data-bs-toggle="tooltip"
 data-bs-title="spin orbit interval">soi</a> or two between the
 <a href="#bob" class="tool" data-bs-toggle="tooltip"
-data-bs-title="beginning of bimester">bob</a> and
+data-bs-title="beginning of bimester">boB</a> and
 <a href="#sob" class="tool" data-bs-toggle="tooltip"
-data-bs-title="soi of bimester">sob</a> to better match lunar
+data-bs-title="soi of bimester">soB</a> to better match lunar
 observations without affecting the
 <a href="#doy" class="tool" data-bs-toggle="tooltip"
 data-bs-title="day of year">doy</a> or
 <a href="#soy" class="tool" data-bs-toggle="tooltip"
-data-bs-title="soi of year">soy</a> as per Equations
-<a href="#eq-sob" class="quarto-xref">60</a> and
-<a href="#eq-bobplusdob" class="quarto-xref">61</a>.
+data-bs-title="soi of year">soy</a>.
 
 <div id="equationgroup27" class="equationgroup">
 
 <span id="eq-sob">
-soy = bob<sub>s</sub> + sob   (60)
+soy = boB<sub>s</sub> + soB   (60)
 </span>
 
 <span id="eq-bobplusdob">
-doy = bob<sub>d</sub> + dob   (61)
+doy = boB<sub>d</sub> + doB   (61)
 </span>
 
 </div>
 
-# Mars
+# Decarean year length
 
 Serendipitously, Earth and Mars rotate on their respective axes almost
 at the same rate. A Martian
@@ -7118,12 +7290,12 @@ data-bs-title="seconds">s</a>.
 To put these numbers in context, the speed of light is around 7.195
 [taur](https://en.wikipedia.org/wiki/Turn_(angle)#Tau_proposals:~:text=%E2%81%A0%20turn-,Circumference%20of%20a%20circle,-%F0%9D%90%B6)
 (<a href="#c" id="taur" class="tool" data-bs-toggle="tooltip"
-data-bs-title="taur">c</a>) per
+data-bs-title="taur">o</a>) per
 <a href="#s" class="tool" data-bs-toggle="tooltip"
-data-bs-title="seconds">s</a>, the
+data-bs-title="second">s</a>, the
 [Equator](https://en.wikipedia.org/wiki/Equator#:~:text=the%20circle%20of%20latitude%20that%20divides%20Earth%20into%20the%20Northern%20and%20Southern%20Hemispheres)
 is about 1 <a href="#c" class="tool" data-bs-toggle="tooltip"
-data-bs-title="taur">c</a>, there are exactly 90000
+data-bs-title="taur">o</a>, there are exactly 90000
 <a href="#s" class="tool" data-bs-toggle="tooltip"
 data-bs-title="seconds">s</a> or 86400 [International System of
 Units](https://en.wikipedia.org/wiki/International_System_of_Units#:~:text=the%20world%27s%20most%20widely%20used%20system%20of%20measurement)
@@ -7132,13 +7304,13 @@ data-bs-toggle="tooltip"
 data-bs-title="International System of Units">SI</a>) seconds in 1 day,
 and the approximate distance from Earth ranges from 9 to 10
 <a href="#c" class="tool" data-bs-toggle="tooltip"
-data-bs-title="taur">c</a> for the Moon, 950 to 6525
+data-bs-title="taur">o</a> for the Moon, 950 to 6525
 <a href="#c" class="tool" data-bs-toggle="tooltip"
-data-bs-title="taur">c</a> for Venus, 1365 to 10000
+data-bs-title="taur">o</a> for Venus, 1365 to 10000
 <a href="#c" class="tool" data-bs-toggle="tooltip"
-data-bs-title="taur">c</a> for Mars, and 14700 to 24200
+data-bs-title="taur">o</a> for Mars, and 14700 to 24200
 <a href="#c" class="tool" data-bs-toggle="tooltip"
-data-bs-title="taur">c</a> for Jupiter.
+data-bs-title="taur">o</a> for Jupiter.
 
 Mars lies near the outer edge of the [habitable
 zone](https://en.wikipedia.org/wiki/Habitable_zone#:~:text=the%20range%20of%20orbits%20around%20a%20star%20within%20which%20a%20planetary%20surface%20could%20potentially%20support%20liquid%20water)
@@ -7152,7 +7324,7 @@ The nearest possibly habitable
 b](https://en.wikipedia.org/wiki/Proxima_Centauri_b#:~:text=an%20exoplanet%20orbiting%20within%20the%20habitable%20zone%20of%20the%20red%20dwarf%20star%20Proxima%20Centauri%20in%20the%20constellation%20Centaurus),
 is roughly 1 billion (10<sup>9</sup>)
 <a href="#c" class="tool" data-bs-toggle="tooltip"
-data-bs-title="taur">c</a> away. The pool of nearby [potentially
+data-bs-title="taur">o</a> away. The pool of nearby [potentially
 habitable
 exoplanets](https://en.wikipedia.org/wiki/List_of_potentially_habitable_exoplanets#Main_list:~:text=a%20list%20of%20confirmed%20exoplanets%20within%20the%20circumstellar%20habitable%20zone%20that%20are%20either%20under%2010%20Earth%20masses%20or%20smaller%20than%202.5%20Earth%20radii%20and%20thus%20have%20a%20chance%20of%20being%20rocky)
 may expand in the future, perhaps due to the [Big
@@ -7179,9 +7351,10 @@ tilt](https://en.wikipedia.org/wiki/Axial_tilt#:~:text=the%20angle%20between%20a
 that is just
 [7.3](https://en.wikipedia.org/wiki/Venus#:~:text=the%20axial%20tilt-,177.36%C2%B0,-.)
 <span class="tool" data-bs-toggle="tooltip"
-data-bs-title="thousandths of a turn">milliturns</span> short of a half
-turn and therefore has no seasons. Without the need to monitor seasonal
-changes on Venus, the
+data-bs-title="thousandths of a turn">milliturns</span>
+(<a href="#mt" class="mono tool" data-bs-toggle="tooltip"
+data-bs-title="milliturns">₥</a>) short of a half turn and therefore has
+no seasons. Without the need to monitor seasonal changes on Venus, the
 [Venusian](https://en.wikipedia.org/wiki/List_of_adjectivals_and_demonyms_of_astronomical_bodies#Planets:~:text=%5B7%5D-,Venusian,-%2C%20Cytherean)
 Decalendar
 (De[cyther](https://en.wikipedia.org/wiki/List_of_adjectivals_and_demonyms_of_astronomical_bodies#Planets:~:text=Venusian%2C-,Cytherean,-cythero%2D))
@@ -7195,7 +7368,7 @@ data-bs-title="days">d</a>. A Decyther hexadecimester lasts 467
 <a href="#d" class="tool" data-bs-toggle="tooltip"
 data-bs-title="days">d</a> and can be split into 4 quadrimesters that
 are 116.75 <a href="#d" class="tool" data-bs-toggle="tooltip"
-data-bs-title="days">d</a> on average: 467 ÷ 4 = 116.75. Each Decyther
+data-bs-title="days">d</a> on average: 467 / 4 = 116.75. Each Decyther
 quadrimester can be divided into 2 bimesters named after the two halves
 of a day on Earth:
 [ante](https://en.wikipedia.org/wiki/12-hour_clock#:~:text=%2C%20translating%20to%20%22-,before%20midday,-%22%29%20and%20p.m)
@@ -7208,7 +7381,7 @@ data-bs-title="days">d</a> long.
 
 Each Decyther hexadecimester comprises four antes and four posts. Any
 ante or the third post in every Decyther hexadecimester can be evenly
-split into two Venusian short months: 58 ÷ 2 = 29. The other three posts
+split into two Venusian short months: 58 / 2 = 29. The other three posts
 consist of a Venusian short month and a Venusian long month: 59 = 29 +
 30. Decalendar and Decyther have the same epoch and both derive their
 units from <a href="#doe" class="tool" data-bs-toggle="tooltip"
@@ -7225,22 +7398,22 @@ quadrimester” (<a href="#doqvenus" id="dayofquadrimester" class="tool"
 data-bs-toggle="tooltip"
 data-bs-title="days of quadrimester">doq<sub>♀</sub></a>),
 <a href="#dob" class="tool" data-bs-toggle="tooltip"
-data-bs-title="days of bimester">dob</a>, and
+data-bs-title="days of bimester">doB</a>, and
 <a href="#dom" class="tool" data-bs-toggle="tooltip"
-data-bs-title="days of month">dom</a>. To track Venusian solar days,
+data-bs-title="days of month">do🝱</a>. To track Venusian solar days,
 Decyther expands the Decalendar
 <a href="#pid" class="tool" data-bs-toggle="tooltip"
 data-bs-title="positive integer day of year">pid</a> into a “beginning
 of quadrimester”
 (<a href="#boq" id="beginningofquadrimester" class="tool"
 data-bs-toggle="tooltip"
-data-bs-title="beginning of quadrimester">boq</a>) and
+data-bs-title="beginning of quadrimester">boq<sub>♀</sub></a>) and
 <a href="#doqvenus" class="tool" data-bs-toggle="tooltip"
 data-bs-title="day of quadrimester">doq<sub>♀</sub></a> as shown in
 <a href="#eq-venusboq" class="quarto-xref">Equation 66</a>. The
 <a href="#boq" class="tool" data-bs-toggle="tooltip"
-data-bs-title="beginning of quadrimester">boq</a> is the Venusian
-equivalent of midnight on Earth, the start of
+data-bs-title="beginning of quadrimester">boq<sub>♀</sub></a> is the
+Venusian equivalent of midnight on Earth, the start of
 <a href="#doqvenus" class="tool" data-bs-toggle="tooltip"
 data-bs-title="day of quadrimester">Doq<sub>♀</sub></a> 0, and the
 boundary between quadrimesters.
@@ -7261,13 +7434,13 @@ $$
 
 <span id="eq-venusdob">
 $$
-\text{dob}\_♀ = \text{doq}\_♀ - 58 \times \href{https://en.wikipedia.org/wiki/Iverson_bracket#:~:text=is%20defined%20to%20take%20the%20value%201%20for%20the%20values%20of%20the%20variables%20for%20which%20the%20statement%20is%20true%2C%20and%20takes%20the%20value%200%20otherwise}{\[}\text{doq}\_♀ \ge 58\href{https://en.wikipedia.org/wiki/Iverson_bracket#:~:text=is%20defined%20to%20take%20the%20value%201%20for%20the%20values%20of%20the%20variables%20for%20which%20the%20statement%20is%20true%2C%20and%20takes%20the%20value%200%20otherwise}{\]}
+\text{doB}\_♀ = \text{doq}\_♀ - 58 \times \href{https://en.wikipedia.org/wiki/Iverson_bracket#:~:text=is%20defined%20to%20take%20the%20value%201%20for%20the%20values%20of%20the%20variables%20for%20which%20the%20statement%20is%20true%2C%20and%20takes%20the%20value%200%20otherwise}{\[}\text{doq}\_♀ \ge 58\href{https://en.wikipedia.org/wiki/Iverson_bracket#:~:text=is%20defined%20to%20take%20the%20value%201%20for%20the%20values%20of%20the%20variables%20for%20which%20the%20statement%20is%20true%2C%20and%20takes%20the%20value%200%20otherwise}{\]}
  \qquad(64)$$
 </span>
 
 <span id="eq-venusdom">
 $$
-\text{dom}\_♀ = \text{dob}\_♀ - 29 \times \href{https://en.wikipedia.org/wiki/Iverson_bracket#:~:text=is%20defined%20to%20take%20the%20value%201%20for%20the%20values%20of%20the%20variables%20for%20which%20the%20statement%20is%20true%2C%20and%20takes%20the%20value%200%20otherwise}{\[}\text{dob}\_♀ \ge 29\href{https://en.wikipedia.org/wiki/Iverson_bracket#:~:text=is%20defined%20to%20take%20the%20value%201%20for%20the%20values%20of%20the%20variables%20for%20which%20the%20statement%20is%20true%2C%20and%20takes%20the%20value%200%20otherwise}{\]}
+\text{do🝱}\_♀ = \text{doB}\_♀ - 29 \times \href{https://en.wikipedia.org/wiki/Iverson_bracket#:~:text=is%20defined%20to%20take%20the%20value%201%20for%20the%20values%20of%20the%20variables%20for%20which%20the%20statement%20is%20true%2C%20and%20takes%20the%20value%200%20otherwise}{\[}\text{doB}\_♀ \ge 29\href{https://en.wikipedia.org/wiki/Iverson_bracket#:~:text=is%20defined%20to%20take%20the%20value%201%20for%20the%20values%20of%20the%20variables%20for%20which%20the%20statement%20is%20true%2C%20and%20takes%20the%20value%200%20otherwise}{\]}
  \qquad(65)$$
 </span>
 
@@ -7288,60 +7461,65 @@ half of a post
 but not during the second half of a post and the first half of an ante
 ([nighttime](https://en.wikipedia.org/wiki/Night#:~:text=the%20period%20of%20darkness%20when%20the%20Sun%20is%20below%20the%20horizon)).
 
-Regardless of whether we start the zero-based indexing of bimesters from
-the <a href="#boe" class="tool" data-bs-toggle="tooltip"
+When we start the zero-based indexing of bimesters from the
+<a href="#boe" class="tool" data-bs-toggle="tooltip"
 data-bs-title="beginning of era">boe</a>, the “beginning of
 hexadecimester”
 (<a href="#boh" id="beginningofhexadecimester" class="tool"
 data-bs-toggle="tooltip"
 data-bs-title="beginning of hexadecimester">boh</a>), or
 <a href="#boq" class="tool" data-bs-toggle="tooltip"
-data-bs-title="beginning of quadrimester">boq</a>, a Decyther bimester
-is an ante if its index is even or a post if its index is odd. Equations
-<a href="#eq-venusqoh" class="quarto-xref">67</a> to
-<a href="#eq-venusmoh" class="quarto-xref">69</a> below transform
+data-bs-title="beginning of quadrimester">boq<sub>♀</sub></a>, a
+Decyther bimester is an ante if its index is even or a post if its index
+is odd. Equations <a href="#eq-venusqoh" class="quarto-xref">67</a>,
+<a href="#eq-venusbimester" class="quarto-xref">68</a>, and
+<a href="#eq-venusmoh" class="quarto-xref">69</a> below transform a
 Decyther <a href="#dohvenus" class="tool" data-bs-toggle="tooltip"
-data-bs-title="days of hexadecimester">doh<sub>♀</sub></a> into
-“quadrimesters of hexadecimester”
+data-bs-title="day of hexadecimester">doh<sub>♀</sub></a> into a
+“quadrimester of hexadecimester”
 (<a href="#qoh" id="quadrimesterofhexadecimester" class="tool"
 data-bs-toggle="tooltip"
-data-bs-title="quadrimesters of hexadecimester">qoh</a>),
-hexadecimester-based bimester indexes, and “months of hexadecimester”
+data-bs-title="quadrimester of hexadecimester">q<sub>♀</sub>oh<sub>♀</sub></a>),
+hexadecimester-based bimester indexes, and “month of hexadecimester”
 (<a href="#mohvenus" id="monthofhexadecimester" class="tool"
 data-bs-toggle="tooltip"
-data-bs-title="months of hexadecimester">moh<sub>♀</sub></a>).
+data-bs-title="months of hexadecimester">🝱oh<sub>♀</sub></a>),
+respectively.
 
 <div id="equationgroup29" class="equationgroup">
 
 <span id="eq-venusqoh">
 $$
-\text{qoh}\_♀ = \left\lfloor\dfrac{4\times\text{doh}\_♀ + 1}{467}\right\rfloor
+\text{q}\_♀\text{oh}\_♀ = \left\lfloor\dfrac{4\times\text{doh}\_♀ + 1}{467}\right\rfloor
  \qquad(67)$$
 </span>
 
 <span id="eq-venusbimester">
 $$
-\text{bimester}\_♀ = 2\times\text{qoh}\_♀ + \href{https://en.wikipedia.org/wiki/Iverson_bracket#:~:text=is%20defined%20to%20take%20the%20value%201%20for%20the%20values%20of%20the%20variables%20for%20which%20the%20statement%20is%20true%2C%20and%20takes%20the%20value%200%20otherwise}{\[}\text{doq}\_♀ \ge 58\href{https://en.wikipedia.org/wiki/Iverson_bracket#:~:text=is%20defined%20to%20take%20the%20value%201%20for%20the%20values%20of%20the%20variables%20for%20which%20the%20statement%20is%20true%2C%20and%20takes%20the%20value%200%20otherwise}{\]}
+\text{bimester}\_♀ = 2\times\text{q}\_♀\text{oh}\_♀ + \href{https://en.wikipedia.org/wiki/Iverson_bracket#:~:text=is%20defined%20to%20take%20the%20value%201%20for%20the%20values%20of%20the%20variables%20for%20which%20the%20statement%20is%20true%2C%20and%20takes%20the%20value%200%20otherwise}{\[}\text{doq}\_♀ \ge 58\href{https://en.wikipedia.org/wiki/Iverson_bracket#:~:text=is%20defined%20to%20take%20the%20value%201%20for%20the%20values%20of%20the%20variables%20for%20which%20the%20statement%20is%20true%2C%20and%20takes%20the%20value%200%20otherwise}{\]}
  \qquad(68)$$
 </span>
 
 <span id="eq-venusmoh">
 $$
-\text{moh}\_♀ = 2\times\text{bimester}\_♀ + \href{https://en.wikipedia.org/wiki/Iverson_bracket#:~:text=is%20defined%20to%20take%20the%20value%201%20for%20the%20values%20of%20the%20variables%20for%20which%20the%20statement%20is%20true%2C%20and%20takes%20the%20value%200%20otherwise}{\[}\text{dob}\_♀ \ge 29\href{https://en.wikipedia.org/wiki/Iverson_bracket#:~:text=is%20defined%20to%20take%20the%20value%201%20for%20the%20values%20of%20the%20variables%20for%20which%20the%20statement%20is%20true%2C%20and%20takes%20the%20value%200%20otherwise}{\]}
+\text{🝱oh}\_♀ = 2\times\text{bimester}\_♀ + \href{https://en.wikipedia.org/wiki/Iverson_bracket#:~:text=is%20defined%20to%20take%20the%20value%201%20for%20the%20values%20of%20the%20variables%20for%20which%20the%20statement%20is%20true%2C%20and%20takes%20the%20value%200%20otherwise}{\[}\text{doB}\_♀ \ge 29\href{https://en.wikipedia.org/wiki/Iverson_bracket#:~:text=is%20defined%20to%20take%20the%20value%201%20for%20the%20values%20of%20the%20variables%20for%20which%20the%20statement%20is%20true%2C%20and%20takes%20the%20value%200%20otherwise}{\]}
  \qquad(69)$$
 </span>
 
 </div>
 
+## Venusian extracalation difference (ved)
+
 <a href="#qoh" class="tool" data-bs-toggle="tooltip"
-data-bs-title="quadrimester of hexadecimester">Qoh</a> 2 is one day
-shorter than the other three
+data-bs-title="quadrimester of hexadecimester">Q<sub>♀</sub>oh<sub>♀</sub></a>
+2 is one day shorter than the other three
 <a href="#qoh" class="tool" data-bs-toggle="tooltip"
-data-bs-title="quadrimesters of hexadecimester">qoh</a>, because its
-post, Bimester 5, is one day shorter than the other three posts in a
-hexadecimester. The missing day is called an extracalation and can be
-attributed to <a href="#mohvenus" class="tool" data-bs-toggle="tooltip"
-data-bs-title="month of hexadecimester">Moh<sub>♀</sub></a> 11, the
+data-bs-title="quadrimesters of hexadecimester">q<sub>♀</sub>oh<sub>♀</sub></a>,
+because its post, Bimester 5, is one day shorter than the other three
+posts in a hexadecimester. The missing day is called an extracalation
+and can be attributed to
+<a href="#mohvenus" class="tool" data-bs-toggle="tooltip"
+data-bs-title="month of hexadecimester">🝱oh<sub>♀</sub></a> 11, the
 second month of Bimester 5. Instead of indexes, Decyther tells us when a
 day will go missing using “Venusian extracalation differences”
 (<a href="#ved" id="venusianextracalationdifference" class="tool"
@@ -7354,9 +7532,10 @@ the days until the end of
 <a href="#dohvenus" class="tool" data-bs-toggle="tooltip"
 data-bs-title="day of hexadecimester">Doh<sub>♀</sub></a> 349, the final
 day of <a href="#qoh" class="tool" data-bs-toggle="tooltip"
-data-bs-title="quadrimester of hexadecimester">Qoh</a> 2, Bimester 5,
-and <a href="#mohvenus" class="tool" data-bs-toggle="tooltip"
-data-bs-title="month of hexadecimester">Moh<sub>♀</sub></a> 11.
+data-bs-title="quadrimester of hexadecimester">Q<sub>♀</sub>oh<sub>♀</sub></a>
+2, Bimester 5, and
+<a href="#mohvenus" class="tool" data-bs-toggle="tooltip"
+data-bs-title="month of hexadecimester">🝱oh<sub>♀</sub></a> 11.
 Therefore, <a href="#ved" class="tool" data-bs-toggle="tooltip"
 data-bs-title="Venusian extracalation differences">ved</a> are the
 Decyther analog of Decalendar
@@ -7378,9 +7557,10 @@ data-bs-title="positive integer day of year">pid</a> of Decyther
 <a href="#dohvenus" class="tool" data-bs-toggle="tooltip"
 data-bs-title="day of hexadecimester">Doh<sub>♀</sub></a> 350, the first
 day of <a href="#qoh" class="tool" data-bs-toggle="tooltip"
-data-bs-title="quadrimester of hexadecimester">Qoh</a> 3, Bimester 6,
-and <a href="#mohvenus" class="tool" data-bs-toggle="tooltip"
-data-bs-title="month of hexadecimester">Moh<sub>♀</sub></a> 12.
+data-bs-title="quadrimester of hexadecimester">Q<sub>♀</sub>oh<sub>♀</sub></a>
+3, Bimester 6, and
+<a href="#mohvenus" class="tool" data-bs-toggle="tooltip"
+data-bs-title="month of hexadecimester">🝱oh<sub>♀</sub></a> 12.
 
 <div id="equationgroup30" class="equationgroup">
 
@@ -7402,14 +7582,18 @@ Venus and Mars often appear to be dissimilar to Earth in completely
 opposite ways and it seems that when one is similar to Earth, the other
 is not. For example, the axial tilts of Earth, Mars, and Venus are 6.51,
 7.00, and 49.27 <span class="tool" data-bs-toggle="tooltip"
-data-bs-title="hundredths of a turn">centiturns</span>, respectively.
-The unique characteristics of these three planets present an opportunity
-to showcase the versatility of Decalendar.
+data-bs-title="hundredths of a turn">centiturns</span>
+(<a href="#ct" class="mono tool" data-bs-toggle="tooltip"
+data-bs-title="centiturns">ȼ</a>), respectively. The unique
+characteristics of these three planets present an opportunity to
+showcase the versatility of Decalendar.
 
 # Summary
 
 At its heart❤️, Decalendar is a simple system that measures time solely
-in integer years and days. A Dec
+in integer years and days. A
+<a href="#dec" class="tool" data-bs-toggle="tooltip"
+data-bs-title="Dec measurement system">Đ</a>
 <a href="#yoe" class="tool" data-bs-toggle="tooltip"
 data-bs-title="year of era">yoe</a>+<a href="#pid" class="tool" data-bs-toggle="tooltip"
 data-bs-title="positive integer day of year">pid</a> date is essentially
@@ -7422,25 +7606,27 @@ data-bs-title="year of era">yoe</a> with the fraction of the year that
 has elapsed. The difference between the denominator and the numerator of
 this fraction is the number of days left in the year.
 
-Dec can expand a date to display different kinds of information without
-changing the decimal year value that the date represents. Date expansion
-allows Decalendar to use measurement units other than years and days,
-such as bimesters, months, and weeks. The simplest expanded dates show
-an onset, such as a <a href="#bob" class="tool" data-bs-toggle="tooltip"
-data-bs-title="beginning of bimester">bob</a>,
+<a href="#dec" class="tool" data-bs-toggle="tooltip"
+data-bs-title="Dec measurement system">Đ</a> can expand a date to
+display different kinds of information without changing the decimal year
+value that the date represents. Date expansion allows Decalendar to use
+measurement units other than years and days, such as bimesters, months,
+and weeks. The simplest expanded dates show an onset, such as a
+<a href="#bob" class="tool" data-bs-toggle="tooltip"
+data-bs-title="beginning of bimester">boB</a>,
 <a href="#bom" class="tool" data-bs-toggle="tooltip"
-data-bs-title="beginnings of month">bom</a>, or
+data-bs-title="beginning of month">bo🝱</a>, or
 <a href="#bow" class="tool" data-bs-toggle="tooltip"
-data-bs-title="beginning of week">bow</a>, and the number of days since
+data-bs-title="beginning of week">boW</a>, and the number of days since
 that onset.
 
 By expanding year+day dates into
 <a href="#bow" class="tool" data-bs-toggle="tooltip"
-data-bs-title="beginnings of week">bow</a>,
+data-bs-title="beginning of week">boW</a>,
 <a href="#bom" class="tool" data-bs-toggle="tooltip"
-data-bs-title="beginnings of month">bom</a>, and
+data-bs-title="beginning of month">bo🝱</a>, and
 <a href="#mud" class="tool" data-bs-toggle="tooltip"
-data-bs-title="misaligned unit differences">mud</a> dates, Decalendar
+data-bs-title="misaligned unit difference">mud</a> dates, Decalendar
 provides better support for monthly and weekly schedules than even the
 Gregorian calendar. Thanks to date expansion, Decalendar can be adapted
 to work on planets as different as Venus, Earth, and Mars. Therefore,
@@ -7453,11 +7639,15 @@ all](https://en.wikipedia.org/wiki/One_Ring#:~:text=One%20ring%20to%20rule%20the
 After reading this article, you should be able to understand my
 motivation for customizing [Quarto](../../quarto) and the examples in my
 [filter](../../quarto/filter) and [include](../../quarto/include)
-articles. If you want to see the full extent of the benefits that Dec
-provides, I recommend that you continue through the Dec section of my
-site to the [time](../../dec/time)⏳, [snap](../../dec/snap)🫰, and
-[span](../../dec/span)🌈articles. Dec has a lot more to offer than just
-dates!
+articles. If you want to see the full extent of the benefits that
+<a href="#dec" class="tool" data-bs-toggle="tooltip"
+data-bs-title="Dec measurement system">Đ</a> provides, I recommend that
+you continue through the Dec section of my site to the
+[time](../../dec/time)⏳, [snap](../../dec/snap)🫰, and
+[span](../../dec/span)🌈articles.
+<a href="#dec" class="tool" data-bs-toggle="tooltip"
+data-bs-title="Dec measurement system">Đ</a> has a lot more to offer
+than just dates!
 
 <div id="btmdatenav" class="datenav">
 
@@ -7663,15 +7853,26 @@ include
 </div>
 
 In addition to the aforementioned articles, many other articles on my
-site discuss Dec. Notably, my [Jupyter](../../jupyter) article compares
-the code underlying Dec in several programming languages, my
-[Reveal](../../reveal) article features a presentation that introduces
-Dec, and my [Observable](../../observable) article describes how I
-demonstrate Dec in action with interactive and animated visualizations.
+site discuss <a href="#dec" class="tool" data-bs-toggle="tooltip"
+data-bs-title="Dec measurement system">Đ</a>. Notably, my
+[Jupyter](../../jupyter) article compares the code underlying
+<a href="#dec" class="tool" data-bs-toggle="tooltip"
+data-bs-title="Dec measurement system">Đ</a> in several programming
+languages, my [Reveal](../../reveal) article features a presentation
+that introduces <a href="#dec" class="tool" data-bs-toggle="tooltip"
+data-bs-title="Dec measurement system">Đ</a>, and my
+[Observable](../../observable) article describes how I demonstrate
+<a href="#dec" class="tool" data-bs-toggle="tooltip"
+data-bs-title="Dec measurement system">Đ</a> in action with interactive
+and animated visualizations.
 
-Thank you for your interest in Dec. You will find citation information
-for this article below. Please note that the original source of the
-algorithms for the conversion of Dec year+day dates and
+Thank you for your interest in
+<a href="#dec" class="tool" data-bs-toggle="tooltip"
+data-bs-title="Dec measurement system">Đ</a>. You will find citation
+information for this article below. Please note that the original source
+of the algorithms for the conversion of
+<a href="#dec" class="tool" data-bs-toggle="tooltip"
+data-bs-title="Dec measurement system">Đ</a> year+day dates and
 <a href="#doe" class="tool" data-bs-toggle="tooltip"
 data-bs-title="days of era">doe</a> is [Hinnant,
 Howard](https://howardhinnant.github.io). <span class="tool"
@@ -7717,7 +7918,7 @@ references:
   title: Decalendar
   url: https://maptv.github.io/dec/date
   issued:
-    literal: 2026+242
+    literal: 2026+285
 ```
 
 </div>
@@ -7758,7 +7959,7 @@ yaml format.
   author = "Martin Laptev",
   title = "Decalendar",
   url = "https://maptv.github.io/dec/date",
-  year = 2026+242
+  year = 2026+285
 }
 ```
 
@@ -7793,79 +7994,91 @@ additional files or configuration. A Quarto output file can have both a
 
 <div id="gloslist" class="column-page-right">
 
-- <a href="#arcbeat" id="a">a</a>: arcbeat, a hundred thousandth of a
-  circle, 0.0036 degrees, 0.216 arcminutes, 12.96 arcseconds
-  - <a href="#milliarcbeats" id="ma">ma</a>: milliarcbeat, a thousandth
-    of an arcbeat, a hundred millionth of a circle, 12.96
-    milliarcseconds
-- <a href="#beat" id="b">b</a>: beat, centimilliday, a hundred
-  thousandth of a day, 864 milliseconds
-  - <a href="#millibeat" id="mb">mb</a>: millibeat, centimicroday, a
-    thousandth of a beat, a hundred millionth of a day, 864 microseconds
+- <a href="#astronomicalunit" id="au">au</a>: astronomical unit, the
+  average distance between the Sun and the Earth, 3.74 Mo, 149597870700
+  SI meters
+
+- <a href="#beat" id="b">b</a>: beat, 10<sup>5</sup> beats in a day, 10
+  beats in an ayut; as a general turn, ƀ, 10<sup>-5</sup> turn (as an
+  angle, a beat of a circle, 0.0036 degrees, 12.96 arcseconds); as a
+  duration, b or bd, 10<sup>-5</sup> day, 864 SI milliseconds; b is also
+  the 10<sup>-5</sup> prefix, and B the 10<sup>5</sup> prefix
+
+  - <a href="#millibeat" id="mb">mb</a>: millibeat, a thousandth of a
+    beat, 10<sup>-8</sup> day, 864 SI microseconds
+
 - <a href="#beatpercentiday" id="bpc">bpc</a>: a musical or heart beat
-  per centiday, a tenth of a beat per milliday, 0.069<span class="tool"
-  data-bs-toggle="tooltip" data-bs-title="base9 digit 4">♂</span> beats
-  per minute, 100 beats per day
+  per centiday, a tenth of a beat per milliday, 0.0<span class="tool"
+  data-bs-toggle="tooltip" data-bs-title="base9 digit 6">♄</span> beats
+  per minute (bp′), 100 beats per day
+
 - <a href="#beatpermilliday" id="bpm">bpm</a>: a musical or heart beat
-  per milliday, ten beats per centiday, 0.69<span class="tool"
-  data-bs-toggle="tooltip" data-bs-title="base9 digit 4">♂</span> beats
-  per minute, 1000 beats per day
-- <a href="#bodymassindex" id="bmi">BMI</a>: body mass index, kilograins
-  of body mass divided by height in zem squared (kg/z²)
+  per milliday, ten beats per centiday, 0.<span class="tool"
+  data-bs-toggle="tooltip" data-bs-title="base9 digit 6">♄</span> beats
+  per minute (bp′), 1000 beats per day
+
+- <a href="#bodymassindex" id="bmi">BMI</a>: body mass index, Mg of body
+  mass divided by height in zem squared (Mg/z²)
+
+- <span id="bimester">B</span>: bimester, two lunar months, 59 or 60
+  days, a sixth of a lunar year; uppercase like other groups of days,
+  and unlike B, the 10<sup>5</sup> prefix, which has no day form
+
 - <a href="#base6" id="b6">b6</a>: base6, senary, 6 digits written as
   counting rods, 𝍠 𝍮 𝍯 𝍰 𝍱 𝍭, whose number of horizontal strokes is the
   value of the digit; the first digit of a minute or second counts tens
   of minutes or seconds
+
 - <a href="#base9" id="b9">b9</a>: base9, nonary, 9 digits written as
   the astronomical symbols of the Sun and the eight planets, ☉ ☿ ♀ ♁ ♂ ♃
   ♄ ♅ ♆; the first digit after a tod with seconds appended counts tens
   of seconds
+
 - <a href="#base10" id="b10">b10</a>: base10, decimal, the digits 0 to 9
+
 - <a href="#base24" id="b24">b24</a>: base24, 24 digits written as the
   lowercase Greek letters α to ω; counts sid after a number of seconds
   or heh after a UTC offset
+
 - <a href="#base25" id="b25">b25</a>: base25, pentavigesimal, 25 digits
   written as Ogham letters; zero-based digits run from the Ogham space
   mark (<span class="ogham"> </span>) for 0 through ᚁ (Beith) for 1 to ᚘ
   (Ifin) for 24, and one-based digits put ᚙ (Eamhancholl) for 25 in
   place of the space mark; counts hours
-- <a href="#hectoday" id="baekil">ﾲ</a>: bǎi, a hundred turns; as a
-  duration, a Dec season, 1 hectoday, 10 decadays, or one hundred days;
-  ﾲ, the halfwidth Hangul letter pieup (U+FFB2), looks like a capital H
-  with a line at the bottom; the inspiration for ﾲ is Baek-il (백일),
-  the Korean celebration of the first 100 days of a baby’s life, whose
-  first letter is pieup (ㅂ), and 百日宴 (bǎi rì yàn), the Chinese
-  banquet for the same occasion
-  - <a href="#positiveintegerhectoday" id="pibaekil">piﾲ</a>: positive
-    integer hectoday, ⌊pid ÷ 100⌋, 0 to 3
-  - <a href="#negativeintegerhectoday" id="nibaekil">niﾲ</a>: negative
-    integer hectoday, ⌊nid ÷ 100⌋, -4 to -1
-- <a href="#taur" id="c">c</a>: taur, 𝜏*r*, 100000 kilozem, 40000
-  kilometers, nearly the circumference of the Earth, roughly the product
-  of 𝜏 and the radius of the Earth, approximately the dividend of the
-  surface area and the diameter of the Earth
-  - <a href="#gigataur" id="gc">gc</a>: gigataur, a billion taur
-  - <a href="#kilotaur" id="kc">kc</a>: kilotaur, a thousand taur,
-    10<sup>8</sup> kilozem
-  - <a href="#millitaur" id="mc">mc</a>: millitaur, *m*𝜏*r*, a
-    thousandth of a taur, 100 kilozem, 40 kilometers
-  - <a href="#microtaur" id="uc">µc</a>: microtaur, *µ*𝜏*r*, a millionth
-    of a taur, 100 zem, 40 meters
-  - <a href="#nanotaur" id="nc">nc</a>: nanotaur, *n*𝜏*r*, a billionth
-    of a taur, 100 millizem, 1 decizem, 4 centimeters
-  - <a href="#cubicnanotaur" id="nc3">nc³</a>: cubic nanotaur, *n*𝜏*r*³,
-    1 cubic decizem
-- <a href="#day" id="d">d</a>: day, a tenth of a decaday, a seventh of a
-  week, a fifth of a pentaday, 10 decidays, 24 heh, 25 hours, 100
-  centidays, 1000 millidays, 1440 bem, 1500 minutes, 86400 SI seconds,
-  90000 seconds, 100000 beats, the inverse of a quotidie
-  - <a href="#dayofxun" id="dox">dox</a>: day of xún
-  - <a href="#dayofpentaday" id="dop">do⬠</a>: day of pentaday
-  - <a href="#dayofmonth" id="dom">dom</a>: day of month
-  - dom<sub>♀</sub>: Decyther day of month, 0 to 28 in Venusian short
+
+- <a href="#taur" id="c">o</a>: taur, 𝜏*r*, o for orthodrome, a full
+  circle; 10<sup>5</sup> Mz, 40000 kilometers, nearly the circumference
+  of the Earth, roughly the product of 𝜏 and the radius of the Earth,
+  approximately the dividend of the surface area and the diameter of the
+  Earth
+
+  - <a href="#gigataur" id="Gc">No</a>: 10<sup>9</sup> taur
+  - <a href="#kilotaur" id="kc">Mo</a>: 10<sup>3</sup> taur,
+    10<sup>8</sup> Mz
+  - <a href="#millitaur" id="mc">mo</a>: millitaur, *m*𝜏*r*, a
+    thousandth of a taur, 100 Mz, 40 kilometers
+  - <a href="#squaremillitaur" id="mc2">mo²</a>: square millitaur, 10000
+    square Mz, 625 square miles, 1600 square SI kilometers
+  - <a href="#microtaur" id="uc">ho</a>: 10<sup>-6</sup> taur, *h*𝜏*r*,
+    100 zem, 40 meters
+  - <a href="#nanotaur" id="nc">no</a>: 10<sup>-9</sup> taur, *n*𝜏*r*,
+    100 mz, 1 xz, 4 centimeters
+  - <a href="#cubicnanotaur" id="nc3">no³</a>: cubic 10<sup>-9</sup>
+    taur, *n*𝜏*r*³, 1 xz³
+
+- <a href="#day" id="d">d</a>: day, a tenth of a dek, a seventh of a
+  week, a fifth of a pentaday, 10 xd, 24 heh, 25 hours, 100 centidays,
+  1000 millidays, 1440 bem, 1500 minutes, 10<sup>4</sup> ayut, 86400 SI
+  seconds, 90000 seconds, 10<sup>5</sup> beats; the letter q (the
+  quotidie) flipped vertically
+
+  - <a href="#dayofxun" id="dox">doX</a>: day of dek
+  - <a href="#dayofpentaday" id="dop">doP</a>: day of pentaday
+  - <a href="#dayofmonth" id="dom">do🝱</a>: day of month
+  - do🝱<sub>♀</sub>: Decyther day of month, 0 to 28 in Venusian short
     months or 0 to 29 in Venusian long months
-  - <a href="#dayofweek" id="dow">dow</a>: day of week
-  - <a href="#dayofyear" id="doy">doy</a>: day of year, xún \* 10 + dox
+  - <a href="#dayofweek" id="dow">doW</a>: day of week
+  - <a href="#dayofyear" id="doy">doy</a>: day of year, X \* 10 + doX
     - <a href="#daylightsavingtime" id="dst">dst</a>: daylight saving
       time
     - <a href="#dstinitdoy" id="did">did</a>: dst initiation doy, the
@@ -7896,39 +8109,40 @@ additional files or configuration. A Quarto output file can have both a
   - <a href="#negativeintervalada" id="nia">nia</a>: negative interval
     ada, pia − syl, the negative of the time until the start of the next
     year
-  - <a href="#dayofquadricentennial" id="doq">doq</a>: day of
+  - <a href="#dayofquadricentennial" id="doq">doQ</a>: day of
     quadricentennial, days since the start of the current Gregorian
     quadricentennial, 0 to 146096
   - <a href="#dayofhexadecimester" id="dohvenus">doh<sub>♀</sub></a>:
     Decyther day of hexadecimester, days since the start of the current
     467-day Decyther hexadecimester, doe <span class="hyphen">−⌊</span>
     467, 0 to 466
-  - <a href="#dayofhectoday" id="dobaekil">doﾲ</a>: day of hectoday, doy
-    <span class="hyphen">−⌊</span> 100, the percent of a hectoday that
-    has elapsed
-  - <a href="#dayofbimester" id="dob">dob</a>: day of bimester, 0 to 58
+  - <a href="#dayofhectoday" id="dobaekil">doC</a>: day of hect, doy
+    <span class="hyphen">−⌊</span> 100, the percent of a hect that has
+    elapsed
+  - <a href="#dayofbimester" id="dob">doB</a>: day of bimester, 0 to 58
     in common bimesters or 0 to 59 in leap bimesters
-  - dob<sub>♀</sub>: Decyther day of bimester, 0 to 57 in antes and the
-    post of Qoh 2 or 0 to 58 in the other posts
-  - <a href="#dayoftricennium" id="dot">dot</a>: day of tricennium, days
+  - doB<sub>♀</sub>: Decyther day of bimester, 0 to 57 in antes and the
+    post of Q<sub>♀</sub>oh<sub>♀</sub> 2 or 0 to 58 in the other posts
+  - <a href="#dayoftricennium" id="dot">doﾵ</a>: day of tricennium, days
     since the start of the current 30-year lunar cycle, 0 to 10630
   - <a href="#dayofquadrimester" id="doqvenus">doq<sub>♀</sub></a>:
     Decyther day of quadrimester, days since the beginning of a Decyther
     quadrimester, 0 to 115 or 116
-  - <a href="#beginningofquadrimester" id="boq">boq</a>: beginning of
-    quadrimester, the pid of Doq<sub>♀</sub> 0, pid − doq<sub>♀</sub>
-  - <a href="#quadrimesterofhexadecimester" id="qoh">qoh</a>:
-    quadrimester of hexadecimester, zero-based index of a Decyther
-    quadrimester, 0 to 3
-  - <a href="#beginningofbimester" id="bob">bob</a>: beginning of
-    bimester, the pid of Dob 0, pid − dob
-  - <a href="#beginningofmonth" id="bom">bom</a>: beginning of month,
-    the pid of the day before the first day of the month, pid − dom
-  - <a href="#monthofhexadecimester" id="mohvenus">moh<sub>♀</sub></a>:
+  - <a href="#beginningofquadrimester" id="boq">boq<sub>♀</sub></a>:
+    beginning of quadrimester, the pid of Doq<sub>♀</sub> 0, pid −
+    doq<sub>♀</sub>
+  - <a href="#quadrimesterofhexadecimester"
+    id="qoh">q<sub>♀</sub>oh<sub>♀</sub></a>: quadrimester of
+    hexadecimester, zero-based index of a Decyther quadrimester, 0 to 3
+  - <a href="#beginningofbimester" id="bob">boB</a>: beginning of
+    bimester, the pid of DoB 0, pid − doB
+  - <a href="#beginningofmonth" id="bom">bo🝱</a>: beginning of month,
+    the pid of the day before the first day of the month, pid − do🝱
+  - <a href="#monthofhexadecimester" id="mohvenus">🝱oh<sub>♀</sub></a>:
     Decyther month of hexadecimester, zero-based index of a Venusian
     month, 0 to 15
-  - <a href="#beginningofweek" id="bow">bow</a>: beginning of week, the
-    pid of Dow 0, pid − dow
+  - <a href="#beginningofweek" id="bow">boW</a>: beginning of week, the
+    pid of DoW 0, pid − doW
   - <a href="#beginningofyear" id="boy">boy</a>: beginning of year,
     midnight at the start of Day 0
   - <a href="#beginningofera" id="boe">boe</a>: beginning of era,
@@ -7945,27 +8159,36 @@ additional files or configuration. A Quarto output file can have both a
     leap years, -1063 to -1
   - <a href="#venusianextracalationdifference" id="ved">ved</a>:
     Venusian extracalation difference, days until the end of
-    Doh<sub>♀</sub> 349, the last day of the one-day-shorter Qoh 2,
-    Bimester 5, and Moh<sub>♀</sub> 11, (doh<sub>♀</sub> + 117)
-    <span class="hyphen">−⌊</span> 467 − 467, -467 to -1
+    Doh<sub>♀</sub> 349, the last day of the one-day-shorter
+    Q<sub>♀</sub>oh<sub>♀</sub> 2, Bimester 5, and 🝱oh<sub>♀</sub> 11,
+    (doh<sub>♀</sub> + 117) <span class="hyphen">−⌊</span> 467 − 467,
+    -467 to -1
   - <a href="#misalignedunitdifference" id="mud">mud</a>: misaligned
-    unit difference, pid − dom − dow
-  - <a href="#deciday" id="dd">dd</a>: deciday, a tenth of a day, 2.4
-    heh, 2.5 hours, 144 bem, 150 minutes
+    unit difference, pid − do🝱 − doW
+  - <a href="#deciday" id="dd">xd</a>: 10<sup>-1</sup> day, a tenth of a
+    day, 2.4 heh, 2.5 hours, 144 bem, 150 minutes
   - <a href="#centiday" id="cd">cd</a>: centiday, a hundredth of a day,
     0.24 heh, 0.25 hours, 14.4 bem, 15 minutes
   - <a href="#milliday" id="md">md</a>: milliday, a thousandth of a day,
     1.44 bem, 1.5 minutes, 90 seconds
-  - <a href="#decimilliday" id="dmd">dmd</a>: decimilliday, a ten
-    thousandth of a day, a line of time, 10 beats, 8640 milliseconds
-  - <a href="#centimilliday" id="cmd">cmd</a>: centimilliday, a hundred
-    thousandth of a day, 1 beat, 864 milliseconds
-  - <a href="#microday" id="ud">µd</a>: microday, a millionth of a day,
-    86.4 milliseconds
-  - <a href="#nanoday" id="nd">nd</a>: nanoday, a billionth of a day,
-    86.4 microseconds
+  - <a href="#decimilliday" id="dmd">ad</a>: ayut, 10<sup>-4</sup> day,
+    10 beats, 8640 SI milliseconds
+  - <a href="#centimilliday" id="cmd">bd</a>: beat, 10<sup>-5</sup> day,
+    864 SI milliseconds
+  - <a href="#microday" id="ud">hd</a>: 10<sup>-6</sup> day, 86.4 SI
+    milliseconds
+  - <a href="#nanoday" id="nd">nd</a>: 10<sup>-9</sup> day, 86.4 SI
+    microseconds
+
+- <a href="#decmeasurementsystem" id="dec">Đ</a>: Dec measurement
+  system; D with a stroke, which marked abbreviations of words
+  containing the letter d in Medieval Latin; can be pronounced like the
+  English word “the” or the Spanish word “de”; portmanteaus such as
+  Decalendar and Decolor keep the letters Dec
+
 - <a href="#degree" id="deg">°</a>: degree, 1/360 turns, 180/𝜋 or 360/𝜏
   radians
+
   - <a href="#compassdegree" id="cdeg">c°</a>: compass degree
   - <a href="#greenwichdegrees" id="gdeg">g°</a>: Greenwich degree, a
     longitude in degrees East (positive) or West (negative) of the
@@ -7973,37 +8196,97 @@ additional files or configuration. A Quarto output file can have both a
   - <a href="#huedegree" id="hdeg">h°</a>: hue degree
   - <a href="#degreecelsius" id="degc">°C</a>: degree Celsius, the unit
     of temperature on the Celsius scale, which Dec does not redefine
-- <a href="#egg" id="e">e</a>: egg, 1000 grains, 2 ounces, 64 SI grams
+
+- <a href="#egg" id="e">e</a>: egg, the weight or volume of 1 xz³ of
+  water, 1000 grains or drops, 2 ounces, 64 SI grams or milliliters, a
+  sixteenth of a quart
+
+  - <span id="tablespoon">tablespoon</span>: tablespoon, half an ounce,
+    250 grains or drops, 16 SI grams or milliliters
+  - <span id="cup">cup</span>: cup, 4 eggs, 8 ounces, 4000 grains or
+    drops, 256 SI grams or milliliters
+  - <span id="pound">pound</span>: pound, 16 ounces of mass, 8000
+    grains, half a kebigram, 512 SI grams; with the pint, the only pair
+    of units that separates mass from volume
+  - <span id="pint">pint</span>: pint, 16 ounces of volume, 8000 drops,
+    half a quart, 512 SI milliliters; the volume counterpart of the
+    pound
+  - <span id="quart">quart</span>: quart, also called a kebigram or a
+    kilotad, 2 pounds or pints, 16 eggs, 16000 grains or drops, 1024 SI
+    grams or milliliters; the three names are synonyms, like grain and
+    drop
+  - <span id="gallon">gallon</span>: gallon, 4 quarts, 64 eggs, 64000
+    grains or drops, 4096 SI grams or milliliters
+
 - <a href="#equationoftime" id="eot">eot</a>: equation of time, ast −
   mst as a function of toy, about -9.8 to 11.4 millidays
+
 - <a href="#cubit" id="ell">ℓ</a>: ell, cubit, 10/9 zem
-- <a href="#gig" id="G">G</a>: gig, gigaturn, a billion turns
-  - <a href="#gibi" id="gib">㎇</a>: gibi, gibiturn, 1024 mebi,
-    1073741824 turns
+
 - <a href="#gutta" id="g">g</a>: drop (gutta in Latin) or grain (granum
   in Latin), 64 SI microliters or 64 SI milligrams
-  - <a href="#kilograin" id="kg">kg</a>: kilograin or kilodrop, 64 SI
-    grams or 64 SI milliliters
-  - <a href="#megagrain" id="Mg">Mg</a>: megagrain or megadrop, 64 SI
-    kilograms or 64 SI liters
-- <a href="#dechour" id="h">h</a>: hour, a twenty-fifth of a day, 40
-  millidays, 60 minutes, 3600 seconds, 0.96 heh, 57.6 bem; written as
-  one b25 digit
+
+  - <span id="smidgen">smidgen</span>: smidgen, 2 grains or drops, a
+    thirty-second of a teaspoon, 0.128 SI grams or milliliters
+  - <span id="pinch">pinch</span>: pinch, 4 grains or drops, a sixteenth
+    of a teaspoon, 0.256 SI grams or milliliters
+  - <span id="dash">dash</span>: dash, 8 grains or drops, an eighth of a
+    teaspoon, 0.512 SI grams or milliliters
+  - <span id="tad">tad</span>: tad, 16 grains or drops, a quarter
+    teaspoon, a thousandth of a quart (a kilotad is a quart), 1.024 SI
+    grams or milliliters
+  - <span id="barspoon">barspoon</span>: barspoon, 32 grains or drops,
+    half a teaspoon, 2.048 SI grams or milliliters
+  - <span id="teaspoon">teaspoon</span>: teaspoon, 64 grains or drops,
+    the weight or volume of (4 cz)³ of water, 4.096 SI grams or
+    milliliters
+  - <a href="#kilograin" id="kg">Mg</a>: 10<sup>3</sup> grains or drops,
+    1 egg, 64 SI grams or 64 SI milliliters
+  - <a href="#megagrain" id="Mg">Hg</a>: 10<sup>6</sup> grains or drops,
+    1 keg, 64 SI kilograms or 64 SI liters
+
+- <a href="#hectoday" id="baekil">C</a>: hect, a Dec season, 10 dek, one
+  hundred days; C is Ȼ, 10<sup>2</sup> turns in general, without its
+  stroke, and the Roman numeral C (centum); formerly written H and,
+  before that, ﾲ, the halfwidth Hangul letter pieup (U+FFB2), which
+  looks like a capital H with a line at the bottom and was inspired by
+  Baek-il (백일), the Korean celebration of the first 100 days of a
+  baby’s life, whose first letter is pieup (ㅂ), and 百日宴 (bǎi rì
+  yàn), the Chinese banquet for the same occasion; bǎi (百) is the
+  Pinyin form of the Chinese character for one hundred
+
+  - <a href="#positiveintegerhectoday" id="pibaekil">piC</a>: positive
+    integer hect, ⌊pid / 100⌋, 0 to 3
+  - <a href="#negativeintegerhectoday" id="nibaekil">niC</a>: negative
+    integer hect, ⌊nid / 100⌋, -4 to -1
+
+- <a href="#dechour" id="h">🝮</a>: hour, the alchemical symbol for hour
+  (U+1F76E), a twenty-fifth of a day, 40 millidays, 60 minutes, 3600
+  seconds, 0.96 heh, 57.6 bem; written as one b25 digit; as a general
+  turn, 🝮̵, a twenty-fifth of a turn, 4 cent, 40 mil
+
   - <a href="#hehour" id="heh">heh</a>: Hipparchian equinoctial hour, a
     twenty-fourth of a day, 41.<span class="tool"
     data-bs-toggle="tooltip" data-bs-title="base9 digit 6">♄</span>
-    millidays, 25/24 hours, 60 bem, 3600 SI seconds
+    millidays, 25/24 hours, 60 bem, 3600 SI seconds; as a turn, a
+    twenty-fourth of a turn, 15 degrees
+
 - <a href="#hexadecimal" id="hex">hex</a>: hexadecimal, base 16
+
 - <a href="#huesaturationlightness" id="hsl">HSL</a>: hue saturation
   lightness
+
 - <a href="#huesaturationvalue" id="hsv">HSV</a>: hue saturation value
+
 - <a href="#inch" id="i">i</a>: inch, a sixteenth of a zem, 25
   millimeters
+
 - <a href="#internationalorganizationforstandardization" id="iso">ISO</a>:
   [International Organization for
   Standardization](https://en.wikipedia.org/wiki/International_Organization_for_Standardization),
   the body behind ISO 8601 dates such as 1970-01-01 (ISO month date) and
   1970-W01-4 (ISO week date)
+
 - <a href="#jing" id="j">j</a>: jīng (经), a full circle around the
   Earth moving North or South through both Poles, a measure of latitude;
   short for 经圈 (jīngquān), “meridian circle,” to emphasize a full
@@ -8015,140 +8298,193 @@ additional files or configuration. A Quarto output file can have both a
   (北京) and Nánjīng (南京), jīng (经) is related to North (Běi) and
   South (Nán); on a loom, 经 is the warp, the threads that run
   lengthwise
-  - <a href="#decijing" id="dj">dj</a>: decijīng, a tenth of a jīng (经)
+
+  - <a href="#decijing" id="dj">xj</a>: 10<sup>-1</sup> jīng (经)
   - <a href="#millijing" id="mj">mj</a>: millijīng, a thousandth of a
     jīng (经)
-- <a href="#kilo" id="k">k</a>: kilo, a thousand turns
-  - <a href="#kibi" id="kib">㎅</a>: kibi, kibiturn, 1024 turns
-- <a href="#kilometer" id="km">ksim</a>: kilometer, kilo SI meter, 1000
-  meters, 2500 zem, 2.5 kilozem
-- <a href="#kilometersperhour" id="kmph">ksim/h</a>: kilometers per
-  hour, 1 ksim/h = 0.625 mv
-- <a href="#line" id="l">l</a>: line, a ten-thousandth of a turn, a
-  tenth of a mil; as a duration, 1 decimilliday
-- <a href="#meg" id="M">M</a>: meg, megaturn, a million turns
-  - <a href="#mebi" id="mib">㎆</a>: mebi, mebiturn, 1024 kibi, 1048576
-    turns
-- <a href="#decminute" id="m">m</a>: minute, a fifteen-hundredth of a
-  day, a sixtieth of a hour, 60 seconds, 0.<span class="tool"
+
+- <a href="#line" id="l">a</a>: ayut, from ayuta (अयुत), the Sanskrit for
+  10<sup>4</sup>; 10<sup>-4</sup> day (ad), 10 beats; as a general turn,
+  ⱥ, 10<sup>-4</sup> turn, a tenth of a mil; A, the 10<sup>4</sup>
+  prefix, recalls ayuta and arba or arbaʿa, four in Hebrew and Arabic,
+  for the four zeros of 10<sup>4</sup>
+
+- <a href="#lightyear" id="ly">ly</a>: light year, the distance light
+  travels in 365.25 days, 23651826181452 Mz, about 0.23652 No
+
+- <a href="#decminute" id="m">′</a>: minute, a fifteen-hundredth of a
+  day, a sixtieth of an hour, 60 seconds, 0.<span class="tool"
   data-bs-toggle="tooltip" data-bs-title="base9 digit 6">♄</span>
   millidays, 0.96 bem, 57.6 SI seconds; written as one b6 digit followed
-  by one b10 digit
+  by one b10 digit; the prime (′) can be a minute of time or of a
+  coordinate; as a general turn, ′̵, a prime with a stroke, a
+  fifteen-hundredth of a turn, 60 sec
+
   - <a href="#birunianequinoctialminute" id="bem">bem</a>: Birunian
     equinoctial minute, a sixtieth of a heh, a fourteen-hundred-fortieth
     of a day, 0.<span class="tool" data-bs-toggle="tooltip"
     data-bs-title="base9 digit 6">♄</span><span class="tool"
     data-bs-toggle="tooltip" data-bs-title="base24 digit 6">η</span>
     millidays, 25/24 minutes, 60 SI seconds
-- <a href="#squaremeter" id="m2">sim²</a>: square meter, 6.25 square zem
-  - <a href="#squarecentimeter" id="cm2">csim²</a>: square centimeter,
-    6.25 square centizem
-  - <a href="#squaredecimeter" id="dm2">dsim²</a>: square decimeter,
-    6.25 square decizem
-  - <a href="#squarekilometer" id="km2">ksim²</a>: square kilometer,
-    6.25 square kilozem
-  - <a href="#cubiccentimeter" id="cm3">csim³</a>: cubic centimeter, 1
-    SI milliliter, a thousandth of an SI liter, 15.625 drops
+
 - <a href="#pentaday" id="p">⬠</a>: pentaday, a group of five days, half
-  a decaday, a pent of days; symbolized by a pentagon (⬠), which has
-  five sides
-  - <a href="#pentadayofxun" id="pox">⬠ox</a>: pentaday of xún, 0 for
-    Dox 0 to 4 and 1 for Dox 5 to 9
-  - <a href="#pentadayofbimester" id="pob">⬠ob</a>: pentaday of
-    bimester, ⌊dob ÷ 5⌋, 0 to 11
-  - <a href="#pentadayinterquintilerange" id="pir">⬠ir</a>: pentaday
-    interquintile range, Do⬠ 1 to 3, the three days between two lim
+  a dek, a pent of days; symbolized by a pentagon (⬠), which has five
+  sides; ⬠ is ⬠̸, five turns in general, without its stroke
+
+  - <a href="#pentadayofxun" id="pox">PoX</a>: pentaday of dek, 0 for
+    DoX 0 to 4 and 1 for DoX 5 to 9
+  - <a href="#pentadayofbimester" id="pob">PoB</a>: pentaday of
+    bimester, ⌊doB / 5⌋, 0 to 11
+  - <a href="#pentadayinterquintilerange" id="pir">Pir</a>: pentaday
+    interquintile range, DoP 1 to 3, the three days between two lim
   - <a href="#liminalinterconnectingmargin" id="lim">lim</a>: liminal
-    interconnecting margin, the pair of days between two ⬠ir, Do⬠ 4 and
-    the following Do⬠ 0
+    interconnecting margin, the pair of days between two Pir, DoP 4 and
+    the following DoP 0
+
 - <a href="#multiplicativeinversepair" id="mip">mip</a>: multiplicative
   inverse pair, two units whose product is 1, such as b and p, d and q,
-  or v and ʌ
+  or md and Mq, or v and ʌ
+
+- <span id="month">🝱</span>: month, a Gregorian calendar month, 28 to 31
+  days; the alchemical symbol for month (U+1F771), because a month is
+  not a fixed number of days
+
 - <a href="#nationaloceanicandatmosphericadministration"
   id="noaa">NOAA</a>: [National Oceanic and Atmospheric
   Administration](https://www.noaa.gov), source of the General Solar
   Position Calculations document
-- <a href="#octave" id="o">o</a>: octave, a two fold change in frequency
-  - <a href="#decioctave" id="do">do</a>: decioctave, a tenth of a two
-    fold change in frequency
+
 - <a href="#orthodromemeter" id="om" class="mono">ॐ</a>: om, orthodrome
-  meter, decazem, 10 zem, 4 SI meters, about a ten-millionth of an
-  orthodrome
+  meter, Xz, 10 zem, 4 SI meters, about a ten-millionth of an
+  orthodrome; the Devanagari om (U+0950); a ten-millionth of a turn is ꝁ
+
 - <a href="#perbeat" id="per">p</a>: perbeat, the inverse of a beat,
-  1/beat, once per beat, every beat, 100000 quotidie
-  - <a href="#permilliday" id="permil">‰</a>: per milliday, the inverse
-    of a milliday, once per milliday, 1000 quotidie, a hundredth of a
-    perbeat
+  1/beat, once per beat, every beat, 10<sup>5</sup> quotidie (Bq); as a
+  general inverse turn, ꝑ, 10<sup>5</sup> inverse turns; the strokes are
+  left off when beats (b) and perbeats (p) are compared as period and
+  frequency
+
 - <a href="#parallaxmicroturn" id="parmic">parmic</a>: parallax
   microturn, the distance at which 1 astronomical unit spans a
-  microturn, 3.74 gigataur ÷ 𝜏, about 595.239 megataur or 2.51667 light
-  years
-- <a href="#quotidie" id="q">q</a>: quotidie, the inverse of a day, a
-  hundred thousandth of a perbeat; the letter “q” in quotidie can be
-  flipped vertically to produce the letter “d” in day
-  - <a href="#kiloquotidie" id="kq">kq</a>: kiloquotidie, a thousand
-    quotidie, once per milliday, a hundredth of a perbeat
+  microturn, 3.74 No / 𝜏, about 595.239 Ho or 2.51667 light years
+
+- <a href="#quotidie" id="q">q</a>: quotidie (Latin for daily), once per
+  day, the inverse of a day, 10<sup>-5</sup> perbeat; the letter q can
+  be flipped vertically to produce d, the day
+
+  - <a href="#hectoquotidecidie" id="hq">Mq</a>: 1000 quotidie, once per
+    milliday, a hundredth of a perbeat
+
+- <span id="quadricentennial">Q</span>: quadricentennial, 400 years,
+  146097 days, 20871 weeks, after which the Gregorian calendar repeats;
+  uppercase like other groups of days, and unlike q, the quotidie
+
 - <a href="#rose" id="r">r</a>: compass rose, a full **r**otation along
   the horizon, 360 compass degrees
+
   - <a href="#solarazimuthangle" id="saa">saa</a>: solar azimuth angle,
     the direction of the Sun along the horizon measured clockwise from
     North
   - <a href="#millirose" id="mr">mr</a>: compass millirose, a thousandth
     of a **r**otation along the horizon, 0.36 compass degrees
+
 - <a href="#radian" id="rad">rad</a>: radian, 1/𝜏 turns, 360/𝜏 degrees,
   1/𝜋 turns, 180/𝜋 degrees
+
 - <a href="#redgreenblue" id="rgb">RGB</a>: red green blue
+
 - <a href="#second" id="s">s</a>: second, a sixtieth of a minute, 1/90
-  millidays, 10/9 beats, 1 second = 0.96 SI seconds
-  - <a href="#decasecond" id="decasec">Ds</a>: decasecond, ten seconds,
-    1/9 millidays, 9.6 SI seconds
-  - <a href="#decisecond" id="ds">ds</a>: decisecond, a tenth of a
-    second, 1/900 millidays, 1/9 beats, 96 milliseconds
+  millidays, 10/9 beats, 1 second = 0.96 SI seconds; as a general turn,
+  sec, ꟍ, a ninety-thousandth of a turn
+
+  - <a href="#decasecond" id="decasec">Xs</a>: 10 seconds, 1/9
+    millidays, 9.6 SI seconds
+  - <a href="#decisecond" id="ds">xs</a>: 10<sup>-1</sup> second, 1/900
+    millidays, 1/9 beats, 96 SI milliseconds
   - <a href="#secondintervaldifference" id="sid">sid</a>: second
     interval difference, 1 SI second − 1 second, 1/24 second, 1/25 SI
-    second, 40 milliseconds
+    second, 40 SI milliseconds
   - <a href="#sisecond" id="sis">sis</a>: SI second, a sixtieth of a
     bem, 25/24 seconds, 1/86.4 millidays, 1/86400 days
+
 - <a href="#spinorbitinterval" id="soi">soi</a>: spin orbit interval, a
   lunar day, 1.03505 days
+
   - <a href="#soiofyear" id="soy">soy</a>: soi of year
-  - <a href="#soiofbimester" id="sob">sob</a>: soi of bimester
+  - <a href="#soiofbimester" id="sob">soB</a>: soi of bimester
+
 - <a href="#internationalsystemofunits" id="si">SI</a>: [International
   System of
   Units](https://en.wikipedia.org/wiki/International_System_of_Units#:~:text=the%20world%27s%20most%20widely%20used%20system%20of%20measurement)
+
 - <a href="#sigram" id="sig">sig</a>: SI gram, a thousandth of an SI
   kilogram, 15.625 grains, 15.625 cubic centizem of water, 1000 SI
   milligrams
-  - <a href="#similligram" id="msig">msig</a>: SI milligram, a
+
+  - <a href="#similligram" id="simg">simg</a>: SI milligram, a
     thousandth of an SI gram, 1/64 grain
-- <a href="#sikilogram" id="sik">sik</a>: SI kilogram, the base unit of
-  mass in the International System of Units, 15.625 kilograins, 15625
-  cubic centizem of water, 1000 SI grams
+  - <a href="#sikilogram" id="sikg">sikg</a>: SI kilogram, the base unit
+    of mass in the International System of Units, 15.625 Mg, 15625 cubic
+    centizem of water, 1000 SI grams
+
 - <a href="#siliter" id="sil">sil</a>: SI liter, a cubic decimeter,
   15625 drops
-  - <a href="#similliliter" id="msil">msil</a>: SI milliliter, a cubic
+
+  - <a href="#similliliter" id="siml">siml</a>: SI milliliter, a cubic
     centimeter, a thousandth of an SI liter, 15.625 drops
-  - <a href="#simicroliter" id="usil">µsil</a>: SI microliter, a cubic
+  - <a href="#simicroliter" id="siul">siµl</a>: SI microliter, a cubic
     millimeter, a millionth of an SI liter, 0.015625 drops
+
 - <a href="#simeter" id="sim">sim</a>: SI meter, the base unit of length
   in the International System of Units, 2.5 zem, 10 decimeters
+
+  - <a href="#kilometer" id="sikm">sikm</a>: SI kilometer, 1000 SI
+    meters, 2500 zem, 2.5 Mz
+  - <a href="#decimeter" id="sidm">sidm</a>: SI decimeter, a tenth of an
+    SI meter, 25 centizem, a quarter zem, 4 inches
+  - <a href="#centimeter" id="sicm">sicm</a>: SI centimeter, a hundredth
+    of an SI meter, 2.5 centizem, 0.4 inches
+
+- <a href="#kilometersperhour" id="kmph">sikm/h</a>: SI kilometers per
+  hour, 1 sikm/h = 0.625 mv
+
+- <a href="#squaremeter" id="sim2">sim²</a>: square SI meter, 6.25
+  square zem
+
+  - <a href="#squarecentimeter" id="sicm2">sicm²</a>: square SI
+    centimeter, 6.25 square centizem
+  - <a href="#squaredecimeter" id="sidm2">sidm²</a>: square SI
+    decimeter, 6.25 xz²
+  - <a href="#squarekilometer" id="sikm2">sikm²</a>: square SI
+    kilometer, 6.25 Mz²
+  - <a href="#cubiccentimeter" id="sicm3">sicm³</a>: cubic SI
+    centimeter, 1 SI milliliter, a thousandth of an SI liter, 15.625
+    drops
+
 - <a href="#speedoflight" id="sol">sol</a>: speed of light, 647551709.28
   mv, 299792458 sim per sis
+
 - <a href="#speedofsound" id="sos">sos</a>: speed of sound at 15 degrees
   Celsius, 735.048 milliomegar, 326.688 meters per second, 340.3 meters
   per SI second
+
 - <a href="#solardeclinationangle" id="sda">sda</a>: solar declination
   angle, the latitude at which the Sun is directly overhead
+
 - <a href="#solarelevationangle" id="sea">sea</a>: solar elevation
   angle, the angle of the Sun above the horizon, negative when the Sun
   is below the horizon
+
 - <a href="#tau" id="2pi">𝜏</a>: 2𝜋 or approximately 6.2831853
+
   - <a href="#taudividedby2" id="pi">𝜋</a>: pi, 𝜏/2 or approximately
     3.1415927
   - <a href="#taudividedby900" id="sampi">ϡ</a>: sampi, the Greek
     numeral for 900, 𝜏/900 or approximately 0.0069813 radians, 0.4
     degrees
+
 - <a href="#timeofday" id="tod">tod</a>: time of day
+
   - <a href="#beginningofday" id="bod">bod</a>: beginning of day,
     midnight at the start of the day, Tod 0
   - <a href="#endofday" id="eod">eod</a>: end of day, midnight at the
@@ -8166,10 +8502,10 @@ additional files or configuration. A Quarto output file can have both a
   - <a href="#hourlysisecondaggregate" id="hsisa">hsisa</a>: hourly SI
     second aggregate, SI seconds since the top of the hour, dsisa
     <span class="hyphen">−⌊</span> 3600
-  - <a href="#hourofday" id="hod">hod</a>: hour of day in heh, ⌊dsisa ÷
+  - <a href="#hourofday" id="hod">hod</a>: hour of day in heh, ⌊dsisa /
     3600⌋, 0 to 23
   - <a href="#minuteofhour" id="moh">moh</a>: minute of hour in bem,
-    ⌊hsisa ÷ 60⌋, 0 to 59
+    ⌊hsisa / 60⌋, 0 to 59
   - <a href="#sisecondofminute" id="sisom">sisom</a>: SI second of
     minute, ⌊hsisa <span class="hyphen">−⌊</span> 60⌋, 0 to 59
   - <a href="#millidayofday" id="mod">mod</a>: milliday of day, ⌊tod ×
@@ -8195,46 +8531,133 @@ additional files or configuration. A Quarto output file can have both a
     from sunset to sunrise, 1 − law
   - <a href="#nightarchalf" id="nah">nah</a>: night arc half, naw/2, the
     time from sunset to solar midnight or from solar midnight to sunrise
-- <a href="#ter" id="T">T</a>: ter, teraturn, a trillion turns
+
+- <span id="tricennium">ﾵ</span>: tricennium, a 30-year lunar cycle,
+  10631 days; the halfwidth Hangul letter sios (ㅅ, U+FFB5), which
+  starts 삽 (sap) and 삼십 (samsip), Korean readings of 卅 (thirty), and
+  looks like Λ, the Greek numeral 30
+
 - <a href="#turn" id="t">t</a>: turn, 360 degrees, 𝜏 or 2𝜋 radians; as a
   dimension, shared by quantities measured in turns, such as days (d)
-  and omegar (v)
+  and omegar (v); the stroke through the symbols of turn multiples and
+  submultiples, like the crossbar of t, marks a general turn rather than
+  a more specific unit such as a day; multiples are uppercase and
+  submultiples lowercase, with or without the stroke; the stroke may be
+  dropped when the bare letter is the same unit applied to days (ƀ can
+  be written b, and ӿ x, because the beat and the 10<sup>-1</sup> day
+  are the ƀ and ӿ of a day) or is not a Dec unit, but not when the bare
+  letter is an unrelated Dec unit (ᵽ is never written p, the perbeat),
+  and prefixes, as in hd or Mz, have no stroke; one letter serves each
+  power of ten, uppercase for the multiple and lowercase for the
+  submultiple: X x (10<sup>±1</sup>) C c (10<sup>±2</sup>) M m
+  (10<sup>±3</sup>), from Roman numerals; A a (10<sup>±4</sup>, ayuta);
+  B b (10<sup>±5</sup>, beat); H h (10<sup>±6</sup>, Huh, hexa,
+  hectomyriad); K k (10<sup>±7</sup>, koṭi, kilomyriad); Z z
+  (10<sup>±8</sup>, zem); N n (10<sup>±9</sup>, nine, nano)
+
   - <a href="#inverseturn" id="f" class="big">ꊰ</a>: inverse turn, 1/t,
     also written f; ꊰ is a Yi syllable; the dimension shared by
     quotidie, perbeat, and upsilonr
-  - <a href="#centiturn" id="ct" class="mono">¢</a>: cent, centiturn, a
+  - <span id="quet" class="mono">Ꝗ</span>: quet, quettaturn,
+    10<sup>30</sup> turns
+  - <span id="rot" class="mono">Ɍ</span>: rot, ronnaturn,
+    10<sup>27</sup> turns
+  - <span id="yotta" class="mono">Ɏ</span>: yotta, yottaturn,
+    10<sup>24</sup> turns
+  - <span id="zet" class="mono">Z̸</span>: zet, 10<sup>21</sup> turns
+  - <span id="exa" class="mono">Ɇ</span>: exa, exaturn, 10<sup>18</sup>
+    turns
+  - <span id="pet" class="mono">Ᵽ</span>: pet, petaturn, 10<sup>15</sup>
+    turns
+  - <a href="#ter" id="T" class="mono">Ŧ</a>: ter, 10<sup>12</sup>
+    turns, a trillion turns
+  - <a href="#gig" id="G" class="mono">Ꞥ</a>: 10<sup>9</sup> turns; N
+    for nine zeros
+    - <a href="#gibi" id="gib">㎇̵</a>: gibi, gibiturn, 1024 mebi,
+      1073741824 turns
+  - <a href="#octad" id="O" class="mono">Ƶ</a>: 10<sup>8</sup> turns, a
+    myriad myriad; Z for the zem, 10<sup>-8</sup> taur
+  - <a href="#crore" id="C" class="mono">Ꝁ</a>: 10<sup>7</sup> turns; K
+    for koṭi (कोटि), the Sanskrit crore, and for kilomyriad,
+    10<sup>3</sup> × 10<sup>4</sup>
+  - <a href="#meg" id="M" class="mono">Ħ</a>: 10<sup>6</sup> turns; H
+    for Huh (Ḥeḥ), the Egyptian god whose kneeling figure was the
+    hieroglyph for a million, for hexa (six zeros), and for hectomyriad,
+    10<sup>2</sup> × 10<sup>4</sup>
+    - <a href="#mebi" id="mib">㎆̵</a>: mebi, mebiturn, 1024 kibi,
+      1048576 turns
+  - <a href="#lakh" id="L" class="mono">Ƀ</a>: 10<sup>5</sup> turns, the
+    inverse of ƀ; B for the beat
+  - <a href="#myriad" id="myr" class="mono">Ⱥ</a>: 10<sup>4</sup> turns,
+    the inverse of ⱥ; A for ayuta (अयुत), the Sanskrit myriad
+  - <a href="#kilo" id="k" class="mono">M̸</a>: 10<sup>3</sup> turns; M
+    for the Roman numeral M (mille); a M̸ of days is M
+    - <a href="#kibi" id="kib">㎅̵</a>: kibi, kibiturn, 1024 turns
+  - <a href="#hectoturn" id="hect" class="mono">Ȼ</a>: 10<sup>2</sup>
+    turns; C for the Roman numeral C (centum); a Ȼ of days is a hect,
+    [C](#baekil)
+  - <a href="#decaturn" id="dek" class="mono">Ӿ</a>: 10 turns; X with a
+    stroke, for the Roman numeral X; a Ӿ of days is a dek, [X](#x)
+  - <a href="#pent" id="pt" class="mono">⬠̸</a>: pent, pentaturn, five
+    turns; a pentagon (⬠) with a combining long solidus overlay
+    (U+0338); a pent of days is a pentaday, [⬠](#p)
+  - <a href="#deciturn" id="dt" class="mono">ӿ</a>: 10<sup>-1</sup>
+    turn, 36 degrees, 𝜏/10 or 𝜋/5 radians; the Cyrillic x with a stroke
+    (U+04FF)
+  - <a href="#centiturn" id="ct" class="mono">ȼ</a>: cent, centiturn, a
     hundredth of a turn, 3.6 degrees, 𝜏/100 or 𝜋/50 radians
-  - <a href="#deciturn" id="dt" class="mono">ð</a>: dime, deciturn, a
-    tenth of a turn, 36 degrees, 𝜏/10 or 𝜋/5 radians
   - <a href="#milliturn" id="mt" class="mono">₥</a>: mil, milliturn, a
     thousandth of a turn, 0.36 degrees, 𝜏/1000 or 𝜋/500 radians
-  - <a href="#microturn" id="mic" class="mono">µ</a>: mic, microturn, a
-    millionth of a turn
-  - <a href="#nanoturn" id="n" class="mono">n</a>: nan, nanoturn, a
-    billionth of a turn
+  - <a href="#microturn" id="mic" class="mono">ħ</a>: 10<sup>-6</sup>
+    turn; h for Huh
+  - <a href="#nanoturn" id="n" class="mono">ꞥ</a>: nan, 10<sup>-9</sup>
+    turn; n for nine and nano
+  - <span id="pic" class="mono">ᵽ</span>: pic, picoturn,
+    10<sup>-12</sup> turns
+  - <span id="femt" class="mono">ꞙ</span>: femt, femtoturn,
+    10<sup>-15</sup> turns
+  - <span id="att" class="mono">a̸</span>: att, 10<sup>-18</sup> turns
+  - <span id="zept" class="mono">z̸</span>: zept, zeptoturn,
+    10<sup>-21</sup> turns
+  - <span id="yoct" class="mono">ɏ</span>: yoct, yoctoturn,
+    10<sup>-24</sup> turns
+  - <span id="ront" class="mono">ɍ</span>: ront, rontoturn,
+    10<sup>-27</sup> turns
+  - <span id="quect" class="mono">ꝗ</span>: quect, quectoturn,
+    10<sup>-30</sup> turns
+
 - <a href="#timezoneoffset" id="tzo">tzo</a>: time zone offset
-- <a href="#ounce" id="u">u</a>: ounce (uncia in Latin), 500 grains, 32
-  SI grams, 500 drops, 32 SI milliliters
+
+- <a href="#ounce" id="u">u</a>: ounce (uncia in Latin), half an egg, 2
+  tablespoons, a sixteenth of a pound or pint, 500 grains or drops, 32
+  SI grams or milliliters
+
 - <a href="#universaltimeoffset" id="uto">uto</a>: universal time
-  offset, the offset in decidays that turns a Zone 0 tod into Universal
-  Time; a tzo is an integer uto
+  offset, the offset in xd that turns a Zone 0 tod into Universal Time;
+  a tzo is an integer uto
+
   - <a href="#solartimeoffset" id="sto">sto</a>: solar time offset, any
     offset added to a Zone 0 tod, can be combined with a tod to make a
     tod−sto Dec time; represents a single longitude, whereas a tzo is
     one of the ten single-digit offsets of the Dec time zones
+
 - <a href="#coordinateduniversaltime" id="utc">UTC</a>: [Coordinated
   Universal
   Time](https://en.wikipedia.org/wiki/Coordinated_Universal_Time#:~:text=the%20primary%20time%20standard%20globally%20used%20to%20regulate%20clocks%20and%20time)
+
 - <a href="#unitedstates" id="us">US</a>: [United
   States](https://en.wikipedia.org/wiki/Imperial_and_US_customary_measurement_systems)
+
 - <a href="#universaltime" id="ut">UT</a>: [Universal
   Time](https://en.wikipedia.org/wiki/Universal_Time#:~:text=a%20time%20standard%20based%20on%20Earth%27s%20rotation),
   a time standard based on the rotation of the Earth
+
 - <a href="#omegar" id="v">v</a>: omegar, ωr, 1000 mph, 1000 miles per
   hour, 1.6 megameters per hour, 0.<span class="tool"
   data-bs-toggle="tooltip" data-bs-title="base9 digit 4">♂</span>
   kilometers per second, roughly 1.36 times the speed of sound
-  - <a href="#kiloomegar" id="kv">kv</a>: kiloomegar, kωr,
+
+  - <a href="#kiloomegar" id="kv">Mv</a>: 10<sup>3</sup> omegar, *M*ωr,
     1.<span class="tool" data-bs-toggle="tooltip"
     data-bs-title="base9 digit 6">♄</span> gigameters per hour,
     0.4<span class="tool" data-bs-toggle="tooltip"
@@ -8245,16 +8668,21 @@ additional files or configuration. A Quarto output file can have both a
     data-bs-toggle="tooltip" data-bs-title="base9 digit 4">♂</span>
     meters per second, 1 zem per beat, approximately 0.136% of the speed
     of sound
+
 - <a href="#upsilonr" id="ur">ʌ</a>: upsilonr, the inverse of an omegar,
-  1/v, d/c, b/kz, a unit of slowness; **upsi**lonr is symbolized by an
+  1/v, d/o, b/Mz, a unit of slowness; **upsi**lonr is symbolized by an
   **upsi**de-down v (ʌ); the letter ʊ is called [Latin
   upsilon](https://en.wikipedia.org/wiki/Latin_upsilon#:~:text=called%20Latin%20upsilon%20or%20sometimes%20inverted%20omega)
   or [**upsi**de-down
   omega](https://en.wiktionary.org/wiki/%E2%84%A7#:~:text=An-,upside%2Ddown%20omega,-or%20ohm%20sign);
-  using the International Phonetic Alphabet, the English pronounciation
+  using the International Phonetic Alphabet, the English pronunciation
   of
   “[up](https://en.wiktionary.org/wiki/up#Pronunciation:~:29%3A%20/-,%CA%8Cp,-/%2C%20%5B%CA%8Cp%CC%9A%5D&text=%29%3A%20/-,%CA%8Cp,-/%2C%20%5B%CA%8C%CA%94p)”
   can be written as ʌp
+
+- <span id="week">W</span>: week, 7 days; uppercase like other groups of
+  days
+
 - <a href="#wei" id="w">w</a>: wěi (纬), parallel, a full circle around
   the Earth moving East or West at the same latitude, a measure of
   longitude; short for 纬圈 (wěiquān), “latitude circle”; can be thought
@@ -8263,25 +8691,42 @@ additional files or configuration. A Quarto output file can have both a
   **E**ast across a map, starts the word “width,” as in the width of a
   map, and is one of the widest letters in proportional fonts; on a
   loom, 纬 is the weft, the threads that run crosswise
-  - <a href="#deciwei" id="dw">dw</a>: deciwěi, a tenth of a wěi (纬), a
-    tenth of a parallel
+
+  - <a href="#deciwei" id="dw">xw</a>: 10<sup>-1</sup> wěi (纬), a tenth
+    of a parallel
   - <a href="#milliwei" id="mw">mw</a>: milliwěi, a thousandth of a wěi
     (纬), a thousandth of a parallel
-  - <a href="#microwei" id="uw">µw</a>: microwěi, a millionth of a wěi
-    (纬), a millionth of a parallel
-- <a href="#xun" id="x">x</a>: xún (旬), decaday, a group of ten days, 2
-  pentadays, represented by x like the Roman numeral X
-  - <a href="#positiveintegerxun" id="pix">pix</a>: positive integer
-    xún, ⌊pid ÷ 10⌋, 0 to 36
-  - <a href="#negativeintegerxun" id="nix">nix</a>: negative integer
-    xún, ⌊nid ÷ 10⌋, -37 to -1
-  - <a href="#mixedintegerxun" id="mix">mix</a>: mixed integer xún, the
-    first two digits of an niﾲ mid: a negative niﾲ digit under a
-    vinculum followed by the xún elapsed in that hectoday, which
-    together equal an nix, e.g. 2̄3 = -20 + 3 = -17
-  - <a href="#xuninterdecilerange" id="xir">xir</a>: xún interdecile
-    range, Dox 1 to 8, the days between Dox 0 and 9
+  - <a href="#microwei" id="uw">hw</a>: 10<sup>-6</sup> wěi (纬), a
+    millionth of a parallel
+
+- <a href="#octave" id="chroma">ꭓ</a>: octave, a twofold change in
+  frequency; going up one octave multiplies the frequency by 2, going
+  down one octave multiplies the frequency by 0.5, and ꭓ (Latin chi,
+  U+AB53) looks like the multiplication sign and like chi (χ), the first
+  letter in chroma
+
+  - <a href="#decioctave" id="do">xꭓ</a>: 10<sup>-1</sup> octave
+
+- <a href="#xun" id="x">X</a>: dek, a group of ten days, 2 pentadays; X
+  is Ӿ, ten turns in general, without its stroke, and is reminiscent of
+  xún (旬), the Chinese ten-day week, and the Roman numeral X
+
+  - <a href="#positiveintegerxun" id="pix">piX</a>: positive integer
+    dek, ⌊pid / 10⌋, 0 to 36
+  - <a href="#negativeintegerxun" id="nix">niX</a>: negative integer
+    dek, ⌊nid / 10⌋, -37 to -1
+  - <a href="#mixedintegerxun" id="mix">miX</a>: mixed integer dek, the
+    first two digits of an niC mid: a negative niC digit under a
+    vinculum followed by the dek elapsed in that hect, which together
+    equal an niX, e.g. 2̄3 = -20 + 3 = -17
+  - <a href="#xuninterdecilerange" id="xir">Xir</a>: dek interdecile
+    range, DoX 1 to 8, the days between DoX 0 and 9
+
 - <a href="#year" id="y">y</a>: year
+
+  - <span id="decamillennium">Ay</span>: 10<sup>4</sup> years; the
+    digits of a year number count 10<sup>4</sup> years (Ay), millennia
+    (My), centuries (Cy), decades (Xy), and years (y): AMCXy
   - <a href="#milliyear" id="my">my</a>: milliyear, a thousandth of a
     year
   - <a href="#yearofera" id="yoe">yoe</a>: year of era, integer years
@@ -8291,8 +8736,8 @@ additional files or configuration. A Quarto output file can have both a
     fraction of the current year
   - <a href="#timeofyear" id="toy">toy</a>: time of year, the fraction
     of the year that has elapsed, eya <span class="hyphen">−⌊</span> 1,
-    ada ÷ syl
-  - <a href="#yearmonthday" id="ymd">ymd</a>: year month day, a
+    ada / syl
+  - <a href="#yearmonthday" id="ymd">y🝱d</a>: year month day, a
     Gregorian calendar date triplet
   - <a href="#solaryearlength" id="syl">syl</a>: solar year length, 365
     or 366 days, pid − nid
@@ -8300,45 +8745,51 @@ additional files or configuration. A Quarto output file can have both a
     or 355 days
   - <a href="#commonerayear" id="cey">cey</a>: common era year, an ISO
     8601 (Gregorian calendar) year number
-  - <a href="#quadricentennialofera" id="qoe">qoe</a>: quadricentennial
+  - <a href="#quadricentennialofera" id="qoe">Qoe</a>: quadricentennial
     of era, quadricentennials since the Dec epoch
-  - <a href="#yearofquadricentennial" id="yoq">yoq</a>: year of
+  - <a href="#yearofquadricentennial" id="yoq">yoQ</a>: year of
     quadricentennial, years since the start of the current
     quadricentennial, 0 to 399
-  - <a href="#yearoftricennium" id="yot">yot</a>: year of tricennium,
+  - <a href="#yearoftricennium" id="yot">yoﾵ</a>: year of tricennium,
     lunar years since the start of the current 30-year lunar cycle, 0 to
     29
-  - <a href="#monthofyear" id="moy">moy</a>: month of year, zero-based,
-    Moy 0 is March
-  - <a href="#weekofyear" id="woy">woy</a>: week of year, (boydow + bow)
-    ÷ 7, 0 to 53, where boydow (beginning of year day of week) is the
-    dow of Day 0
-  - <a href="#weekofmonth" id="wom">wom</a>: week of month
+  - <a href="#monthofyear" id="moy">🝱oy</a>: month of year, zero-based,
+    🝱oy 0 is March
+  - <a href="#weekofyear" id="woy">Woy</a>: week of year, (boydoW + boW)
+    / 7, 0 to 53, where boydoW (beginning of year day of week) is the
+    doW of Day 0
+  - <a href="#weekofmonth" id="wom">Wo🝱</a>: week of month
+
 - <a href="#zoneequatorialmeter" id="z">z</a>: zem, zone equatorial
-  meter, 4 decimeters, 16 inches
-  - <a href="#squarekilozem" id="kz2">kz²</a>: square kilozem, a million
-    square zem, megahexamilliare, Mx, hexakilare, 16 hectares, 1600
-    ares, 40 acres, 0.16 square kilometers, 0.0625 square miles
-  - <a href="#baizem" id="bzem" class="mono"><span
-    class="lower">ﾲ</span>z</a>: bǎizem, a hundred zem, 1 microtaur, 40
+  meter, 4 decimeters, 16 inches, 10<sup>-8</sup> taur, so z is also the
+  10<sup>-8</sup> prefix (zo = z); as a general turn, ƶ, 10<sup>-8</sup>
+  turn
+
+  - <a href="#squarekilozem" id="kz2">Mz²</a>: square Mz, a million
+    square zem, 16 hectares, 1600 ares, 40 acres, 0.16 square
+    kilometers, 0.0625 square miles
+  - <a href="#baizem" id="bzem" class="mono">Cz</a>: 100 zem, 1 ho, 40
     meters
-  - <a href="#kilozem" id="kz">kz</a>: kilozem, 1000 zem, 400 meters, a
-    quarter mile
-  - <a href="#squarezem" id="z2">z²</a>: square zem, hexamilliare, 16
-    square decimeters, 1.<span class="tool" data-bs-toggle="tooltip"
+  - <a href="#kilozem" id="kz">Mz</a>: 1000 zem, 400 meters, a quarter
+    mile
+  - <a href="#squarezem" id="z2">z²</a>: square zem, 16 square
+    decimeters, 1.<span class="tool" data-bs-toggle="tooltip"
     data-bs-title="base9 digit 7">♅</span> square feet, 256 square
     inches
   - <a href="#squarecentizem" id="cz2">cz²</a>: square centizem, a
     ten-thousandth of a square zem, 16 square millimeters
-  - <a href="#squaredecazem" id="Dz2">Dz²</a>: square decazem, 1
-    hexadeciare, 16 square meters, 19.75 square yards, 100 square zem
-  - <a href="#cubiczem" id="z3">z³</a>: cubic zem, 1 keg, 64 SI liters,
-    1000 wine glasses, a million drops, half a barrel
-  - <a href="#cubicdecizem" id="dz3">dz³</a>: cubic decizem, 1000 drops,
-    64 SI milliliters, 2 ounces, 1 wine glass
+  - <a href="#squaredecazem" id="Dz2">Xz²</a>: square Xz, 16 square
+    meters, 19.75 square yards, 100 square zem
+  - <a href="#cubiczem" id="z3">z³</a>: cubic zem, 1 keg, the weight or
+    volume of a cubic zem of water, 64 SI kilograms or liters, 1000
+    eggs, a million grains or drops, half a barrel
+    - <span id="ton">ton</span>: ton, 16 kegs, 1000 quarts, 16 Hg, 1024
+      SI kilograms or liters
+  - <a href="#cubicdecizem" id="dz3">xz³</a>: cubic xz, 1000 drops, 64
+    SI milliliters, 2 ounces, 1 egg
   - <a href="#cubiccentizem" id="cz3">cz³</a>: cubic centizem, 1 drop,
     64 SI microliters
-  - <a href="#decizem" id="dz">dz</a>: decizem, a tenth of a zem, 4
+  - <a href="#decizem" id="dz">xz</a>: 10<sup>-1</sup> zem, 4
     centimeters
   - <a href="#centizem" id="cz">cz</a>: centizem, a hundredth of a zem,
     4 millimeters

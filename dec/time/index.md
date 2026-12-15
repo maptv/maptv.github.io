@@ -1,31 +1,46 @@
 # Declock
 Martin Laptev
-2026+242
+2026+285
 
 - [Declock](#declock)
 - [Annual day aggregate (ada)](#sec-ada)
 - [Epochal day aggregate (eda)](#sec-eda)
-  - [UNIX time equation](#sec-ute)
   - [Julian date equation](#sec-jde)
+  - [Julian date equation](#sec-jde)
+  - [Julian date equation](#sec-jde)
+  - [UNIX time equation](#sec-ute)
 - [Hour minute second (hms)](#sec-hms)
+  - [Hour of day (hod)](#sec-hod)
+  - [Hour of day (hod)](#sec-hod)
+  - [Hour of day (hod)](#sec-hod)
 - [Universal time offset (uto)](#sec-uto)
 - [Second interval difference (sid)](#sec-sid)
   - [Base24](#sec-b24)
   - [Base9](#sec-b9)
   - [Base25 and base6](#sec-b25)
 - [Coordinated Universal Time](#sec-utc)
-- [Day of week (dow)](#sec-dow)
+  - [Longitudinal hemisphere zones](#sec-lhz)
+- [Day of week (doW)](#sec-dow)
 - [Time zone offset (tzo)](#sec-tzo)
 - [Daylight saving time](#sec-dst)
 - [Solar time offset (sto)](#sec-sto)
+- [Cent mil](#sec-dcm)
 - [Mean solar time](#sec-mst)
-- [Equation of time (eot)](#sec-eot)
+- [Apparent solar time (ast)](#sec-ast)
+- [Apparent solar time (ast)](#sec-ast)
+  - [Harmonic model coefficients](#sec-hmc)
 - [Cambridge and Cambridge](#sec-cac)
 - [Light arc whole (law)](#sec-law)
   - [Night arc whole (naw)](#sec-naw)
 - [Solar azimuth angle (saa)](#sec-saa)
 - [Solar elevation angle (sea)](#sec-sea)
 - [Inverse trigonometric functions](#sec-itf)
+- [Equinoxes and solstices](#sec-eas)
+- [Equinoxes and solstices](#sec-eas)
+- [Equinoxes and solstices](#sec-eas)
+  - [Latitudinal hemisphere populations](#sec-lhp)
+  - [Latitudinal hemisphere populations](#sec-lhp)
+  - [Latitudinal hemisphere populations](#sec-lhp)
 - [Current elapsed remaining](#sec-cer)
 - [Webpage load time](#sec-wlt)
 - [Positive interval tod (pit)](#sec-pit)
@@ -33,6 +48,7 @@ Martin Laptev
 - [Year of era (yoe)](#sec-yoe)
 - [Time of milliday (tom)](#sec-tom)
 - [Simulated watch face](#sec-swf)
+- [French decimal time](#sec-fdt)
 - [Next](#next)
 - [Cite](#cite)
 - [Glossary](#glos)
@@ -162,10 +178,12 @@ span
 # Declock
 
 My website provides many examples of the [Quarto](https://quarto.org)
-publishing and the [Dec](../../dec) measurement systems in action. I
-leverage Quarto support for the [Observable](https://observablehq.com/)
-data analysis and visualization system to create animated and
-interactive graphics like the
+publishing and the [Dec](../../dec)
+(<a href="#dec" id="decmeasurementsystem" class="tool"
+data-bs-toggle="tooltip" data-bs-title="Dec measurement system">Đ</a>)
+measurement systems in action. I leverage Quarto support for the
+[Observable](https://observablehq.com/) data analysis and visualization
+system to create animated and interactive graphics like the
 [bar📊charts](https://en.wikipedia.org/wiki/Bar_chart) clocks🕓,
 [solar☀️terminator](https://en.wikipedia.org/wiki/Terminator_%28solar%29#:~:text=a%20moving%20line%20that%20divides%20the%20daylit%20side%20and%20the%20dark%20night%20side%20of%20a%20planetary%20body)
 map🗺, [Earth🌍orbit](https://en.wikipedia.org/wiki/Earth%27s_orbit)
@@ -175,12 +193,6 @@ diagram, and
 chart](https://en.wikipedia.org/wiki/Area_chart#:~:text=The%20area%20between%20axis%20and%20line%20are%20commonly%20emphasized%20with%20colors)
 below.
 
-<div id="onlymargin" class="column-margin clocks posneg">
-
-${posclock}${negclock}
-
-</div>
-
 This article focuses on the Dec clock (Declock)
 [metric](https://en.wikipedia.org/wiki/Metric_time#:~:text=the%20measure%20of%20time%20intervals%20using%20the%20metric%20system)
 [decimal](https://en.wikipedia.org/wiki/Decimal_time#:~:text=the%20representation%20of%20the%20time%20of%20day%20using%20units%20which%20are%20decimally%20related)
@@ -189,40 +201,43 @@ standard](https://en.wikipedia.org/wiki/Time_standard#:~:text=a%20specification%
 but also builds on the Dec
 [calendar](https://en.wikipedia.org/wiki/Calendar#:~:text=a%20system%20of%20organizing%20days)
 (Decalendar) described in [the previous article](../../dec/date) in my
-series on the Dec measurement system. Together, Decalendar and Declock
-render months, fortnights, and weeks obsolete and [redefine hours,
-minutes, and seconds](../../dec#sec-hms) as fractions of a day, so that
-a second is 4% shorter than an [International System of
-Units](https://en.wikipedia.org/wiki/International_System_of_Units#:~:text=the%20world%27s%20most%20widely%20used%20system%20of%20measurement)
-(<a href="#si" id="internationalsystemofunits" class="tool"
-data-bs-toggle="tooltip"
-data-bs-title="International System of Units">SI</a>) second
-(<a href="#sis" id="sisecond" class="tool" data-bs-toggle="tooltip"
-data-bs-title="SI seconds">sis</a>).
+series on the Dec measurement system. While Decalendar counts whole days
+and groups them into years and
+[multiples](https://en.wikipedia.org/wiki/Multiple_%28mathematics%29#:~:text=the%20product%20of%20any%20quantity%20and%20an%20integer)
+of days, Declock measures [fractional
+days](https://en.wikipedia.org/wiki/Decimal_time#Fractional_days:~:text=a%20decimal%20fraction%20of%20a%20day)
+and
+[submultiples](https://en.wikipedia.org/wiki/Multiple_%28mathematics%29#:~:text=of%20%22a%20being-,a%20unit%20fraction,-of%20b%22%20%28a)
+of days.
 
-Declock measures time in [fractional
-days](https://en.wikipedia.org/wiki/Decimal_time#Fractional_days:~:text=a%20decimal%20fraction%20of%20a%20day),
-often using [metric
+<div id="onlymargin" class="column-margin clocks posneg">
+
+${posclock}${negclock}
+
+</div>
+
+Unlike Decalendar, Declock often uses [metric
 prefixes](https://en.wikipedia.org/wiki/Metric_prefix#:~:text=a%20unit%20prefix%20that%20precedes%20a%20basic%20unit%20of%20measure%20to%20indicate%20a%20multiple%20or%20submultiple%20of%20the%20unit)
 like
-[deci](https://en.wikipedia.org/wiki/Deci-#:~:text=a%20decimal%20unit%20prefix%20in%20the%20metric%20system%20denoting%20a%20factor%20of%20one%20tenth),
-[centi](https://en.wikipedia.org/wiki/Centi-#:~:text=a%20unit%20prefix%20in%20the%20metric%20system%20denoting%20a%20factor%20of%20one%20hundredth),
+[centi](https://en.wikipedia.org/wiki/Centi-#:~:text=a%20unit%20prefix%20in%20the%20metric%20system%20denoting%20a%20factor%20of%20one%20hundredth)
 or
 [milli](https://en.wikipedia.org/wiki/Milli-#:~:text=a%20unit%20prefix%20in%20the%20metric%20system%20denoting%20a%20factor%20of%20one%20thousandth).
-The top, middle, and bottom bars indicate the <a
+The two bar chart clocks each show <a
 href="https://en.wikipedia.org/wiki/Decimal_time#:~:text=dividing%20the%20day%20into%2010%20decidays"
 class="tool" data-bs-toggle="tooltip"
-data-bs-title="tenths of a day">decidays</a>, <a
+data-bs-title="tenths of a day">10<sup>-1</sup> days</a> at the top, <a
 href="https://en.wikipedia.org/wiki/Unit_of_time#:~:text=1.44%20minutes%2C%20or%2086.4%20seconds"
 class="tool" data-bs-toggle="tooltip"
-data-bs-title="thousandths of a day">millidays</a>, and <a
+data-bs-title="thousandths of a day">millidays</a> in the middle, and <a
 href="https://en.wikipedia.org/wiki/Decimal_time#:~:text=which%20would%20be-,1/100%2C000%20day,-%2C%20or%20864%20milliseconds"
 class="tool" data-bs-toggle="tooltip"
-data-bs-title="hundred thousandths of a day">centimillidays</a>,
-respectively, of the time since the start, ${decPosHsl()}, or until the
-end, ${decNegHsl()}, of the day in the Zone ${decZoneHsl}, the Dec [time
+data-bs-title="hundred thousandths of a day">beats</a> at the bottom.
+Together, they display the time since the start, ${decPosHsl()}, and
+until the end, ${decNegHsl()}, of the day in Zone ${decZoneHsl}, the
+<a href="#dec" class="tool" data-bs-toggle="tooltip"
+data-bs-title="Dec measurement system">Đ</a> [time
 zone](https://en.wikipedia.org/wiki/Time_zone#:~:text=an%20area%20which%20observes%20a%20uniform%20standard%20time)
-selected by the red⭕️circle on the map beneath the bars.
+chosen by the red⭕️circle on the map.
 
 To rotate the globe🌐in the Earth🌏orbit diagram, drag the red circle
 horizontally↔️or slide the red🔴dot on the daylight area chart
@@ -681,7 +696,7 @@ a day in a year like a [Gregorian
 calendar](https://en.wikipedia.org/wiki/Gregorian_calendar#:~:text=the%20calendar%20used%20in%20most%20parts%20of%20the%20world)
 month and “day of month”
 (<a href="#dom" id="dayofmonth" class="tool" data-bs-toggle="tooltip"
-data-bs-title="day of month">dom</a>). The red dot denotes a “time of
+data-bs-title="day of month">do🝱</a>). The red dot denotes a “time of
 day”
 (<a href="#tod" id="timeofday" class="tool" data-bs-toggle="tooltip"
 data-bs-title="time of day">tod</a>): ${selTimeDay()}, which specifies a
@@ -695,7 +710,7 @@ data-bs-title="day of year">doy</a> and
 data-bs-title="time of day">tod</a> can form an “annual day aggregate”
 (<a href="#ada" id="annualdayaggregate" class="tool"
 data-bs-toggle="tooltip" data-bs-title="annual day aggregate">ada</a>):
-${selDateHsl()} + ${selTimeDay()} ÷ 1000 =
+${selDateHsl()} + ${selTimeDay()} / 1000 =
 ${selDatePadHsl()}.${selTimeMilDay()}.
 
 <div id="equationgroup00" class="equationgroup">
@@ -726,14 +741,13 @@ of a day with a metric prefix. By changing how a decimal
 data-bs-title="time of day">tod</a> is measured, we can shift its
 [decimal
 separator](https://en.wikipedia.org/wiki/Decimal_separator#:~:text=a%20symbol%20that%20separates%20the%20integer%20part%20from%20the%20fractional%20part%20of%20a%20number)
-or turn it into an integer. The
-<a href="#tod" class="tool" data-bs-toggle="tooltip"
+or turn it into an
+[integer](https://en.wikipedia.org/wiki/Integer#:~:text=the%20number%20zero%20(0)%2C%20a%20positive%20natural%20number%20%281%2C%202%2C%203%2C%20...%29%2C%20or%20the%20negation%20of%20a%20positive%20natural%20number%20%28%E2%88%921%2C%20%E2%88%922%2C%20%E2%88%923%2C%20...%29).
+The <a href="#tod" class="tool" data-bs-toggle="tooltip"
 data-bs-title="times of day">tod</a> along the y-axis of the area chart
 are integers because they have three digits and are measured in
 <span class="tool" data-bs-toggle="tooltip"
-data-bs-title="thousandths of a day">millidays</span>
-(<a href="#md" id="milliday" class="tool" data-bs-toggle="tooltip"
-data-bs-title="millidays">md</a>).
+data-bs-title="thousandths of a day">millidays</span>.
 
 # Epochal day aggregate (eda)
 
@@ -758,7 +772,9 @@ ${zeroDoteHsl}.${zeroTpadHsl()} <span class="hyphen">−⌊</span> 1 =
 0.${zeroTpadHsl()}. The current
 <a href="#eda" class="tool" data-bs-toggle="tooltip"
 data-bs-title="epochal day aggregate">eda</a> tells us how many days
-have passed since the Dec
+have passed since the
+<a href="#dec" class="tool" data-bs-toggle="tooltip"
+data-bs-title="Dec measurement system">Đ</a>
 [epoch](https://en.wikipedia.org/wiki/Epoch#:~:text=an%20instant%20in%20time%20chosen%20as%20the%20origin%20of%20a%20particular%20calendar%20era):
 Year <span class="color0">0</span> Day <span class="color0">0</span>
 <a href="#tod" class="tool" data-bs-toggle="tooltip"
@@ -779,40 +795,14 @@ $$\begin{split}
 
 </div>
 
-## UNIX time equation
-
-Similarly, [UNIX
-time](https://en.wikipedia.org/wiki/Unix_time#:~:text=the%20number%20of%20non%2Dleap%20seconds%20that%20have%20elapsed%20since%2000%3A00%3A00%20UTC%20on%201%C2%A0January%201970%2C%20the%20Unix%20epoch)
-tallies the seconds since the [UNIX
-epoch](https://en.wikipedia.org/wiki/Unix_time#:~:text=00%3A00%3A00%20UTC%20on%201%C2%A0January%201970),
-which is exactly 719468 days after the Dec epoch. To get the
-<a href="#tod" class="tool" data-bs-toggle="tooltip"
-data-bs-title="time of day">tod</a> in Zone
-<span class="color0">0</span>, the Dec time zone that is in between the
-two leftmost vertical lines on the map, we can divide UNIX time by the
-[number of seconds in a
-day](https://en.wikipedia.org/wiki/Day#:~:text=average%2C%20this%20is-,24%20hours%20(86%2C400%20seconds),-.%20As%20a%20day)
-and then keep the remainder after dividing the resulting days by 1 as in
-<a href="#eq-unixtod" class="quarto-xref">Equation 4</a>.
-
-<div id="equationgroup02" class="equationgroup">
-
-<span id="eq-unixtod">
-$$\text{tod} = \text{unix} \div 86400 \mathbin{-\mkern-3.5mu\raise{0.073em}{\scriptstyle\lfloor}} 1 \qquad(4)$$
-</span>
-
-</div>
-
 ## Julian date equation
 
-[Julian
+Similarly, [Julian
 dates](https://en.wikipedia.org/wiki/Julian_day#:~:text=the%20Julian%20day%20number%20plus%20the%20fraction%20of%20a%20day%20since%20the%20preceding%20noon)
-track the days since the beginning of the [Julian
-period](https://en.wikipedia.org/wiki/Julian_day#:~:text=a%20chronological%20interval%20of%207980%C2%A0years%2C%20derived%20from%20three%20multi%2Dyear%20cycles:%20the%20Indiction%2C%20Solar%2C%20and%20Lunar%20cycles)
-and thus are akin to
-<a href="#eda" class="tool" data-bs-toggle="tooltip"
-data-bs-title="epochal day aggregates">eda</a>. We can produce a Zone
-<span class="color5">5</span>
+track the number of days that have gone by since the beginning of the
+[Julian
+period](https://en.wikipedia.org/wiki/Julian_day#:~:text=a%20chronological%20interval%20of%207980%C2%A0years%2C%20derived%20from%20three%20multi%2Dyear%20cycles:%20the%20Indiction%2C%20Solar%2C%20and%20Lunar%20cycles).
+We can produce a Zone <span class="color5">5</span>
 <a href="#tod" class="tool" data-bs-toggle="tooltip"
 data-bs-title="time of day">tod</a> from a [Julian
 date](https://en.wikipedia.org/wiki/Julian_day#:~:text=the%20Julian%20day%20number%20plus%20the%20fraction%20of%20a%20day%20since%20the%20preceding%20noon)
@@ -822,10 +812,38 @@ simply by keeping the remainder after dividing by one. If we want a Zone
 data-bs-title="time of day">tod</a> instead, we should add
 <span class="color5">5</span> <span class="tool"
 data-bs-toggle="tooltip" data-bs-title="tenths of a day">decidays</span>
-to the Julian date, divide the sum by one, and then keep the remainder
-as in <a href="#eq-juliantod" class="quarto-xref">Equation 5</a> below.
+to the Julian date, divide the sum by one, and then keep the remainder,
+as in <a href="#eq-juliantod" class="quarto-xref">Equation 6</a> below.
 
-<div id="equationgroup03" class="equationgroup">
+<div id="equationgroup02" class="equationgroup">
+
+<span id="eq-juliantod">
+$$\text{tod} = (\text{julian} + 0.5) \mathbin{-\mkern-3.5mu\raise{0.073em}{\scriptstyle\lfloor}} 1 \qquad(4)$$
+</span>
+
+</div>
+
+## Julian date equation
+
+Similarly, [Julian
+dates](https://en.wikipedia.org/wiki/Julian_day#:~:text=the%20Julian%20day%20number%20plus%20the%20fraction%20of%20a%20day%20since%20the%20preceding%20noon)
+track the number of days that have gone by since the beginning of the
+[Julian
+period](https://en.wikipedia.org/wiki/Julian_day#:~:text=a%20chronological%20interval%20of%207980%C2%A0years%2C%20derived%20from%20three%20multi%2Dyear%20cycles:%20the%20Indiction%2C%20Solar%2C%20and%20Lunar%20cycles).
+We can produce a Zone <span class="color5">5</span>
+<a href="#tod" class="tool" data-bs-toggle="tooltip"
+data-bs-title="time of day">tod</a> from a [Julian
+date](https://en.wikipedia.org/wiki/Julian_day#:~:text=the%20Julian%20day%20number%20plus%20the%20fraction%20of%20a%20day%20since%20the%20preceding%20noon)
+simply by keeping the remainder after dividing by one. If we want a Zone
+<span class="color0">0</span>
+<a href="#tod" class="tool" data-bs-toggle="tooltip"
+data-bs-title="time of day">tod</a> instead, we should add
+<span class="color5">5</span> <span class="tool"
+data-bs-toggle="tooltip" data-bs-title="tenths of a day">decidays</span>
+to the Julian date, divide the sum by one, and then keep the remainder,
+as in <a href="#eq-juliantod" class="quarto-xref">Equation 6</a> below.
+
+<div id="equationgroup02" class="equationgroup">
 
 <span id="eq-juliantod">
 $$\text{tod} = (\text{julian} + 0.5) \mathbin{-\mkern-3.5mu\raise{0.073em}{\scriptstyle\lfloor}} 1 \qquad(5)$$
@@ -833,34 +851,172 @@ $$\text{tod} = (\text{julian} + 0.5) \mathbin{-\mkern-3.5mu\raise{0.073em}{\scri
 
 </div>
 
+## Julian date equation
+
+Similarly, [Julian
+dates](https://en.wikipedia.org/wiki/Julian_day#:~:text=the%20Julian%20day%20number%20plus%20the%20fraction%20of%20a%20day%20since%20the%20preceding%20noon)
+track the number of days that have gone by since the beginning of the
+[Julian
+period](https://en.wikipedia.org/wiki/Julian_day#:~:text=a%20chronological%20interval%20of%207980%C2%A0years%2C%20derived%20from%20three%20multi%2Dyear%20cycles:%20the%20Indiction%2C%20Solar%2C%20and%20Lunar%20cycles).
+We can produce a Zone <span class="color5">5</span>
+<a href="#tod" class="tool" data-bs-toggle="tooltip"
+data-bs-title="time of day">tod</a> from a [Julian
+date](https://en.wikipedia.org/wiki/Julian_day#:~:text=the%20Julian%20day%20number%20plus%20the%20fraction%20of%20a%20day%20since%20the%20preceding%20noon)
+simply by keeping the remainder after dividing by one. If we want a Zone
+<span class="color0">0</span>
+<a href="#tod" class="tool" data-bs-toggle="tooltip"
+data-bs-title="time of day">tod</a> instead, we should add
+<span class="color5">5</span> <span class="tool"
+data-bs-toggle="tooltip" data-bs-title="tenths of a day">decidays</span>
+to the Julian date, divide the sum by one, and then keep the remainder,
+as in <a href="#eq-juliantod" class="quarto-xref">Equation 6</a> below.
+
+<div id="equationgroup02" class="equationgroup">
+
+<span id="eq-juliantod">
+$$\text{tod} = (\text{julian} + 0.5) \mathbin{-\mkern-3.5mu\raise{0.073em}{\scriptstyle\lfloor}} 1 \qquad(6)$$
+</span>
+
+</div>
+
+## UNIX time equation
+
+[UNIX
+time](https://en.wikipedia.org/wiki/Unix_time#:~:text=the%20number%20of%20non%2Dleap%20seconds%20that%20have%20elapsed%20since%2000%3A00%3A00%20UTC%20on%201%C2%A0January%201970%2C%20the%20Unix%20epoch)
+counts [International System of
+Units](https://en.wikipedia.org/wiki/International_System_of_Units#:~:text=the%20world%27s%20most%20widely%20used%20system%20of%20measurement)
+([SI](https://maptv.github.io/dec/time/#si)) seconds
+(<a href="#sis" id="sisecond" class="tool" data-bs-toggle="tooltip"
+data-bs-title="SI seconds">sis</a>) since the [UNIX
+epoch](https://en.wikipedia.org/wiki/Unix_time#:~:text=00%3A00%3A00%20UTC%20on%201%C2%A0January%201970).
+<a href="#dec" class="tool" data-bs-toggle="tooltip"
+data-bs-title="Dec measurement system">Đ</a>
+[seconds](https://en.wikipedia.org/wiki/Second#:~:text=a%20unit%20of%20time%20derived%20from%20the%20division%20of%20the%20day)
+(<a href="#s" id="second" class="mono tool" data-bs-toggle="tooltip"
+data-bs-title="sixtieths of a minute">s</a>) are 4% shorter than
+<a href="#sis" class="tool" data-bs-toggle="tooltip"
+data-bs-title="SI seconds">sis</a> and the
+<a href="#dec" class="tool" data-bs-toggle="tooltip"
+data-bs-title="Dec measurement system">Đ</a> epoch is exactly
+[719468](https://howardhinnant.github.io/date_algorithms.html#civil_from_days:~:text=I%27ve%20also%20subtracted-,719468,-from%20this%20final)
+days before the UNIX epoch. To get the
+<a href="#tod" class="tool" data-bs-toggle="tooltip"
+data-bs-title="time of day">tod</a> in Zone
+<span class="color0">0</span>, we can divide UNIX time by the [number of
+<span class="tool" data-bs-toggle="tooltip"
+data-bs-title="SI seconds">sis</span> in one
+day](https://en.wikipedia.org/wiki/Day#:~:text=average%2C%20this%20is-,24%20hours%20(86%2C400%20seconds),-.%20As%20a%20day)
+to convert from <span class="tool" data-bs-toggle="tooltip"
+data-bs-title="SI seconds">sis</span> to days, divide by one, and then
+keep the remainder, as in
+<a href="#eq-unixtod" class="quarto-xref">Equation 7</a> below.
+
+<div id="equationgroup03" class="equationgroup">
+
+<span id="eq-unixtod">
+$$\text{tod} = \text{unix} / 86400 \mathbin{-\mkern-3.5mu\raise{0.073em}{\scriptstyle\lfloor}} 1 \qquad(7)$$
+</span>
+
+</div>
+
 # Hour minute second (hms)
 
-We can also obtain a Zone <span class="color0">0</span>
+According to <a href="#dec" class="tool" data-bs-toggle="tooltip"
+data-bs-title="Dec measurement system">Đ</a>, there are 10
+<span class="tool" data-bs-toggle="tooltip"
+data-bs-title="tenths of a day">10<sup>-1</sup> days</span>
+(<a href="#dd" id="deciday" class="tool" data-bs-toggle="tooltip"
+data-bs-title="10⁻¹ days">xd</a>), 25
+[hours](https://en.wikipedia.org/wiki/Hour#:~:text=contemporarily%20as%20exactly-,3%2C600%20seconds,-.%20There%20are%2060)
+(<a href="#h" id="dechour" class="mono tool" data-bs-toggle="tooltip"
+data-bs-title="a 25th of a turn">🝮</a>), 100 <span class="tool"
+data-bs-toggle="tooltip"
+data-bs-title="hundredths of a day">centidays</span>
+(<a href="#cd" id="centiday" class="tool" data-bs-toggle="tooltip"
+data-bs-title="centidays">cd</a>), 1000 <span class="tool"
+data-bs-toggle="tooltip"
+data-bs-title="thousandths of a day">millidays</span>
+(<a href="#md" id="milliday" class="tool" data-bs-toggle="tooltip"
+data-bs-title="millidays">md</a>), 1500
+[minutes](https://en.wikipedia.org/wiki/Minute#:~:text=a%20unit%20of%20time%20defined%20as%20equal%20to%2060%20seconds)
+(<a href="#m" id="decminute" class="mono tool" data-bs-toggle="tooltip"
+data-bs-title="sixtieths of an hour">′</a>), 90000
+[seconds](https://en.wikipedia.org/wiki/Second#:~:text=a%20unit%20of%20time%20derived%20from%20the%20division%20of%20the%20day)
+(<a href="#s" class="mono tool" data-bs-toggle="tooltip"
+data-bs-title="sixtieths of a minute">s</a>), 10000 ayut
+(<a href="#dmd" id="decimilliday" class="tool" data-bs-toggle="tooltip"
+data-bs-title="ayut">ad</a>), or 100000 beats
+(<a href="#cmd" id="centimilliday" class="tool" data-bs-toggle="tooltip"
+data-bs-title="beats">bd</a>) in 1 day
+(<a href="#d" id="day" class="tool" data-bs-toggle="tooltip"
+data-bs-title="day">d</a>). Whereas
+<a href="#eda" class="tool" data-bs-toggle="tooltip"
+data-bs-title="epochal day aggregate">eda</a>, UNIX times, and Julian
+dates are each like a date and a time combined into one number, an
+[hms](https://maptv.github.io/dec/time/#hms) triplet is like a
 <a href="#tod" class="tool" data-bs-toggle="tooltip"
-data-bs-title="time of day">tod</a> from a [Coordinated Universal
+data-bs-title="time of day">tod</a> that is split into three numbers.
+
+A six-digit <a href="#tod" class="tool" data-bs-toggle="tooltip"
+data-bs-title="time of day">tod</a> can summarized as
+<a href="#dt" id="deciturn" class="mono tool" data-bs-toggle="tooltip"
+data-bs-title="a tenth of a turn">ӿ</a><a href="#ct" id="centiturn" class="mono tool" data-bs-toggle="tooltip"
+data-bs-title="a hundredth of a turn">ȼ</a><a href="#mt" class="mono tool" data-bs-toggle="tooltip"
+data-bs-title="a thousandth of a turn">₥</a><a href="#l" class="mono tool" data-bs-toggle="tooltip"
+data-bs-title="a ten-thousandth of a turn">ⱥ</a><a href="#b" class="mono tool" data-bs-toggle="tooltip"
+data-bs-title="a hundred-thousandth of a turn">ƀ</a>, where .
+
+<a href="#eq-dechms" class="quarto-xref">Equation 8</a> below combines
+<a href="#h" class="mono tool" data-bs-toggle="tooltip"
+data-bs-title="a twenty-fifth of a turn">🝮</a>,
+<a href="#m" class="mono tool" data-bs-toggle="tooltip"
+data-bs-title="two-thirds of a thousandth of a turn">′</a>, and
+<a href="#s" class="mono tool" data-bs-toggle="tooltip"
+data-bs-title="a ninth of a ten-thousandth of a turn">s</a> into a
+<a href="#tod" class="tool" data-bs-toggle="tooltip"
+data-bs-title="time of day">tod</a>.
+
+<div id="equationgroup04" class="equationgroup">
+
+<span id="eq-dechms">
+$$\text{tod} = \dfrac{\text{hod}}{25} + \dfrac{\text{moh}}{1500} + \dfrac{\text{som}}{90000} \qquad(8)$$
+</span>
+
+</div>
+
+Equations <a href="#eq-dechms" class="quarto-xref">8</a> and
+<a href="#eq-utchms" class="quarto-xref">9</a> below both create a
+<a href="#tod" class="tool" data-bs-toggle="tooltip"
+data-bs-title="times of day">tod</a> by summing the three components of
+an <a href="#hms" class="tool" data-bs-toggle="tooltip"
+data-bs-title="hour minute second">hms</a> triplet after transforming
+them into fractional days.
+<a href="#eq-dechms" class="quarto-xref">Equation 8</a> is for
+<a href="#dec" class="tool" data-bs-toggle="tooltip"
+data-bs-title="Dec measurement system">Đ</a>
+<a href="#hms" class="tool" data-bs-toggle="tooltip"
+data-bs-title="hour minute second">hms</a> triplets and
+<a href="#eq-utchms" class="quarto-xref">Equation 9</a> is for
+[Coordinated Universal
 Time](https://en.wikipedia.org/wiki/Coordinated_Universal_Time#:~:text=the%20primary%20time%20standard%20globally%20used%20to%20regulate%20clocks%20and%20time)
 (<a href="#utc" id="coordinateduniversaltime" class="tool"
 data-bs-toggle="tooltip"
 data-bs-title="Coordinated Universal Time">UTC</a>)
 <a href="#hms" class="tool" data-bs-toggle="tooltip"
-data-bs-title="hour minute second">hms</a> triplet by summing its
-components after converting them to fractional days, as shown in the
-equation below. The [computer
+data-bs-title="hour minute second">hms</a> triplets. The [computer
 programming](https://en.wikipedia.org/wiki/Computer_programming#:~:text=the%20composition%20of%20sequences%20of%20instructions%2C%20called%20programs%2C%20that%20computers%20can%20follow%20to%20perform%20tasks)
-code in the [tabset
+[code](https://en.wikipedia.org/wiki/Source_code#:~:text=human%20readable%20plain%20text%20that%20eventually%20results%20in%20controlling%20the%20behavior%20of%20a%20computer)
+in the [tabset
 panel](https://quarto.org/docs/interactive/layout.html#tabset-panel)
-beneath the equation compares the
-<a href="#tod" class="tool" data-bs-toggle="tooltip"
-data-bs-title="times of day">tod</a> derived from
-<a href="#utc" class="tool" data-bs-toggle="tooltip"
-data-bs-title="Coordinated Universal Time">UTC</a> and UNIX time from
-when Quarto [stored the
-results](https://quarto.org/docs/projects/code-execution.html#using-freeze:~:text=results%20of%20documents%20executed%20with%20freeze%20are%20stored%20in%20the%20_freeze%20directory).
+below obtains <a href="#tod" class="tool" data-bs-toggle="tooltip"
+data-bs-title="times of day">tod</a> using Equations
+<a href="#eq-unixtod" class="quarto-xref">7</a> and
+<a href="#eq-utchms" class="quarto-xref">9</a>.
 
-<div id="equationgroup04" class="equationgroup">
+<div id="equationgroup06" class="equationgroup">
 
-<span id="eq-hmstod">
-$$\text{tod} = \dfrac{\text{heh}}{24} + \dfrac{\text{bem}}{1440} + \dfrac{\text{sis}}{86400} \qquad(6)$$
+<span id="eq-utchms">
+$$\text{tod} = \dfrac{\text{heh}}{24} + \dfrac{\text{bem}}{1440} + \dfrac{\text{sis}}{86400} \qquad(9)$$
 </span>
 
 </div>
@@ -940,8 +1096,14 @@ hms$sec / 86400
 
 </div>
 
-Equations <a href="#eq-dsisa" class="quarto-xref">7</a> to
-<a href="#eq-sisom" class="quarto-xref">11</a> below convert UNIX time
+## Hour of day (hod)
+
+## Hour of day (hod)
+
+## Hour of day (hod)
+
+Equations <a href="#eq-dsisa" class="quarto-xref">10</a> to
+<a href="#eq-sisom" class="quarto-xref">14</a> below convert UNIX time
 or a Zone <span class="color0">0</span>
 <a href="#tod" class="tool" data-bs-toggle="tooltip"
 data-bs-title="time of day">tod</a> into the three components of an
@@ -969,26 +1131,26 @@ data-bs-title="time of day">Tod</a> <span class="color0">0</span>) and
 data-bs-title="hourly SI second aggregates">hsisa</a> begin at the [top
 of the hour](https://en.wiktionary.org/wiki/top_of_the_hour).
 
-<div id="equationgroup05" class="equationgroup">
+<div id="equationgroup06" class="equationgroup">
 
 <span id="eq-dsisa">
 $$\begin{split}
 \text{dsisa} & = \text{tod} \times 86400 \\
 & = \text{unix} \mathbin{-\mkern-3.5mu\raise{0.073em}{\scriptstyle\lfloor}}  86400
 \end{split}
- \qquad(7)$$
+ \qquad(10)$$
 </span> <span id="eq-hsisa">
 $$
 \text{hsisa} = \text{dsisa} \mathbin{-\mkern-3.5mu\raise{0.073em}{\scriptstyle\lfloor}}  3600
- \qquad(8)$$
+ \qquad(11)$$
 </span> <span id="eq-hod">
-hod = ⌊dsisa ÷ 3600⌋   (9)
+hod = ⌊dsisa/3600⌋   (12)
 </span> <span id="eq-moh">
-moh = ⌊hsisa ÷ 60⌋   (10)
+moh = ⌊hsisa/60⌋   (13)
 </span> <span id="eq-sisom">
 $$
 \text{sisom} = \lfloor \text{hsisa} \mathbin{-\mkern-3.5mu\raise{0.073em}{\scriptstyle\lfloor}}  60 \rfloor
- \qquad(11)$$
+ \qquad(14)$$
 </span>
 
 </div>
@@ -1075,7 +1237,7 @@ Time](https://en.wikipedia.org/wiki/Universal_Time#Versions:~:text=a%20time%20st
 (<a href="#ut" id="universaltime" class="tool" data-bs-toggle="tooltip"
 data-bs-title="Universal Time">UT</a>) will increase from [0.9375
 seconds](https://en.wikipedia.org/wiki/Leap_second#:~:text=a%20maximum%20permitted%20variance%20of%20%C2%B10.9%20seconds)
-(<a href="#s" id="second" class="tool" data-bs-toggle="tooltip"
+(<a href="#s" class="tool" data-bs-toggle="tooltip"
 data-bs-title="seconds">s</a>) to
 [3750](https://www.bipm.org/en/cgpm-2026/resolution-5#:~:text=UTC%7C%20will%20be-,3%C2%A0600%C2%A0seconds,-(1%C2%A0hour)%2C%20ensuring)
 <a href="#s" class="tool" data-bs-toggle="tooltip"
@@ -1094,7 +1256,9 @@ data-bs-title="Coordinated Universal Time">UTC</a> to reach 3750
 <a href="#s" class="tool" data-bs-toggle="tooltip"
 data-bs-title="seconds">s</a>.
 
-Instead of leap seconds, Dec matches
+Instead of leap seconds,
+<a href="#dec" class="tool" data-bs-toggle="tooltip"
+data-bs-title="Dec measurement system">Đ</a> matches
 <a href="#ut" class="tool" data-bs-toggle="tooltip"
 data-bs-title="Universal Time">UT</a> using a “[universal
 time](https://en.wikipedia.org/wiki/Universal_Time#:~:text=a%20time%20standard%20based%20on%20Earth%27s%20rotation)
@@ -1115,7 +1279,7 @@ data-bs-title="Universal Time">UT</a> when added to the Zone
 data-bs-title="time of day">tod</a> on the [Dec date](../../dec/date)
 chosen by the
 [range](https://observablehq.com/framework/inputs/range)🎚️inputs below:
-${leapCountHsl} ÷ 8640 = ${leapSdecHsl()}${leapSb24hsl()} ÷ 90000 =
+${leapCountHsl} / 8640 = ${leapSdecHsl()}${leapSb24hsl()} / 90000 =
 ${leapTzoHsl()}.
 
 ``` {ojs}
@@ -1132,31 +1296,33 @@ The equation above divides leap seconds by the number of
 <a href="#sis" class="tool" data-bs-toggle="tooltip"
 data-bs-title="SI seconds">sis</a> or <span class="tool"
 data-bs-toggle="tooltip"
-data-bs-title="tenths of a second">deciseconds</span>
+data-bs-title="tenths of a second">10<sup>-1</sup> seconds</span>
 (<a href="#ds" id="decisecond" class="tool" data-bs-toggle="tooltip"
-data-bs-title="deciseconds">ds</a>) in a <span class="tool"
-data-bs-toggle="tooltip" data-bs-title="tenth of a day">deciday</span>
-(<a href="#dd" id="deciday" class="tool" data-bs-toggle="tooltip"
-data-bs-title="deciday">dd</a>): 8640
+data-bs-title="10⁻¹ seconds">xs</a>) in a <span class="tool"
+data-bs-toggle="tooltip" data-bs-title="tenth of a day">10<sup>-1</sup>
+day</span> (<a href="#dd" class="tool" data-bs-toggle="tooltip"
+data-bs-title="10⁻¹ day">xd</a>): 8640
 <a href="#sis" class="tool" data-bs-toggle="tooltip"
 data-bs-title="SI seconds">sis</a> = 90000
 <a href="#ds" class="tool" data-bs-toggle="tooltip"
-data-bs-title="deciseconds">ds</a> = 1
+data-bs-title="10⁻¹ seconds">xs</a> = 1
 <a href="#dd" class="tool" data-bs-toggle="tooltip"
-data-bs-title="deciday">dd</a>. To avoid [repeating
+data-bs-title="10⁻¹ day">xd</a>. To avoid [repeating
 decimals](https://en.wikipedia.org/wiki/Repeating_decimal#:~:text=the%20same%20sequence%20of%20digits%20is%20repeated%20forever)
 when turning <a href="#sis" class="tool" data-bs-toggle="tooltip"
 data-bs-title="SI seconds">sis</a> into
 <a href="#ds" class="tool" data-bs-toggle="tooltip"
-data-bs-title="deciseconds">ds</a>, we can display the result as a
-fraction such as ${leapTzoHsl()} or put a Dec
+data-bs-title="10⁻¹ seconds">xs</a>, we can display the result as a
+fraction such as ${leapTzoHsl()} or put a
+<a href="#dec" class="tool" data-bs-toggle="tooltip"
+data-bs-title="Dec measurement system">Đ</a>
 [quadravigesimal](https://en.wikipedia.org/wiki/List_of_numeral_systems#:~:text=24-,Quadravigesimal,-%5B48%5D)
 (<span class="tool" data-bs-toggle="tooltip"
 data-bs-title="quadravigesimal">base24</span>) digit in place of the
 ones digit and decimal part of the
 <a href="#ds" class="tool" data-bs-toggle="tooltip"
-data-bs-title="deciseconds">ds</a>: ${leapSdecHsl()}${leapSb24hsl()} =
-${leapSdecHsl()} × 10 + ${leapSsidHsl} ÷ 2.4.
+data-bs-title="10⁻¹ seconds">xs</a>: ${leapSdecHsl()}${leapSb24hsl()} =
+${leapSdecHsl()} × 10 + ${leapSsidHsl} / 2.4.
 
 Known as a “second interval difference”
 (<a href="#sid" id="secondintervaldifference" class="tool"
@@ -1171,15 +1337,15 @@ alphabet](https://en.wikipedia.org/wiki/Greek_alphabet#:~:text=the%20writing%20s
 To display <a href="#sis" class="tool" data-bs-toggle="tooltip"
 data-bs-title="SI seconds">sis</a> in
 <a href="#ds" class="tool" data-bs-toggle="tooltip"
-data-bs-title="deciseconds">ds</a>, we can concatenate the integer part
+data-bs-title="10⁻¹ seconds">xs</a>, we can concatenate the integer part
 of the <a href="#s" class="tool" data-bs-toggle="tooltip"
 data-bs-title="seconds">s</a> we obtain from
-<a href="#eq-sis" class="quarto-xref">Equation 12</a> with the
+<a href="#eq-sis" class="quarto-xref">Equation 15</a> with the
 <a href="#b24" class="tool" data-bs-toggle="tooltip"
 data-bs-title="base24">b24</a> representation of the
 <a href="#sid" class="tool" data-bs-toggle="tooltip"
 data-bs-title="second interval difference">sid</a> we get from
-<a href="#eq-sid" class="quarto-xref">Equation 13</a>. The table beneath
+<a href="#eq-sid" class="quarto-xref">Equation 16</a>. The table beneath
 these equations lists
 [base10](https://en.wikipedia.org/wiki/Decimal#:~:text=a%20numeral%20system%20that%20uses%20ten%20as%20its%20radix%20%28base%29)
 (<a href="#b10" id="base10" class="tool" data-bs-toggle="tooltip"
@@ -1187,19 +1353,19 @@ data-bs-title="base10">b10</a>) and
 <a href="#b24" class="tool" data-bs-toggle="tooltip"
 data-bs-title="base24">b24</a> equivalents.
 
-<div id="equationgroup06" class="equationgroup">
+<div id="equationgroup08" class="equationgroup">
 
 <span id="eq-sis">
 $$
-\text{s} = \dfrac{\text{ds}}{10} = \dfrac{\text{sis}}{0.96}
- \qquad(12)$$
+\text{s} = \dfrac{\text{xs}}{10} = \dfrac{\text{sis}}{0.96}
+ \qquad(15)$$
 </span> <span id="eq-sid">
 $$
 \begin{split}
 \text{sid} &= \text{sis} \mathbin{-\mkern-3.5mu\raise{0.073em}{\scriptstyle\lfloor}} 24\\
 &= (\text{s} - \text{sis}) \times 24 \mathbin{-\mkern-3.5mu\raise{0.073em}{\scriptstyle\lfloor}} 24
 \end{split}
- \qquad(13)$$
+ \qquad(16)$$
 </span>
 
 </div>
@@ -1528,7 +1694,9 @@ data-bs-title="base24">b24</a> is like glue that allows us to combine
 <a href="#s" class="tool" data-bs-toggle="tooltip"
 data-bs-title="seconds">s</a> and
 <a href="#sid" class="tool" data-bs-toggle="tooltip"
-data-bs-title="second interval differences">sid</a>, Dec
+data-bs-title="second interval differences">sid</a>,
+<a href="#dec" class="tool" data-bs-toggle="tooltip"
+data-bs-title="Dec measurement system">Đ</a>
 [nonary](https://en.wikipedia.org/wiki/Ternary_numeral_system#Compact_ternary_representation:_base_9_and_27:~:text=base%209%2C%20each%20digit%20is%20two%20ternary%20digits)
 (<span class="tool" data-bs-toggle="tooltip"
 data-bs-title="nonary">base9</span>) enables us to append
@@ -1538,12 +1706,13 @@ data-bs-title="seconds">s</a> to a
 data-bs-title="time of day">tod</a>. The table below shows the
 [astronomical
 symbols](https://en.wikipedia.org/wiki/Astronomical_symbol#:~:text=symbols%20used%20to%20represent%20astronomical%20objects)
-used by Dec for <span class="tool" data-bs-toggle="tooltip"
-data-bs-title="nonary">base9</span>
+used by <a href="#dec" class="tool" data-bs-toggle="tooltip"
+data-bs-title="Dec measurement system">Đ</a> for <span class="tool"
+data-bs-toggle="tooltip" data-bs-title="nonary">base9</span>
 (<a href="#b9" id="base9" class="tool" data-bs-toggle="tooltip"
-data-bs-title="base9">b9</a>). When we replace the “decimilliday”
-(<a href="#dmd" id="decimilliday" class="tool" data-bs-toggle="tooltip"
-data-bs-title="decimilliday">dmd</a>) digit in a
+data-bs-title="base9">b9</a>). When we replace the ayut
+(<a href="#dmd" class="tool" data-bs-toggle="tooltip"
+data-bs-title="ayut">ad</a>) digit in a
 <a href="#b10" class="tool" data-bs-toggle="tooltip"
 data-bs-title="base10">b10</a>
 <a href="#tod" class="tool" data-bs-toggle="tooltip"
@@ -1555,11 +1724,11 @@ data-bs-title="base9">b9</a> digit counts tens of
 <a href="#s" class="tool" data-bs-toggle="tooltip"
 data-bs-title="seconds">s</a> instead of
 <a href="#dmd" class="tool" data-bs-toggle="tooltip"
-data-bs-title="decimilliday">dmd</a> and the next digit tracks
+data-bs-title="ayut">ad</a> and the next digit tracks
 <a href="#s" class="tool" data-bs-toggle="tooltip"
-data-bs-title="seconds">s</a> instead of “centimillidays”
-(<a href="#cmd" id="centimilliday" class="tool" data-bs-toggle="tooltip"
-data-bs-title="centimillidays">cmd</a>).
+data-bs-title="seconds">s</a> instead of beats
+(<a href="#cmd" class="tool" data-bs-toggle="tooltip"
+data-bs-title="beats">bd</a>).
 
 <div class="d-none d-md-block">
 
@@ -1687,8 +1856,8 @@ any <a href="#hms" class="tool" data-bs-toggle="tooltip"
 data-bs-title="hour minute second">hms</a> triplet, because the product
 of the bases of its digits is evenly divisible by the number of
 <a href="#sis" class="tool" data-bs-toggle="tooltip"
-data-bs-title="SI seconds">sis</a> in a day: 10000 × 9 × 24 ÷ 86400 =
-2160000 ÷ 86400 = 25. For
+data-bs-title="SI seconds">sis</a> in a day: 10000 × 9 × 24 / 86400 =
+2160000 / 86400 = 25. For
 <a href="#hod" class="tool" data-bs-toggle="tooltip"
 data-bs-title="hour of day">hod</a>, one
 <a href="#b24" class="tool" data-bs-toggle="tooltip"
@@ -1708,29 +1877,31 @@ ${hmsTodHsl}${hmsSecHsl}${hmsSidHsl}.
 //| class: slider
 viewof hmsinput = Inputs.form([
   Inputs.range([0, 23], {label: "Hour (heh)", value: 11, step: 1}),
-  Inputs.range([0, 59], {label: "Minute (bem)", value: 0, step: 1}),
-  Inputs.range([0, 59], {label: "Second (sis)", value: 0, step: 1}),
+  Inputs.range([0, 59], {label: "Min (bem)", value: 0, step: 1}),
+  Inputs.range([0, 59], {label: "Sec (sis)", value: 0, step: 1}),
 ])
 ```
 
 In <a href="#tbl-time" class="quarto-xref">Table 3</a> below, the
 <span class="tool" data-bs-toggle="tooltip"
-data-bs-title="per day">quotidie</span>
+data-bs-title="daily">quotidie</span>
 (<a href="#q" id="quotidie" class="tool" data-bs-toggle="tooltip"
 data-bs-title="quotidie">q</a>) column shows how many multiples of the
 unit in each row can fit into one day and the
 <a href="#md" class="tool" data-bs-toggle="tooltip"
-data-bs-title="millidays">md</a> column uses endings called Dec
-terminators to transform the fraction of a day that each unit represents
-from a repeating decimal into a [terminating
+data-bs-title="millidays">md</a> column uses endings called
+<a href="#dec" class="tool" data-bs-toggle="tooltip"
+data-bs-title="Dec measurement system">Đ</a> terminators to transform
+the fraction of a day that each unit represents from a repeating decimal
+into a [terminating
 decimal](https://en.wikipedia.org/wiki/Repeating_decimal#:~:text=a%20finite%20number%20of%20nonzero%20digits).
 The <a href="#b9" class="tool" data-bs-toggle="tooltip"
 data-bs-title="base9">b9</a> digit in the terminators in
 <a href="#tbl-time" class="quarto-xref">Table 3</a> represents 6
 <span class="tool" data-bs-toggle="tooltip"
-data-bs-title="tens of seconds">decaseconds</span>
+data-bs-title="tens of seconds">10<sup>1</sup> seconds</span>
 (<a href="#decasec" id="decasecond" class="tool" data-bs-toggle="tooltip"
-data-bs-title="tens of seconds">Ds</a>): 6 ÷ 9 =
+data-bs-title="tens of seconds">Xs</a>): 6 / 9 =
 0.<span class="color6by9 mono">♄</span>.
 
 <table>
@@ -1743,7 +1914,7 @@ data-bs-title="tens of seconds">Ds</a>): 6 ÷ 9 =
 <tr>
 <th>Time units</th>
 <th style="text-align: right;"><a href="#q" class="bold tool"
-data-bs-toggle="tooltip" data-bs-title="per day">q</a></th>
+data-bs-toggle="tooltip" data-bs-title="quotidie">q</a></th>
 <th style="text-align: left;"><a href="#md" class="tool"
 data-bs-toggle="tooltip" data-bs-title="millidays">md</a></th>
 </tr>
@@ -1758,7 +1929,7 @@ class="color6by9">♄</span></span></td>
 </tr>
 <tr>
 <td><a href="#h" class="tool" data-bs-toggle="tooltip"
-data-bs-title="hours">h</a></td>
+data-bs-title="hours">🝮</a></td>
 <td style="text-align: right;"><span class="mono">25</span></td>
 <td style="text-align: left;"><span class="mono">40</span></td>
 </tr>
@@ -1771,7 +1942,7 @@ class="color6by9">♄</span><span class="color6by24">η</span></span></td>
 </tr>
 <tr>
 <td><a href="#m" class="tool" data-bs-toggle="tooltip"
-data-bs-title="minutes">m</a></td>
+data-bs-title="minutes">′</a></td>
 <td style="text-align: right;"><span class="mono">1500</span></td>
 <td style="text-align: left;"><span class="mono"> 0.<span
 class="color6by9">♄</span></span></td>
@@ -1803,30 +1974,31 @@ data-bs-toggle="tooltip"
 data-bs-title="Birunian equinoctial minutes">bem</a>), and
 <a href="#sis" class="tool" data-bs-toggle="tooltip"
 data-bs-title="SI seconds">sis</a> divide a day into 24, 1440, and 86400
-parts, hours
-(<a href="#h" id="dechour" class="tool" data-bs-toggle="tooltip"
-data-bs-title="hours">h</a>), minutes
-(<a href="#m" id="decminute" class="tool" data-bs-toggle="tooltip"
-data-bs-title="minutes">m</a>), and
+parts, hours (<a href="#h" class="tool" data-bs-toggle="tooltip"
+data-bs-title="hours">🝮</a>), minutes
+(<a href="#m" class="tool" data-bs-toggle="tooltip"
+data-bs-title="minutes">′</a>), and
 <a href="#s" class="tool" data-bs-toggle="tooltip"
 data-bs-title="seconds">s</a> divide a day into 25, 1500, and 90000
 parts, as described in the [Dec article](../../dec#sec-hms). One
 <a href="#h" class="tool" data-bs-toggle="tooltip"
-data-bs-title="hour">h</a> is 40
+data-bs-title="hour">🝮</a> is 40
 <a href="#md" class="tool" data-bs-toggle="tooltip"
 data-bs-title="millidays">md</a>, 60
 <a href="#m" class="tool" data-bs-toggle="tooltip"
-data-bs-title="minutes">m</a>, or 3600
+data-bs-title="minutes">′</a>, or 3600
 <a href="#s" class="tool" data-bs-toggle="tooltip"
 data-bs-title="seconds">s</a>, one
 <a href="#m" class="tool" data-bs-toggle="tooltip"
-data-bs-title="minute">m</a> is 60
+data-bs-title="minute">′</a> is 60
 <a href="#s" class="tool" data-bs-toggle="tooltip"
 data-bs-title="seconds">s</a>, and one
 <a href="#md" class="tool" data-bs-toggle="tooltip"
 data-bs-title="milliday">md</a> is 90
 <a href="#s" class="tool" data-bs-toggle="tooltip"
-data-bs-title="seconds">s</a>. Dec writes the hour as one
+data-bs-title="seconds">s</a>.
+<a href="#dec" class="tool" data-bs-toggle="tooltip"
+data-bs-title="Dec measurement system">Đ</a> writes the hour as one
 [pentavigesimal](https://en.wikipedia.org/wiki/List_of_numeral_systems#Standard_positional_numeral_systems)
 (<span class="tool" data-bs-toggle="tooltip"
 data-bs-title="pentavigesimal">base25</span>) digit, which is a letter
@@ -2051,10 +2223,12 @@ data-bs-title="base25">b25</a></th>
 
 </div>
 
-Dec writes the minute and second as one
-[senary](https://en.wikipedia.org/wiki/Senary) (<span class="tool"
-data-bs-toggle="tooltip" data-bs-title="senary">base6</span>) digit
-followed by one <a href="#b10" class="tool" data-bs-toggle="tooltip"
+<a href="#dec" class="tool" data-bs-toggle="tooltip"
+data-bs-title="Dec measurement system">Đ</a> writes the minute and
+second as one [senary](https://en.wikipedia.org/wiki/Senary)
+(<span class="tool" data-bs-toggle="tooltip"
+data-bs-title="senary">base6</span>) digit followed by one
+<a href="#b10" class="tool" data-bs-toggle="tooltip"
 data-bs-title="base10">b10</a> digit. The <span class="tool"
 data-bs-toggle="tooltip" data-bs-title="senary">base6</span>
 (<a href="#b6" id="base6" class="tool" data-bs-toggle="tooltip"
@@ -2172,37 +2346,60 @@ data-bs-title="base24">b24</a>
 <a href="#sid" class="tool" data-bs-toggle="tooltip"
 data-bs-title="second interval difference">sid</a> digit when it does
 not land on a whole <a href="#s" class="tool" data-bs-toggle="tooltip"
-data-bs-title="second">s</a>. The
+data-bs-title="second">s</a>. When expressed as a
+<a href="#dec" class="tool" data-bs-toggle="tooltip"
+data-bs-title="Dec measurement system">Đ</a>
 <a href="#hms" class="tool" data-bs-toggle="tooltip"
-data-bs-title="hour minute second">hms</a> triplet selected by the range
-inputs above is ${decHmsHsl()} in hours, minutes, and seconds.
+data-bs-title="hour minute second">hms</a> triplet, the current
+<a href="#tod" class="tool" data-bs-toggle="tooltip"
+data-bs-title="time of day">tod</a> in the
+<a href="#dec" class="tool" data-bs-toggle="tooltip"
+data-bs-title="Dec measurement system">Đ</a> time zone selected by the
+“Offset” range input below is ${decHmsHsl()} or
+${hmsHourHsl()}+${hmsMinuteHsl()}+${hmsSecondHsl()}.
 
-# Coordinated Universal Time
+``` {ojs}
+//| echo: false
+//| label: hmstzoinput
+//| class: slider
+viewof hmsTzo = Inputs.range([0, 9], {label: "Offset", value: 0, step: 1})
+```
 
 Rather than use a terminator as in
-<a href="#tbl-time" class="quarto-xref">Table 3</a>, Dec expresses one
+<a href="#tbl-time" class="quarto-xref">Table 3</a>,
+<a href="#dec" class="tool" data-bs-toggle="tooltip"
+data-bs-title="Dec measurement system">Đ</a> expresses one
 <a href="#heh" class="tool" data-bs-toggle="tooltip"
 data-bs-title="Hipparchian equinoctial hour">heh</a> in
 <a href="#dd" class="tool" data-bs-toggle="tooltip"
-data-bs-title="decidays">dd</a> as a single
+data-bs-title="10⁻¹ days">xd</a> as a single
 <a href="#b24" class="tool" data-bs-toggle="tooltip"
 data-bs-title="base24">b24</a> digit:
 0.41<span class="color6by9 mono">♄</span> =
 <span class="color1by24 mono">β</span>. If we add
 <span class="color1by24 mono">β</span>
 <a href="#dd" class="tool" data-bs-toggle="tooltip"
-data-bs-title="deciday">dd</a> to the Zone <span class="color0">0</span>
+data-bs-title="10⁻¹ day">xd</a> to the Zone
+<span class="color0">0</span>
 <a href="#tod" class="tool" data-bs-toggle="tooltip"
 data-bs-title="time of day">tod</a>, we get the
 <a href="#tod" class="tool" data-bs-toggle="tooltip"
 data-bs-title="time of day">tod</a> associated with the [UTC+1
 offset](https://en.wikipedia.org/wiki/UTC%2B01:00#:~:text=a%20time%20offset%20from%20UTC%20of%20%2B01%3A00):
-0.${zeroTpadHsl()} + <span class="color1by24 mono">β</span> ÷ 10 =
+0.${zeroTpadHsl()} + <span class="color1by24 mono">β</span> / 10 =
 0.${utc1tintHsl()}. Currently, the Zone <span class="color0">0</span>
-Dec time is ${zeroTpadHsl()}−<span class="color0">0</span> and the UTC+1
-Dec time is ${utc1tpadHsl()}−<span class="color1by24 mono">β</span>. Dec
-times consist of a <a href="#tod" class="tool" data-bs-toggle="tooltip"
+<a href="#dec" class="tool" data-bs-toggle="tooltip"
+data-bs-title="Dec measurement system">Đ</a> time is
+${zeroTpadHsl()}−<span class="color0">0</span> and the UTC+1
+<a href="#dec" class="tool" data-bs-toggle="tooltip"
+data-bs-title="Dec measurement system">Đ</a> time is
+${utc1tpadHsl()}−<span class="color1by24 mono">β</span>.
+<a href="#dec" class="tool" data-bs-toggle="tooltip"
+data-bs-title="Dec measurement system">Đ</a> times consist of a
+<a href="#tod" class="tool" data-bs-toggle="tooltip"
 data-bs-title="time of day">tod</a>, a minus sign (−), and an offset.
+
+# Coordinated Universal Time
 
 There are 12 <a href="#utc" class="tool" data-bs-toggle="tooltip"
 data-bs-title="Coordinated Universal Time">UTC</a> offsets that become
@@ -2211,8 +2408,10 @@ therefore could be displayed in either
 <a href="#b10" class="tool" data-bs-toggle="tooltip"
 data-bs-title="base10">b10</a> or
 <a href="#b24" class="tool" data-bs-toggle="tooltip"
-data-bs-title="base24">b24</a>. Although it has only ten time zones, Dec
-can express any <a href="#utc" class="tool" data-bs-toggle="tooltip"
+data-bs-title="base24">b24</a>. Although it has only ten time zones,
+<a href="#dec" class="tool" data-bs-toggle="tooltip"
+data-bs-title="Dec measurement system">Đ</a> can express any
+<a href="#utc" class="tool" data-bs-toggle="tooltip"
 data-bs-title="Coordinated Universal Time">UTC</a> offset using one or
 two non-negative <a href="#b24" class="tool" data-bs-toggle="tooltip"
 data-bs-title="base24">b24</a> digits. There are 27
@@ -2222,6 +2421,8 @@ only one <a href="#b24" class="tool" data-bs-toggle="tooltip"
 data-bs-title="base24">b24</a> digit and 11 that need two
 <a href="#b24" class="tool" data-bs-toggle="tooltip"
 data-bs-title="base24">b24</a> digits.
+
+## Longitudinal hemisphere zones
 
 Out of the [38](https://en.wikipedia.org/wiki/List_of_UTC_offsets)
 <a href="#utc" class="tool" data-bs-toggle="tooltip"
@@ -2266,7 +2467,8 @@ viewof sortParams = Inputs.form([
   return Plot.plot({
     ariaDescription: "Stacked bar chart of world population by UTC offset, with one bar for negative offsets and one for non-negative offsets",
     width: Math.min(width, 1000),
-    height: 100 + Math.min(width / 25, 20),
+    height: 86 + Math.min(width / 25, 20),
+    marginTop: 6,
     marginBottom: 50,
     style: `overflow: visible;font-size:${15 + Math.min(width / 90, 11)}px;`,
     color: {scheme: "RdBu", className: "barPlotLegend"},
@@ -2295,12 +2497,15 @@ Affairs](https://en.wikipedia.org/wiki/United_Nations_Department_of_Economic_and
 data, roughly 1 billion out of a total of almost 8 billion people live
 in the Americas.
 
-Dec forbids the association of dates with negative offsets. Therefore,
-Dec will add ten <span class="tool" data-bs-toggle="tooltip"
-data-bs-title="tenths of a day">decidays</span> to any negative offset
-and add one day to the date associated with that offset. Negative offset
-handling has no effect on the
-<a href="#tod" class="tool" data-bs-toggle="tooltip"
+<a href="#dec" class="tool" data-bs-toggle="tooltip"
+data-bs-title="Dec measurement system">Đ</a> forbids the association of
+dates with negative offsets. Therefore,
+<a href="#dec" class="tool" data-bs-toggle="tooltip"
+data-bs-title="Dec measurement system">Đ</a> will add 10
+<a href="#dd" class="tool" data-bs-toggle="tooltip"
+data-bs-title="10⁻¹ days">xd</a> to any negative offset and add one day
+to the date associated with that offset. Negative offset handling has no
+effect on the <a href="#tod" class="tool" data-bs-toggle="tooltip"
 data-bs-title="time of day">tod</a> or the conversion of an
 <a href="#hms" class="tool" data-bs-toggle="tooltip"
 data-bs-title="hour minute second">hms</a> triplet to a
@@ -2308,8 +2513,9 @@ data-bs-title="hour minute second">hms</a> triplet to a
 data-bs-title="time of day">tod</a> and is typically only necessary
 after a “year month day”
 (<a href="#ymd" id="yearmonthday" class="tool" data-bs-toggle="tooltip"
-data-bs-title="year month day">ymd</a>) triplet is converted into a Dec
-date.
+data-bs-title="year month day">y🝱d</a>) triplet is converted into a
+<a href="#dec" class="tool" data-bs-toggle="tooltip"
+data-bs-title="Dec measurement system">Đ</a> date.
 
 If we do not know whether Day <span class="color364by365">364</span>
 belongs to a common or leap year, adding one day to it yields either Day
@@ -2328,9 +2534,9 @@ either <span class="color365by366">365</span> if `leap` is 1 or
 passing any year
 (<a href="#y" id="year" class="tool" data-bs-toggle="tooltip"
 data-bs-title="year">y</a>) to
-<a href="#eq-leap" class="quarto-xref">Equation 14</a> below.
+<a href="#eq-leap" class="quarto-xref">Equation 17</a> below.
 
-<div id="equationgroup07" class="equationgroup">
+<div id="equationgroup08" class="equationgroup">
 
 <span id="eq-leap">
 $$
@@ -2340,12 +2546,12 @@ $$
     &\href{https://en.wikipedia.org/wiki/Logical_conjunction}{\land}(\text{y} + 1)\href{https://en.wikipedia.org/wiki/Modulo#:~:text=returns%20the%20remainder%20or%20signed%20remainder%20of%20a%20division}{\mathbin{-\mkern-3.5mu\raise{0.073em}{\scriptstyle\lfloor}}} 100\neq0\\
     &\href{https://en.wikipedia.org/wiki/Logical_disjunction}{\lor}(\text{y} + 1)\href{https://en.wikipedia.org/wiki/Modulo#:~:text=returns%20the%20remainder%20or%20signed%20remainder%20of%20a%20division}{\mathbin{-\mkern-3.5mu\raise{0.073em}{\scriptstyle\lfloor}}} 400=0\end{aligned}}\\\\
   0&{\text{ otherwise}}\end{cases}
- \qquad(14)$$
+ \qquad(17)$$
 </span>
 
 </div>
 
-# Day of week (dow)
+# Day of week (doW)
 
 Adding one day to the
 <a href="#doy" class="tool" data-bs-toggle="tooltip"
@@ -2353,54 +2559,58 @@ data-bs-title="day of year">doy</a> has no effect on the
 <a href="#tod" class="tool" data-bs-toggle="tooltip"
 data-bs-title="time of day">tod</a>, but it increments the
 <a href="#dom" class="tool" data-bs-toggle="tooltip"
-data-bs-title="day of month">dom</a> and “day of week”
+data-bs-title="day of month">do🝱</a> and “day of week”
 (<a href="#dow" id="dayofweek" class="tool" data-bs-toggle="tooltip"
-data-bs-title="day of week">dow</a>). Dec meets the expectations of
+data-bs-title="day of week">doW</a>).
+<a href="#dec" class="tool" data-bs-toggle="tooltip"
+data-bs-title="Dec measurement system">Đ</a> meets the expectations of
 [Gregorian
 calendar](https://en.wikipedia.org/wiki/Gregorian_calendar#:~:text=the%20calendar%20currently%20used%20in%20most%20parts%20of%20the%20world)
 users who live in <a href="#utc" class="tool" data-bs-toggle="tooltip"
 data-bs-title="Coordinated Universal Time">UTC</a> time zones with
 negative offsets by essentially deriving the previous
 <a href="#dom" class="tool" data-bs-toggle="tooltip"
-data-bs-title="days of month">dom</a> or
+data-bs-title="days of month">do🝱</a> or
 <a href="#dow" class="tool" data-bs-toggle="tooltip"
-data-bs-title="days of week">dow</a> from the current
+data-bs-title="days of week">doW</a> from the current
 <a href="#doy" class="tool" data-bs-toggle="tooltip"
 data-bs-title="day of year">doy</a> if a location in the Americas is
 provided without an offset or with a negative offset.
 
 # Time zone offset (tzo)
 
-In Dec, “time zone offsets”
+In <a href="#dec" class="tool" data-bs-toggle="tooltip"
+data-bs-title="Dec measurement system">Đ</a>, “time zone offsets”
 (<a href="#tzo" id="timezoneoffset" class="tool" data-bs-toggle="tooltip"
 data-bs-title="time zone offsets">tzo</a>) are derived solely from
-longitude. Dec measures
+longitude. <a href="#dec" class="tool" data-bs-toggle="tooltip"
+data-bs-title="Dec measurement system">Đ</a> measures
 [longitude](https://en.wikipedia.org/wiki/Longitude#:~:text=denoted%20by%20the%20Greek%20letter%20lambda)
 in
 [wěi](https://en.wiktionary.org/wiki/%E7%B7%AF#:~:text=(geography)-,latitude,-coordinate%20terms%C2%A0%E2%96%B2)
 (<a href="#w" id="wei" class="tool" data-bs-toggle="tooltip"
-data-bs-title="wěi">w</a>), arcbeats
-(<a href="#a" id="arcbeat" class="tool" data-bs-toggle="tooltip"
-data-bs-title="arcbeats">a</a>), or submultiples thereof. If we travel
-East or West until we reach our starting point, we will cover 1
+data-bs-title="wěi">w</a>), or submultiples thereof, such as
+10<sup>-5</sup> wěi
+(<a href="#b" id="arcbeat" class="tool" data-bs-toggle="tooltip"
+data-bs-title="10⁻⁵ wěi">bw</a>). If we travel East or West until we
+reach our starting point, we will cover 1
 <a href="#w" class="tool" data-bs-toggle="tooltip"
-data-bs-title="wěi">w</a> or 100000 (<span class="tool"
-data-bs-toggle="tooltip"
-data-bs-title="one hundred thousand">10<sup>5</sup></span>)
-<a href="#a" class="tool" data-bs-toggle="tooltip"
-data-bs-title="arcbeats">a</a>. A
+data-bs-title="wěi">w</a> or <span class="tool" data-bs-toggle="tooltip"
+data-bs-title="one hundred thousand">10<sup>5</sup></span>
+<a href="#b" class="tool" data-bs-toggle="tooltip"
+data-bs-title="10⁻⁵ wěi">bw</a>. A
 <a href="#tzo" class="tool" data-bs-toggle="tooltip"
 data-bs-title="time zone offsets">tzo</a> is essentially a
 <span class="tool" data-bs-toggle="tooltip"
-data-bs-title="tenth of a wěi">deciwěi</span>
+data-bs-title="tenth of a wěi">10<sup>-1</sup> wěi</span>
 (<a href="#dw" id="deciwei" class="tool" data-bs-toggle="tooltip"
-data-bs-title="deciwěi">dw</a>) longitude that became a single-digit
+data-bs-title="10⁻¹ wěi">xw</a>) longitude that became a single-digit
 <a href="#b10" class="tool" data-bs-toggle="tooltip"
 data-bs-title="base10">b10</a> integer via
 [truncation](https://en.wikipedia.org/wiki/Truncation#Truncation_and_floor_function:~:text=truncation%20is%20limiting%20the%20number%20of%20digits%20right%20of%20the%20decimal%20point)
 or
 [flooring](https://en.wikipedia.org/wiki/Floor_and_ceiling_functions#:~:text=takes%20as%20input%20a%20real%20number%20x%2C%20and%20gives%20as%20output%20the%20greatest%20integer%20less%20than%20or%20equal%20to%20x):
-⌊${longInputHsl} ÷ 100⌋ = ${longFloorHsl()}.
+⌊${longInputHsl} / 100⌋ = ${longFloorHsl()}.
 
 ``` {ojs}
 //| echo: false
@@ -2412,7 +2622,7 @@ viewof lonInput = Inputs.range([0, 999], {label: "Longitude", value: 500, step: 
 ``` {ojs}
 //| echo: false
 //| label: dstinput
-//| class: interval
+//| class: slider
 // https://observablehq.com/@mootari/range-slider
 viewof dstspan = interval([0, 366], {
   step: 1,
@@ -2448,7 +2658,9 @@ data-bs-title="daylight saving time expiration day of year">ded</a>),
 which is the first <a href="#doy" class="tool" data-bs-toggle="tooltip"
 data-bs-title="days of year">doy</a> after
 <a href="#dst" class="tool" data-bs-toggle="tooltip"
-data-bs-title="daylight saving time">dst</a>. Dec represents
+data-bs-title="daylight saving time">dst</a>.
+<a href="#dec" class="tool" data-bs-toggle="tooltip"
+data-bs-title="Dec measurement system">Đ</a> represents
 <a href="#dst" class="tool" data-bs-toggle="tooltip"
 data-bs-title="daylight saving time">dst</a> by appending a minus sign,
 and [square
@@ -2473,7 +2685,9 @@ data-bs-title="time zone offset">tzo</a> to which we are applying
 data-bs-title="daylight saving time">dst</a>:
 ${longFloorHsl()}−${dstBracketHsl()}.
 
-When we combine with the current tod-tzo Dec time with the is
+When we combine with the current tod-tzo
+<a href="#dec" class="tool" data-bs-toggle="tooltip"
+data-bs-title="Dec measurement system">Đ</a> time with the is
 ${longTimeHsl()}−${longFloorHsl()} if the inequality is true or
 ${saveTimeHsl()}−${saveFloorHsl()} if the inequality is false, based on
 the selections above:
@@ -2485,9 +2699,9 @@ fall back doy (fbd)
 data-bs-title="time zone offset">tzo</a> selected above: , the
 <a href="#tzo" class="tool" data-bs-toggle="tooltip"
 data-bs-title="time zone offset">tzo</a> adjusted by :
-<a href="#dst" id="daylightsavingtime" class="tool"
-data-bs-toggle="tooltip" data-bs-title="daylight saving time">dst</a>,
-and the unadjusted <a href="#tzo" class="tool" data-bs-toggle="tooltip"
+<a href="#dst" class="tool" data-bs-toggle="tooltip"
+data-bs-title="daylight saving time">dst</a>, and the unadjusted
+<a href="#tzo" class="tool" data-bs-toggle="tooltip"
 data-bs-title="time zone offset">tzo</a> and the
 <a href="#dst" class="tool" data-bs-toggle="tooltip"
 data-bs-title="daylight saving time">dst</a> expression:
@@ -2525,7 +2739,7 @@ For example, if we want our
 data-bs-title="time zone offset">tzo</a> to change from
 <span class="color008by365">8</span> gains 1
 <a href="#dd" class="tool" data-bs-toggle="tooltip"
-data-bs-title="deciday">dd</a> from Day
+data-bs-title="10⁻¹ day">xd</a> from Day
 <span class="color008by365">8</span> to Day
 <span class="color245by365">245</span> can be written as
 <span class="color8">8</span>−\[<span class="color007by365">7</span>${lt}${zeroDotyHsl()}${lt}<span class="color246by365">246</span>\],
@@ -2566,9 +2780,12 @@ matches the shift from UTC−5 to UTC−4 in the eastern United States.
 
 # Daylight saving time
 
-Although Dec time zones never change their respective
-<a href="#tzo" class="tool" data-bs-toggle="tooltip"
-data-bs-title="time zone offset">tzo</a>, Dec can express [daylight
+Although <a href="#dec" class="tool" data-bs-toggle="tooltip"
+data-bs-title="Dec measurement system">Đ</a> time zones never change
+their respective <a href="#tzo" class="tool" data-bs-toggle="tooltip"
+data-bs-title="time zone offset">tzo</a>,
+<a href="#dec" class="tool" data-bs-toggle="tooltip"
+data-bs-title="Dec measurement system">Đ</a> can express [daylight
 saving
 time](https://en.wikipedia.org/wiki/Daylight_saving_time#:~:text=the%20practice%20of%20advancing%20clocks)
 using the [Iverson
@@ -2588,29 +2805,28 @@ is approximately (<span class="tool" data-bs-toggle="tooltip"
 data-bs-title="approximately">~</span>) 1 <span class="tool"
 data-bs-toggle="tooltip" data-bs-title="circumference = 𝜏r">taur</span>
 (<a href="#c" id="taur" class="tool" data-bs-toggle="tooltip"
-data-bs-title="taur">c</a>) or <span class="tool"
+data-bs-title="taur">o</a>) or <span class="tool"
 data-bs-toggle="tooltip"
 data-bs-title="approximately">~</span><span class="tool"
 data-bs-toggle="tooltip"
 data-bs-title="one hundred thousand">10<sup>5</sup></span>
 <span class="tool" data-bs-toggle="tooltip"
-data-bs-title="thousands of zone equatorial meters">kilozem</span>
+data-bs-title="thousands of zone equatorial meters">10<sup>3</sup>
+zem</span>
 (<a href="#kz" id="kilozem" class="tool" data-bs-toggle="tooltip"
-data-bs-title="thousands of zone equatorial meters">kz</a>) long. Near
+data-bs-title="thousands of zone equatorial meters">Mz</a>) long. Near
 the Equator, a longitude that has a
 [precision](https://en.wikipedia.org/wiki/Decimal_degrees#Precision) of
 0.1 <span class="tool" data-bs-toggle="tooltip"
-data-bs-title="millionths of wěi">microwěi</span>
+data-bs-title="millionths of wěi">10<sup>-6</sup> wěi</span>
 (<a href="#uw" id="microwei" class="tool" data-bs-toggle="tooltip"
-data-bs-title="microwěi">µw</a>) or 10 milliarcbeats
-(<a href="#ma" id="milliarcbeats" class="tool" data-bs-toggle="tooltip"
-data-bs-title="milliarcbeats">ma</a>) is accurate to within
+data-bs-title="10⁻⁶ wěi">hw</a>) is accurate to within
 <span class="tool" data-bs-toggle="tooltip"
 data-bs-title="approximately">~</span>0.1 <span class="tool"
 data-bs-toggle="tooltip"
-data-bs-title="millionths of taur">microtaur</span>
+data-bs-title="millionths of taur">10<sup>-6</sup> taur</span>
 (<a href="#uc" id="microtaur" class="tool" data-bs-toggle="tooltip"
-data-bs-title="microtaur">µc</a>), <span class="tool"
+data-bs-title="10⁻⁶ taur">ho</a>), <span class="tool"
 data-bs-toggle="tooltip" data-bs-title="approximately">~</span>10 “zone
 equatorial meters” (<span class="tool" data-bs-toggle="tooltip"
 data-bs-title="zone equatorial meters">zem</span>), or 4
@@ -2629,14 +2845,16 @@ data-bs-title="milliarcbeats">ma</a>, but we are unlikely to need
 <a href="#s" class="tool" data-bs-toggle="tooltip"
 data-bs-title="seconds">s</a> or
 <a href="#cmd" class="tool" data-bs-toggle="tooltip"
-data-bs-title="centimillidays">cmd</a> when displaying the [solar
+data-bs-title="beats">bd</a> when displaying the [solar
 time](https://en.wikipedia.org/wiki/Solar_time#:~:text=a%20calculation%20of%20the%20passage%20of%20time%20based%20on%20the%20position%20of%20the%20Sun%20in%20the%20sky)
 or estimates of what the
 <a href="#tod" class="tool" data-bs-toggle="tooltip"
 data-bs-title="time of day">tod</a> will be when the Sun rises, reaches
 its [highest point of the
 day](https://en.m.wikipedia.org/wiki/Noon#:~:text=highest%20position%20above%20the%20horizon),
-or sets. By default, Dec uses
+or sets. By default,
+<a href="#dec" class="tool" data-bs-toggle="tooltip"
+data-bs-title="Dec measurement system">Đ</a> uses
 <a href="#md" class="tool" data-bs-toggle="tooltip"
 data-bs-title="millidays">md</a> precision to display a solar time and
 the “solar time offset”
@@ -2646,7 +2864,8 @@ to produce it.
 
 # Solar time offset (sto)
 
-In Dec, any offset can be called a
+In <a href="#dec" class="tool" data-bs-toggle="tooltip"
+data-bs-title="Dec measurement system">Đ</a>, any offset can be called a
 <a href="#sto" class="tool" data-bs-toggle="tooltip"
 data-bs-title="solar time offset">sto</a> or a
 <a href="#uto" class="tool" data-bs-toggle="tooltip"
@@ -2656,10 +2875,13 @@ be a longitude at which the sum of the given offset and the Zone
 <a href="#tod" class="tool" data-bs-toggle="tooltip"
 data-bs-title="time of day">tod</a> will yield solar time or
 <a href="#ut" class="tool" data-bs-toggle="tooltip"
-data-bs-title="Universal Time">UT</a>. In contrast, Dec has only ten
+data-bs-title="Universal Time">UT</a>. In contrast,
+<a href="#dec" class="tool" data-bs-toggle="tooltip"
+data-bs-title="Dec measurement system">Đ</a> has only ten
 <a href="#tzo" class="tool" data-bs-toggle="tooltip"
 data-bs-title="time zone offsets">tzo</a>, one for each of its ten time
-zones. Dec translates
+zones. <a href="#dec" class="tool" data-bs-toggle="tooltip"
+data-bs-title="Dec measurement system">Đ</a> translates
 <a href="#utc" class="tool" data-bs-toggle="tooltip"
 data-bs-title="Coordinated Universal Time">UTC</a> to Zone
 <span class="color0">0</span> and UTC−12 or UTC+12 to Zone
@@ -2667,9 +2889,10 @@ data-bs-title="Coordinated Universal Time">UTC</a> to Zone
 offset as a <a href="#tzo" class="tool" data-bs-toggle="tooltip"
 data-bs-title="time zone offset">tzo</a>.
 
-Dec permits any non-negative offset that is less than one day and can be
-written with a finite number of
-<a href="#b6" class="tool" data-bs-toggle="tooltip"
+<a href="#dec" class="tool" data-bs-toggle="tooltip"
+data-bs-title="Dec measurement system">Đ</a> permits any non-negative
+offset that is less than one day and can be written with a finite number
+of <a href="#b6" class="tool" data-bs-toggle="tooltip"
 data-bs-title="base6">b6</a>,
 <a href="#b9" class="tool" data-bs-toggle="tooltip"
 data-bs-title="base9">b9</a>,
@@ -2697,77 +2920,60 @@ the capital city of
 is located at <span class="tool" data-bs-toggle="tooltip"
 data-bs-title="approximately">~</span><span class="color1">1</span>
 <a href="#dw" class="tool" data-bs-toggle="tooltip"
-data-bs-title="deciwěi">dw</a>, almost exactly on the border between
+data-bs-title="10⁻¹ wěi">xw</a>, almost exactly on the border between
 Zones <span class="color0">0</span> and <span class="color1">1</span>. A
 longitude of <span class="color1">1</span>
 <a href="#dw" class="tool" data-bs-toggle="tooltip"
-data-bs-title="deciwěi">dw</a> corresponds to a
+data-bs-title="10⁻¹ wěi">xw</a> corresponds to a
 <a href="#sto" class="tool" data-bs-toggle="tooltip"
 data-bs-title="solar time offset">sto</a> of
 <span class="color05">05</span>. The
 <a href="#til" class="tool" data-bs-toggle="tooltip"
 data-bs-title="time integer length">til</a> of
 <span class="color05">05</span> is 2 and therefore its measurement unit
-is the centiday
-(<a href="#cd" id="centiday" class="tool" data-bs-toggle="tooltip"
+is the centiday (<a href="#cd" class="tool" data-bs-toggle="tooltip"
 data-bs-title="centiday">cd</a>), which is 10<sup>-2</sup> days. We can
 use a multiplicative [conversion
 factor](https://en.wikipedia.org/wiki/Conversion_of_units#:~:text=changes%20the%20unit%20without%20changing%20the%20quantity)
 of 10<sup>-2</sup> to convert
 <a href="#cd" class="tool" data-bs-toggle="tooltip"
 data-bs-title="centiday">cd</a> to
-<a href="#d" id="day" class="tool" data-bs-toggle="tooltip"
+<a href="#d" class="tool" data-bs-toggle="tooltip"
 data-bs-title="days">d</a>: 5 × 10<sup>-2</sup> =
 0.<span class="color05">05</span>.
 
-Dec uses
+# Cent mil
+
+<a href="#dec" class="tool" data-bs-toggle="tooltip"
+data-bs-title="Dec measurement system">Đ</a> uses
 [currency](https://en.wikipedia.org/wiki/Currency#:~:text=a%20standardized%20form%20of%20money%20used%20as%20a%20medium%20of%20exchange)
-names for <a href="#dd" class="tool" data-bs-toggle="tooltip"
-data-bs-title="decidays">dd</a>:
-[dimes](https://en.wikipedia.org/wiki/Dime#Coins:~:text=coin%29%2C%20a-,ten%2Dcent%20coin,-and%20subunit%20of),
-<a href="#cd" class="tool" data-bs-toggle="tooltip"
+names for <a href="#cd" class="tool" data-bs-toggle="tooltip"
 data-bs-title="centiday">cd</a>:
-[cents](https://en.wikipedia.org/wiki/Cent#Currency:~:text=a%20one%2Dhundredth%20subdivision%20of%20several%20units%20of%20currency)
-(¢), and <a href="#md" class="tool" data-bs-toggle="tooltip"
+[cent](https://en.wikipedia.org/wiki/Cent#Currency:~:text=a%20one%2Dhundredth%20subdivision%20of%20several%20units%20of%20currency)
+(<span class="mono">ȼ</span>), and
+<a href="#md" class="tool" data-bs-toggle="tooltip"
 data-bs-title="milliday">md</a>:
-[mils](https://en.wikipedia.org/wiki/Mill_(currency)#:~:text=a%20subunit%20of%20currency%2C%20used%20in%20several%20countries%20as%201%E2%81%841000%20of%20the%20base%20unit)
-(<span class="mono">₥</span>). Drawing inspiration from music and
-writing, Dec refers to
+\[mil\](https://en.wikipedia.org/wiki/Mill\_(currency)
+(<span class="mono">₥</span>). It refers to
 <a href="#dmd" class="tool" data-bs-toggle="tooltip"
-data-bs-title="decimilliday">dmd</a> as “lines”
+data-bs-title="ayut">ad</a> as “ayut”
 (<a href="#l" id="line" class="tool" data-bs-toggle="tooltip"
-data-bs-title="lines">l</a>) and
+data-bs-title="ayut">a</a>), after ayuta, the Sanskrit word for
+10<sup>4</sup>, and to
 <a href="#cmd" class="tool" data-bs-toggle="tooltip"
-data-bs-title="centimillidays">cmd</a> as “beats”
+data-bs-title="beats">bd</a> as “beats”
 (<a href="#b" id="beat" class="tool" data-bs-toggle="tooltip"
-data-bs-title="beats">b</a>). In
-[poetry](https://en.wikipedia.org/wiki/Poetry#:~:text=a%20form%20of%20literary%20art%20that%20uses%20aesthetic%20and%20often%20rhythmic%5B1%5D%5B2%5D%5B3%5D%20qualities%20of%20language%20to%20evoke%20meanings)
-and
-[playwriting](https://en.wikipedia.org/wiki/Playwright#:~:text=For%20the%20ancient%20Greeks%2C%20playwriting%20involved%20po%C3%AFesis%2C%20%22the%20act%20of%20making%22.%20This%20is%20the%20source%20of%20the%20English%20word%20poet.),
-notably the
-[works](https://en.wikipedia.org/wiki/List_of_works_by_William_Shakespeare#:~:text=39%20plays%20and%20154%20sonnets)
-of [William
-Shakespeare](https://en.wikipedia.org/wiki/William_Shakespeare#:~:text=an%20English%20playwright%2C%20poet%20and%20actor),
-[decasyllable](https://en.wikipedia.org/wiki/Decasyllable#:~:text=a%20poetic%20meter%20of%20ten%20syllables)
-and [iambic
-pentameter](https://en.wikipedia.org/wiki/Iambic_pentameter#:~:text=the%20rhythm%2C%20or%20meter%2C%20established%20by%20the%20words%20in%20each%20line)
-mandate ten
-[syllables](https://en.wikipedia.org/wiki/Syllable#:~:text=a%20basic%20unit%20of%20organization%20within%20a%20sequence%20of%20speech%20sounds)
-per
-[line](https://en.wikipedia.org/wiki/Line_%28poetry%29#:~:text=a%20unit%20of%20writing%20into%20which%20a%20poem%20or%20play%20is%20divided%3A%20literally%2C%20a%20single%20row%20of%20text).
-In music,
-[line](https://en.wikipedia.org/wiki/Line#Terminology_2:~:text=a%20strand%20or%20melody%20of%20music%20played%20by%20an%20individual%20instrument%20or%20voice),
-[melody](https://en.wikipedia.org/wiki/Melody#:~:text=a%20linear%20succession%20of%20musical%20tones%20that%20the%20listener%20perceives%20as%20a%20single%20entity),
-[part](https://en.wikipedia.org/wiki/Part_%28music%29#:~:text=a%20component%20of%20a%20musical%20composition),
-and
-[tune](https://en.wikipedia.org/wiki/Folk_music#Tune:~:text=a%20short%20instrumental%20piece)
-are synonyms.
+data-bs-title="beats">b</a>), after heartbeats and musical beats: 1
+<a href="#l" class="tool" data-bs-toggle="tooltip"
+data-bs-title="ayut">a</a> = 10
+<a href="#b" class="tool" data-bs-toggle="tooltip"
+data-bs-title="beats">b</a>.
 
 <div>
 
 > **Bad Pun Alert**
 >
-> It took me forever and a **deciday** to come up with a pun for
+> It took me forever and a **tenth of a day** to come up with a pun for
 > Declock⏰. I kept **second**-guessing myself and got really **wound**
 > up, so I decided to take a **beat**. Then, I **zoned** out until it
 > finally **struck** me: it’s about **time**!
@@ -2776,27 +2982,29 @@ are synonyms.
 
 # Mean solar time
 
-Outside of Dec, longitudes are often provided in
+Outside of <a href="#dec" class="tool" data-bs-toggle="tooltip"
+data-bs-title="Dec measurement system">Đ</a>, longitudes are often
+provided in
 [Greenwich](https://en.wikipedia.org/wiki/Prime_meridian_&28Greenwich&29#:~:text=a%20geographical%20reference%20line%20that%20passes%20through%20the%20Royal%20Observatory%2C%20Greenwich%2C%20in%20London%2C%20England)
 [degrees](https://en.wikipedia.org/wiki/Degree_%28angle%29#:~:text=a%20unit%20of%20measurement%20of%20a%20plane%20angle%20in%20which%20one%20full%20rotation%20is%20assigned%20the%20value%20of%20360%20degrees)
 (<a href="#gdeg" id="greenwichdegrees" class="tool"
 data-bs-toggle="tooltip" data-bs-title="Greenwich degrees">g°</a>).
-<a href="#eq-deg2wei" class="quarto-xref">Equation 15</a> converts
+<a href="#eq-deg2wei" class="quarto-xref">Equation 18</a> converts
 <a href="#gdeg" class="tool" data-bs-toggle="tooltip"
 data-bs-title="Greenwich degrees">g°</a> to
 <a href="#w" class="tool" data-bs-toggle="tooltip"
 data-bs-title="wěi">w</a> and
-<a href="#eq-wei2deg" class="quarto-xref">Equation 16</a> does the
+<a href="#eq-wei2deg" class="quarto-xref">Equation 19</a> does the
 opposite. To obtain a
 <a href="#sto" class="tool" data-bs-toggle="tooltip"
 data-bs-title="solar time offset">sto</a>, we can pass
 <a href="#w" class="tool" data-bs-toggle="tooltip"
 data-bs-title="wěi">w</a> to
-<a href="#eq-wei2sto" class="quarto-xref">Equation 17</a> or
+<a href="#eq-wei2sto" class="quarto-xref">Equation 20</a> or
 <a href="#gdeg" class="tool" data-bs-toggle="tooltip"
 data-bs-title="Greenwich degrees">g°</a> to
-<a href="#eq-deg2sto" class="quarto-xref">Equation 18</a> below. As
-shown in <a href="#eq-mst" class="quarto-xref">Equation 19</a> below, we
+<a href="#eq-deg2sto" class="quarto-xref">Equation 21</a> below. As
+shown in <a href="#eq-mst" class="quarto-xref">Equation 22</a> below, we
 can sum an <a href="#sto" class="tool" data-bs-toggle="tooltip"
 data-bs-title="solar time offset">sto</a> with the Zone
 <span class="color0">0</span>
@@ -2807,31 +3015,65 @@ time](https://en.wikipedia.org/wiki/Solar_time#Mean_solar_time:~:text=it%20follo
 (<a href="#mst" id="meansolartime" class="tool" data-bs-toggle="tooltip"
 data-bs-title="mean solar time">mst</a>).
 
-<div id="equationgroup09" class="equationgroup">
+To obtain a <a href="#toy" class="tool" data-bs-toggle="tooltip"
+data-bs-title="time of year">toy</a>, we divide an
+<a href="#ada" class="tool" data-bs-toggle="tooltip"
+data-bs-title="annual day aggregate">ada</a> by a “solar year length”
+(<a href="#syl" id="solaryearlength" class="tool"
+data-bs-toggle="tooltip" data-bs-title="solar year length">syl</a>),
+which is the number of days in the year.
+<a href="#dec" class="tool" data-bs-toggle="tooltip"
+data-bs-title="Dec measurement system">Đ</a> passes the
+<a href="#toy" class="tool" data-bs-toggle="tooltip"
+data-bs-title="time of year">toy</a> directly from
+<a href="#eq-toy" class="quarto-xref">Equation 24</a> to the
+<a href="#eot" class="tool" data-bs-toggle="tooltip"
+data-bs-title="equation of time">eot</a> function in
+<a href="#eq-eot" class="quarto-xref">Equation 26</a> without first
+multiplying it by 2𝜋 or 𝜏 to convert it from
+[turns](https://en.wikipedia.org/wiki/Turn_%28angle%29#:~:text=a%20unit%20of%20plane%20angle%20measurement%20equal%20to%202%CF%80%C2%A0radians%2C%20360%C2%A0degrees)
+(<a href="#t" id="turn" class="tool" data-bs-toggle="tooltip"
+data-bs-title="turns">t</a>) to
+[radians](https://en.wikipedia.org/wiki/Radian#:~:text=the%20unit%20of%20angle%20in%20the%20International%20System%20of%20Units)
+(<a href="#rad" id="radian" class="tool" data-bs-toggle="tooltip"
+data-bs-title="radians">rad</a>) because the
+[sin](https://en.wikipedia.org/wiki/Sine_and_cosine#:~:text=the%20ratio%20of%20the%20length%20of%20the%20side%20opposite%20that%20angle%20to%20the%20length%20of%20the%20longest%20side%20of%20the%20triangle)
+and
+[cos](https://en.wikipedia.org/wiki/Sine_and_cosine#:~:text=the%20ratio%20of%20the%20length%20of%20the%20adjacent%20leg%20to%20that%20of%20the%20hypotenuse)
+[trigonometric
+functions](https://en.wikipedia.org/wiki/Trigonometric_functions#:~:text=functions%20which%20relate%20an%20angle%20of%20a%20right%2Dangled%20triangle%20to%20ratios%20of%20two%20side%20lengths)
+used by <a href="#dec" class="tool" data-bs-toggle="tooltip"
+data-bs-title="Dec measurement system">Đ</a> are designed for
+<a href="#t" class="tool" data-bs-toggle="tooltip"
+data-bs-title="turns">t</a> instead of
+<a href="#rad" class="tool" data-bs-toggle="tooltip"
+data-bs-title="radians">rad</a>.
+
+<div id="equationgroup11" class="equationgroup">
 
 <span id="eq-deg2wei">
-$$\text{w} = (\text{g}^\circ + 378) \div 360 \mathbin{-\mkern-3.5mu\raise{0.073em}{\scriptstyle\lfloor}} 1 \qquad(15)$$
+$$\text{w} = (\text{g}^\circ + 378) / 360 \mathbin{-\mkern-3.5mu\raise{0.073em}{\scriptstyle\lfloor}} 1 \qquad(18)$$
 </span>
 
 <span id="eq-wei2deg">
-$$\text{g}^\circ = (\text{w} + 0.45) \mathbin{-\mkern-3.5mu\raise{0.073em}{\scriptstyle\lfloor}} 1 \times 360 - 180 \qquad(16)$$
+$$\text{g}^\circ = (\text{w} + 0.45) \mathbin{-\mkern-3.5mu\raise{0.073em}{\scriptstyle\lfloor}} 1 \times 360 - 180 \qquad(19)$$
 </span>
 
 <span id="eq-wei2sto">
-$$\text{sto} = (0.95 + \text{w}) \mathbin{-\mkern-3.5mu\raise{0.073em}{\scriptstyle\lfloor}} 1 \qquad(17)$$
+$$\text{sto} = (0.95 + \text{w}) \mathbin{-\mkern-3.5mu\raise{0.073em}{\scriptstyle\lfloor}} 1 \qquad(20)$$
 </span>
 
 <span id="eq-deg2sto">
-$$\text{sto} = (\text{g}^\circ + 360) \div 360 \mathbin{-\mkern-3.5mu\raise{0.073em}{\scriptstyle\lfloor}} 1 \qquad(18)$$
+$$\text{sto} = (\text{g}^\circ + 360) / 360 \mathbin{-\mkern-3.5mu\raise{0.073em}{\scriptstyle\lfloor}} 1 \qquad(21)$$
 </span>
 
 <span id="eq-mst">
-$$\text{mst} = (\text{tod} + \text{sto}) \mathbin{-\mkern-3.5mu\raise{0.073em}{\scriptstyle\lfloor}} 1 \qquad(19)$$
+$$\text{mst} = (\text{tod} + \text{sto}) \mathbin{-\mkern-3.5mu\raise{0.073em}{\scriptstyle\lfloor}} 1 \qquad(22)$$
 </span>
 
 </div>
 
-# Equation of time (eot)
+# Apparent solar time (ast)
 
 If we want to tailor our solar time calculations to a specific
 <a href="#ada" class="tool" data-bs-toggle="tooltip"
@@ -2845,7 +3087,7 @@ data-bs-title="mean solar time">mst</a> with the “[equation of
 time](https://en.wikipedia.org/wiki/Equation_of_time#:~:text=the%20discrepancy%20between%20two%20kinds%20of%20solar%20time)”
 (<a href="#eot" id="equationoftime" class="tool" data-bs-toggle="tooltip"
 data-bs-title="equation of time">eot</a>), as shown in
-<a href="#eq-ast" class="quarto-xref">Equation 20</a>. Obtaining the
+<a href="#eq-ast" class="quarto-xref">Equation 23</a>. Obtaining the
 <a href="#eot" class="tool" data-bs-toggle="tooltip"
 data-bs-title="equation of time">eot</a> requires a “time of year”
 (<a href="#toy" id="timeofyear" class="tool" data-bs-toggle="tooltip"
@@ -2853,7 +3095,9 @@ data-bs-title="time of year">toy</a>), which is an
 <a href="#ada" class="tool" data-bs-toggle="tooltip"
 data-bs-title="annual day aggregate">ada</a> that was converted from
 days to years as displayed in
-<a href="#eq-toy" class="quarto-xref">Equation 21</a>.
+<a href="#eq-toy" class="quarto-xref">Equation 24</a>.
+
+# Apparent solar time (ast)
 
 To obtain a <a href="#toy" class="tool" data-bs-toggle="tooltip"
 data-bs-title="time of year">toy</a>, we divide an
@@ -2861,13 +3105,15 @@ data-bs-title="time of year">toy</a>, we divide an
 data-bs-title="annual day aggregate">ada</a> by a “solar year length”
 (<a href="#syl" id="solaryearlength" class="tool"
 data-bs-toggle="tooltip" data-bs-title="solar year length">syl</a>),
-which is the number of days in the year. Dec passes the
+which is the number of days in the year.
+<a href="#dec" class="tool" data-bs-toggle="tooltip"
+data-bs-title="Dec measurement system">Đ</a> passes the
 <a href="#toy" class="tool" data-bs-toggle="tooltip"
 data-bs-title="time of year">toy</a> directly from
-<a href="#eq-toy" class="quarto-xref">Equation 21</a> to the
+<a href="#eq-toy" class="quarto-xref">Equation 24</a> to the
 <a href="#eot" class="tool" data-bs-toggle="tooltip"
 data-bs-title="equation of time">eot</a> function in
-<a href="#eq-eot" class="quarto-xref">Equation 23</a> without first
+<a href="#eq-eot" class="quarto-xref">Equation 26</a> without first
 multiplying it by 2𝜋 or 𝜏 to convert it from
 [turns](https://en.wikipedia.org/wiki/Turn_%28angle%29#:~:text=a%20unit%20of%20plane%20angle%20measurement%20equal%20to%202%CF%80%C2%A0radians%2C%20360%C2%A0degrees)
 (<a href="#t" id="turn" class="tool" data-bs-toggle="tooltip"
@@ -2880,24 +3126,25 @@ and
 [cos](https://en.wikipedia.org/wiki/Sine_and_cosine#:~:text=the%20ratio%20of%20the%20length%20of%20the%20adjacent%20leg%20to%20that%20of%20the%20hypotenuse)
 [trigonometric
 functions](https://en.wikipedia.org/wiki/Trigonometric_functions#:~:text=functions%20which%20relate%20an%20angle%20of%20a%20right%2Dangled%20triangle%20to%20ratios%20of%20two%20side%20lengths)
-used by Dec are designed for
+used by <a href="#dec" class="tool" data-bs-toggle="tooltip"
+data-bs-title="Dec measurement system">Đ</a> are designed for
 <a href="#t" class="tool" data-bs-toggle="tooltip"
 data-bs-title="turns">t</a> instead of
 <a href="#rad" class="tool" data-bs-toggle="tooltip"
 data-bs-title="radians">rad</a>.
 
-<div id="equationgroup10" class="equationgroup">
+<div id="equationgroup11" class="equationgroup">
 
 <span id="eq-ast">
-$$\text{ast} = (0.95 + \text{tod} + \text{w} +  \text{eot}) \mathbin{-\mkern-3.5mu\raise{0.073em}{\scriptstyle\lfloor}} 1 \qquad(20)$$
+$$\text{ast} = (0.95 + \text{tod} + \text{w} +  \text{eot}) \mathbin{-\mkern-3.5mu\raise{0.073em}{\scriptstyle\lfloor}} 1 \qquad(23)$$
 </span>
 
 <span id="eq-toy">
-toy = ada ÷ syl   (21)
+toy = ada/syl   (24)
 </span>
 
 <span id="eq-syl">
-syl = leap + 365   (22)
+syl = leap + 365   (25)
 </span>
 
 <span id="eq-eot">
@@ -2907,7 +3154,7 @@ $$\begin{split}
 & + \text{a}\_2 \times \text{sin(toy)} \\
 & + \text{a}\_3 \times \text{cos(2} \times \text{toy)} \\
 & + \text{a}\_4 \times \text{sin(2} \times \text{toy)}
-\end{split} \qquad(23)$$
+\end{split} \qquad(26)$$
 </span>
 
 </div>
@@ -3127,6 +3374,8 @@ sincos(1 * 2 * pi)
 
 </div>
 
+## Harmonic model coefficients
+
 The values below are the coefficients of a
 [harmonic](https://en.wikipedia.org/wiki/Harmonic#:~:text=positive%20integer%20multiple%20of%20the%20fundamental%20frequency)
 [model](https://en.wikipedia.org/wiki/Statistical_model#:~:text=embodies%20a%20set%20of%20statistical%20assumptions%20concerning%20the%20generation%20of%20sample%20data),
@@ -3141,14 +3390,16 @@ Calculations](https://gml.noaa.gov/grad/solcalc/solareqns.PDF). Before
 the model to <a href="#noaa" class="tool" data-bs-toggle="tooltip"
 data-bs-title="National Oceanic and Atmospheric Administration">NOAA</a>
 [yearly solar data](https://gml.noaa.gov/grad/solcalc/calcdetails.html),
-Dec divides <a href="#eot" class="tool" data-bs-toggle="tooltip"
+<a href="#dec" class="tool" data-bs-toggle="tooltip"
+data-bs-title="Dec measurement system">Đ</a> divides
+<a href="#eot" class="tool" data-bs-toggle="tooltip"
 data-bs-title="equation of time">eot</a> values by 1.44 to convert
 <a href="#bem" class="tool" data-bs-toggle="tooltip"
 data-bs-title="Birunian equinoctial minutes">bem</a> to
 <a href="#md" class="tool" data-bs-toggle="tooltip"
 data-bs-title="millidays">md</a>, converts
 <a href="#ymd" class="tool" data-bs-toggle="tooltip"
-data-bs-title="year month day">ymd</a> triplet dates and
+data-bs-title="year month day">y🝱d</a> triplet dates and
 <a href="#hms" class="tool" data-bs-toggle="tooltip"
 data-bs-title="hour minute second">hms</a> triplet times into
 <a href="#ada" class="tool" data-bs-toggle="tooltip"
@@ -3186,7 +3437,7 @@ data-notebook-cellId="cell-eotcoef">
     width: w,
     height: h,
     style: "font-size:19;",
-    y: {label: "Equation of time (md)"},
+    y: {label: "Equation of time (m)"},
     x: {label: "Day of year"},
     marks: [
       Plot.line(samples, {
@@ -3218,8 +3469,9 @@ value](https://en.wikipedia.org/wiki/Absolute_value#:~:text=non%2Dnegative%29-,m
 of the <a href="#eot" class="tool" data-bs-toggle="tooltip"
 data-bs-title="equation of time">eot</a> reaches about one
 <span class="tool" data-bs-toggle="tooltip"
-data-bs-title="hundredth of a day">centiday</span> (<span class="tool"
-data-bs-toggle="tooltip" data-bs-title="centiday">cd</span>) on Days
+data-bs-title="hundredth of a day">centiday</span>
+(<a href="#cd" class="tool" data-bs-toggle="tooltip"
+data-bs-title="centiday">cd</a>) on Days
 <span class="color245by365">245</span> and
 <span class="color349by365">349</span>, but passes through zero on Days
 <span class="color045by365">45</span>,
@@ -3243,7 +3495,7 @@ estimate the <a href="#tod" class="tool" data-bs-toggle="tooltip"
 data-bs-title="times of day">tod</a> of [solar
 noon](https://en.wikipedia.org/wiki/Noon#:~:text=reaching%20its%20highest%20position%20above%20the%20horizon%20on%20that%20day%20and%20casting%20the%20shortest%20shadow),
 sunrise, and sunset.
-<a href="#eq-solarnoon" class="quarto-xref">Equation 24</a> below
+<a href="#eq-solarnoon" class="quarto-xref">Equation 27</a> below
 creates a [solar
 noon](https://en.wikipedia.org/wiki/Noon#:~:text=reaching%20its%20highest%20position%20above%20the%20horizon%20on%20that%20day%20and%20casting%20the%20shortest%20shadow)
 <a href="#tod" class="tool" data-bs-toggle="tooltip"
@@ -3257,10 +3509,10 @@ from the sum of 9.55 and a
 <a href="#tzo" class="tool" data-bs-toggle="tooltip"
 data-bs-title="time zone offset">tzo</a> that is measured in days.
 
-<div id="equationgroup11" class="equationgroup">
+<div id="equationgroup13" class="equationgroup">
 
 <span id="eq-solarnoon">
-$$\text{solarnoon} = \left(9.55 + \text{tzo} - \text{w} - \text{eot}\right) \mathbin{-\mkern-3.5mu\raise{0.073em}{\scriptstyle\lfloor}} 1 \qquad(24)$$
+$$\text{solarnoon} = \left(9.55 + \text{tzo} - \text{w} - \text{eot}\right) \mathbin{-\mkern-3.5mu\raise{0.073em}{\scriptstyle\lfloor}} 1 \qquad(27)$$
 </span>
 
 </div>
@@ -3271,42 +3523,42 @@ To compare the solar noon
 <a href="#tod" class="tool" data-bs-toggle="tooltip"
 data-bs-title="time of day">tod</a> in two cities, we can plug the
 longitude of each city into
-<a href="#eq-solarnoon" class="quarto-xref">Equation 24</a> above. If
+<a href="#eq-solarnoon" class="quarto-xref">Equation 27</a> above. If
 all of the variables other than longitude in
-<a href="#eq-solarnoon" class="quarto-xref">Equation 24</a> are set to
+<a href="#eq-solarnoon" class="quarto-xref">Equation 27</a> are set to
 zero, the resulting solar noon
 <a href="#tod" class="tool" data-bs-toggle="tooltip"
-data-bs-title="time of day">tod</a> is almost five <span class="tool"
-data-bs-toggle="tooltip" data-bs-title="tenths of a day">decidays</span>
-for [Cambridge,
+data-bs-title="time of day">tod</a> is almost 5
+<a href="#dd" class="tool" data-bs-toggle="tooltip"
+data-bs-title="10⁻¹ days">xd</a> for [Cambridge,
 England](https://en.wikipedia.org/wiki/Cambridge#:~:text=a%20city%20and%20non%2Dmetropolitan%20district%20in%20the%20county%20of%20Cambridgeshire%2C%20England)
 in the [United
 Kingdom](https://en.wikipedia.org/wiki/United_Kingdom#:~:text=a%20country%20in%20Northwestern%20Europe)
-and nearly seven <span class="tool" data-bs-toggle="tooltip"
-data-bs-title="tenths of a day">decidays</span> for [Cambridge,
+and nearly 7 <a href="#dd" class="tool" data-bs-toggle="tooltip"
+data-bs-title="10⁻¹ days">xd</a> for [Cambridge,
 Massachusetts](https://en.wikipedia.org/wiki/Cambridge,_Massachusetts#:~:text=a%20city%20in%20Middlesex%20County%2C%20Massachusetts%2C%20United%20States)
 in the [United
 States](https://en.wikipedia.org/wiki/United_States#:~:text=a%20country%20primarily%20located%20in%20North%20America).
 
-<div id="equationgroup12" class="equationgroup">
+<div id="equationgroup13" class="equationgroup">
 
 <span id="eq-cambridgeuk">
-$$4.99635 = (9.55 - 0.050365) \mathbin{-\mkern-3.5mu\raise{0.073em}{\scriptstyle\lfloor}} 1 \times 10 \qquad(25)$$
+$$4.99635 = (9.55 - 0.050365) \mathbin{-\mkern-3.5mu\raise{0.073em}{\scriptstyle\lfloor}} 1 \times 10 \qquad(28)$$
 </span>
 
 <span id="eq-cambridgema">
-$$6.97516 = (9.55 - 0.852484) \mathbin{-\mkern-3.5mu\raise{0.073em}{\scriptstyle\lfloor}} 1 \times 10 \qquad(26)$$
+$$6.97516 = (9.55 - 0.852484) \mathbin{-\mkern-3.5mu\raise{0.073em}{\scriptstyle\lfloor}} 1 \times 10 \qquad(29)$$
 </span>
 
 </div>
 
 The two homonymous cities are about two
 <a href="#dw" class="tool" data-bs-toggle="tooltip"
-data-bs-title="deciwěi">dw</a> apart and therefore will always differ by
-around two <span class="tool" data-bs-toggle="tooltip"
-data-bs-title="tenths of a day">decidays</span> in solar time,
-regardless of what time zone we use as our frame of reference. England
-is in Zone <span class="color0">0</span> and Massachusetts is in Zone
+data-bs-title="10⁻¹ wěi">xw</a> apart and therefore will always differ
+by around 2 <a href="#dd" class="tool" data-bs-toggle="tooltip"
+data-bs-title="10⁻¹ days">xd</a> in solar time, regardless of what time
+zone we use as our frame of reference. England is in Zone
+<span class="color0">0</span> and Massachusetts is in Zone
 <span class="color8">8</span>. From the perspective of Zone
 <span class="color8">8</span>, solar noon is roughly
 <a href="#tod" class="tool" data-bs-toggle="tooltip"
@@ -3316,14 +3568,14 @@ Cambridge, MA and about
 data-bs-title="time of day">Tod</a> <span class="color3">3</span> in
 Cambridge, UK.
 
-<div id="equationgroup13" class="equationgroup">
+<div id="equationgroup15" class="equationgroup">
 
 <span id="eq-cambridgeuk8">
-$$2.99635 = (9.55 + 0.8 - 0.050365) \mathbin{-\mkern-3.5mu\raise{0.073em}{\scriptstyle\lfloor}} 1 \times 10 \qquad(27)$$
+$$2.99635 = (9.55 + 0.8 - 0.050365) \mathbin{-\mkern-3.5mu\raise{0.073em}{\scriptstyle\lfloor}} 1 \times 10 \qquad(30)$$
 </span>
 
 <span id="eq-cambridgema8">
-$$4.97516 = (9.55 + 0.8 - 0.852484) \mathbin{-\mkern-3.5mu\raise{0.073em}{\scriptstyle\lfloor}} 1 \times 10 \qquad(28)$$
+$$4.97516 = (9.55 + 0.8 - 0.852484) \mathbin{-\mkern-3.5mu\raise{0.073em}{\scriptstyle\lfloor}} 1 \times 10 \qquad(31)$$
 </span>
 
 </div>
@@ -3379,10 +3631,10 @@ that form a semicircle from solar noon to the
 data-bs-title="night arc whole">naw</a> midpoint: [solar
 midnight](https://en.wikipedia.org/wiki/Midnight#:~:text=the%20time%20opposite%20to%20solar%20noon%2C%20when%20the%20Sun%20is%20closest%20to%20the%20nadir%2C%20and%20the%20night%20is%20equidistant%20from%20dusk%20and%20dawn).
 
-<div id="equationgroup14" class="equationgroup">
+<div id="equationgroup15" class="equationgroup">
 
 <span id="eq-law">
-law = lah × 2   (29)
+law = lah × 2   (32)
 </span>
 
 <span id="eq-sunrise">
@@ -3391,7 +3643,7 @@ $$\begin{split}
 & = \text{solarmidnight} + \text{nah} \\
 & = \text{solarnoon} - \text{lah} \\
 & = \text{sunset} - \text{law}
-\end{split} \qquad(30)$$
+\end{split} \qquad(33)$$
 </span>
 
 <span id="eq-sunset">
@@ -3400,11 +3652,11 @@ $$\begin{split}
 & = \text{solarmidnight} + \text{nah} + \text{law} \\
 & = \text{sunrise} + \text{law} \\
 & = \text{solarnoon} + \text{lah} \\
-\end{split} \qquad(31)$$
+\end{split} \qquad(34)$$
 </span>
 
 <span id="eq-naw">
-naw = nah × 2   (32)
+naw = nah × 2   (35)
 </span>
 
 <span id="eq-day">
@@ -3412,11 +3664,11 @@ $$\begin{split}
 \text{day}
 & = \text{law} + \text{naw} \\
 & = (\text{lah} + \text{nah}) \times 2
-\end{split} \qquad(33)$$
+\end{split} \qquad(36)$$
 </span>
 
 <span id="eq-nah">
-nah = 0.5 − lah   (34)
+nah = 0.5 − lah   (37)
 </span>
 
 <span id="eq-solarmidnight">
@@ -3425,7 +3677,7 @@ $$\begin{split}
 &= \text{sunrise} - \text{nah} \\
 &= \text{solarnoon} - \text{lah} - \text{nah} \\
 &= \text{sunset} - \text{law} - \text{nah}
-\end{split} \qquad(35)$$
+\end{split} \qquad(38)$$
 </span>
 
 </div>
@@ -3620,12 +3872,14 @@ data-bs-title="solar elevation angle">sea</a>, the
 function can also be used to calculate
 <a href="#ast" class="tool" data-bs-toggle="tooltip"
 data-bs-title="apparent solar time">ast</a>, as shown in
-<a href="#eq-astjing" class="quarto-xref">Equation 36</a>, where
+<a href="#eq-astjing" class="quarto-xref">Equation 39</a>, where
 <a href="#j" id="jing" class="tool" data-bs-toggle="tooltip"
 data-bs-title="jīng">j</a> is a latitude measured in turns called
 [jīng](https://en.wikipedia.org/wiki/Meridian_arc#Full_meridian_(polar_perimeter):~:text=The%20polar%20Earth%27s%20circumference%20is%20simply%20four%20times%20quarter%20meridian)
 (<a href="#j" class="tool" data-bs-toggle="tooltip"
-data-bs-title="jīng">j</a>). In Dec, [inverse
+data-bs-title="jīng">j</a>). In
+<a href="#dec" class="tool" data-bs-toggle="tooltip"
+data-bs-title="Dec measurement system">Đ</a>, [inverse
 trigonometric](https://en.wikipedia.org/wiki/Inverse_trigonometric_functions#:~:text=obtain%20an%20angle%20from%20any%20of%20the%20angle%27s%20trigonometric%20ratios)
 functions like
 [atan2](https://en.wikipedia.org/wiki/Atan2#:~:text=function%20atan2%20is-,the%202%2Dargument%20arctangent,-.%20By%20definition%2C)
@@ -3635,7 +3889,7 @@ data-bs-title="turns">t</a> as opposed to
 data-bs-title="radians">rad</a>. At the Equator
 (<a href="#j" class="tool" data-bs-toggle="tooltip"
 data-bs-title="jīng">j</a> = 0), the latitude is zero and
-<a href="#eq-astjing" class="quarto-xref">Equation 36</a> simplifies to
+<a href="#eq-astjing" class="quarto-xref">Equation 39</a> simplifies to
 <a href="#ast" class="tool" data-bs-toggle="tooltip"
 data-bs-title="apparent solar time">ast</a> = 0.5 +
 atan2(-sin(<a href="#saa" class="tool" data-bs-toggle="tooltip"
@@ -3655,7 +3909,7 @@ $$
 & \text{cos(saa)cos(sea)sin(j)}
 \end{aligned}
 \right)
- \qquad(36)$$
+ \qquad(39)$$
 </span>
 
 <span id="eq-extremes">
@@ -3666,7 +3920,7 @@ $$
 0.5 + \text{atan2(-sin(saa)cos(sea), sin(sea))} & \text{j} = 0 \\
 (1.5 - \text{saa}) \mathbin{-\mkern-3.5mu\raise{0.073em}{\scriptstyle\lfloor}} 1 & \text{j} = -0.25
 \end{cases}
- \qquad(37)$$
+ \qquad(40)$$
 </span>
 
 </div>
@@ -3675,7 +3929,7 @@ At the North Pole (<a href="#j" class="tool" data-bs-toggle="tooltip"
 data-bs-title="jīng">j</a> = 0.25), the latitude is 0.25
 <a href="#j" class="tool" data-bs-toggle="tooltip"
 data-bs-title="jīng">j</a> and
-<a href="#eq-astjing" class="quarto-xref">Equation 36</a> simplifies to
+<a href="#eq-astjing" class="quarto-xref">Equation 39</a> simplifies to
 <a href="#ast" class="tool" data-bs-toggle="tooltip"
 data-bs-title="apparent solar time">ast</a> =
 <a href="#saa" class="tool" data-bs-toggle="tooltip"
@@ -3684,7 +3938,7 @@ data-bs-title="solar azimuth angle">saa</a>. At the South Pole
 data-bs-title="jīng">j</a> = -0.25), the latitude is -0.25
 <a href="#j" class="tool" data-bs-toggle="tooltip"
 data-bs-title="jīng">j</a> and
-<a href="#eq-astjing" class="quarto-xref">Equation 36</a> simplifies to
+<a href="#eq-astjing" class="quarto-xref">Equation 39</a> simplifies to
 <a href="#ast" class="tool" data-bs-toggle="tooltip"
 data-bs-title="apparent solar time">ast</a> = 0.5 −
 <a href="#saa" class="tool" data-bs-toggle="tooltip"
@@ -3698,12 +3952,12 @@ the Equator and the South or North Pole (-0.25 \<
 data-bs-title="jīng">j</a> \< 0 ∨ 0 \<
 <a href="#j" class="tool" data-bs-toggle="tooltip"
 data-bs-title="jīng">j</a> \< 0.25), we should use Equation
-<a href="#eq-ast" class="quarto-xref">20</a>,
-<a href="#eq-astjing" class="quarto-xref">36</a>, or
-<a href="#eq-astsha" class="quarto-xref">38</a>.
+<a href="#eq-ast" class="quarto-xref">23</a>,
+<a href="#eq-astjing" class="quarto-xref">39</a>, or
+<a href="#eq-astsha" class="quarto-xref">41</a>.
 
-Unlike <a href="#eq-astjing" class="quarto-xref">Equation 36</a>,
-<a href="#eq-astsha" class="quarto-xref">Equation 38</a> requires a
+Unlike <a href="#eq-astjing" class="quarto-xref">Equation 39</a>,
+<a href="#eq-astsha" class="quarto-xref">Equation 41</a> requires a
 <a href="#sda" class="tool" data-bs-toggle="tooltip"
 data-bs-title="solar declination angle">sda</a>. Whereas latitude is the
 angle from the Equator in the [geographic coordinate
@@ -3713,7 +3967,7 @@ equator](https://en.wikipedia.org/wiki/Celestial_equator) in the
 [equatorial coordinate
 system](https://en.wikipedia.org/wiki/Equatorial_coordinate_system#:~:text=a%20celestial%20coordinate%20system%20widely%20used%20to%20specify%20the%20positions%20of%20celestial%20objects).
 For simplicity, we can use the harmonic model in
-<a href="#eq-eot" class="quarto-xref">Equation 23</a>, with a separate
+<a href="#eq-eot" class="quarto-xref">Equation 26</a>, with a separate
 set of fitted coefficients, for both the
 <a href="#eot" class="tool" data-bs-toggle="tooltip"
 data-bs-title="equation of time">eot</a> and
@@ -3723,7 +3977,7 @@ shows <a href="#sda" class="tool" data-bs-toggle="tooltip"
 data-bs-title="solar declination angles">sda</a> over the course of a
 year.
 
-<div id="equationgroup16" class="equationgroup">
+<div id="equationgroup18" class="equationgroup">
 
 <span id="eq-astsha">
 $$
@@ -3732,7 +3986,7 @@ $$
 \text{-}1 & 0 \le \text{saa} \< 0.5 \\
 1 & 0.5 \le \text{saa} \< 1
 \end{cases}
- \qquad(38)$$
+ \qquad(41)$$
 </span>
 
 <span id="eq-sda">
@@ -3742,7 +3996,7 @@ $$\begin{split}
 & + \text{a}\_2 \times \text{sin(toy)} \\
 & + \text{a}\_3 \times \text{cos(2} \times \text{toy)} \\
 & + \text{a}\_4 \times \text{sin(2} \times \text{toy)}
-\end{split} \qquad(39)$$
+\end{split} \qquad(42)$$
 </span>
 
 </div>
@@ -3809,6 +4063,12 @@ $$\begin{split}
 }
 ```
 
+# Equinoxes and solstices
+
+# Equinoxes and solstices
+
+# Equinoxes and solstices
+
 In the line plot above, [zero
 crossings](https://en.wikipedia.org/wiki/Zero_crossing#:~:text=a%20point%20where%20the%20sign%20of%20a%20mathematical%20function%20changes)
 are
@@ -3827,6 +4087,12 @@ data-bs-title="light arc whole">law</a> at the Equator, which is longer
 than every <a href="#law" class="tool" data-bs-toggle="tooltip"
 data-bs-title="light arc whole">law</a> in the Southern Hemisphere. The
 opposite is true from the southward to the northward equinox.
+
+## Latitudinal hemisphere populations
+
+## Latitudinal hemisphere populations
+
+## Latitudinal hemisphere populations
 
 The chart below splits the [Socioeconomic Data and Applications
 Center](https://www.earthdata.nasa.gov/centers/sedac-daac) population
@@ -3860,7 +4126,8 @@ viewof sortParamsHemi = Inputs.form([
   return Plot.plot({
     ariaDescription: "Stacked bar chart of the populations of the Northern and Southern Hemispheres, each divided by UTC offset",
     width: Math.min(width, 1000),
-    height: 100 + Math.min(width / 25, 20),
+    height: 86 + Math.min(width / 25, 20),
+    marginTop: 6,
     marginBottom: 50,
     style: `overflow: visible;font-size:${15 + Math.min(width / 90, 11)}px;`,
     color: {scheme: "RdBu", className: "barPlotLegend"},
@@ -3895,23 +4162,23 @@ data-bs-title="day of year">doy</a> and latitude but not on longitude:
 ${selectedSunset.toFixed(3)} − ${selectedSunrise.toFixed(3)} =
 ${parseFloat(daytimeDuration.toFixed(3))}.
 
-<div id="equationgroup17" class="equationgroup">
+<div id="equationgroup18" class="equationgroup">
 
 <span id="eq-lawdiff">
-sunset − sunrise = law   (40)
+sunset − sunrise = law   (43)
 </span>
 
 <span id="eq-lah">
-lah = arccos(max (-1, min (1, x)))   (41)
+lah = arccos(max (-1, min (1, x)))   (44)
 </span>
 
 <span id="eq-lahx">
-$$\text{x} = \dfrac{\text{sin(-0.002314)} - \text{sin(j)sin(sda)}}{\text{cos(j)cos(sda)}} \qquad(42)$$
+$$\text{x} = \dfrac{\text{sin(-0.002314)} - \text{sin(j)sin(sda)}}{\text{cos(j)cos(sda)}} \qquad(45)$$
 </span>
 
 </div>
 
-<a href="#eq-lah" class="quarto-xref">Equation 41</a> computes the
+<a href="#eq-lah" class="quarto-xref">Equation 44</a> computes the
 <a href="#lah" class="tool" data-bs-toggle="tooltip"
 data-bs-title="light arc half">lah</a> from the latitude
 (<a href="#j" class="tool" data-bs-toggle="tooltip"
@@ -3922,12 +4189,12 @@ the center of the Sun is about 0.002314
 <a href="#t" class="tool" data-bs-toggle="tooltip"
 data-bs-title="turns">t</a> (0.833 degrees) below the horizon, because
 the atmosphere bends sunlight and the top edge of the Sun appears before
-its center, so <a href="#eq-lah" class="quarto-xref">Equation 41</a>
+its center, so <a href="#eq-lah" class="quarto-xref">Equation 44</a>
 puts a <a href="#sea" class="tool" data-bs-toggle="tooltip"
 data-bs-title="solar elevation angle">sea</a> of -0.002314
 <a href="#t" class="tool" data-bs-toggle="tooltip"
 data-bs-title="turns">t</a> into the arccos part of
-<a href="#eq-astsha" class="quarto-xref">Equation 38</a>. Limiting the
+<a href="#eq-astsha" class="quarto-xref">Equation 41</a>. Limiting the
 fraction to the range from -1 to 1 makes the
 <a href="#lah" class="tool" data-bs-toggle="tooltip"
 data-bs-title="light arc half">lah</a> 0 during a polar night and 0.5
@@ -3994,10 +4261,10 @@ countdown](https://en.wikipedia.org/wiki/Countdown#:~:text=a%20sequence%20of%20b
 or “[T plus (T+)
 countup](https://en.wikipedia.org/wiki/Countdown#:~:text=After%20a%20launch%2C%20most%20countdown%20clocks%20begin%20to%20show%20Mission%20Elapsed%20Time)”.
 
-<div id="equationgroup18" class="equationgroup">
+<div id="equationgroup19" class="equationgroup">
 
 <span id="eq-difference">
-$$\begin{cases}\text{difference}\<0&{\text{if } \text{minuend} \< \text{subtrahend};}\\\text{difference}=0&{\text{if minuend} = \text{subtrahend};}\\\text{difference}\>0&{\text{if minuend}\>\text{subtrahend.}}\end{cases} \qquad(43)$$
+$$\begin{cases}\text{difference}\<0&{\text{if } \text{minuend} \< \text{subtrahend};}\\\text{difference}=0&{\text{if minuend} = \text{subtrahend};}\\\text{difference}\>0&{\text{if minuend}\>\text{subtrahend.}}\end{cases} \qquad(46)$$
 </span>
 
 </div>
@@ -4051,10 +4318,10 @@ data-bs-title="negative interval tod">nit</a>. The
 data-bs-title="end of day">eod</a> is equal to one day or
 <span class="tool" data-bs-toggle="tooltip"
 data-bs-title="one hundred thousand">10<sup>5</sup></span>
-<a href="#cmd" class="tool" data-bs-toggle="tooltip"
-data-bs-title="centimillidays">cmd</a>. In
-<a href="#cmd" class="tool" data-bs-toggle="tooltip"
-data-bs-title="centimillidays">cmd</a>, the current Zone
+<a href="#b" class="tool" data-bs-toggle="tooltip"
+data-bs-title="beats">b</a>. In
+<a href="#b" class="tool" data-bs-toggle="tooltip"
+data-bs-title="beats">b</a>, the current Zone
 <span class="color0">0</span>
 <a href="#nit" class="tool" data-bs-toggle="tooltip"
 data-bs-title="negative interval tod">nit</a> is ${zeroTintHsl()} −
@@ -4120,10 +4387,10 @@ data-bs-title="time of day">tod</a> by a conversion factor or divide it
 by an inverse conversion factor so that its measurement unit matches
 that of the <a href="#doy" class="tool" data-bs-toggle="tooltip"
 data-bs-title="day of year">doy</a>: ${zeroDotyHsl()}.${zeroTpadHsl()} =
-${zeroDotyHsl()} + ${zeroTintHsl()} ÷
+${zeroDotyHsl()} + ${zeroTintHsl()} /
 <span class="color0"><span data-bs-toggle="tooltip"
 data-bs-title="one hundred thousand">10<sup>5</sup></span></span> =
-${nextDotyHsl()} + ${negaTintHsl()} ÷
+${nextDotyHsl()} + ${negaTintHsl()} /
 <span class="color0"><span data-bs-toggle="tooltip"
 data-bs-title="one hundred thousand">10<sup>5</sup></span></span>. If
 the subtrahend is an
@@ -4150,9 +4417,9 @@ data-bs-title="annual day aggregate">ada</a> because it becomes
 incorporated into the “year of era”
 (<a href="#yoe" id="yearofera" class="tool" data-bs-toggle="tooltip"
 data-bs-title="year of era">yoe</a>): ${zeroYearHsl()} +
-${zeroDotyHsl()}.${zeroTpadHsl()} ÷
+${zeroDotyHsl()}.${zeroTpadHsl()} /
 <span class="color0">${zeroNdaysInYear}</span> = ${nextYearHsl()} +
-${zeroNidHsl()}.${negaTendHsl()} ÷
+${zeroNidHsl()}.${negaTendHsl()} /
 <span class="color0">${zeroNdaysInYear}</span>. Essentially, the
 <a href="#doy" class="tool" data-bs-toggle="tooltip"
 data-bs-title="day of year">doy</a> takes up any amount of time that
@@ -4223,8 +4490,8 @@ data-bs-title="time of milliday">tom</a>. Multiplying a
 data-bs-title="milliday of day">mod</a> by 100 converts it from
 <a href="#md" class="tool" data-bs-toggle="tooltip"
 data-bs-title="milliday">md</a> to
-<a href="#cmd" class="tool" data-bs-toggle="tooltip"
-data-bs-title="centimillidays">cmd</a>. To distinguish the
+<a href="#b" class="tool" data-bs-toggle="tooltip"
+data-bs-title="beats">b</a>. To distinguish the
 <a href="#tom" class="tool" data-bs-toggle="tooltip"
 data-bs-title="time of milliday">tom</a> from the
 <a href="#mod" class="tool" data-bs-toggle="tooltip"
@@ -4250,16 +4517,16 @@ simulation determine whether the simulated watch face is circular or
 rectangular and whether it has 90
 <a href="#s" class="tool" data-bs-toggle="tooltip"
 data-bs-title="seconds">s</a> or 100
-<a href="#cmd" class="tool" data-bs-toggle="tooltip"
-data-bs-title="centimillidays">cmd</a>
+<a href="#b" class="tool" data-bs-toggle="tooltip"
+data-bs-title="beats">b</a>
 [marks](https://en.wikipedia.org/wiki/Hatch_mark#Unit_and_value_marks:~:text=The%20distance%20between%20adjacent%20marks%20is%20one%20unit).
 An <a href="#md" class="tool" data-bs-toggle="tooltip"
 data-bs-title="milliday">md</a> divides evenly into thirds, sixths, or
 ninths with <a href="#s" class="tool" data-bs-toggle="tooltip"
 data-bs-title="seconds">s</a>, quarters with
-<a href="#cmd" class="tool" data-bs-toggle="tooltip"
-data-bs-title="centimillidays">cmd</a>, and halves, fifths, or tenths
-with either unit.
+<a href="#b" class="tool" data-bs-toggle="tooltip"
+data-bs-title="beats">b</a>, and halves, fifths, or tenths with either
+unit.
 
 ``` {ojs}
 //| echo: false
@@ -4380,9 +4647,9 @@ The “Ticks” radio input above refers to the tick marks on the simulated
 watch face above and how many times the simulated watch ticks per
 <a href="#md" class="tool" data-bs-toggle="tooltip"
 data-bs-title="milliday">md</a>
-(<a href="#permil" id="permilliday" class="mono tool"
-data-bs-toggle="tooltip" data-bs-title="per milliday">‰</a>). I used the
-[`librosa`](https://librosa.org) [Python](https://www.python.org)
+(<a href="#hq" id="hectoquotidecidie" class="tool"
+data-bs-toggle="tooltip" data-bs-title="10³ quotidie">Mq</a>). I used
+the [`librosa`](https://librosa.org) [Python](https://www.python.org)
 [library](https://en.wikipedia.org/wiki/Library_%28computing%29#:~:text=a%20collection%20of%20resources%20that%20can%20be%20used%20during%20software%20development)
 to determine that the
 [tempo](https://en.wikipedia.org/wiki/Tempo#:~:text=pace%20of%20a%20given%20composition)
@@ -4390,28 +4657,32 @@ of the <span class="color88by100">1988</span> song “[Don’t Worry, Be
 Happy](https://en.wikipedia.org/wiki/Don%27t_Worry,_Be_Happy#:~:text=a%201988%20song%20by%20Bobby%20McFerrin)”
 is <span class="tool" data-bs-toggle="tooltip"
 data-bs-title="approximately">~</span>100.566
-<a href="#permil" class="mono tool" data-bs-toggle="tooltip"
-data-bs-title="per milliday">‰</a> or <span class="tool"
+<a href="#hq" class="tool" data-bs-toggle="tooltip"
+data-bs-title="10³ quotidie">Mq</a> or <span class="tool"
 data-bs-toggle="tooltip" data-bs-title="approximately">~</span>1.00566
-per <a href="#cmd" class="tool" data-bs-toggle="tooltip"
-data-bs-title="centimillidays">cmd</a>
+per <a href="#b" class="tool" data-bs-toggle="tooltip"
+data-bs-title="beats">b</a>
 (<a href="#per" id="perbeat" class="tool" data-bs-toggle="tooltip"
-data-bs-title="perbeat">þ</a>). Whereas
-<a href="#permil" class="mono tool" data-bs-toggle="tooltip"
-data-bs-title="per milliday">‰</a> and
+data-bs-title="perbeat">p</a>). Whereas
+<a href="#hq" class="tool" data-bs-toggle="tooltip"
+data-bs-title="10³ quotidie">Mq</a> and
 <a href="#per" class="tool" data-bs-toggle="tooltip"
-data-bs-title="perbeat">þ</a> measure
+data-bs-title="perbeat">p</a> measure
 [rates](https://en.wikipedia.org/wiki/Rate_%28mathematics%29#:~:text=the%20denominator%20is%20a%20time%20duration),
 <a href="#md" class="tool" data-bs-toggle="tooltip"
 data-bs-title="milliday">md</a> and
-<a href="#cmd" class="tool" data-bs-toggle="tooltip"
-data-bs-title="centimillidays">cmd</a> measure
+<a href="#b" class="tool" data-bs-toggle="tooltip"
+data-bs-title="beats">b</a> measure
 [durations](https://en.wikipedia.org/wiki/Duration#:~:text=amount%20of%20time%20elapsed%20between%20two%20events).
 
-Dec is not the first system to use [decimal
-time](https://en.wikipedia.org/wiki/Decimal_time#France). During the
-[French Revolution](https://en.wikipedia.org/wiki/French_Revolution),
-decimal time was mandatory for French public records for 197 days
+# French decimal time
+
+<a href="#dec" class="tool" data-bs-toggle="tooltip"
+data-bs-title="Dec measurement system">Đ</a> is not the first system to
+use [decimal time](https://en.wikipedia.org/wiki/Decimal_time#France).
+During the [French
+Revolution](https://en.wikipedia.org/wiki/French_Revolution), decimal
+time was mandatory for French public records for 197 days
 (<a href="#d" class="tool" data-bs-toggle="tooltip"
 data-bs-title="days">d</a>), from
 <span class="color94by100">1794</span>+<span class="color205by365">205</span>
@@ -4425,8 +4696,10 @@ the day into 1000 “.beats” (a Swatch .beat is 1
 <a href="#md" class="tool" data-bs-toggle="tooltip"
 data-bs-title="milliday">md</a>, whereas a beat is 1
 <a href="#cmd" class="tool" data-bs-toggle="tooltip"
-data-bs-title="centimilliday">cmd</a>), only has one time zone, and is
-displayed by Dec as <a href="#mod" class="tool" data-bs-toggle="tooltip"
+data-bs-title="beat">bd</a>), only has one time zone, and is displayed
+by <a href="#dec" class="tool" data-bs-toggle="tooltip"
+data-bs-title="Dec measurement system">Đ</a> as
+<a href="#mod" class="tool" data-bs-toggle="tooltip"
 data-bs-title="milliday of day">mod</a>−<span class="color1by24">β</span>.
 
 # Next
@@ -4439,10 +4712,13 @@ representations](https://en.wikipedia.org/wiki/ISO_8601#Combined_date_and_time_r
 in the [ISO
 8601](https://en.wikipedia.org/wiki/ISO_8601#:~:text=an%20international%20standard%20covering%20the%20worldwide%20exchange%20and%20communication%20of%20date%20and%20time%2Drelated%20data)
 international standard for dates and times. The final article in the Dec
-section demonstrates how Dec dates, times, and snaps🫰can be paired up
-to express [time
+section demonstrates how
+<a href="#dec" class="tool" data-bs-toggle="tooltip"
+data-bs-title="Dec measurement system">Đ</a> dates, times, and
+snaps🫰can be paired up to express [time
 intervals](https://en.wikipedia.org/wiki/ISO_8601#Time_intervals:~:text=the%20intervening%20time%20between%20two%20time%20points)
-called Dec [spans](../../dec/span)🌈.
+called <a href="#dec" class="tool" data-bs-toggle="tooltip"
+data-bs-title="Dec measurement system">Đ</a> [spans](../../dec/span)🌈.
 
 <div class="timenav">
 
@@ -4566,10 +4842,12 @@ span
 
 </div>
 
-Please spread the good word about Dec using the citation information at
-the bottom of this article. You may also want to cite the Observable
-notebooks that I adapted into the clock🕓, bar📊chart, map🗺️, and
-daylight☀️plot visualizations in this article or the 2014 blog post
+Please spread the good word about
+<a href="#dec" class="tool" data-bs-toggle="tooltip"
+data-bs-title="Dec measurement system">Đ</a> using the citation
+information at the bottom of this article. You may also want to cite the
+Observable notebooks that I adapted into the clock🕓, bar📊chart, map🗺️,
+and daylight☀️plot visualizations in this article or the 2014 blog post
 which proposed a system of 20 decimal time zones, each 5
 <a href="#cd" class="tool" data-bs-toggle="tooltip"
 data-bs-title="centidays">cd</a> wide, based on the [Greenwich
@@ -4628,7 +4906,7 @@ references:
   title: Declock
   url: https://maptv.github.io/dec/time
   issued:
-    literal: 2026+242
+    literal: 2026+285
 ```
 
 </div>
@@ -4669,7 +4947,7 @@ yaml format.
   author = "Martin Laptev",
   title = "Declock",
   url = "https://maptv.github.io/dec/time",
-  year = 2026+242
+  year = 2026+285
 }
 ```
 
@@ -4704,79 +4982,91 @@ additional files or configuration. A Quarto output file can have both a
 
 <div id="gloslist" class="column-page-right">
 
-- <a href="#arcbeat" id="a">a</a>: arcbeat, a hundred thousandth of a
-  circle, 0.0036 degrees, 0.216 arcminutes, 12.96 arcseconds
-  - <a href="#milliarcbeats" id="ma">ma</a>: milliarcbeat, a thousandth
-    of an arcbeat, a hundred millionth of a circle, 12.96
-    milliarcseconds
-- <a href="#beat" id="b">b</a>: beat, centimilliday, a hundred
-  thousandth of a day, 864 milliseconds
-  - <a href="#millibeat" id="mb">mb</a>: millibeat, centimicroday, a
-    thousandth of a beat, a hundred millionth of a day, 864 microseconds
+- <a href="#astronomicalunit" id="au">au</a>: astronomical unit, the
+  average distance between the Sun and the Earth, 3.74 Mo, 149597870700
+  SI meters
+
+- <a href="#beat" id="b">b</a>: beat, 10<sup>5</sup> beats in a day, 10
+  beats in an ayut; as a general turn, ƀ, 10<sup>-5</sup> turn (as an
+  angle, a beat of a circle, 0.0036 degrees, 12.96 arcseconds); as a
+  duration, b or bd, 10<sup>-5</sup> day, 864 SI milliseconds; b is also
+  the 10<sup>-5</sup> prefix, and B the 10<sup>5</sup> prefix
+
+  - <a href="#millibeat" id="mb">mb</a>: millibeat, a thousandth of a
+    beat, 10<sup>-8</sup> day, 864 SI microseconds
+
 - <a href="#beatpercentiday" id="bpc">bpc</a>: a musical or heart beat
-  per centiday, a tenth of a beat per milliday, 0.069<span class="tool"
-  data-bs-toggle="tooltip" data-bs-title="base9 digit 4">♂</span> beats
-  per minute, 100 beats per day
+  per centiday, a tenth of a beat per milliday, 0.0<span class="tool"
+  data-bs-toggle="tooltip" data-bs-title="base9 digit 6">♄</span> beats
+  per minute (bp′), 100 beats per day
+
 - <a href="#beatpermilliday" id="bpm">bpm</a>: a musical or heart beat
-  per milliday, ten beats per centiday, 0.69<span class="tool"
-  data-bs-toggle="tooltip" data-bs-title="base9 digit 4">♂</span> beats
-  per minute, 1000 beats per day
-- <a href="#bodymassindex" id="bmi">BMI</a>: body mass index, kilograins
-  of body mass divided by height in zem squared (kg/z²)
+  per milliday, ten beats per centiday, 0.<span class="tool"
+  data-bs-toggle="tooltip" data-bs-title="base9 digit 6">♄</span> beats
+  per minute (bp′), 1000 beats per day
+
+- <a href="#bodymassindex" id="bmi">BMI</a>: body mass index, Mg of body
+  mass divided by height in zem squared (Mg/z²)
+
+- <span id="bimester">B</span>: bimester, two lunar months, 59 or 60
+  days, a sixth of a lunar year; uppercase like other groups of days,
+  and unlike B, the 10<sup>5</sup> prefix, which has no day form
+
 - <a href="#base6" id="b6">b6</a>: base6, senary, 6 digits written as
   counting rods, 𝍠 𝍮 𝍯 𝍰 𝍱 𝍭, whose number of horizontal strokes is the
   value of the digit; the first digit of a minute or second counts tens
   of minutes or seconds
+
 - <a href="#base9" id="b9">b9</a>: base9, nonary, 9 digits written as
   the astronomical symbols of the Sun and the eight planets, ☉ ☿ ♀ ♁ ♂ ♃
   ♄ ♅ ♆; the first digit after a tod with seconds appended counts tens
   of seconds
+
 - <a href="#base10" id="b10">b10</a>: base10, decimal, the digits 0 to 9
+
 - <a href="#base24" id="b24">b24</a>: base24, 24 digits written as the
   lowercase Greek letters α to ω; counts sid after a number of seconds
   or heh after a UTC offset
+
 - <a href="#base25" id="b25">b25</a>: base25, pentavigesimal, 25 digits
   written as Ogham letters; zero-based digits run from the Ogham space
   mark (<span class="ogham"> </span>) for 0 through ᚁ (Beith) for 1 to ᚘ
   (Ifin) for 24, and one-based digits put ᚙ (Eamhancholl) for 25 in
   place of the space mark; counts hours
-- <a href="#hectoday" id="baekil">ﾲ</a>: bǎi, a hundred turns; as a
-  duration, a Dec season, 1 hectoday, 10 decadays, or one hundred days;
-  ﾲ, the halfwidth Hangul letter pieup (U+FFB2), looks like a capital H
-  with a line at the bottom; the inspiration for ﾲ is Baek-il (백일),
-  the Korean celebration of the first 100 days of a baby’s life, whose
-  first letter is pieup (ㅂ), and 百日宴 (bǎi rì yàn), the Chinese
-  banquet for the same occasion
-  - <a href="#positiveintegerhectoday" id="pibaekil">piﾲ</a>: positive
-    integer hectoday, ⌊pid ÷ 100⌋, 0 to 3
-  - <a href="#negativeintegerhectoday" id="nibaekil">niﾲ</a>: negative
-    integer hectoday, ⌊nid ÷ 100⌋, -4 to -1
-- <a href="#taur" id="c">c</a>: taur, 𝜏*r*, 100000 kilozem, 40000
-  kilometers, nearly the circumference of the Earth, roughly the product
-  of 𝜏 and the radius of the Earth, approximately the dividend of the
-  surface area and the diameter of the Earth
-  - <a href="#gigataur" id="gc">gc</a>: gigataur, a billion taur
-  - <a href="#kilotaur" id="kc">kc</a>: kilotaur, a thousand taur,
-    10<sup>8</sup> kilozem
-  - <a href="#millitaur" id="mc">mc</a>: millitaur, *m*𝜏*r*, a
-    thousandth of a taur, 100 kilozem, 40 kilometers
-  - <a href="#microtaur" id="uc">µc</a>: microtaur, *µ*𝜏*r*, a millionth
-    of a taur, 100 zem, 40 meters
-  - <a href="#nanotaur" id="nc">nc</a>: nanotaur, *n*𝜏*r*, a billionth
-    of a taur, 100 millizem, 1 decizem, 4 centimeters
-  - <a href="#cubicnanotaur" id="nc3">nc³</a>: cubic nanotaur, *n*𝜏*r*³,
-    1 cubic decizem
-- <a href="#day" id="d">d</a>: day, a tenth of a decaday, a seventh of a
-  week, a fifth of a pentaday, 10 decidays, 24 heh, 25 hours, 100
-  centidays, 1000 millidays, 1440 bem, 1500 minutes, 86400 SI seconds,
-  90000 seconds, 100000 beats, the inverse of a quotidie
-  - <a href="#dayofxun" id="dox">dox</a>: day of xún
-  - <a href="#dayofpentaday" id="dop">do⬠</a>: day of pentaday
-  - <a href="#dayofmonth" id="dom">dom</a>: day of month
-  - dom<sub>♀</sub>: Decyther day of month, 0 to 28 in Venusian short
+
+- <a href="#taur" id="c">o</a>: taur, 𝜏*r*, o for orthodrome, a full
+  circle; 10<sup>5</sup> Mz, 40000 kilometers, nearly the circumference
+  of the Earth, roughly the product of 𝜏 and the radius of the Earth,
+  approximately the dividend of the surface area and the diameter of the
+  Earth
+
+  - <a href="#gigataur" id="Gc">No</a>: 10<sup>9</sup> taur
+  - <a href="#kilotaur" id="kc">Mo</a>: 10<sup>3</sup> taur,
+    10<sup>8</sup> Mz
+  - <a href="#millitaur" id="mc">mo</a>: millitaur, *m*𝜏*r*, a
+    thousandth of a taur, 100 Mz, 40 kilometers
+  - <a href="#squaremillitaur" id="mc2">mo²</a>: square millitaur, 10000
+    square Mz, 625 square miles, 1600 square SI kilometers
+  - <a href="#microtaur" id="uc">ho</a>: 10<sup>-6</sup> taur, *h*𝜏*r*,
+    100 zem, 40 meters
+  - <a href="#nanotaur" id="nc">no</a>: 10<sup>-9</sup> taur, *n*𝜏*r*,
+    100 mz, 1 xz, 4 centimeters
+  - <a href="#cubicnanotaur" id="nc3">no³</a>: cubic 10<sup>-9</sup>
+    taur, *n*𝜏*r*³, 1 xz³
+
+- <a href="#day" id="d">d</a>: day, a tenth of a dek, a seventh of a
+  week, a fifth of a pentaday, 10 xd, 24 heh, 25 hours, 100 centidays,
+  1000 millidays, 1440 bem, 1500 minutes, 10<sup>4</sup> ayut, 86400 SI
+  seconds, 90000 seconds, 10<sup>5</sup> beats; the letter q (the
+  quotidie) flipped vertically
+
+  - <a href="#dayofxun" id="dox">doX</a>: day of dek
+  - <a href="#dayofpentaday" id="dop">doP</a>: day of pentaday
+  - <a href="#dayofmonth" id="dom">do🝱</a>: day of month
+  - do🝱<sub>♀</sub>: Decyther day of month, 0 to 28 in Venusian short
     months or 0 to 29 in Venusian long months
-  - <a href="#dayofweek" id="dow">dow</a>: day of week
-  - <a href="#dayofyear" id="doy">doy</a>: day of year, xún \* 10 + dox
+  - <a href="#dayofweek" id="dow">doW</a>: day of week
+  - <a href="#dayofyear" id="doy">doy</a>: day of year, X \* 10 + doX
     - <a href="#daylightsavingtime" id="dst">dst</a>: daylight saving
       time
     - <a href="#dstinitdoy" id="did">did</a>: dst initiation doy, the
@@ -4807,39 +5097,40 @@ additional files or configuration. A Quarto output file can have both a
   - <a href="#negativeintervalada" id="nia">nia</a>: negative interval
     ada, pia − syl, the negative of the time until the start of the next
     year
-  - <a href="#dayofquadricentennial" id="doq">doq</a>: day of
+  - <a href="#dayofquadricentennial" id="doq">doQ</a>: day of
     quadricentennial, days since the start of the current Gregorian
     quadricentennial, 0 to 146096
   - <a href="#dayofhexadecimester" id="dohvenus">doh<sub>♀</sub></a>:
     Decyther day of hexadecimester, days since the start of the current
     467-day Decyther hexadecimester, doe <span class="hyphen">−⌊</span>
     467, 0 to 466
-  - <a href="#dayofhectoday" id="dobaekil">doﾲ</a>: day of hectoday, doy
-    <span class="hyphen">−⌊</span> 100, the percent of a hectoday that
-    has elapsed
-  - <a href="#dayofbimester" id="dob">dob</a>: day of bimester, 0 to 58
+  - <a href="#dayofhectoday" id="dobaekil">doC</a>: day of hect, doy
+    <span class="hyphen">−⌊</span> 100, the percent of a hect that has
+    elapsed
+  - <a href="#dayofbimester" id="dob">doB</a>: day of bimester, 0 to 58
     in common bimesters or 0 to 59 in leap bimesters
-  - dob<sub>♀</sub>: Decyther day of bimester, 0 to 57 in antes and the
-    post of Qoh 2 or 0 to 58 in the other posts
-  - <a href="#dayoftricennium" id="dot">dot</a>: day of tricennium, days
+  - doB<sub>♀</sub>: Decyther day of bimester, 0 to 57 in antes and the
+    post of Q<sub>♀</sub>oh<sub>♀</sub> 2 or 0 to 58 in the other posts
+  - <a href="#dayoftricennium" id="dot">doﾵ</a>: day of tricennium, days
     since the start of the current 30-year lunar cycle, 0 to 10630
   - <a href="#dayofquadrimester" id="doqvenus">doq<sub>♀</sub></a>:
     Decyther day of quadrimester, days since the beginning of a Decyther
     quadrimester, 0 to 115 or 116
-  - <a href="#beginningofquadrimester" id="boq">boq</a>: beginning of
-    quadrimester, the pid of Doq<sub>♀</sub> 0, pid − doq<sub>♀</sub>
-  - <a href="#quadrimesterofhexadecimester" id="qoh">qoh</a>:
-    quadrimester of hexadecimester, zero-based index of a Decyther
-    quadrimester, 0 to 3
-  - <a href="#beginningofbimester" id="bob">bob</a>: beginning of
-    bimester, the pid of Dob 0, pid − dob
-  - <a href="#beginningofmonth" id="bom">bom</a>: beginning of month,
-    the pid of the day before the first day of the month, pid − dom
-  - <a href="#monthofhexadecimester" id="mohvenus">moh<sub>♀</sub></a>:
+  - <a href="#beginningofquadrimester" id="boq">boq<sub>♀</sub></a>:
+    beginning of quadrimester, the pid of Doq<sub>♀</sub> 0, pid −
+    doq<sub>♀</sub>
+  - <a href="#quadrimesterofhexadecimester"
+    id="qoh">q<sub>♀</sub>oh<sub>♀</sub></a>: quadrimester of
+    hexadecimester, zero-based index of a Decyther quadrimester, 0 to 3
+  - <a href="#beginningofbimester" id="bob">boB</a>: beginning of
+    bimester, the pid of DoB 0, pid − doB
+  - <a href="#beginningofmonth" id="bom">bo🝱</a>: beginning of month,
+    the pid of the day before the first day of the month, pid − do🝱
+  - <a href="#monthofhexadecimester" id="mohvenus">🝱oh<sub>♀</sub></a>:
     Decyther month of hexadecimester, zero-based index of a Venusian
     month, 0 to 15
-  - <a href="#beginningofweek" id="bow">bow</a>: beginning of week, the
-    pid of Dow 0, pid − dow
+  - <a href="#beginningofweek" id="bow">boW</a>: beginning of week, the
+    pid of DoW 0, pid − doW
   - <a href="#beginningofyear" id="boy">boy</a>: beginning of year,
     midnight at the start of Day 0
   - <a href="#beginningofera" id="boe">boe</a>: beginning of era,
@@ -4856,27 +5147,36 @@ additional files or configuration. A Quarto output file can have both a
     leap years, -1063 to -1
   - <a href="#venusianextracalationdifference" id="ved">ved</a>:
     Venusian extracalation difference, days until the end of
-    Doh<sub>♀</sub> 349, the last day of the one-day-shorter Qoh 2,
-    Bimester 5, and Moh<sub>♀</sub> 11, (doh<sub>♀</sub> + 117)
-    <span class="hyphen">−⌊</span> 467 − 467, -467 to -1
+    Doh<sub>♀</sub> 349, the last day of the one-day-shorter
+    Q<sub>♀</sub>oh<sub>♀</sub> 2, Bimester 5, and 🝱oh<sub>♀</sub> 11,
+    (doh<sub>♀</sub> + 117) <span class="hyphen">−⌊</span> 467 − 467,
+    -467 to -1
   - <a href="#misalignedunitdifference" id="mud">mud</a>: misaligned
-    unit difference, pid − dom − dow
-  - <a href="#deciday" id="dd">dd</a>: deciday, a tenth of a day, 2.4
-    heh, 2.5 hours, 144 bem, 150 minutes
+    unit difference, pid − do🝱 − doW
+  - <a href="#deciday" id="dd">xd</a>: 10<sup>-1</sup> day, a tenth of a
+    day, 2.4 heh, 2.5 hours, 144 bem, 150 minutes
   - <a href="#centiday" id="cd">cd</a>: centiday, a hundredth of a day,
     0.24 heh, 0.25 hours, 14.4 bem, 15 minutes
   - <a href="#milliday" id="md">md</a>: milliday, a thousandth of a day,
     1.44 bem, 1.5 minutes, 90 seconds
-  - <a href="#decimilliday" id="dmd">dmd</a>: decimilliday, a ten
-    thousandth of a day, a line of time, 10 beats, 8640 milliseconds
-  - <a href="#centimilliday" id="cmd">cmd</a>: centimilliday, a hundred
-    thousandth of a day, 1 beat, 864 milliseconds
-  - <a href="#microday" id="ud">µd</a>: microday, a millionth of a day,
-    86.4 milliseconds
-  - <a href="#nanoday" id="nd">nd</a>: nanoday, a billionth of a day,
-    86.4 microseconds
+  - <a href="#decimilliday" id="dmd">ad</a>: ayut, 10<sup>-4</sup> day,
+    10 beats, 8640 SI milliseconds
+  - <a href="#centimilliday" id="cmd">bd</a>: beat, 10<sup>-5</sup> day,
+    864 SI milliseconds
+  - <a href="#microday" id="ud">hd</a>: 10<sup>-6</sup> day, 86.4 SI
+    milliseconds
+  - <a href="#nanoday" id="nd">nd</a>: 10<sup>-9</sup> day, 86.4 SI
+    microseconds
+
+- <a href="#decmeasurementsystem" id="dec">Đ</a>: Dec measurement
+  system; D with a stroke, which marked abbreviations of words
+  containing the letter d in Medieval Latin; can be pronounced like the
+  English word “the” or the Spanish word “de”; portmanteaus such as
+  Decalendar and Decolor keep the letters Dec
+
 - <a href="#degree" id="deg">°</a>: degree, 1/360 turns, 180/𝜋 or 360/𝜏
   radians
+
   - <a href="#compassdegree" id="cdeg">c°</a>: compass degree
   - <a href="#greenwichdegrees" id="gdeg">g°</a>: Greenwich degree, a
     longitude in degrees East (positive) or West (negative) of the
@@ -4884,37 +5184,97 @@ additional files or configuration. A Quarto output file can have both a
   - <a href="#huedegree" id="hdeg">h°</a>: hue degree
   - <a href="#degreecelsius" id="degc">°C</a>: degree Celsius, the unit
     of temperature on the Celsius scale, which Dec does not redefine
-- <a href="#egg" id="e">e</a>: egg, 1000 grains, 2 ounces, 64 SI grams
+
+- <a href="#egg" id="e">e</a>: egg, the weight or volume of 1 xz³ of
+  water, 1000 grains or drops, 2 ounces, 64 SI grams or milliliters, a
+  sixteenth of a quart
+
+  - <span id="tablespoon">tablespoon</span>: tablespoon, half an ounce,
+    250 grains or drops, 16 SI grams or milliliters
+  - <span id="cup">cup</span>: cup, 4 eggs, 8 ounces, 4000 grains or
+    drops, 256 SI grams or milliliters
+  - <span id="pound">pound</span>: pound, 16 ounces of mass, 8000
+    grains, half a kebigram, 512 SI grams; with the pint, the only pair
+    of units that separates mass from volume
+  - <span id="pint">pint</span>: pint, 16 ounces of volume, 8000 drops,
+    half a quart, 512 SI milliliters; the volume counterpart of the
+    pound
+  - <span id="quart">quart</span>: quart, also called a kebigram or a
+    kilotad, 2 pounds or pints, 16 eggs, 16000 grains or drops, 1024 SI
+    grams or milliliters; the three names are synonyms, like grain and
+    drop
+  - <span id="gallon">gallon</span>: gallon, 4 quarts, 64 eggs, 64000
+    grains or drops, 4096 SI grams or milliliters
+
 - <a href="#equationoftime" id="eot">eot</a>: equation of time, ast −
   mst as a function of toy, about -9.8 to 11.4 millidays
+
 - <a href="#cubit" id="ell">ℓ</a>: ell, cubit, 10/9 zem
-- <a href="#gig" id="G">G</a>: gig, gigaturn, a billion turns
-  - <a href="#gibi" id="gib">㎇</a>: gibi, gibiturn, 1024 mebi,
-    1073741824 turns
+
 - <a href="#gutta" id="g">g</a>: drop (gutta in Latin) or grain (granum
   in Latin), 64 SI microliters or 64 SI milligrams
-  - <a href="#kilograin" id="kg">kg</a>: kilograin or kilodrop, 64 SI
-    grams or 64 SI milliliters
-  - <a href="#megagrain" id="Mg">Mg</a>: megagrain or megadrop, 64 SI
-    kilograms or 64 SI liters
-- <a href="#dechour" id="h">h</a>: hour, a twenty-fifth of a day, 40
-  millidays, 60 minutes, 3600 seconds, 0.96 heh, 57.6 bem; written as
-  one b25 digit
+
+  - <span id="smidgen">smidgen</span>: smidgen, 2 grains or drops, a
+    thirty-second of a teaspoon, 0.128 SI grams or milliliters
+  - <span id="pinch">pinch</span>: pinch, 4 grains or drops, a sixteenth
+    of a teaspoon, 0.256 SI grams or milliliters
+  - <span id="dash">dash</span>: dash, 8 grains or drops, an eighth of a
+    teaspoon, 0.512 SI grams or milliliters
+  - <span id="tad">tad</span>: tad, 16 grains or drops, a quarter
+    teaspoon, a thousandth of a quart (a kilotad is a quart), 1.024 SI
+    grams or milliliters
+  - <span id="barspoon">barspoon</span>: barspoon, 32 grains or drops,
+    half a teaspoon, 2.048 SI grams or milliliters
+  - <span id="teaspoon">teaspoon</span>: teaspoon, 64 grains or drops,
+    the weight or volume of (4 cz)³ of water, 4.096 SI grams or
+    milliliters
+  - <a href="#kilograin" id="kg">Mg</a>: 10<sup>3</sup> grains or drops,
+    1 egg, 64 SI grams or 64 SI milliliters
+  - <a href="#megagrain" id="Mg">Hg</a>: 10<sup>6</sup> grains or drops,
+    1 keg, 64 SI kilograms or 64 SI liters
+
+- <a href="#hectoday" id="baekil">C</a>: hect, a Dec season, 10 dek, one
+  hundred days; C is Ȼ, 10<sup>2</sup> turns in general, without its
+  stroke, and the Roman numeral C (centum); formerly written H and,
+  before that, ﾲ, the halfwidth Hangul letter pieup (U+FFB2), which
+  looks like a capital H with a line at the bottom and was inspired by
+  Baek-il (백일), the Korean celebration of the first 100 days of a
+  baby’s life, whose first letter is pieup (ㅂ), and 百日宴 (bǎi rì
+  yàn), the Chinese banquet for the same occasion; bǎi (百) is the
+  Pinyin form of the Chinese character for one hundred
+
+  - <a href="#positiveintegerhectoday" id="pibaekil">piC</a>: positive
+    integer hect, ⌊pid / 100⌋, 0 to 3
+  - <a href="#negativeintegerhectoday" id="nibaekil">niC</a>: negative
+    integer hect, ⌊nid / 100⌋, -4 to -1
+
+- <a href="#dechour" id="h">🝮</a>: hour, the alchemical symbol for hour
+  (U+1F76E), a twenty-fifth of a day, 40 millidays, 60 minutes, 3600
+  seconds, 0.96 heh, 57.6 bem; written as one b25 digit; as a general
+  turn, 🝮̵, a twenty-fifth of a turn, 4 cent, 40 mil
+
   - <a href="#hehour" id="heh">heh</a>: Hipparchian equinoctial hour, a
     twenty-fourth of a day, 41.<span class="tool"
     data-bs-toggle="tooltip" data-bs-title="base9 digit 6">♄</span>
-    millidays, 25/24 hours, 60 bem, 3600 SI seconds
+    millidays, 25/24 hours, 60 bem, 3600 SI seconds; as a turn, a
+    twenty-fourth of a turn, 15 degrees
+
 - <a href="#hexadecimal" id="hex">hex</a>: hexadecimal, base 16
+
 - <a href="#huesaturationlightness" id="hsl">HSL</a>: hue saturation
   lightness
+
 - <a href="#huesaturationvalue" id="hsv">HSV</a>: hue saturation value
+
 - <a href="#inch" id="i">i</a>: inch, a sixteenth of a zem, 25
   millimeters
+
 - <a href="#internationalorganizationforstandardization" id="iso">ISO</a>:
   [International Organization for
   Standardization](https://en.wikipedia.org/wiki/International_Organization_for_Standardization),
   the body behind ISO 8601 dates such as 1970-01-01 (ISO month date) and
   1970-W01-4 (ISO week date)
+
 - <a href="#jing" id="j">j</a>: jīng (经), a full circle around the
   Earth moving North or South through both Poles, a measure of latitude;
   short for 经圈 (jīngquān), “meridian circle,” to emphasize a full
@@ -4926,140 +5286,193 @@ additional files or configuration. A Quarto output file can have both a
   (北京) and Nánjīng (南京), jīng (经) is related to North (Běi) and
   South (Nán); on a loom, 经 is the warp, the threads that run
   lengthwise
-  - <a href="#decijing" id="dj">dj</a>: decijīng, a tenth of a jīng (经)
+
+  - <a href="#decijing" id="dj">xj</a>: 10<sup>-1</sup> jīng (经)
   - <a href="#millijing" id="mj">mj</a>: millijīng, a thousandth of a
     jīng (经)
-- <a href="#kilo" id="k">k</a>: kilo, a thousand turns
-  - <a href="#kibi" id="kib">㎅</a>: kibi, kibiturn, 1024 turns
-- <a href="#kilometer" id="km">ksim</a>: kilometer, kilo SI meter, 1000
-  meters, 2500 zem, 2.5 kilozem
-- <a href="#kilometersperhour" id="kmph">ksim/h</a>: kilometers per
-  hour, 1 ksim/h = 0.625 mv
-- <a href="#line" id="l">l</a>: line, a ten-thousandth of a turn, a
-  tenth of a mil; as a duration, 1 decimilliday
-- <a href="#meg" id="M">M</a>: meg, megaturn, a million turns
-  - <a href="#mebi" id="mib">㎆</a>: mebi, mebiturn, 1024 kibi, 1048576
-    turns
-- <a href="#decminute" id="m">m</a>: minute, a fifteen-hundredth of a
-  day, a sixtieth of a hour, 60 seconds, 0.<span class="tool"
+
+- <a href="#line" id="l">a</a>: ayut, from ayuta (अयुत), the Sanskrit for
+  10<sup>4</sup>; 10<sup>-4</sup> day (ad), 10 beats; as a general turn,
+  ⱥ, 10<sup>-4</sup> turn, a tenth of a mil; A, the 10<sup>4</sup>
+  prefix, recalls ayuta and arba or arbaʿa, four in Hebrew and Arabic,
+  for the four zeros of 10<sup>4</sup>
+
+- <a href="#lightyear" id="ly">ly</a>: light year, the distance light
+  travels in 365.25 days, 23651826181452 Mz, about 0.23652 No
+
+- <a href="#decminute" id="m">′</a>: minute, a fifteen-hundredth of a
+  day, a sixtieth of an hour, 60 seconds, 0.<span class="tool"
   data-bs-toggle="tooltip" data-bs-title="base9 digit 6">♄</span>
   millidays, 0.96 bem, 57.6 SI seconds; written as one b6 digit followed
-  by one b10 digit
+  by one b10 digit; the prime (′) can be a minute of time or of a
+  coordinate; as a general turn, ′̵, a prime with a stroke, a
+  fifteen-hundredth of a turn, 60 sec
+
   - <a href="#birunianequinoctialminute" id="bem">bem</a>: Birunian
     equinoctial minute, a sixtieth of a heh, a fourteen-hundred-fortieth
     of a day, 0.<span class="tool" data-bs-toggle="tooltip"
     data-bs-title="base9 digit 6">♄</span><span class="tool"
     data-bs-toggle="tooltip" data-bs-title="base24 digit 6">η</span>
     millidays, 25/24 minutes, 60 SI seconds
-- <a href="#squaremeter" id="m2">sim²</a>: square meter, 6.25 square zem
-  - <a href="#squarecentimeter" id="cm2">csim²</a>: square centimeter,
-    6.25 square centizem
-  - <a href="#squaredecimeter" id="dm2">dsim²</a>: square decimeter,
-    6.25 square decizem
-  - <a href="#squarekilometer" id="km2">ksim²</a>: square kilometer,
-    6.25 square kilozem
-  - <a href="#cubiccentimeter" id="cm3">csim³</a>: cubic centimeter, 1
-    SI milliliter, a thousandth of an SI liter, 15.625 drops
+
 - <a href="#pentaday" id="p">⬠</a>: pentaday, a group of five days, half
-  a decaday, a pent of days; symbolized by a pentagon (⬠), which has
-  five sides
-  - <a href="#pentadayofxun" id="pox">⬠ox</a>: pentaday of xún, 0 for
-    Dox 0 to 4 and 1 for Dox 5 to 9
-  - <a href="#pentadayofbimester" id="pob">⬠ob</a>: pentaday of
-    bimester, ⌊dob ÷ 5⌋, 0 to 11
-  - <a href="#pentadayinterquintilerange" id="pir">⬠ir</a>: pentaday
-    interquintile range, Do⬠ 1 to 3, the three days between two lim
+  a dek, a pent of days; symbolized by a pentagon (⬠), which has five
+  sides; ⬠ is ⬠̸, five turns in general, without its stroke
+
+  - <a href="#pentadayofxun" id="pox">PoX</a>: pentaday of dek, 0 for
+    DoX 0 to 4 and 1 for DoX 5 to 9
+  - <a href="#pentadayofbimester" id="pob">PoB</a>: pentaday of
+    bimester, ⌊doB / 5⌋, 0 to 11
+  - <a href="#pentadayinterquintilerange" id="pir">Pir</a>: pentaday
+    interquintile range, DoP 1 to 3, the three days between two lim
   - <a href="#liminalinterconnectingmargin" id="lim">lim</a>: liminal
-    interconnecting margin, the pair of days between two ⬠ir, Do⬠ 4 and
-    the following Do⬠ 0
+    interconnecting margin, the pair of days between two Pir, DoP 4 and
+    the following DoP 0
+
 - <a href="#multiplicativeinversepair" id="mip">mip</a>: multiplicative
   inverse pair, two units whose product is 1, such as b and p, d and q,
-  or v and ʌ
+  or md and Mq, or v and ʌ
+
+- <span id="month">🝱</span>: month, a Gregorian calendar month, 28 to 31
+  days; the alchemical symbol for month (U+1F771), because a month is
+  not a fixed number of days
+
 - <a href="#nationaloceanicandatmosphericadministration"
   id="noaa">NOAA</a>: [National Oceanic and Atmospheric
   Administration](https://www.noaa.gov), source of the General Solar
   Position Calculations document
-- <a href="#octave" id="o">o</a>: octave, a two fold change in frequency
-  - <a href="#decioctave" id="do">do</a>: decioctave, a tenth of a two
-    fold change in frequency
+
 - <a href="#orthodromemeter" id="om" class="mono">ॐ</a>: om, orthodrome
-  meter, decazem, 10 zem, 4 SI meters, about a ten-millionth of an
-  orthodrome
+  meter, Xz, 10 zem, 4 SI meters, about a ten-millionth of an
+  orthodrome; the Devanagari om (U+0950); a ten-millionth of a turn is ꝁ
+
 - <a href="#perbeat" id="per">p</a>: perbeat, the inverse of a beat,
-  1/beat, once per beat, every beat, 100000 quotidie
-  - <a href="#permilliday" id="permil">‰</a>: per milliday, the inverse
-    of a milliday, once per milliday, 1000 quotidie, a hundredth of a
-    perbeat
+  1/beat, once per beat, every beat, 10<sup>5</sup> quotidie (Bq); as a
+  general inverse turn, ꝑ, 10<sup>5</sup> inverse turns; the strokes are
+  left off when beats (b) and perbeats (p) are compared as period and
+  frequency
+
 - <a href="#parallaxmicroturn" id="parmic">parmic</a>: parallax
   microturn, the distance at which 1 astronomical unit spans a
-  microturn, 3.74 gigataur ÷ 𝜏, about 595.239 megataur or 2.51667 light
-  years
-- <a href="#quotidie" id="q">q</a>: quotidie, the inverse of a day, a
-  hundred thousandth of a perbeat; the letter “q” in quotidie can be
-  flipped vertically to produce the letter “d” in day
-  - <a href="#kiloquotidie" id="kq">kq</a>: kiloquotidie, a thousand
-    quotidie, once per milliday, a hundredth of a perbeat
+  microturn, 3.74 No / 𝜏, about 595.239 Ho or 2.51667 light years
+
+- <a href="#quotidie" id="q">q</a>: quotidie (Latin for daily), once per
+  day, the inverse of a day, 10<sup>-5</sup> perbeat; the letter q can
+  be flipped vertically to produce d, the day
+
+  - <a href="#hectoquotidecidie" id="hq">Mq</a>: 1000 quotidie, once per
+    milliday, a hundredth of a perbeat
+
+- <span id="quadricentennial">Q</span>: quadricentennial, 400 years,
+  146097 days, 20871 weeks, after which the Gregorian calendar repeats;
+  uppercase like other groups of days, and unlike q, the quotidie
+
 - <a href="#rose" id="r">r</a>: compass rose, a full **r**otation along
   the horizon, 360 compass degrees
+
   - <a href="#solarazimuthangle" id="saa">saa</a>: solar azimuth angle,
     the direction of the Sun along the horizon measured clockwise from
     North
   - <a href="#millirose" id="mr">mr</a>: compass millirose, a thousandth
     of a **r**otation along the horizon, 0.36 compass degrees
+
 - <a href="#radian" id="rad">rad</a>: radian, 1/𝜏 turns, 360/𝜏 degrees,
   1/𝜋 turns, 180/𝜋 degrees
+
 - <a href="#redgreenblue" id="rgb">RGB</a>: red green blue
+
 - <a href="#second" id="s">s</a>: second, a sixtieth of a minute, 1/90
-  millidays, 10/9 beats, 1 second = 0.96 SI seconds
-  - <a href="#decasecond" id="decasec">Ds</a>: decasecond, ten seconds,
-    1/9 millidays, 9.6 SI seconds
-  - <a href="#decisecond" id="ds">ds</a>: decisecond, a tenth of a
-    second, 1/900 millidays, 1/9 beats, 96 milliseconds
+  millidays, 10/9 beats, 1 second = 0.96 SI seconds; as a general turn,
+  sec, ꟍ, a ninety-thousandth of a turn
+
+  - <a href="#decasecond" id="decasec">Xs</a>: 10 seconds, 1/9
+    millidays, 9.6 SI seconds
+  - <a href="#decisecond" id="ds">xs</a>: 10<sup>-1</sup> second, 1/900
+    millidays, 1/9 beats, 96 SI milliseconds
   - <a href="#secondintervaldifference" id="sid">sid</a>: second
     interval difference, 1 SI second − 1 second, 1/24 second, 1/25 SI
-    second, 40 milliseconds
+    second, 40 SI milliseconds
   - <a href="#sisecond" id="sis">sis</a>: SI second, a sixtieth of a
     bem, 25/24 seconds, 1/86.4 millidays, 1/86400 days
+
 - <a href="#spinorbitinterval" id="soi">soi</a>: spin orbit interval, a
   lunar day, 1.03505 days
+
   - <a href="#soiofyear" id="soy">soy</a>: soi of year
-  - <a href="#soiofbimester" id="sob">sob</a>: soi of bimester
+  - <a href="#soiofbimester" id="sob">soB</a>: soi of bimester
+
 - <a href="#internationalsystemofunits" id="si">SI</a>: [International
   System of
   Units](https://en.wikipedia.org/wiki/International_System_of_Units#:~:text=the%20world%27s%20most%20widely%20used%20system%20of%20measurement)
+
 - <a href="#sigram" id="sig">sig</a>: SI gram, a thousandth of an SI
   kilogram, 15.625 grains, 15.625 cubic centizem of water, 1000 SI
   milligrams
-  - <a href="#similligram" id="msig">msig</a>: SI milligram, a
+
+  - <a href="#similligram" id="simg">simg</a>: SI milligram, a
     thousandth of an SI gram, 1/64 grain
-- <a href="#sikilogram" id="sik">sik</a>: SI kilogram, the base unit of
-  mass in the International System of Units, 15.625 kilograins, 15625
-  cubic centizem of water, 1000 SI grams
+  - <a href="#sikilogram" id="sikg">sikg</a>: SI kilogram, the base unit
+    of mass in the International System of Units, 15.625 Mg, 15625 cubic
+    centizem of water, 1000 SI grams
+
 - <a href="#siliter" id="sil">sil</a>: SI liter, a cubic decimeter,
   15625 drops
-  - <a href="#similliliter" id="msil">msil</a>: SI milliliter, a cubic
+
+  - <a href="#similliliter" id="siml">siml</a>: SI milliliter, a cubic
     centimeter, a thousandth of an SI liter, 15.625 drops
-  - <a href="#simicroliter" id="usil">µsil</a>: SI microliter, a cubic
+  - <a href="#simicroliter" id="siul">siµl</a>: SI microliter, a cubic
     millimeter, a millionth of an SI liter, 0.015625 drops
+
 - <a href="#simeter" id="sim">sim</a>: SI meter, the base unit of length
   in the International System of Units, 2.5 zem, 10 decimeters
+
+  - <a href="#kilometer" id="sikm">sikm</a>: SI kilometer, 1000 SI
+    meters, 2500 zem, 2.5 Mz
+  - <a href="#decimeter" id="sidm">sidm</a>: SI decimeter, a tenth of an
+    SI meter, 25 centizem, a quarter zem, 4 inches
+  - <a href="#centimeter" id="sicm">sicm</a>: SI centimeter, a hundredth
+    of an SI meter, 2.5 centizem, 0.4 inches
+
+- <a href="#kilometersperhour" id="kmph">sikm/h</a>: SI kilometers per
+  hour, 1 sikm/h = 0.625 mv
+
+- <a href="#squaremeter" id="sim2">sim²</a>: square SI meter, 6.25
+  square zem
+
+  - <a href="#squarecentimeter" id="sicm2">sicm²</a>: square SI
+    centimeter, 6.25 square centizem
+  - <a href="#squaredecimeter" id="sidm2">sidm²</a>: square SI
+    decimeter, 6.25 xz²
+  - <a href="#squarekilometer" id="sikm2">sikm²</a>: square SI
+    kilometer, 6.25 Mz²
+  - <a href="#cubiccentimeter" id="sicm3">sicm³</a>: cubic SI
+    centimeter, 1 SI milliliter, a thousandth of an SI liter, 15.625
+    drops
+
 - <a href="#speedoflight" id="sol">sol</a>: speed of light, 647551709.28
   mv, 299792458 sim per sis
+
 - <a href="#speedofsound" id="sos">sos</a>: speed of sound at 15 degrees
   Celsius, 735.048 milliomegar, 326.688 meters per second, 340.3 meters
   per SI second
+
 - <a href="#solardeclinationangle" id="sda">sda</a>: solar declination
   angle, the latitude at which the Sun is directly overhead
+
 - <a href="#solarelevationangle" id="sea">sea</a>: solar elevation
   angle, the angle of the Sun above the horizon, negative when the Sun
   is below the horizon
+
 - <a href="#tau" id="2pi">𝜏</a>: 2𝜋 or approximately 6.2831853
+
   - <a href="#taudividedby2" id="pi">𝜋</a>: pi, 𝜏/2 or approximately
     3.1415927
   - <a href="#taudividedby900" id="sampi">ϡ</a>: sampi, the Greek
     numeral for 900, 𝜏/900 or approximately 0.0069813 radians, 0.4
     degrees
+
 - <a href="#timeofday" id="tod">tod</a>: time of day
+
   - <a href="#beginningofday" id="bod">bod</a>: beginning of day,
     midnight at the start of the day, Tod 0
   - <a href="#endofday" id="eod">eod</a>: end of day, midnight at the
@@ -5077,10 +5490,10 @@ additional files or configuration. A Quarto output file can have both a
   - <a href="#hourlysisecondaggregate" id="hsisa">hsisa</a>: hourly SI
     second aggregate, SI seconds since the top of the hour, dsisa
     <span class="hyphen">−⌊</span> 3600
-  - <a href="#hourofday" id="hod">hod</a>: hour of day in heh, ⌊dsisa ÷
+  - <a href="#hourofday" id="hod">hod</a>: hour of day in heh, ⌊dsisa /
     3600⌋, 0 to 23
   - <a href="#minuteofhour" id="moh">moh</a>: minute of hour in bem,
-    ⌊hsisa ÷ 60⌋, 0 to 59
+    ⌊hsisa / 60⌋, 0 to 59
   - <a href="#sisecondofminute" id="sisom">sisom</a>: SI second of
     minute, ⌊hsisa <span class="hyphen">−⌊</span> 60⌋, 0 to 59
   - <a href="#millidayofday" id="mod">mod</a>: milliday of day, ⌊tod ×
@@ -5106,46 +5519,133 @@ additional files or configuration. A Quarto output file can have both a
     from sunset to sunrise, 1 − law
   - <a href="#nightarchalf" id="nah">nah</a>: night arc half, naw/2, the
     time from sunset to solar midnight or from solar midnight to sunrise
-- <a href="#ter" id="T">T</a>: ter, teraturn, a trillion turns
+
+- <span id="tricennium">ﾵ</span>: tricennium, a 30-year lunar cycle,
+  10631 days; the halfwidth Hangul letter sios (ㅅ, U+FFB5), which
+  starts 삽 (sap) and 삼십 (samsip), Korean readings of 卅 (thirty), and
+  looks like Λ, the Greek numeral 30
+
 - <a href="#turn" id="t">t</a>: turn, 360 degrees, 𝜏 or 2𝜋 radians; as a
   dimension, shared by quantities measured in turns, such as days (d)
-  and omegar (v)
+  and omegar (v); the stroke through the symbols of turn multiples and
+  submultiples, like the crossbar of t, marks a general turn rather than
+  a more specific unit such as a day; multiples are uppercase and
+  submultiples lowercase, with or without the stroke; the stroke may be
+  dropped when the bare letter is the same unit applied to days (ƀ can
+  be written b, and ӿ x, because the beat and the 10<sup>-1</sup> day
+  are the ƀ and ӿ of a day) or is not a Dec unit, but not when the bare
+  letter is an unrelated Dec unit (ᵽ is never written p, the perbeat),
+  and prefixes, as in hd or Mz, have no stroke; one letter serves each
+  power of ten, uppercase for the multiple and lowercase for the
+  submultiple: X x (10<sup>±1</sup>) C c (10<sup>±2</sup>) M m
+  (10<sup>±3</sup>), from Roman numerals; A a (10<sup>±4</sup>, ayuta);
+  B b (10<sup>±5</sup>, beat); H h (10<sup>±6</sup>, Huh, hexa,
+  hectomyriad); K k (10<sup>±7</sup>, koṭi, kilomyriad); Z z
+  (10<sup>±8</sup>, zem); N n (10<sup>±9</sup>, nine, nano)
+
   - <a href="#inverseturn" id="f" class="big">ꊰ</a>: inverse turn, 1/t,
     also written f; ꊰ is a Yi syllable; the dimension shared by
     quotidie, perbeat, and upsilonr
-  - <a href="#centiturn" id="ct" class="mono">¢</a>: cent, centiturn, a
+  - <span id="quet" class="mono">Ꝗ</span>: quet, quettaturn,
+    10<sup>30</sup> turns
+  - <span id="rot" class="mono">Ɍ</span>: rot, ronnaturn,
+    10<sup>27</sup> turns
+  - <span id="yotta" class="mono">Ɏ</span>: yotta, yottaturn,
+    10<sup>24</sup> turns
+  - <span id="zet" class="mono">Z̸</span>: zet, 10<sup>21</sup> turns
+  - <span id="exa" class="mono">Ɇ</span>: exa, exaturn, 10<sup>18</sup>
+    turns
+  - <span id="pet" class="mono">Ᵽ</span>: pet, petaturn, 10<sup>15</sup>
+    turns
+  - <a href="#ter" id="T" class="mono">Ŧ</a>: ter, 10<sup>12</sup>
+    turns, a trillion turns
+  - <a href="#gig" id="G" class="mono">Ꞥ</a>: 10<sup>9</sup> turns; N
+    for nine zeros
+    - <a href="#gibi" id="gib">㎇̵</a>: gibi, gibiturn, 1024 mebi,
+      1073741824 turns
+  - <a href="#octad" id="O" class="mono">Ƶ</a>: 10<sup>8</sup> turns, a
+    myriad myriad; Z for the zem, 10<sup>-8</sup> taur
+  - <a href="#crore" id="C" class="mono">Ꝁ</a>: 10<sup>7</sup> turns; K
+    for koṭi (कोटि), the Sanskrit crore, and for kilomyriad,
+    10<sup>3</sup> × 10<sup>4</sup>
+  - <a href="#meg" id="M" class="mono">Ħ</a>: 10<sup>6</sup> turns; H
+    for Huh (Ḥeḥ), the Egyptian god whose kneeling figure was the
+    hieroglyph for a million, for hexa (six zeros), and for hectomyriad,
+    10<sup>2</sup> × 10<sup>4</sup>
+    - <a href="#mebi" id="mib">㎆̵</a>: mebi, mebiturn, 1024 kibi,
+      1048576 turns
+  - <a href="#lakh" id="L" class="mono">Ƀ</a>: 10<sup>5</sup> turns, the
+    inverse of ƀ; B for the beat
+  - <a href="#myriad" id="myr" class="mono">Ⱥ</a>: 10<sup>4</sup> turns,
+    the inverse of ⱥ; A for ayuta (अयुत), the Sanskrit myriad
+  - <a href="#kilo" id="k" class="mono">M̸</a>: 10<sup>3</sup> turns; M
+    for the Roman numeral M (mille); a M̸ of days is M
+    - <a href="#kibi" id="kib">㎅̵</a>: kibi, kibiturn, 1024 turns
+  - <a href="#hectoturn" id="hect" class="mono">Ȼ</a>: 10<sup>2</sup>
+    turns; C for the Roman numeral C (centum); a Ȼ of days is a hect,
+    [C](#baekil)
+  - <a href="#decaturn" id="dek" class="mono">Ӿ</a>: 10 turns; X with a
+    stroke, for the Roman numeral X; a Ӿ of days is a dek, [X](#x)
+  - <a href="#pent" id="pt" class="mono">⬠̸</a>: pent, pentaturn, five
+    turns; a pentagon (⬠) with a combining long solidus overlay
+    (U+0338); a pent of days is a pentaday, [⬠](#p)
+  - <a href="#deciturn" id="dt" class="mono">ӿ</a>: 10<sup>-1</sup>
+    turn, 36 degrees, 𝜏/10 or 𝜋/5 radians; the Cyrillic x with a stroke
+    (U+04FF)
+  - <a href="#centiturn" id="ct" class="mono">ȼ</a>: cent, centiturn, a
     hundredth of a turn, 3.6 degrees, 𝜏/100 or 𝜋/50 radians
-  - <a href="#deciturn" id="dt" class="mono">ð</a>: dime, deciturn, a
-    tenth of a turn, 36 degrees, 𝜏/10 or 𝜋/5 radians
   - <a href="#milliturn" id="mt" class="mono">₥</a>: mil, milliturn, a
     thousandth of a turn, 0.36 degrees, 𝜏/1000 or 𝜋/500 radians
-  - <a href="#microturn" id="mic" class="mono">µ</a>: mic, microturn, a
-    millionth of a turn
-  - <a href="#nanoturn" id="n" class="mono">n</a>: nan, nanoturn, a
-    billionth of a turn
+  - <a href="#microturn" id="mic" class="mono">ħ</a>: 10<sup>-6</sup>
+    turn; h for Huh
+  - <a href="#nanoturn" id="n" class="mono">ꞥ</a>: nan, 10<sup>-9</sup>
+    turn; n for nine and nano
+  - <span id="pic" class="mono">ᵽ</span>: pic, picoturn,
+    10<sup>-12</sup> turns
+  - <span id="femt" class="mono">ꞙ</span>: femt, femtoturn,
+    10<sup>-15</sup> turns
+  - <span id="att" class="mono">a̸</span>: att, 10<sup>-18</sup> turns
+  - <span id="zept" class="mono">z̸</span>: zept, zeptoturn,
+    10<sup>-21</sup> turns
+  - <span id="yoct" class="mono">ɏ</span>: yoct, yoctoturn,
+    10<sup>-24</sup> turns
+  - <span id="ront" class="mono">ɍ</span>: ront, rontoturn,
+    10<sup>-27</sup> turns
+  - <span id="quect" class="mono">ꝗ</span>: quect, quectoturn,
+    10<sup>-30</sup> turns
+
 - <a href="#timezoneoffset" id="tzo">tzo</a>: time zone offset
-- <a href="#ounce" id="u">u</a>: ounce (uncia in Latin), 500 grains, 32
-  SI grams, 500 drops, 32 SI milliliters
+
+- <a href="#ounce" id="u">u</a>: ounce (uncia in Latin), half an egg, 2
+  tablespoons, a sixteenth of a pound or pint, 500 grains or drops, 32
+  SI grams or milliliters
+
 - <a href="#universaltimeoffset" id="uto">uto</a>: universal time
-  offset, the offset in decidays that turns a Zone 0 tod into Universal
-  Time; a tzo is an integer uto
+  offset, the offset in xd that turns a Zone 0 tod into Universal Time;
+  a tzo is an integer uto
+
   - <a href="#solartimeoffset" id="sto">sto</a>: solar time offset, any
     offset added to a Zone 0 tod, can be combined with a tod to make a
     tod−sto Dec time; represents a single longitude, whereas a tzo is
     one of the ten single-digit offsets of the Dec time zones
+
 - <a href="#coordinateduniversaltime" id="utc">UTC</a>: [Coordinated
   Universal
   Time](https://en.wikipedia.org/wiki/Coordinated_Universal_Time#:~:text=the%20primary%20time%20standard%20globally%20used%20to%20regulate%20clocks%20and%20time)
+
 - <a href="#unitedstates" id="us">US</a>: [United
   States](https://en.wikipedia.org/wiki/Imperial_and_US_customary_measurement_systems)
+
 - <a href="#universaltime" id="ut">UT</a>: [Universal
   Time](https://en.wikipedia.org/wiki/Universal_Time#:~:text=a%20time%20standard%20based%20on%20Earth%27s%20rotation),
   a time standard based on the rotation of the Earth
+
 - <a href="#omegar" id="v">v</a>: omegar, ωr, 1000 mph, 1000 miles per
   hour, 1.6 megameters per hour, 0.<span class="tool"
   data-bs-toggle="tooltip" data-bs-title="base9 digit 4">♂</span>
   kilometers per second, roughly 1.36 times the speed of sound
-  - <a href="#kiloomegar" id="kv">kv</a>: kiloomegar, kωr,
+
+  - <a href="#kiloomegar" id="kv">Mv</a>: 10<sup>3</sup> omegar, *M*ωr,
     1.<span class="tool" data-bs-toggle="tooltip"
     data-bs-title="base9 digit 6">♄</span> gigameters per hour,
     0.4<span class="tool" data-bs-toggle="tooltip"
@@ -5156,16 +5656,21 @@ additional files or configuration. A Quarto output file can have both a
     data-bs-toggle="tooltip" data-bs-title="base9 digit 4">♂</span>
     meters per second, 1 zem per beat, approximately 0.136% of the speed
     of sound
+
 - <a href="#upsilonr" id="ur">ʌ</a>: upsilonr, the inverse of an omegar,
-  1/v, d/c, b/kz, a unit of slowness; **upsi**lonr is symbolized by an
+  1/v, d/o, b/Mz, a unit of slowness; **upsi**lonr is symbolized by an
   **upsi**de-down v (ʌ); the letter ʊ is called [Latin
   upsilon](https://en.wikipedia.org/wiki/Latin_upsilon#:~:text=called%20Latin%20upsilon%20or%20sometimes%20inverted%20omega)
   or [**upsi**de-down
   omega](https://en.wiktionary.org/wiki/%E2%84%A7#:~:text=An-,upside%2Ddown%20omega,-or%20ohm%20sign);
-  using the International Phonetic Alphabet, the English pronounciation
+  using the International Phonetic Alphabet, the English pronunciation
   of
   “[up](https://en.wiktionary.org/wiki/up#Pronunciation:~:29%3A%20/-,%CA%8Cp,-/%2C%20%5B%CA%8Cp%CC%9A%5D&text=%29%3A%20/-,%CA%8Cp,-/%2C%20%5B%CA%8C%CA%94p)”
   can be written as ʌp
+
+- <span id="week">W</span>: week, 7 days; uppercase like other groups of
+  days
+
 - <a href="#wei" id="w">w</a>: wěi (纬), parallel, a full circle around
   the Earth moving East or West at the same latitude, a measure of
   longitude; short for 纬圈 (wěiquān), “latitude circle”; can be thought
@@ -5174,25 +5679,42 @@ additional files or configuration. A Quarto output file can have both a
   **E**ast across a map, starts the word “width,” as in the width of a
   map, and is one of the widest letters in proportional fonts; on a
   loom, 纬 is the weft, the threads that run crosswise
-  - <a href="#deciwei" id="dw">dw</a>: deciwěi, a tenth of a wěi (纬), a
-    tenth of a parallel
+
+  - <a href="#deciwei" id="dw">xw</a>: 10<sup>-1</sup> wěi (纬), a tenth
+    of a parallel
   - <a href="#milliwei" id="mw">mw</a>: milliwěi, a thousandth of a wěi
     (纬), a thousandth of a parallel
-  - <a href="#microwei" id="uw">µw</a>: microwěi, a millionth of a wěi
-    (纬), a millionth of a parallel
-- <a href="#xun" id="x">x</a>: xún (旬), decaday, a group of ten days, 2
-  pentadays, represented by x like the Roman numeral X
-  - <a href="#positiveintegerxun" id="pix">pix</a>: positive integer
-    xún, ⌊pid ÷ 10⌋, 0 to 36
-  - <a href="#negativeintegerxun" id="nix">nix</a>: negative integer
-    xún, ⌊nid ÷ 10⌋, -37 to -1
-  - <a href="#mixedintegerxun" id="mix">mix</a>: mixed integer xún, the
-    first two digits of an niﾲ mid: a negative niﾲ digit under a
-    vinculum followed by the xún elapsed in that hectoday, which
-    together equal an nix, e.g. 2̄3 = -20 + 3 = -17
-  - <a href="#xuninterdecilerange" id="xir">xir</a>: xún interdecile
-    range, Dox 1 to 8, the days between Dox 0 and 9
+  - <a href="#microwei" id="uw">hw</a>: 10<sup>-6</sup> wěi (纬), a
+    millionth of a parallel
+
+- <a href="#octave" id="chroma">ꭓ</a>: octave, a twofold change in
+  frequency; going up one octave multiplies the frequency by 2, going
+  down one octave multiplies the frequency by 0.5, and ꭓ (Latin chi,
+  U+AB53) looks like the multiplication sign and like chi (χ), the first
+  letter in chroma
+
+  - <a href="#decioctave" id="do">xꭓ</a>: 10<sup>-1</sup> octave
+
+- <a href="#xun" id="x">X</a>: dek, a group of ten days, 2 pentadays; X
+  is Ӿ, ten turns in general, without its stroke, and is reminiscent of
+  xún (旬), the Chinese ten-day week, and the Roman numeral X
+
+  - <a href="#positiveintegerxun" id="pix">piX</a>: positive integer
+    dek, ⌊pid / 10⌋, 0 to 36
+  - <a href="#negativeintegerxun" id="nix">niX</a>: negative integer
+    dek, ⌊nid / 10⌋, -37 to -1
+  - <a href="#mixedintegerxun" id="mix">miX</a>: mixed integer dek, the
+    first two digits of an niC mid: a negative niC digit under a
+    vinculum followed by the dek elapsed in that hect, which together
+    equal an niX, e.g. 2̄3 = -20 + 3 = -17
+  - <a href="#xuninterdecilerange" id="xir">Xir</a>: dek interdecile
+    range, DoX 1 to 8, the days between DoX 0 and 9
+
 - <a href="#year" id="y">y</a>: year
+
+  - <span id="decamillennium">Ay</span>: 10<sup>4</sup> years; the
+    digits of a year number count 10<sup>4</sup> years (Ay), millennia
+    (My), centuries (Cy), decades (Xy), and years (y): AMCXy
   - <a href="#milliyear" id="my">my</a>: milliyear, a thousandth of a
     year
   - <a href="#yearofera" id="yoe">yoe</a>: year of era, integer years
@@ -5202,8 +5724,8 @@ additional files or configuration. A Quarto output file can have both a
     fraction of the current year
   - <a href="#timeofyear" id="toy">toy</a>: time of year, the fraction
     of the year that has elapsed, eya <span class="hyphen">−⌊</span> 1,
-    ada ÷ syl
-  - <a href="#yearmonthday" id="ymd">ymd</a>: year month day, a
+    ada / syl
+  - <a href="#yearmonthday" id="ymd">y🝱d</a>: year month day, a
     Gregorian calendar date triplet
   - <a href="#solaryearlength" id="syl">syl</a>: solar year length, 365
     or 366 days, pid − nid
@@ -5211,45 +5733,51 @@ additional files or configuration. A Quarto output file can have both a
     or 355 days
   - <a href="#commonerayear" id="cey">cey</a>: common era year, an ISO
     8601 (Gregorian calendar) year number
-  - <a href="#quadricentennialofera" id="qoe">qoe</a>: quadricentennial
+  - <a href="#quadricentennialofera" id="qoe">Qoe</a>: quadricentennial
     of era, quadricentennials since the Dec epoch
-  - <a href="#yearofquadricentennial" id="yoq">yoq</a>: year of
+  - <a href="#yearofquadricentennial" id="yoq">yoQ</a>: year of
     quadricentennial, years since the start of the current
     quadricentennial, 0 to 399
-  - <a href="#yearoftricennium" id="yot">yot</a>: year of tricennium,
+  - <a href="#yearoftricennium" id="yot">yoﾵ</a>: year of tricennium,
     lunar years since the start of the current 30-year lunar cycle, 0 to
     29
-  - <a href="#monthofyear" id="moy">moy</a>: month of year, zero-based,
-    Moy 0 is March
-  - <a href="#weekofyear" id="woy">woy</a>: week of year, (boydow + bow)
-    ÷ 7, 0 to 53, where boydow (beginning of year day of week) is the
-    dow of Day 0
-  - <a href="#weekofmonth" id="wom">wom</a>: week of month
+  - <a href="#monthofyear" id="moy">🝱oy</a>: month of year, zero-based,
+    🝱oy 0 is March
+  - <a href="#weekofyear" id="woy">Woy</a>: week of year, (boydoW + boW)
+    / 7, 0 to 53, where boydoW (beginning of year day of week) is the
+    doW of Day 0
+  - <a href="#weekofmonth" id="wom">Wo🝱</a>: week of month
+
 - <a href="#zoneequatorialmeter" id="z">z</a>: zem, zone equatorial
-  meter, 4 decimeters, 16 inches
-  - <a href="#squarekilozem" id="kz2">kz²</a>: square kilozem, a million
-    square zem, megahexamilliare, Mx, hexakilare, 16 hectares, 1600
-    ares, 40 acres, 0.16 square kilometers, 0.0625 square miles
-  - <a href="#baizem" id="bzem" class="mono"><span
-    class="lower">ﾲ</span>z</a>: bǎizem, a hundred zem, 1 microtaur, 40
+  meter, 4 decimeters, 16 inches, 10<sup>-8</sup> taur, so z is also the
+  10<sup>-8</sup> prefix (zo = z); as a general turn, ƶ, 10<sup>-8</sup>
+  turn
+
+  - <a href="#squarekilozem" id="kz2">Mz²</a>: square Mz, a million
+    square zem, 16 hectares, 1600 ares, 40 acres, 0.16 square
+    kilometers, 0.0625 square miles
+  - <a href="#baizem" id="bzem" class="mono">Cz</a>: 100 zem, 1 ho, 40
     meters
-  - <a href="#kilozem" id="kz">kz</a>: kilozem, 1000 zem, 400 meters, a
-    quarter mile
-  - <a href="#squarezem" id="z2">z²</a>: square zem, hexamilliare, 16
-    square decimeters, 1.<span class="tool" data-bs-toggle="tooltip"
+  - <a href="#kilozem" id="kz">Mz</a>: 1000 zem, 400 meters, a quarter
+    mile
+  - <a href="#squarezem" id="z2">z²</a>: square zem, 16 square
+    decimeters, 1.<span class="tool" data-bs-toggle="tooltip"
     data-bs-title="base9 digit 7">♅</span> square feet, 256 square
     inches
   - <a href="#squarecentizem" id="cz2">cz²</a>: square centizem, a
     ten-thousandth of a square zem, 16 square millimeters
-  - <a href="#squaredecazem" id="Dz2">Dz²</a>: square decazem, 1
-    hexadeciare, 16 square meters, 19.75 square yards, 100 square zem
-  - <a href="#cubiczem" id="z3">z³</a>: cubic zem, 1 keg, 64 SI liters,
-    1000 wine glasses, a million drops, half a barrel
-  - <a href="#cubicdecizem" id="dz3">dz³</a>: cubic decizem, 1000 drops,
-    64 SI milliliters, 2 ounces, 1 wine glass
+  - <a href="#squaredecazem" id="Dz2">Xz²</a>: square Xz, 16 square
+    meters, 19.75 square yards, 100 square zem
+  - <a href="#cubiczem" id="z3">z³</a>: cubic zem, 1 keg, the weight or
+    volume of a cubic zem of water, 64 SI kilograms or liters, 1000
+    eggs, a million grains or drops, half a barrel
+    - <span id="ton">ton</span>: ton, 16 kegs, 1000 quarts, 16 Hg, 1024
+      SI kilograms or liters
+  - <a href="#cubicdecizem" id="dz3">xz³</a>: cubic xz, 1000 drops, 64
+    SI milliliters, 2 ounces, 1 egg
   - <a href="#cubiccentizem" id="cz3">cz³</a>: cubic centizem, 1 drop,
     64 SI microliters
-  - <a href="#decizem" id="dz">dz</a>: decizem, a tenth of a zem, 4
+  - <a href="#decizem" id="dz">xz</a>: 10<sup>-1</sup> zem, 4
     centimeters
   - <a href="#centizem" id="cz">cz</a>: centizem, a hundredth of a zem,
     4 millimeters
@@ -6673,20 +7201,41 @@ hmsSidHsl = hmsB9b24[2] && textcolor(hmsB9b24[2], ({background: piecewiseColor(h
 // 1/24 seconds: 86400 per hour, 1440 per minute, 24 per second.
 oghamDigits = [" ", ..."ᚁᚂᚃᚄᚅᚆᚇᚈᚉᚊᚋᚌᚍᚎᚏᚐᚑᚒᚓᚔᚕᚖᚗᚘ"]
 rodDigits = ["𝍠", "𝍮", "𝍯", "𝍰", "𝍱", "𝍭"]
-oghamFonts = "'Noto Sans Ogham', 'Segoe UI Historic', 'Apple Symbols', Geneva, sans-serif"
+// The triplet below the counting rod table is the current tod in the Dec
+// time zone selected beneath it (hmsTzo, in dd; 1 dd = 9000 s). It ticks
+// once per Dec second (960 ms), which divides a day evenly, so each tick
+// lands on a whole second and the triplet needs no sid digit.
+hmsNow = Generators.observe(notify => {
+  let timer;
+  const step = () => {
+    notify(Date.now());
+    timer = setTimeout(step, 960 - Date.now() % 960);
+  };
+  step();
+  return () => clearTimeout(timer);
+})
+hmsZoneSec = (Math.floor((hmsNow % 864e5 + 864e5) % 864e5 / 960) + hmsTzo * 9000) % 90000
+hmsParts = ({
+  hour: Math.floor(hmsZoneSec / 3600),
+  minute: Math.floor(hmsZoneSec % 3600 / 60),
+  second: hmsZoneSec % 60,
+})
+// The site's .mono stack (asset/style.css).
+hmsMonoFonts = "Baekil, FreeMonoSym, Menlo, Monaco, Consolas, monospace"
+hmsSpan = (text, frac) => textcolor(text, ({background: piecewiseColor(frac), fontFamily: hmsMonoFonts}))
 decHmsHsl = () => {
-  const hour = Math.floor(hmsTick / 86400)
-  const minute = Math.floor(hmsTick % 86400 / 1440)
-  const second = Math.floor(hmsTick % 1440 / 24)
-  const sid = hmsTick % 24
-  const span = (text, frac, fontFamily = monofonts) => textcolor(text, ({background: piecewiseColor(frac), fontFamily}))
+  const {hour, minute, second} = hmsParts
   return htl.html`<span class="nowrap">${[
-    span(oghamDigits[hour], hour / 25, oghamFonts),
-    span(rodDigits[Math.floor(minute / 10)] + minute % 10, minute / 60),
-    span(rodDigits[Math.floor(second / 10)] + second % 10, second / 60),
-    sid ? span(sid2b24(sid), sid / 24) : ""
+    hmsSpan(htl.html`<span class="ogham">${oghamDigits[hour]}</span>`, hour / 25),
+    hmsSpan(htl.html`<span class="countingrod">${rodDigits[Math.floor(minute / 10)]}</span>${minute % 10}`, minute / 60),
+    hmsSpan(htl.html`<span class="countingrod">${rodDigits[Math.floor(second / 10)]}</span>${second % 10}`, second / 60),
   ]}</span>`
 }
+// The same triplet as b10 numbers of h, m, and s, each zero padded to two
+// digits (the Dec form pads itself: a rod and a digit per part).
+hmsHourHsl = () => hmsSpan(String(hmsParts.hour).padStart(2, "0"), hmsParts.hour / 25)
+hmsMinuteHsl = () => hmsSpan(String(hmsParts.minute).padStart(2, "0"), hmsParts.minute / 60)
+hmsSecondHsl = () => hmsSpan(String(hmsParts.second).padStart(2, "0"), hmsParts.second / 60)
 leapTod = (zeroTime + leapCount / 86400) % 1
 leapDecidayTod = (leapTod * 10).toFixed(4)
 leapTodHsl = () => textcolor(leapDecidayTod, piecewiseColor(leapTod))
@@ -7085,53 +7634,19 @@ function interval(range = [], options = {}) {
     collide = true,
     format = ([start, end]) => `${start}=${end}\u2212${Math.abs(start-end)}`,
     color,
-    width = 360,
+
     theme,
-    __ns__ = randomScope(),
+
   } = options;
-  const css = `
-#${__ns__} {
-  font: 13px/1.2 var(--sans-serif);
-  display: flex;
-  align-items: baseline;
-  flex-wrap: wrap;
-  max-width: 100%;
-  width: auto;
-}
-@media only screen and (min-width: 30em) {
-  #${__ns__} {
-    flex-wrap: nowrap;
-    width: ${cssLength(width)};
-  }
-}
-#${__ns__} .label {
-  width: 120px;
-  padding: 5px 0 4px 0;
-  margin-right: 6.5px;
-  flex-shrink: 0;
-}
-#${__ns__} .form {
-  display: flex;
-  width: 100%;
-}
-#${__ns__} .range {
-  flex-shrink: 1;
-  width: 100%;
-}
-#${__ns__} .range-slider {
-  width: 100%;
-}
-  `;
+  // Same markup as an Inputs.range form (label, then an input div with
+  // the value box and the track), so the class: slider rules size and
+  // line it up with the range inputs: the output takes the number box's
+  // place and the two-thumb slider takes the range track's.
   const $range = rangeInput({min, max, value: [value[0], value[1]], step, collide, color, width: "100%", theme});
-  const $output = htl.html`<output>`;
-  const $view = htl.html`<div id=${__ns__}>
-${label == null ? '' : htl.html`<div class="label">${label}`}
-<div class=form>
-  <div class=range>
-    ${$range}<div class=range-output>${$output}</div>
-  </div>
-</div>
-${htl.html`<style>${css}`}
+  const $output = htl.html`<output class="interval-output">`;
+  const $view = htl.html`<form class="oi-3a86ea interval-form" onsubmit=${e => e.preventDefault()}>
+${label == null ? '' : htl.html`<label>${label}`}
+<div class="oi-3a86ea-input">${$output}${$range}</div>
   `;
   const update = () => {
     const content = format([$range.value[0], $range.value[1]]);
@@ -8617,6 +9132,24 @@ div.cell-output:has(#daylightapp) {
 .togs input[type=checkbox] {
   margin-top: 8px;
 }
+/* Observable Inputs give forms a 13px top and bottom margin on phones
+   (< 480px); drop it around the stacked bar charts' toggles and the map
+   toggles so the controls sit close to what they control. */
+.togs form.oi-3a86ea, div#toggles form.oi-3a86ea {
+  margin: 0;
+}
+/* Observable Inputs give forms a 13px top and bottom margin on phones
+   (< 480px); drop it around the stacked bar charts' toggles and the map
+   toggles so the controls sit close to what they control. */
+.togs form.oi-3a86ea, div#toggles form.oi-3a86ea {
+  margin: 0;
+}
+/* Observable Inputs give forms a 13px top and bottom margin on phones
+   (< 480px); drop it around the stacked bar charts' toggles and the map
+   toggles so the controls sit close to what they control. */
+.togs form.oi-3a86ea, div#toggles form.oi-3a86ea {
+  margin: 0;
+}
 div:has(form#formEl) {
   overflow: visible;
   position: relative;
@@ -8693,9 +9226,7 @@ div#projselect > div, div#sizeinput > div, div#speedinput > div,  div#yawinput >
 }
 @media (max-width: 991.98px) {
   .marginInputs form > label {
-    width: 110px;
-    flex-shrink: 0;
-    white-space: nowrap;
+    width: 100px;
   }
 }
 button#rstbtn:hover {
@@ -8799,32 +9330,52 @@ div.equationgroup {
   margin-bottom: -8px;
   overflow: visible;
 }
-/* Range inputs (class: slider): same layout as the sliders on /dec —
-   a fixed 100px label column, a number box, and a track that fills the
-   rest of a form capped at 500px, all on one row at every width. The
-   label never shrinks or wraps, so "Day of year" stays on one line and
-   lines up with the rows next to it on phones. */
+/* Range inputs (class: slider): the same rules as on /dec — a 100px
+   label column, a 110px number box, and a track that fills the rest of
+   a form capped at 500px, all on one row. */
 div.slider {
   max-width: 100%;
   overflow-x: visible;
 }
-div.slider form.oi-3a86ea {
+div.slider form {
   width: 100%;
   max-width: 500px;
-  flex-wrap: nowrap;
   overflow-x: visible;
 }
-div.slider form.oi-3a86ea > label {
-  width: 110px;
-  flex-shrink: 0;
-  white-space: nowrap;
+div.slider label {
+  width: 100px;
 }
 div.slider input[type="number"] {
   width: 110px;
   margin-left: 2px;
 }
-div.slider input[type="range"] {
-  width: 100%;
+form.oi-3a86ea {
+  flex-wrap: nowrap;
+}
+/* The dst interval input (dstinput) is laid out like a range input:
+   its span output takes the place and size of the number box, so it ends
+   where the box above it ends, and its two-thumb track lines up with the
+   track above it. */
+div.slider output.interval-output {
+  width: 110px;
+  margin-left: 2px;
+  flex-shrink: 1.5;
+  /* As much horizontal padding and border as the number box (2 + 2 on
+     each side), so both shrink by the same amount on phones; all of it
+     on the left, so the text ends flush with the box above. */
+  padding: 1px 0 1px 8px;
+  border: 0;
+  /* Right-anchored: when phones shrink the box below the text, the text
+     spills left into the short "Span" label column, not onto the track. */
+  display: flex;
+  justify-content: flex-end;
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+div.slider .interval-form .range-slider {
+  min-width: 0;
+  flex-shrink: 1;
+  margin: 0 0 0 6.5px;
 }
 /* Shape and Ticks radio inputs (class: radio) share one row, each
    label sized to its text; the row wraps only if it can't fit. */
