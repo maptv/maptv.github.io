@@ -82,7 +82,7 @@ The Equator is the midpoint of the [tropics](https://en.wikipedia.org/wiki/Tropi
 
 Enable the [“Grid” toggle input](#toggles) above [Table 1](#tbl-map) to see Latitudes [-2](https://en.wikipedia.org/wiki/72nd_parallel_south#:~:text=a%20circle%20of%20latitude%20that%20is%2072%20degrees%20south%20of%20the%20Earth's%20equatorial%20plane%20in%20the%20Antarctic) (-200 [mj](#mj)), [-1](https://en.wikipedia.org/wiki/36th_parallel_south#:~:text=a%20circle%20of%20latitude%20that%20is%2036%20degrees%20south%20of%20the%20Earth's%20equatorial%20plane) (-100 [mj](#mj)), [0](https://en.wikipedia.org/wiki/Equator#:~:text=the%20circle%20of%20latitude%20that%20divides%20Earth%20into%20the%20Northern%20and%20Southern%20hemispheres) (0 [mj](#mj)), [1](https://en.wikipedia.org/wiki/36th_parallel_north#:~:text=a%20circle%20of%20latitude%20that%20is%2036%20degrees%20north%20of%20the%20Earth's%20equatorial%20plane) (100 [mj](#mj)), and [2](https://en.wikipedia.org/wiki/72nd_parallel_north#:~:text=a%20circle%20of%20latitude%20that%20is%2072%20degrees%20north%20of%20the%20Earth's%20equatorial%20plane%2C%20in%20the%20Arctic) (200 [mj](#mj)) on the [map](#fig-distmap) above along with the ten major lines of longitude that divide the Earth🌎into the ten [Đ](#dec) time zones. In [Đ](#dec), [Longitude 0](https://en.wikipedia.org/wiki/18th_meridian_west#:~:text=a%20line%20of%20longitude%20that%20extends%20from%20the%20North%20Pole%20across%20the%20Arctic%20Ocean%2C%20Greenland%2C%20Iceland%2C%20the%20Atlantic%20Ocean%2C%20the%20Canary%20Islands%2C%20the%20Southern%20Ocean%2C%20and%20Antarctica%20to%20the%20South%20Pole) (0 [mw](#mw)) serves as the [Prime Meridian](https://en.wikipedia.org/wiki/Prime_meridian#:~:text=an%20arbitrarily%2Dchosen%20meridian%20%28a%20line%20of%20longitude%29%20in%20a%20geographic%20coordinate%20system%20at%20which%20longitude%20is%20defined%20to%20be%200%C2%B0), [International Date Line](https://en.wikipedia.org/wiki/International_Date_Line#:~:text=the%20line%20between%20the%20South%20and%20North%20Poles%20that%20is%20the%20boundary%20between%20one%20calendar%20day%20and%20the%20next), the start of Zone 0, and the end of Zone 9.
 
-Like the ten major lines of longitude that separate them, the ten [Đ](#dec) time zones are numbered 0 to 9. The [integer](https://en.wikipedia.org/wiki/Integer#:~:text=the%20number%20zero%20(0)%2C%20a%20positive%20natural%20number%20%281%2C%202%2C%203%2C%20...%29%2C%20or%20the%20negation%20of%20a%20positive%20natural%20number%20%28%E2%88%921%2C%20%E2%88%922%2C%20%E2%88%923%2C%20...%29) assigned to each time zone is its “time zone offset” ([tzo](#tzo)). [Đ](#dec) measures [tzo](#tzo) in single-digit, non-negative xiǎodays ([xd](#xd)). The prefix [xiǎo](https://en.wiktionary.org/wiki/%E5%B0%8F#Definitions:~:text=%E5%B0%8F-,small%2C%20tiny%2C%20little,-antonym%C2%A0%E2%96%B2) means a tenth (10⁻¹). To find its corresponding [tzo](#tzo), we [floor](https://en.wikipedia.org/wiki/Floor_and_ceiling_functions#:~:text=the%20greatest%20integer%20less%20than%20or%20equal%20to%20x) the xiǎowěi ([xw](#xw)) longitude of a location: ⌊⌋ = .
+Like the ten major lines of longitude that separate them, the ten [Đ](#dec) time zones are numbered 0 to 9. The [integer](https://en.wikipedia.org/wiki/Integer#:~:text=the%20number%20zero%20(0)%2C%20a%20positive%20natural%20number%20%281%2C%202%2C%203%2C%20...%29%2C%20or%20the%20negation%20of%20a%20positive%20natural%20number%20%28%E2%88%921%2C%20%E2%88%922%2C%20%E2%88%923%2C%20...%29) assigned to each time zone is its “time zone offset” ([tzo](#tzo)). [Đ](#dec) measures [tzo](#tzo) in single-digit, non-negative xiǎoidays ([xd](#xd)). The prefix [xiǎoi](https://en.wiktionary.org/wiki/%E5%B0%8F#Definitions:~:text=%E5%B0%8F-,small%2C%20tiny%2C%20little,-antonym%C2%A0%E2%96%B2) means a tenth (10⁻¹). To find its corresponding [tzo](#tzo), we [floor](https://en.wikipedia.org/wiki/Floor_and_ceiling_functions#:~:text=the%20greatest%20integer%20less%20than%20or%20equal%20to%20x) the xiǎoiwěi ([xw](#xw)) longitude of a location: ⌊⌋ = .
 
 Each [Đ](#dec) time zone is 0.1 [w](#w) wide and 0.5 [j](#j) long. While 1 [j](#j) is always about one (~1) [o](#o) long, the length of a [w](#w) [varies by latitude](https://en.wikipedia.org/wiki/Longitude#Length_of_a_degree_of_longitude:~:text=depends%20only%20on%20the%20radius%20of%20a%20circle%20of%20latitude). At the Equator, a [w](#w) is ~1 [o](#o) long. At the [North](https://en.wikipedia.org/wiki/North_Pole#:~:text=the%20point%20in%20the%20Northern%20Hemisphere%20where%20the%20Earth%27s%20axis%20of%20rotation%20meets%20its%20surface) (250 [mj](#mj)) or [South](https://en.wikipedia.org/wiki/South_Pole#:~:text=the%20point%20in%20the%20Southern%20Hemisphere%20where%20the%20Earth%27s%20axis%20of%20rotation%20meets%20its%20surface) (-250 [mj](#mj)) Pole, the length of a [w](#w) is zero. The approximate length in [o](#o) of a [w](#w) is the [cosine](https://en.wikipedia.org/wiki/Sine_and_cosine#:~:text=the%20ratio%20of%20the%20length%20of%20the%20adjacent%20leg%20to%20that%20of%20the%20hypotenuse) of its latitude, which [Đ](#dec) can calculate using turns, [radians](https://en.wikipedia.org/wiki/Radian#:~:text=the%20dimensionless%20unit%20of%20angle%20in%20the%20International%20System%20of%20Units), or [degrees](https://en.wikipedia.org/wiki/Degree_(angle)#:~:text=a%20unit%20of%20measurement%20of%20a%20plane%20angle%20in%20which%20one%20full%20rotation%20is%20assigned%20the%20value%20of%20360%20degrees): cos() = .
 
@@ -90,7 +90,7 @@ Each [Đ](#dec) time zone is 0.1 [w](#w) wide and 0.5 [j](#j) long. While 1 [j](
 
 ![](../asset/Modulor_measurements.svg)[Wikimedia](https://commons.m.wikimedia.org/wiki/File:Modulor_measurements.svg#mw-jump-to-license)
 
-Apart from [o](#o), [Đ](#dec) also measures distance using a unit called the **z**one **e**quatorial **m**eter (zem). The width of a [Đ](#dec) time zone at the Equator is approximately ten million (~10⁷) zem ([z](#z)). Similarly, the distance from the Equator to one of the Poles is ~10⁷ [International System of Units](https://en.wikipedia.org/wiki/International_System_of_Units#:~:text=the%20world%27s%20most%20widely%20used%20system%20of%20measurement) ([SI](#si)) [meters](https://en.wikipedia.org/wiki/Metre#Definition:~:text=the%20base%20unit%20of%20length%20in%20the%20International%20System%20of%20Units) ([sim](#sim)). A xiǎojīng ([xj](#xj)) is ~10⁷ [z](#z) long and a [quarter meridian](https://en.wikipedia.org/wiki/Meridian_arc#Full_meridian_%28polar_perimeter%29:~:text=The%20distance%20from%20the%20equator%20to%20the%20pole) is ~10⁷ [sim](#sim) long.
+Apart from [o](#o), [Đ](#dec) also measures distance using a unit called the **z**one **e**quatorial **m**eter (zem). The width of a [Đ](#dec) time zone at the Equator is approximately ten million (~10⁷) zem ([z](#z)). Similarly, the distance from the Equator to one of the Poles is ~10⁷ [International System of Units](https://en.wikipedia.org/wiki/International_System_of_Units#:~:text=the%20world%27s%20most%20widely%20used%20system%20of%20measurement) ([SI](#si)) [meters](https://en.wikipedia.org/wiki/Metre#Definition:~:text=the%20base%20unit%20of%20length%20in%20the%20International%20System%20of%20Units) ([sim](#sim)). A xiǎoijīng ([xj](#xj)) is ~10⁷ [z](#z) long and a [quarter meridian](https://en.wikipedia.org/wiki/Meridian_arc#Full_meridian_%28polar_perimeter%29:~:text=The%20distance%20from%20the%20equator%20to%20the%20pole) is ~10⁷ [sim](#sim) long.
 
 ![](../asset/hands.svg)[Wikimedia](https://commons.wikimedia.org/wiki/File:Typing-colour_for-finger-positions.svg)
 
@@ -124,11 +124,11 @@ In [Slovak](https://sk.wikipedia.org/wiki/Zem)🇸🇰, [zem](#z) means Earth. T
 
 To travel fast enough for a perpetual sunset, we would need to [sustain](https://en.wikipedia.org/wiki/Supercruise#:~:text=sustained%20supersonic%20flight) [supersonic](https://en.wikipedia.org/wiki/Supersonic_speed#:~:text=the%20speed%20of%20an%20object%20that%20exceeds%20the%20speed%20of%20sound) flight. The [speed of sound](https://en.wikipedia.org/wiki/Speed_of_sound#:~:text=the%20distance%20travelled%20per%20unit%20of%20time%20by%20a%20sound%20wave)🔊([sos](#sos)) at 15 [degrees Celsius](https://en.wikipedia.org/wiki/Celsius#:~:text=the%20unit%20of%20temperature%20on%20the%20Celsius%20temperature%20scale) ([°C](#degc)) and 1 [standard atmosphere](https://en.wikipedia.org/wiki/Standard_atmosphere_(unit)#:~:text=a%20unit%20of%20pressure%20defined%20as%20101325%20Pa) is Mach 1 or roughly 735 [mv](#mv). [Mach numbers](https://en.wikipedia.org/wiki/Mach_number) are relative to the [sos](#sos), which varies greatly by air temperature and pressure. The approximate [cruising](https://en.wikipedia.org/wiki/Cruise_%28aeronautics%29#:~:text=phase%20of%20aircraft%20flight%20from%20when%20the%20aircraft%20levels%20off%20after%20a%20climb) speed of a [Boeing 747](https://en.wikipedia.org/wiki/Boeing_747#:~:text=sweep%2C%20allowing%20a-,Mach%C2%A00.85,-%28490%C2%A0kn;%20900) is 540 [mv](#mv) or Mach 0.85.
 
-The highway🛣️speed of a car🚗is approximately tenfold slower than the cruising speed of an airplane. If we are driving on a highway at a speed of 50 [mv](#mv) and our exit is 1000 [z](#z) away, we will have 20 centimillidays ([cmd](#cmd)) until we have to exit the highway. To ensure we do not miss our exit, we can periodically check a countdown of the remaining [z](#z): .
+The highway🛣️speed of a car🚗is approximately tenfold slower than the cruising speed of an airplane. If we are driving on a highway at a speed of 50 [mv](#mv) and our exit is 1000 [z](#z) away, we will have 20 lillidays ([ld](#ld)) until we have to exit the highway. To ensure we do not miss our exit, we can periodically check a countdown of the remaining [z](#z): .
 
-#### 11 Beat (bd)
+#### 11 Beat (b)
 
-[Đ](#dec) refers to [cmd](#cmd) as beats ([b](#b)) because they are similar in duration to heart❤️beats or [musical beats](https://en.wikipedia.org/wiki/Beat_(music)#:~:text=I-,n%20music%20and%20music%20theory%2C%20the%20beat%20is%20the%20basic%20unit%20of%20time,-%2C%20the). In [Đ](#dec), 1 [d](#d) can be split into 100 centidays ([cd](#cd)) or 100000 (10⁵) [b](#b) and 1 [mo](#mo) can be divided into 100 magnazem ([Mz](#Mz)) or 10⁵ [z](#z). The prefix [magna](https://en.wiktionary.org/wiki/magnus#Adjective:~:text=literally%29%3A-,great%2C%20large%2C%20big,-%3B%20%28of) means a thousand (10³). By changing prefixes and units, we can adapt [mv](#mv) for different [magnitudes](https://en.wikipedia.org/wiki/Magnitude_%28mathematics%29#:~:text=a%20property%20which%20determines%20whether%20the%20object%20is%20larger%20or%20smaller%20than%20other%20objects%20of%20the%20same%20kind): [mv](#mv) = [mo](#mo)/[d](#d) = [Mz](#Mz)/[cd](#cd) = [z](#z)/[b](#b).
+[Đ](#dec) refers to lillidays ([ld](#ld)) as beats ([b](#b)) because they are similar in duration to heart❤️beats or [musical beats](https://en.wikipedia.org/wiki/Beat_(music)#:~:text=I-,n%20music%20and%20music%20theory%2C%20the%20beat%20is%20the%20basic%20unit%20of%20time,-%2C%20the). In [Đ](#dec), 1 [d](#d) can be split into 100 centidays ([cd](#cd)) or 100000 (10⁵) [b](#b) and 1 [mo](#mo) can be divided into 100 magnazem ([Mz](#Mz)) or 10⁵ [z](#z). The prefix [magna](https://en.wiktionary.org/wiki/magnus#Adjective:~:text=literally%29%3A-,great%2C%20large%2C%20big,-%3B%20%28of) means a thousand (10³). By changing prefixes and units, we can adapt [mv](#mv) for different [magnitudes](https://en.wikipedia.org/wiki/Magnitude_%28mathematics%29#:~:text=a%20property%20which%20determines%20whether%20the%20object%20is%20larger%20or%20smaller%20than%20other%20objects%20of%20the%20same%20kind): [mv](#mv) = [mo](#mo)/[d](#d) = [Mz](#Mz)/[cd](#cd) = [z](#z)/[b](#b).
 
 #### 12 Marathon and lap
 
@@ -148,7 +148,7 @@ $$\textsf{q} = \dfrac{1}{\textsf{d}} \tag{2}$$
 
 $$\textsf{Mq} = \dfrac{1}{\textsf{md}} = \dfrac{1000}{\textsf{d}} \tag{3}$$
 
-$$\textsf{p} = \dfrac{1}{\textsf{bd}} = \dfrac{100}{\textsf{md}} = \dfrac{10^5}{\textsf{d}} \tag{4}$$
+$$\textsf{p} = \dfrac{1}{\textsf{b}} = \dfrac{100}{\textsf{md}} = \dfrac{10^5}{\textsf{d}} \tag{4}$$
 
 #### 14 Frequency period wavelength
 
@@ -166,7 +166,7 @@ The approximate frequency limits of human senses are 328.32 to 682.56 trillion [
 
 #### 16 Octave note
 
-In addition to [p](#per), we can also express frequencies in [octaves](https://en.wikipedia.org/wiki/Octave#:~:text=an%20interval%20between%20two%20notes%2C%20one%20having%20twice%20the%20frequency%20of%20vibration%20of%20the%20other) ([ꭓ](#chroma)), which are twofold changes (doublings) in frequency, or xiǎooctaves ([xꭓ](#xchroma)), which are tenths of an [ꭓ](#chroma). The approximate frequency limits are 3 to 103 [xꭓ](#xchroma) for human hearing and 23.76 to 3616.64 [p](#per) or 8 to 80 [xꭓ](#xchroma) for an 88-key piano🎹. Equations [8](#eq-octa) and [9](#eq-perb) and the [source code](https://en.wikipedia.org/wiki/Source_code#:~:text=human%20readable%20plain%20text%20that%20eventually%20results%20in%20controlling%20the%20behavior%20of%20a%20computer) below convert between [ꭓ](#chroma) and [p](#per).
+In addition to [p](#per), we can also express frequencies in [octaves](https://en.wikipedia.org/wiki/Octave#:~:text=an%20interval%20between%20two%20notes%2C%20one%20having%20twice%20the%20frequency%20of%20vibration%20of%20the%20other) ([ꭓ](#chroma)), which are twofold changes (doublings) in frequency, or xiǎoioctaves ([xꭓ](#xchroma)), which are tenths of an [ꭓ](#chroma). The approximate frequency limits are 3 to 103 [xꭓ](#xchroma) for human hearing and 23.76 to 3616.64 [p](#per) or 8 to 80 [xꭓ](#xchroma) for an 88-key piano🎹. Equations [8](#eq-octa) and [9](#eq-perb) and the [source code](https://en.wikipedia.org/wiki/Source_code#:~:text=human%20readable%20plain%20text%20that%20eventually%20results%20in%20controlling%20the%20behavior%20of%20a%20computer) below convert between [ꭓ](#chroma) and [p](#per).
 
 $$\text{ꭓ} = \log_2\!\left(\frac{\text{p}}{14.1275}\right) \tag{8}$$
 
@@ -266,7 +266,7 @@ $${\large\textsf{ꊰ}} = \textsf{t}^{\text{-1}} = \dfrac{1}{\textsf{t}} \tag{10}
 | [min](https://en.wikipedia.org/wiki/Second#Etymology:~:text=prima%2C%20meaning%20%27-,first%20small%20part,-%27%2C%20i.e.%20first) | [′̵](#m) | 1500 |
 | [alpak](https://en.wiktionary.org/wiki/%E0%A4%85%E0%A4%B2%E0%A5%8D%E0%A4%AA#Sanskrit) | [ⱥ](#a) | 10000 |
 | [sec](https://en.wikipedia.org/wiki/Second#Etymology:~:text=minuta%20secunda%2C%20%27-,second%20small%20part,-%27%2C%20dividing%20again%20into) | [ꟍ](#s) | 90000 |
-| [beat](https://en.wikipedia.org/wiki/Beat#Other_uses_in_music:~:text=the%20basic%20time%20in%20music) | [ƀ](#b) | 100000 |
+| [lil](https://en.wikipedia.org/wiki/Lilliput_and_Blefuscu) | [ł](#l) | 100000 |
 | [hau](https://en.wikipedia.org/wiki/Heh_%28god%29#:~:text=his%20female%20counterpart%20%E1%B8%A4au%E1%B8%A5et) | [ħ](#ht) | 1000000 |
 | [kau](https://en.wikipedia.org/wiki/Kek_%28mythology%29#:~:text=Kek%27s%20female%20counterpart) | [ꝁ](#kt) | 10000000 |
 | [zem](https://en.wikipedia.org/wiki/History_of_the_metre#:~:text=one%20ten%2Dmillionth%20of%20the%20Earth%20quadrant) | [ƶ](#z) | 100000000 |
@@ -274,21 +274,21 @@ $${\large\textsf{ꊰ}} = \textsf{t}^{\text{-1}} = \dfrac{1}{\textsf{t}} \tag{10}
 
 Table 3
 
-Apart from [🝮̵](#h), [′̵](#m), [ꟍ](#s), [ƀ](#b), and [ƶ](#z), [Table 3](#tbl-sub) also contains two units with [currency](https://en.wikipedia.org/wiki/Currency#:~:text=a%20standardized%20form%20of%20money%20used%20as%20a%20medium%20of%20exchange) names, cent ([ȼ](#ct)) and mil ([₥](#mt)). The names and symbols in [Table 3](#tbl-sub) can replace more specific unit names and symbols. For example, mil can stand for **mil**liwěi, **mil**lijīng, **mil**liroses, **mil**litaur, **mil**lidays, or **mil**liomegar. Instead of combining prefixes like centi and milli.
+Apart from [🝮̵](#h), [′̵](#m), [ꟍ](#s), [ł](#l), and [ƶ](#z), [Table 3](#tbl-sub) also contains two units with [currency](https://en.wikipedia.org/wiki/Currency#:~:text=a%20standardized%20form%20of%20money%20used%20as%20a%20medium%20of%20exchange) names, cent ([ȼ](#ct)) and mil ([₥](#mt)). The names and symbols in [Table 3](#tbl-sub) can replace more specific unit names and symbols. For example, mil can stand for **mil**liwěi, **mil**lijīng, **mil**liroses, **mil**litaur, **mil**lidays, or **mil**liomegar. Instead of combining prefixes like centi and milli.
 
-Some of the names and symbols in [Table 3](#tbl-sub) avoid . The best example of this is [ƀ](#b) instead of 100.
+Some of the names and symbols in [Table 3](#tbl-sub) avoid . The best example of this is [ł](#l) instead of 100.
 
 Instead of combining the centi and milli prefixes the nan ([ꞥ](#nt)), whose name recalls both nano and nine, and four units named after small things: the xiǎo ([ӿ](#xt), Chinese for small), the alpaki ([ⱥ](#a), from the Sanskrit alpaka, minute, and the Polish alpaki, of an alpaca), the hau ([ħ](#ht), short for Hauhet, an Egyptian goddess of infinity), and the kau ([ꝁ](#kt), short for Kauket, an Egyptian goddess of darkness).
 
-In [Đ](#dec), it is easy to convert [ӿ](#xt) to [hours](#h): 1 [ӿ](#xt) = 2.5 [🝮̵](#h), [hours](#h) to [cent](#ct), [mil](#mt), or [min](#m): 1 [🝮̵](#h) = 4 [ȼ](#ct) = 40 [₥](#mt) = 60 [′̵](#m), [cent](#ct) to [hours](#h), [mil](#mt), or [min](#m): 1 [ȼ](#ct) = [0.25](https://en.wiktionary.org/wiki/quarter-hour#:~:text=quarter%20of%20an%20hour%3B%20period%20of%20time%20equal%20to%2015%20minutes) [🝮̵](#h) = 15 [′̵](#m) = 10 [₥](#mt), [mil](#mt) to [min](#m), sec, or beats: 1 [₥](#mt) = 1.5 [′̵](#m) = 90 [ꟍ](#s) = 100 [ƀ](#b), min to sec: 1 [′̵](#m) = 60 [ꟍ](#s), and sec to beats: 1 [ꟍ](#s) = 10/9 [ƀ](#b). To convert to [t](#t), we divide a [t](#t) submultiple by its [ꊰ](#f) value: [₥](#mt) / 10³ = 0. [t](#d).
+In [Đ](#dec), it is easy to convert [ӿ](#xt) to [hours](#h): 1 [ӿ](#xt) = 2.5 [🝮̵](#h), [hours](#h) to [cent](#ct), [mil](#mt), or [min](#m): 1 [🝮̵](#h) = 4 [ȼ](#ct) = 40 [₥](#mt) = 60 [′̵](#m), [cent](#ct) to [hours](#h), [mil](#mt), or [min](#m): 1 [ȼ](#ct) = [0.25](https://en.wiktionary.org/wiki/quarter-hour#:~:text=quarter%20of%20an%20hour%3B%20period%20of%20time%20equal%20to%2015%20minutes) [🝮̵](#h) = 15 [′̵](#m) = 10 [₥](#mt), [mil](#mt) to [min](#m), sec, or lil: 1 [₥](#mt) = 1.5 [′̵](#m) = 90 [ꟍ](#s) = 100 [ł](#l), min to sec: 1 [′̵](#m) = 60 [ꟍ](#s), and sec to lil: 1 [ꟍ](#s) = 10/9 [ł](#l). To convert to [t](#t), we divide a [t](#t) submultiple by its [ꊰ](#f) value: [₥](#mt) / 10³ = 0. [t](#d).
 
 ##### Hour minute second
 
-The [Đ](#dec) “time of day” ([tod](#tod)) can be expressed in [ƀ](#b): , [₥](#mt) and [s](#s): , or [🝮](#h), [′](#m), and [s](#s): . The five digits in the [ƀ](#b) representation of the [tod](#tod) can be summarized as [ӿ](#xt)[ȼ](#ct)[₥](#mt)[ⱥ](#a)[ƀ](#b). Changing the [tzo](#tzo) using the “Zone” range input above only affects the [ӿ](#xt) digit, one or both of the [🝮](#h) digits, and possibly the first of the two [′](#m) digits, but not the [ȼ](#ct), [₥](#mt), [ⱥ](#a), [ƀ](#b), or [s](#s) digits.
+The [Đ](#dec) “time of day” ([tod](#tod)) can be expressed in [ł](#l): , [₥](#mt) and [s](#s): , or [🝮](#h), [′](#m), and [s](#s): . The five digits in the [ł](#l) representation of the [tod](#tod) can be summarized as [ӿ](#xt)[ȼ](#ct)[₥](#mt)[ⱥ](#a)[ł](#l). Changing the [tzo](#tzo) using the “Zone” range input above only affects the [ӿ](#xt) digit, one or both of the [🝮](#h) digits, and possibly the first of the two [′](#m) digits, but not the [ȼ](#ct), [₥](#mt), [ⱥ](#a), [ł](#l), or [s](#s) digits.
 
-[Table 4](#tbl-mul) below shows the names, symbols, and [t](#t) values of [Đ](#dec) turn [multiples](https://en.wikipedia.org/wiki/Multiple_%28mathematics%29#:~:text=the%20product%20of%20any%20quantity%20and%20an%20integer). Tables [3](#tbl-sub) and [4](#tbl-mul) are like [mirror images](https://en.wikipedia.org/wiki/Mirror_image#:~:text=a%20reflected%20duplication%20of%20an%20object%20that%20appears%20almost%20identical). Instead of most metric prefix names, [Đ](#dec) gives each power of ten one letter, uppercase for the multiple and lowercase for the submultiple, and pairs a name for something big or plentiful with a name for something small: X x (10^(±1)) are xiún, the Chinese ten-day week, and xiǎo, Chinese for small; C c (10^(±2)) are copia, Latin for plenty, and centi; M m (10^(±3)) are magna, Latin for great, and milli; the letters X, C, and M are also [Roman numerals](https://en.wikipedia.org/wiki/Roman_numerals); A a (10^(±4)) are ayuta, the Sanskrit myriad, and alpaki, from the Sanskrit alpaka, minute, and the Polish alpaki, of an alpaca; B b (10^(±5)) are bulk and beat; H h (10^(±6)) are heh and hau, after Heh, the Egyptian god of infinity whose kneeling figure was the hieroglyph for a million, and his consort Hauhet; K k (10^(±7)) are kek and kau, after Kek, the Egyptian god of darkness, and his consort Kauket, with K also recalling koṭi, the Sanskrit crore; Z z (10^(±8)) are zen and zem, after zenzizenzizenzic, Robert Recorde’s word for the eighth power, and the zem; and N n (10^(±9)) are nona, Latin for ninth, for nine zeros, and nano, Greek for dwarf. The stroke through the symbols in Tables [3](#tbl-sub) and [4](#tbl-mul) is reminiscent of the crossbar in the letter t and marks a general turn rather than a more specific unit, such as a day.
+[Table 4](#tbl-mul) below shows the names, symbols, and [t](#t) values of [Đ](#dec) turn [multiples](https://en.wikipedia.org/wiki/Multiple_%28mathematics%29#:~:text=the%20product%20of%20any%20quantity%20and%20an%20integer). Tables [3](#tbl-sub) and [4](#tbl-mul) are like [mirror images](https://en.wikipedia.org/wiki/Mirror_image#:~:text=a%20reflected%20duplication%20of%20an%20object%20that%20appears%20almost%20identical). Instead of most metric prefix names, [Đ](#dec) gives each power of ten one letter, uppercase for the multiple and lowercase for the submultiple, and pairs a name for something big or plentiful with a name for something small: X x (10^(±1)) are xiúna, from xiún, the Chinese ten-day week, and xiǎoi, from xiǎo, Chinese for small; C c (10^(±2)) are copia, Latin for plenty, and centi; M m (10^(±3)) are magna, Latin for great, and milli; the letters X, C, and M are also [Roman numerals](https://en.wikipedia.org/wiki/Roman_numerals); A a (10^(±4)) are ayuta, the Sanskrit myriad, and alpaki, from the Sanskrit alpaka, minute, and the Polish alpaki, of an alpaca; L l (10^(±5)) are laksa, the Sanskrit lakh, and lilli, after Lilliputian, the Scandinavian lille and lilla, and 粒 (lì), Chinese for a grain; B and b are not prefixes but the bimester and the beat; H h (10^(±6)) are heha and hauhi, after Heh, the Egyptian god of infinity whose kneeling figure was the hieroglyph for a million, and his consort Hauhet; K k (10^(±7)) are keka and kauki, after Kek, the Egyptian god of darkness, and his consort Kauket, with K also recalling koṭi, the Sanskrit crore; Z z (10^(±8)) are zena and zemi, after zenzizenzizenzic, Robert Recorde’s word for the eighth power, and the zem; and N n (10^(±9)) are nona, Latin for ninth, for nine zeros, and nani, from nano, Greek for dwarf. The names of multiples end in a, and those of submultiples in i. These long names are prefixes, as in xiǎoiday or magnazem, and penta, as in pentaday, joins them. The short names in Tables [3](#tbl-sub) and [4](#tbl-mul), such as xiǎo, cent, mag, and pent, stand alone for general turns. The stroke through the symbols in Tables [3](#tbl-sub) and [4](#tbl-mul) is reminiscent of the crossbar in the letter t and marks a general turn rather than a more specific unit, such as a day.
 
-For example, [ƀ](#b) is 10⁻⁵ turn, whereas [b](#b) can be 10⁻⁵ day, wěi, or jīng. The stroke may be dropped when the bare letter is the same unit applied to days: [ƀ](#b) can be written as b and [ӿ](#xt) as x. Prefixes do not have a stroke, as in [hd](#hd) or [Mz](#Mz). Without their strokes, [Ӿ](#Xt) and [Ȼ](#Ct) become the symbols for a xiún of days ([X](#x)) and a cop of days ([C](#cop)), whereas [🝮](#h) remains the symbol for an hour.
+For example, [ł](#l) is 10⁻⁵ turn, whereas [l](#l) can be 10⁻⁵ day, wěi, or jīng. The stroke may be dropped when the bare letter is the same unit applied to days: [ł](#l) can be written as l (or ℓ) and [ӿ](#xt) as x. Prefixes do not have a stroke, as in [hd](#hd) or [Mz](#Mz). Without their strokes, [Ӿ](#Xt) and [Ȼ](#Ct) become the symbols for a xiún of days ([X](#x)) and a cop of days ([C](#cop)), whereas [🝮](#h) remains the symbol for an hour.
 
 | name | symbol | [t](#t) |
 |----|----|---:|
@@ -297,7 +297,7 @@ For example, [ƀ](#b) is 10⁻⁵ turn, whereas [b](#b) can be 10⁻⁵ day, wě
 | zen | [Ƶ](#Zt) | 100000000 |
 | [kek](https://en.wikipedia.org/wiki/Kek_%28mythology%29#:~:text=the%20deification%20of%20the%20concept%20of%20primordial%20darkness) | [Ꝁ](#Kt) | 10000000 |
 | [heh](https://en.wikipedia.org/wiki/Heh_%28god%29#:~:text=the%20personification%20of%20infinity%20or%20eternity) | [Ħ](#Ht) | 1000000 |
-| bulk | [Ƀ](#Bt) | 100000 |
+| lak | [Ł](#Lt) | 100000 |
 | ayut | [Ⱥ](#At) | 10000 |
 | [mabi](https://en.wikipedia.org/wiki/Binary_prefix#kibi:~:text=10%20scientific%20notation-,kibi,-Ki) | [㎆̵](#mabi) | 1024 |
 | mag | [M̸](#Mt) | 1000 |
@@ -375,7 +375,7 @@ Table 5
 
 #### 25 Miles per hour
 
-When we divide a 1D unit by a time unit, we obtain a speed unit. A mile per [🝮](#h) (mph) is exactly one [mv](#mv). We can also equate an [mv](#mv) with hautaur ([ho](#ho)) per [md](#md), or nanotaur ([no](#no)) per hauday ([hd](#hd)), or [ell](https://en.wikipedia.org/wiki/Ell#:~:text=a%20northwestern%20European%20unit%20of%20measurement) ([ℓ](#ell)) per [s](#s): [mv](#mv) = [ho](#ho)/[md](#md) = [no](#no)/[hd](#hd) = [ℓ](#ell)/[s](#s), where a [ho](#ho) is a copiazem ([Cz](#Cz)), an [no](#no) is a xiǎozem ([xz](#xz)), and an [ℓ](#ell) is a [cubit](https://en.wikipedia.org/wiki/Cubit#:~:text=an%20ancient%20unit%20of%20length%20based%20on%20the%20distance%20from%20the%20elbow%20to%20the%20tip%20of%20the%20middle%20finger) or 10/9 [z](#z).
+When we divide a 1D unit by a time unit, we obtain a speed unit. A mile per [🝮](#h) (mph) is exactly one [mv](#mv). We can also equate an [mv](#mv) with hauhitaur ([ho](#ho)) per [md](#md), or nanitaur ([no](#no)) per hauhiday ([hd](#hd)), or [cubit](https://en.wikipedia.org/wiki/Cubit#:~:text=an%20ancient%20unit%20of%20length%20based%20on%20the%20distance%20from%20the%20elbow%20to%20the%20tip%20of%20the%20middle%20finger) ([𓂣](#ell)) per [s](#s): [mv](#mv) = [ho](#ho)/[md](#md) = [no](#no)/[hd](#hd) = [𓂣](#ell)/[s](#s), where a [ho](#ho) is a copiazem ([Cz](#Cz)), an [no](#no) is a xiǎoizem ([xz](#xz)), and a [𓂣](#ell), the Egyptian hieroglyph of a forearm, is 10/9 [z](#z).
 
 | [US](#us) speed unit | [mv](#mv) | [sikm/h](#kmph) |
 |----|----|----|
@@ -402,7 +402,7 @@ Table 7
 
 #### 27 Grain egg keg
 
-[US](#us) customary tridimensional (3D) volume units tend to scale by [powers of two](https://en.wikipedia.org/wiki/Power_of_two#:~:text=a%20number%20of%20the%20form%202n%20where%20n%20is%20an%20integer). A cubic (cu.) xiǎozem ([xz³](#xz3)) is like a double shot, either of espresso☕️or of liquor🥃, and is equal to 1 cu. nanotaur ([no³](#no3)), 1 egg ([e](#e)), 1 [wine🍷glass](https://en.wikipedia.org/wiki/Wine_glass#Capacity_measure:~:text=2%20US%20customary%20fluid%20ounces), 2 ounces ([u](#u)), 4 tablespoons (table🥄), 64 cu. [SI](#si) centimeters ([sicm³](#sicm3)), 64 [SI](#si) milliliters ([siml](#siml)), 1000 drops ([g](#g)), or 1000 cu. centizem ([cz³](#cz3)).
+[US](#us) customary tridimensional (3D) volume units tend to scale by [powers of two](https://en.wikipedia.org/wiki/Power_of_two#:~:text=a%20number%20of%20the%20form%202n%20where%20n%20is%20an%20integer). A cubic (cu.) xiǎoizem ([xz³](#xz3)) is like a double shot, either of espresso☕️or of liquor🥃, and is equal to 1 cu. nanitaur ([no³](#no3)), 1 egg ([e](#e)), 1 [wine🍷glass](https://en.wikipedia.org/wiki/Wine_glass#Capacity_measure:~:text=2%20US%20customary%20fluid%20ounces), 2 ounces ([u](#u)), 4 tablespoons (table🥄), 64 cu. [SI](#si) centimeters ([sicm³](#sicm3)), 64 [SI](#si) milliliters ([siml](#siml)), 1000 drops ([g](#g)), or 1000 cu. centizem ([cz³](#cz3)).
 
 [Đ](#dec) and [SI](#si) measurements of mass are based on volumes of water🌊. A [xz³](#xz3) of water weighs 1 [e](#e), 1/16 kebigrams, 1/8 pounds, 64 [sig](#sig), or 1000 [g](#g). One [u](#u) of water weighs 1/16 pounds, 500 [g](#g), or 32 [sig](#sig). In [Đ](#dec), [g](#g) is short for both [*granum*](https://en.wiktionary.org/wiki/granum) and [*gutta*](https://en.wiktionary.org/wiki/gutta), the Latin words for grain and drop, respectively. Similarly, the ounce symbol [u](#u) originates from [*uncia*](https://en.wiktionary.org/wiki/uncia), the Latin word for “a twelfth”.
 
@@ -449,7 +449,7 @@ The length of the ruler📏depicted in the image below is 1 [xz](#xz), 1 [no](#n
 
 #### 30 Claude Boniface Collignon
 
-In 1788, [Claude Boniface Collignon](https://en.wikipedia.org/wiki/Claude_Boniface_Collignon#:~:text=a%20French%20attorney%20who%20contributed%20to%20scientific%20and%20social%20reforms%20in%20the%20time%20of%20the%20French%20Revolution) proposed measuring length in [xz](#xz) or [no](#no) and tracking time in [xiún](https://en.wikipedia.org/wiki/Chinese_calendar#:~:text=into%20nine%2D%20or-,ten%2Dday%20weeks,-known%20as%20x%C3%BAn) ([X](#x)), [xd](#xd), [md](#md), [hd](#hd), and nanodays ([nd](#nd))[^3]. On 2025+039, while searching for units akin to [o](#o) and [z](#z), I noticed the definition of a zem, 1 [z](#z) = 10⁻⁸ [o](#o) = 40 [sicm](#sicm), in a table of [ten possible length units](https://www.roma1.infn.it/~dagos/history/sm/node12.html) from an [arXiv](https://arxiv.org/abs/physics/0412078) [article](https://www.roma1.infn.it/~dagos/history/sm/sm.html) entitled “Why does the meter beat the second?”[^4].
+In 1788, [Claude Boniface Collignon](https://en.wikipedia.org/wiki/Claude_Boniface_Collignon#:~:text=a%20French%20attorney%20who%20contributed%20to%20scientific%20and%20social%20reforms%20in%20the%20time%20of%20the%20French%20Revolution) proposed measuring length in [xz](#xz) or [no](#no) and tracking time in [xiún](https://en.wikipedia.org/wiki/Chinese_calendar#:~:text=into%20nine%2D%20or-,ten%2Dday%20weeks,-known%20as%20x%C3%BAn) ([X](#x)), [xd](#xd), [md](#md), [hd](#hd), and nanidays ([nd](#nd))[^3]. On 2025+039, while searching for units akin to [o](#o) and [z](#z), I noticed the definition of a zem, 1 [z](#z) = 10⁻⁸ [o](#o) = 40 [sicm](#sicm), in a table of [ten possible length units](https://www.roma1.infn.it/~dagos/history/sm/node12.html) from an [arXiv](https://arxiv.org/abs/physics/0412078) [article](https://www.roma1.infn.it/~dagos/history/sm/sm.html) entitled “Why does the meter beat the second?”[^4].
 
 #### Summary
 
@@ -540,12 +540,12 @@ In alphabetical order below, you will find a list of the [Observable](https://ob
 #### Glossary
 
 - [au](#astronomicalunit): astronomical unit, the average distance between the Sun and the Earth, 3.74 Mo, 149597870700 SI meters
-- [b](#beat): beat, 10⁵ beats in a day, 10 beats in an alpaki; as a general turn, ƀ, 10⁻⁵ turn (as an angle, a beat of a circle, 0.0036 degrees, 12.96 arcseconds); as a duration, b or bd, 10⁻⁵ day, 864 SI milliseconds; b is also the 10⁻⁵ prefix, and B, the 10⁵ prefix, is bulk
+- [b](#beat): beat, a lilliday (ld), 10⁻⁵ day, 864 SI milliseconds, 10⁵ beats in a day, 10 beats in an alpaki, named after heart and musical beats; b is not a prefix: the 10⁻⁵ prefix is l (lilli), and 10⁻⁵ turn is ł (lil)
   - [mb](#millibeat): millibeat, a thousandth of a beat, 10⁻⁸ day, 864 SI microseconds
 - [bpc](#beatpercentiday): a musical or heart beat per centiday, a tenth of a beat per milliday, 0.0♄ beats per minute (bp′), 100 beats per day
 - [bpm](#beatpermilliday): a musical or heart beat per milliday, ten beats per centiday, 0.♄ beats per minute (bp′), 1000 beats per day
 - [BMI](#bodymassindex): body mass index, Mg of body mass divided by height in zem squared (Mg/z²)
-- B: bimester, two lunar months, 59 or 60 days, a sixth of a lunar year; uppercase like other groups of days, and unlike B (bulk), the 10⁵ prefix, which has no day form
+- B: bimester, two lunar months, 59 or 60 days, a sixth of a lunar year; uppercase like other groups of days; B and b are not prefixes but the bimester and the beat; the 10⁵ prefix is L (laksa)
 - [b6](#base6): base6, senary, 6 digits written as counting rods, 𝍠 𝍮 𝍯 𝍰 𝍱 𝍭, whose number of horizontal strokes is the value of the digit; the first digit of a minute or second counts tens of minutes or seconds
 - [b9](#base9): base9, nonary, 9 digits written as the astronomical symbols of the Sun and the eight planets, ☉ ☿ ♀ ♁ ♂ ♃ ♄ ♅ ♆; the first digit after a tod with seconds appended counts tens of seconds
 - [b10](#base10): base10, decimal, the digits 0 to 9
@@ -556,9 +556,9 @@ In alphabetical order below, you will find a list of the [Observable](https://ob
   - [Mo](#magnataur): magnataur, 10³ taur, 10⁸ Mz
   - [mo](#millitaur): millitaur, *m*𝜏*r*, a thousandth of a taur, 100 Mz, 40 kilometers
   - [mo²](#squaremillitaur): square millitaur, 10000 square Mz, 625 square miles, 1600 square SI kilometers
-  - [ho](#hautaur): hautaur, 10⁻⁶ taur, *h*𝜏*r*, 100 zem, 40 meters
-  - [no](#nanotaur): nanotaur, 10⁻⁹ taur, *n*𝜏*r*, 100 mz, 1 xz, 4 centimeters
-  - [no³](#cubicnanotaur): cubic nanotaur, *n*𝜏*r*³, 1 xz³
+  - [ho](#hautaur): hauhitaur, 10⁻⁶ taur, *h*𝜏*r*, 100 zem, 40 meters
+  - [no](#nanotaur): nanitaur, 10⁻⁹ taur, *n*𝜏*r*, 100 mz, 1 xz, 4 centimeters
+  - [no³](#cubicnanotaur): cubic nanitaur, *n*𝜏*r*³, 1 xz³
 - [d](#day): day, a tenth of a xiún, a seventh of a week, a fifth of a pentaday, 10 xd, 24 heh, 25 hours, 100 centidays, 1000 millidays, 1440 bem, 1500 minutes, 10⁴ alpaki, 86400 SI seconds, 90000 seconds, 10⁵ beats; the letter q (the quotidie) flipped vertically
   - [doX](#dayofxiun): day of xiún
   - [doP](#dayofpentaday): day of pentaday
@@ -599,13 +599,13 @@ In alphabetical order below, you will find a list of the [Observable](https://ob
   - [lid](#lunarintercalationdifference): lunar intercalation difference, a lunar nid that only resets after lunar leap years, -1063 to -1
   - [ved](#venusianextracalationdifference): Venusian extracalation difference, days until the end of Doh_(♀) 349, the last day of the one-day-shorter Q_(♀)oh_(♀) 2, Bimester 5, and 🝱oh_(♀) 11, (doh_(♀) + 117) −⌊ 467 − 467, -467 to -1
   - [mud](#misalignedunitdifference): misaligned unit difference, pid − do🝱 − doW
-  - [xd](#xiaoday): xiǎoday, 10⁻¹ day, a tenth of a day, 2.4 heh, 2.5 hours, 144 bem, 150 minutes
+  - [xd](#xiaoday): xiǎoiday, 10⁻¹ day, a tenth of a day, 2.4 heh, 2.5 hours, 144 bem, 150 minutes
   - [cd](#centiday): centiday, a hundredth of a day, 0.24 heh, 0.25 hours, 14.4 bem, 15 minutes
   - [md](#milliday): milliday, a thousandth of a day, 1.44 bem, 1.5 minutes, 90 seconds
   - [ad](#alpakiday): alpaki, 10⁻⁴ day, 10 beats, 8640 SI milliseconds
-  - [bd](#beatday): beat, 10⁻⁵ day, 864 SI milliseconds
-  - [hd](#hauday): hauday, 10⁻⁶ day, 86.4 SI milliseconds
-  - [nd](#nanoday): nanoday, 10⁻⁹ day, 86.4 SI microseconds
+  - [ld](#lilliday): lilliday, 10⁻⁵ day, a beat (b), 864 SI milliseconds
+  - [hd](#hauday): hauhiday, 10⁻⁶ day, 86.4 SI milliseconds
+  - [nd](#nanoday): naniday, 10⁻⁹ day, 86.4 SI microseconds
 - [Đ](#decmeasurementsystem): Dec measurement system; D with a stroke, which marked abbreviations of words containing the letter d in Medieval Latin; can be pronounced like the English word “the” or the Spanish word “de”; portmanteaus such as Decalendar and Decolor keep the letters Dec
 - [°](#degree): degree, 1/360 turns, 180/𝜋 or 360/𝜏 radians
   - [c°](#compassdegree): compass degree
@@ -620,7 +620,6 @@ In alphabetical order below, you will find a list of the [Observable](https://ob
   - quart: quart, also called a kebigram or a magnatad, 2 pounds or pints, 16 eggs, 16000 grains or drops, 1024 SI grams or milliliters; the three names are synonyms, like grain and drop
   - gallon: gallon, 4 quarts, 64 eggs, 64000 grains or drops, 4096 SI grams or milliliters
 - [eot](#equationoftime): equation of time, ast − mst as a function of toy, about -9.8 to 11.4 millidays
-- [ℓ](#cubit): ell, cubit, 10/9 zem
 - [g](#gutta): drop (gutta in Latin) or grain (granum in Latin), 64 SI microliters or 64 SI milligrams
   - smidgen: smidgen, 2 grains or drops, a thirty-second of a teaspoon, 0.128 SI grams or milliliters
   - pinch: pinch, 4 grains or drops, a sixteenth of a teaspoon, 0.256 SI grams or milliliters
@@ -629,10 +628,11 @@ In alphabetical order below, you will find a list of the [Observable](https://ob
   - barspoon: barspoon, 32 grains or drops, half a teaspoon, 2.048 SI grams or milliliters
   - teaspoon: teaspoon, 64 grains or drops, the weight or volume of (4 cz)³ of water, 4.096 SI grams or milliliters
   - [Mg](#magnagrain): magnagrain or magnadrop, 10³ grains or drops, 1 egg, 64 SI grams or 64 SI milliliters
-  - [Hg](#hehgrain): hehgrain or hehdrop, 10⁶ grains or drops, 1 keg, 64 SI kilograms or 64 SI liters
+  - [Hg](#hehgrain): hehagrain or hehadrop, 10⁶ grains or drops, 1 keg, 64 SI kilograms or 64 SI liters
 - [C](#copia): cop, short for copia, a Dec season, 10 xiún, one hundred days; C is Ȼ, 10² turns in general, without its stroke, and the Roman numeral C (centum); formerly written H and, before that, ﾲ, the halfwidth Hangul letter pieup (U+FFB2), which looks like a capital H with a line at the bottom and was inspired by Baek-il (백일), the Korean celebration of the first 100 days of a baby’s life, whose first letter is pieup (ㅂ), and 百日宴 (bǎi rì yàn), the Chinese banquet for the same occasion; bǎi (百) is the Pinyin form of the Chinese character for one hundred
   - [piC](#positiveintegercop): positive integer cop, ⌊pid / 100⌋, 0 to 3
   - [niC](#negativeintegercop): negative integer cop, ⌊nid / 100⌋, -4 to -1
+- [𓂣](#cubit): cubit, 10/9 zem; the Egyptian hieroglyph of a forearm with the palm down (U+130A3); formerly the ell (ℓ), a symbol that now tells the lilli (l) apart from 1 and I
 - [🝮](#dechour): hour, the alchemical symbol for hour (U+1F76E), a twenty-fifth of a day, 40 millidays, 60 minutes, 3600 seconds, 0.96 heh, 57.6 bem; written as one b25 digit; as a general turn, 🝮̵, a twenty-fifth of a turn, 4 cent, 40 mil
   - [heh](#hehour): Hipparchian equinoctial hour, a twenty-fourth of a day, 41.♄ millidays, 25/24 hours, 60 bem, 3600 SI seconds; as a turn, a twenty-fourth of a turn, 15 degrees
 - [hex](#hexadecimal): hexadecimal, base 16
@@ -641,9 +641,10 @@ In alphabetical order below, you will find a list of the [Observable](https://ob
 - [i](#inch): inch, a sixteenth of a zem, 25 millimeters
 - [ISO](#internationalorganizationforstandardization): [International Organization for Standardization](https://en.wikipedia.org/wiki/International_Organization_for_Standardization), the body behind ISO 8601 dates such as 1970-01-01 (ISO month date) and 1970-W01-4 (ISO week date)
 - [j](#jing): jīng (经), a full circle around the Earth moving North or South through both Poles, a measure of latitude; short for 经圈 (jīngquān), “meridian circle,” to emphasize a full circle rather than a meridian, which can be a half circle; an uppercase “J” without a serif is a vertical line drawn from top to bottom, like a jīng running from the North Pole to the South Pole, with a curve at the bottom where the jīng turns to come back up the other side of the Earth; although not the same as the jīng in Běijīng (北京) and Nánjīng (南京), jīng (经) is related to North (Běi) and South (Nán); on a loom, 经 is the warp, the threads that run lengthwise
-  - [xj](#xiaojing): xiǎojīng, 10⁻¹ jīng (经)
+  - [xj](#xiaojing): xiǎoijīng, 10⁻¹ jīng (经)
   - [mj](#millijing): millijīng, a thousandth of a jīng (经)
 - [a](#alpaki): alpaki, coined from अल्पक (alpaka), Sanskrit for minute, and alpaki, Polish for “of an alpaca”; 10⁻⁴ day (ad), 10 beats; as a general turn, ⱥ (alpak), 10⁻⁴ turn, a tenth of a mil; an alpakizem, 10⁻⁴ zem, is about the width of a coarse alpaca hair; a is also the 10⁻⁴ prefix, and A, the 10⁴ prefix, is ayuta (अयुत), the Sanskrit myriad
+- [l](#lilliturn): lilli, the 10⁻⁵ prefix, as in lilliday (ld), the beat (b), and lilliwěi (lw); also written ℓ to tell it apart from 1 and I; from Lilliputian, the Scandinavian lille and lilla (little), and 粒 (lì), Chinese for a grain or small particle; as a general turn, ł (lil, short for lilli), 10⁻⁵ turn (as an angle, 0.0036 degrees, 12.96 arcseconds), a tenth of an alpak; L, the 10⁵ prefix, is laksa (लक्ष), the Sanskrit lakh
 - [ly](#lightyear): light year, the distance light travels in 365.25 days, 23651826181452 Mz, about 0.23652 No
 - [′](#decminute): minute, a fifteen-hundredth of a day, a sixtieth of an hour, 60 seconds, 0.♄ millidays, 0.96 bem, 57.6 SI seconds; written as one b6 digit followed by one b10 digit; the prime (′) can be a minute of time or of a coordinate; as a general turn, ′̵, a prime with a stroke, a fifteen-hundredth of a turn, 60 sec
   - [bem](#birunianequinoctialminute): Birunian equinoctial minute, a sixtieth of a heh, a fourteen-hundred-fortieth of a day, 0.♄η millidays, 25/24 minutes, 60 SI seconds
@@ -656,7 +657,7 @@ In alphabetical order below, you will find a list of the [Observable](https://ob
 - 🝱: month, a Gregorian calendar month, 28 to 31 days; the alchemical symbol for month (U+1F771), because a month is not a fixed number of days
 - [NOAA](#nationaloceanicandatmosphericadministration): [National Oceanic and Atmospheric Administration](https://www.noaa.gov), source of the General Solar Position Calculations document
 - [ॐ](#orthodromemeter): om, orthodrome meter, Xz, 10 zem, 4 SI meters, about a ten-millionth of an orthodrome; the Devanagari om (U+0950); a ten-millionth of a turn is ꝁ (kau)
-- [p](#perbeat): perbeat, the inverse of a beat, 1/beat, once per beat, every beat, 10⁵ quotidie (Bq); as a general inverse turn, ꝑ, 10⁵ inverse turns; the strokes are left off when beats (b) and perbeats (p) are compared as period and frequency
+- [p](#perbeat): perbeat, the inverse of a beat, 1/beat, once per beat, every beat, 10⁵ quotidie (Lq); as a general inverse turn, ꝑ, 10⁵ inverse turns; the strokes are left off when beats (b) and perbeats (p) are compared as period and frequency
 - [parhau](#parallaxhauhet): parallax hauhet, the distance at which 1 astronomical unit spans a hau (ħ, 10⁻⁶ turn), 3.74 No / 𝜏, about 595.239 Ho or 2.51667 light years; parhau is also Welsh for “to continue” or “to endure”
 - [q](#quotidie): quotidie (Latin for daily), once per day, the inverse of a day, 10⁻⁵ perbeat; the letter q can be flipped vertically to produce d, the day
   - [Mq](#magnaquotidie): magnaquotidie, 1000 quotidie, once per milliday, a hundredth of a perbeat
@@ -667,8 +668,8 @@ In alphabetical order below, you will find a list of the [Observable](https://ob
 - [rad](#radian): radian, 1/𝜏 turns, 360/𝜏 degrees, 1/𝜋 turns, 180/𝜋 degrees
 - [RGB](#redgreenblue): red green blue
 - [s](#second): second, a sixtieth of a minute, 1/90 millidays, 10/9 beats, 1 second = 0.96 SI seconds; as a general turn, sec, ꟍ, a ninety-thousandth of a turn
-  - [Xs](#xiunsecond): xiúnsecond, 10 seconds, 1/9 millidays, 9.6 SI seconds
-  - [xs](#xiaosecond): xiǎosecond, 10⁻¹ second, 1/900 millidays, 1/9 beats, 96 SI milliseconds
+  - [Xs](#xiunsecond): xiúnasecond, 10 seconds, 1/9 millidays, 9.6 SI seconds
+  - [xs](#xiaosecond): xiǎoisecond, 10⁻¹ second, 1/900 millidays, 1/9 beats, 96 SI milliseconds
   - [sid](#secondintervaldifference): second interval difference, 1 SI second − 1 second, 1/24 second, 1/25 SI second, 40 SI milliseconds
   - [sis](#sisecond): SI second, a sixtieth of a bem, 25/24 seconds, 1/86.4 millidays, 1/86400 days
 - [soi](#spinorbitinterval): spin orbit interval, a lunar day, 1.03505 days
@@ -720,41 +721,31 @@ In alphabetical order below, you will find a list of the [Observable](https://ob
   - [naw](#nightarcwhole): night arc whole, the time from sunset to sunrise, 1 − law
   - [nah](#nightarchalf): night arc half, naw/2, the time from sunset to solar midnight or from solar midnight to sunrise
 - ﾵ: tricennium, a 30-year lunar cycle, 10631 days; the halfwidth Hangul letter sios (ㅅ, U+FFB5), which starts 삽 (sap) and 삼십 (samsip), Korean readings of 卅 (thirty), and looks like Λ, the Greek numeral 30
-- [t](#turn): turn, 360 degrees, 𝜏 or 2𝜋 radians; as a dimension, shared by quantities measured in turns, such as days (d) and omegar (v); the stroke through the symbols of turn multiples and submultiples, like the crossbar of t, marks a general turn rather than a more specific unit such as a day; multiples are uppercase and submultiples lowercase, with or without the stroke; the stroke may be dropped when the bare letter is the same unit applied to days (ƀ can be written b, and ӿ x, because the beat and the xiǎoday are the ƀ and ӿ of a day) or is not a Dec unit, but not when the bare letter is an unrelated Dec unit (ᵽ is never written p, the perbeat), and prefixes, as in hd or Mz, have no stroke; one letter serves each power of ten, uppercase for the multiple and lowercase for the submultiple, and each pair of names sets something big or plentiful against something small: X x (10^(±1), xiún and xiǎo), C c (10^(±2), copia and centi), M m (10^(±3), magna and milli), whose uppercase letters are also Roman numerals; A a (10^(±4), ayuta and alpaki); B b (10^(±5), bulk and beat); H h (10^(±6), heh and hau); K k (10^(±7), kek and kau); Z z (10^(±8), zen and zem); N n (10^(±9), nona and nano); these names are invariable, like cent and mil
+- [t](#turn): turn, 360 degrees, 𝜏 or 2𝜋 radians; as a dimension, shared by quantities measured in turns, such as days (d) and omegar (v); the stroke through the symbols of turn multiples and submultiples, like the crossbar of t, marks a general turn rather than a more specific unit such as a day; multiples are uppercase and submultiples lowercase, with or without the stroke; the stroke may be dropped when the bare letter is the same unit applied to days (ł can be written l, and ӿ x, because the lilliday and the xiǎoiday are the ł and ӿ of a day) or is not a Dec unit; a stroke alone is too easy to miss, so no stroked symbol shares its letter with an unrelated Dec unit, and prefixes, as in hd or Mz, have no stroke; one letter serves each power of ten, uppercase for the multiple and lowercase for the submultiple, and each pair of names sets something big or plentiful against something small: X x (10^(±1), xiúna and xiǎoi), C c (10^(±2), copia and centi), M m (10^(±3), magna and milli); A a (10^(±4), ayuta and alpaki); L l (10^(±5), laksa and lilli); H h (10^(±6), heha and hauhi); K k (10^(±7), keka and kauki); Z z (10^(±8), zena and zemi); N n (10^(±9), nona and nani); the names of multiples end in a, and those of submultiples in i; these long names are prefixes, as in xiǎoiday or magnazem, and the short names, such as xiún, xiǎo, cop, cent, heh, hau, and nan, stand alone for general turns; all of them are invariable, like cent and mil; the letters draw on several sources: the Roman numerals X, C, and M; the Pinyin xiún (旬) and xiǎo (小) for X and x; the Sanskrit ayuta (अयुत) for A, laksa (लक्ष), the lakh, for L, alpaka (अल्पक) for a, together with the Polish alpaki, “of an alpaca”, and koṭi (कोटि) for K and k; Lilliputian, the Scandinavian lille and lilla (little), and the Chinese 粒 (lì), a grain or small particle, for l; the English zenzizenzizenzic, Robert Recorde’s word for the eighth power, for Z, and zem, short for zone equatorial meter, for z; the Egyptian hieroglyph for a million, the kneeling figure of Heh, for H, and the goddesses Hauhet and Kauket for h and k; and the Latin copia and centi for C and c, magna and milli for M and m, and nona for N, with nani, from nano, Greek for dwarf, for n; B and b are not prefixes but the bimester and the beat
   - [ꊰ](#inverseturn): inverse turn, 1/t, also written f; ꊰ is a Yi syllable; the dimension shared by quotidie, perbeat, and upsilonr
-  - Ꝗ: quet, quettaturn, 10³⁰ turns
   - Ɍ: rot, ronnaturn, 10²⁷ turns
-  - Ɏ: yotta, yottaturn, 10²⁴ turns
-  - Z̸: zet, 10²¹ turns
+  - Ɏ: yot, 10²⁴ turns
   - Ɇ: exa, exaturn, 10¹⁸ turns
-  - Ᵽ: pet, petaturn, 10¹⁵ turns
   - [Ŧ](#ter): ter, 10¹² turns, a trillion turns
   - [Ꞥ](#nonaturn): non, short for nona, 10⁹ turns; N for nona, Latin for ninth, for its nine zeros
     - nobi: nona binary, 1024 hebi, 2³⁰ or 1073741824 turns; no symbol yet
-  - [Ƶ](#zenturn): zen, 10⁸ turns, an ayuta of ayuta; Z for zen, short for zenzizenzizenzic, the word Robert Recorde coined in 1557 for the eighth power, and for the zem, 10⁻⁸ taur
-  - [Ꝁ](#kekturn): kek, 10⁷ turns; K for Kek, the Egyptian god of primordial darkness, and for koṭi (कोटि), the Sanskrit crore
-  - [Ħ](#hehturn): heh, 10⁶ turns; H for Heh (Ḥeḥ, also Huh), the Egyptian god whose kneeling figure was the hieroglyph for a million, and for hexa (six zeros)
-    - hebi: heh binary, 1024 mabi, 2²⁰ or 1048576 turns; no symbol yet
-  - [Ƀ](#bulkturn): bulk, 10⁵ turns, the inverse of ƀ; B for bulk and the beat
+  - [Ƶ](#zenturn): zen, short for zena, 10⁸ turns, an ayuta of ayuta; Z for zena, after zenzizenzizenzic, the word Robert Recorde coined in 1557 for the eighth power, and for the zem, 10⁻⁸ taur
+  - [Ꝁ](#kekturn): kek, short for keka, 10⁷ turns; K for Kek, the Egyptian god of primordial darkness, and for koṭi (कोटि), the Sanskrit crore
+  - [Ħ](#hehturn): heh, short for heha, 10⁶ turns; H for Heh (Ḥeḥ, also Huh), the Egyptian god whose kneeling figure was the hieroglyph for a million, and for hexa (six zeros)
+    - hebi: heha binary, 1024 mabi, 2²⁰ or 1048576 turns; no symbol yet
+  - [Ł](#laksaturn): lak, short for laksa, 10⁵ turns, the inverse of ł; L for laksa (लक्ष), the Sanskrit lakh
   - [Ⱥ](#ayutaturn): ayut, short for ayuta, 10⁴ turns, the inverse of ⱥ; A for ayuta (अयुत), the Sanskrit myriad
   - [M̸](#magnaturn): mag, short for magna, 10³ turns; M for magna, Latin for great, and the Roman numeral M (mille); a M̸ of days is M
     - [㎆̵](#mabiturn): mabi, magna binary, 2¹⁰ or 1024 turns, the binary counterpart of M̸; the square megabyte symbol ㎆ (U+3386) with a stroke
   - [Ȼ](#copiaturn): cop, short for copia, 10² turns; C for copia, Latin for plenty, as in copious, and the Roman numeral C (centum); a Ȼ of days is a cop, [C](#cop)
-  - [Ӿ](#xiunturn): xiún, 10 turns; X with a stroke, for xiún (旬), the Chinese ten-day week, and the Roman numeral X; a Ӿ of days is a xiún, [X](#x)
-  - [⬠̸](#pent): pent, pentaturn, five turns; a pentagon (⬠) with a combining long solidus overlay (U+0338); a pent of days is a pentaday, [⬠](#p)
-  - [ӿ](#xiaoturn): xiǎo, 10⁻¹ turn, 36 degrees, 𝜏/10 or 𝜋/5 radians; the Cyrillic x with a stroke (U+04FF); x for xiǎo (小), Chinese for small
+  - [Ӿ](#xiunturn): xiún, short for xiúna, 10 turns; X with a stroke, for xiún (旬), the Chinese ten-day week, and the Roman numeral X; a Ӿ of days is a xiún, [X](#x)
+  - [⬠̸](#pent): pent, short for penta, a pentaturn, five turns; a pentagon (⬠) with a combining long solidus overlay (U+0338); a pent of days is a pentaday, [⬠](#p)
+  - [ӿ](#xiaoturn): xiǎo, short for xiǎoi, 10⁻¹ turn, 36 degrees, 𝜏/10 or 𝜋/5 radians; the Cyrillic x with a stroke (U+04FF); x for xiǎo (小), Chinese for small
   - [ȼ](#centiturn): cent, centiturn, a hundredth of a turn, 3.6 degrees, 𝜏/100 or 𝜋/50 radians
   - [₥](#milliturn): mil, milliturn, a thousandth of a turn, 0.36 degrees, 𝜏/1000 or 𝜋/500 radians
-  - [ħ](#hauturn): hau, 10⁻⁶ turn; h for Hauhet, the consort of Heh and an Egyptian goddess of infinity
-  - ꝁ: kau, 10⁻⁷ turn; k for Kauket, the consort of Kek and an Egyptian goddess of darkness, and for koṭi (कोटि), the Sanskrit crore
-  - [ꞥ](#nanoturn): nan, 10⁻⁹ turn; n for nano, Greek for dwarf, and nine
-  - ᵽ: pic, picoturn, 10⁻¹² turns
-  - ꞙ: femt, femtoturn, 10⁻¹⁵ turns
-  - a̸: att, 10⁻¹⁸ turns
-  - z̸: zept, zeptoturn, 10⁻²¹ turns
-  - ɏ: yoct, yoctoturn, 10⁻²⁴ turns
-  - ɍ: ront, rontoturn, 10⁻²⁷ turns
-  - ꝗ: quect, quectoturn, 10⁻³⁰ turns
+  - [ħ](#hauturn): hau, short for hauhi, 10⁻⁶ turn; h for Hauhet, the consort of Heh and an Egyptian goddess of infinity
+  - ꝁ: kau, short for kauki, 10⁻⁷ turn; k for Kauket, the consort of Kek and an Egyptian goddess of darkness, and for koṭi (कोटि), the Sanskrit crore
+  - [ꞥ](#nanoturn): nan, short for nani, 10⁻⁹ turn; n for nani, from nano, Greek for dwarf, and nine
 - [tzo](#timezoneoffset): time zone offset
 - [u](#ounce): ounce (uncia in Latin), half an egg, 2 tablespoons, a sixteenth of a pound or pint, 500 grains or drops, 32 SI grams or milliliters
 - [uto](#universaltimeoffset): universal time offset, the offset in xd that turns a Zone 0 tod into Universal Time; a tzo is an integer uto
@@ -768,11 +759,11 @@ In alphabetical order below, you will find a list of the [Observable](https://ob
 - [ʌ](#upsilonr): upsilonr, the inverse of an omegar, 1/v, d/o, b/Mz, a unit of slowness; **upsi**lonr is symbolized by an **upsi**de-down v (ʌ); the letter ʊ is called [Latin upsilon](https://en.wikipedia.org/wiki/Latin_upsilon#:~:text=called%20Latin%20upsilon%20or%20sometimes%20inverted%20omega) or [**upsi**de-down omega](https://en.wiktionary.org/wiki/%E2%84%A7#:~:text=An-,upside%2Ddown%20omega,-or%20ohm%20sign); using the International Phonetic Alphabet, the English pronunciation of “[up](https://en.wiktionary.org/wiki/up#Pronunciation:~:29%3A%20/-,%CA%8Cp,-/%2C%20%5B%CA%8Cp%CC%9A%5D&text=%29%3A%20/-,%CA%8Cp,-/%2C%20%5B%CA%8C%CA%94p)” can be written as ʌp
 - W: week, 7 days; uppercase like other groups of days
 - [w](#wei): wěi (纬), parallel, a full circle around the Earth moving East or West at the same latitude, a measure of longitude; short for 纬圈 (wěiquān), “latitude circle”; can be thought of as a measure of the **w**idth of a jīng on **E**arth; “w” is written from left to right, like a wěi running from **W**est to **E**ast across a map, starts the word “width,” as in the width of a map, and is one of the widest letters in proportional fonts; on a loom, 纬 is the weft, the threads that run crosswise
-  - [xw](#xiaowei): xiǎowěi, 10⁻¹ wěi (纬), a tenth of a parallel
+  - [xw](#xiaowei): xiǎoiwěi, 10⁻¹ wěi (纬), a tenth of a parallel
   - [mw](#milliwei): milliwěi, a thousandth of a wěi (纬), a thousandth of a parallel
-  - [hw](#hauwei): hauwěi, 10⁻⁶ wěi (纬), a millionth of a parallel
+  - [hw](#hauwei): hauhiwěi, 10⁻⁶ wěi (纬), a millionth of a parallel
 - [ꭓ](#octave): octave, a twofold change in frequency; going up one octave multiplies the frequency by 2, going down one octave multiplies the frequency by 0.5, and ꭓ (Latin chi, U+AB53) looks like the multiplication sign and like chi (χ), the first letter in chroma
-  - [xꭓ](#xiaooctave): xiǎooctave, 10⁻¹ octave
+  - [xꭓ](#xiaooctave): xiǎoioctave, 10⁻¹ octave
 - [X](#xiun): xiún (旬), the Chinese ten-day week, a group of ten days, 2 pentadays; X is Ӿ, ten turns in general, without its stroke, and the Roman numeral X
   - [piX](#positiveintegerxiun): positive integer xiún, ⌊pid / 10⌋, 0 to 36
   - [niX](#negativeintegerxiun): negative integer xiún, ⌊nid / 10⌋, -37 to -1
@@ -794,18 +785,18 @@ In alphabetical order below, you will find a list of the [Observable](https://ob
   - [🝱oy](#monthofyear): month of year, zero-based, 🝱oy 0 is March
   - [Woy](#weekofyear): week of year, (boydoW + boW) / 7, 0 to 53, where boydoW (beginning of year day of week) is the doW of Day 0
   - [Wo🝱](#weekofmonth): week of month
-- [z](#zoneequatorialmeter): zem, zone equatorial meter, 4 decimeters, 16 inches, 10⁻⁸ taur, so z is also the 10⁻⁸ prefix (zo = z), and Z, the 10⁸ prefix, is zen; as a general turn, ƶ, 10⁻⁸ turn
+- [z](#zoneequatorialmeter): zem, zone equatorial meter, 4 decimeters, 16 inches, 10⁻⁸ taur, so z is also the 10⁻⁸ prefix, zemi (zo = z), and Z, the 10⁸ prefix, is zena; as a general turn, ƶ (zem), 10⁻⁸ turn
   - [Mz²](#squaremagnazem): square magnazem, a million square zem, 16 hectares, 1600 ares, 40 acres, 0.16 square kilometers, 0.0625 square miles
   - [Cz](#copiazem): copiazem, 100 zem, 1 ho, 40 meters
   - [Mz](#magnazem): magnazem, 1000 zem, 400 meters, a quarter mile
   - [z²](#squarezem): square zem, 16 square decimeters, 1.♅ square feet, 256 square inches
   - [cz²](#squarecentizem): square centizem, a ten-thousandth of a square zem, 16 square millimeters
-  - [Xz²](#squarexiunzem): square xiúnzem, 16 square meters, 19.75 square yards, 100 square zem
+  - [Xz²](#squarexiunzem): square xiúnazem, 16 square meters, 19.75 square yards, 100 square zem
   - [z³](#cubiczem): cubic zem, 1 keg, the weight or volume of a cubic zem of water, 64 SI kilograms or liters, 1000 eggs, a million grains or drops, half a barrel
     - ton: ton, 16 kegs, 1000 quarts, 16 Hg, 1024 SI kilograms or liters
-  - [xz³](#cubicxiaozem): cubic xiǎozem, 1000 drops, 64 SI milliliters, 2 ounces, 1 egg
+  - [xz³](#cubicxiaozem): cubic xiǎoizem, 1000 drops, 64 SI milliliters, 2 ounces, 1 egg
   - [cz³](#cubiccentizem): cubic centizem, 1 drop, 64 SI microliters
-  - [xz](#xiaozem): xiǎozem, 10⁻¹ zem, 4 centimeters
+  - [xz](#xiaozem): xiǎoizem, 10⁻¹ zem, 4 centimeters
   - [cz](#centizem): centizem, a hundredth of a zem, 4 millimeters
   - [mz](#millizem): millizem, a thousandth of a zem, 0.4 millimeters
 

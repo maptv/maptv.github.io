@@ -175,6 +175,15 @@ code span.er {
   src: url("NotoSansSymbols-alchemy.woff2") format("woff2");
   unicode-range: U+1F76E, U+1F770-1F773, U+0335;
 }
+/* The cubit 𓂣 (U+130A3, a forearm with the palm down) joins the Alchemy family, so
+   every font stack that lists Alchemy draws it. The subset of Noto Sans Egyptian
+   Hieroglyphs (OFL 1.1) is built by the same script, which narrows the 1.4 em glyph
+   into the 0.6 em cell at 80% of its height, so it is monospaced like ॐ and 🝮. */
+@font-face {
+  font-family: "Alchemy";
+  src: url("NotoSansEgyptianHieroglyphs-cubit.woff2") format("woff2");
+  unicode-range: U+130A3;
+}
 /* The theme gives headings a one-font stack (Tahoma) that drops the subset
    fonts above, so a heading drew ﾲ, ॐ, ⬠, and the pinyin vowels from a
    system fallback (a serif ﾲ in "Day of hectoday") and fell straight to the
