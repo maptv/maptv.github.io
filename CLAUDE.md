@@ -203,8 +203,12 @@ updated as new preferences come up; don't let it grow into a changelog.
   milliarcbeat `ma` (a beat of a circle is ƀ; of a wěi, bw), line `l`/`ł` and ayut and akari (now alpaki),
   dime `đ`, mic `µ̸`, ॐ̵ (now ꝁ), the turn 🝮 for heh, ↂ̵, Ł, Ø, Ǥ, ‰, K and H as kilo and
   hecto, and D. The year digits are AMCXy (Ay 10^4 y, My, Cy, Xy, y). Beyond 10^±9 the
-  glossary keeps ter `Ŧ`, pet `Ᵽ`, exa `Ɇ`, zet `Z̸`, yotta `Ɏ`, rot `Ɍ`, quet `Ꝗ`, pic `ᵽ`,
-  femt `ꞙ`, att `a̸`, zept `z̸`, yoct `ɏ`, ront `ɍ`, quect `ꝗ`, and the binary mabi `㎆̵`
+  glossary keeps only multiples whose symbols clash with nothing: ter `Ŧ` (the one in
+  tbl-mul; heh, nona, and ter recall 6, 9, and 12 zeros), exa `Ɇ`, yot `Ɏ` (not yotta, to match rot; id `#yotta`, since `#yot` is the
+  year of tricennium, whose acronym is yoﾵ), and rot `Ɍ`. There are no submultiples below
+  10^-9 and no pet, zet, or quet: pic, femt, att, zept, yoct, ront, quect, pet, zet, and quet
+  are retired because their symbols differed from Dec ones only by a stroke (ᵽ/p, a̸/ⱥ,
+  z̸/ƶ, Ᵽ/P, Z̸/Ƶ, Ꝗ/Q; P is the pentaday letter in acronyms). The glossary also keeps the binary mabi `㎆̵`
   (magna binary, 2^10 t; the megabyte symbol), hebi (heh binary, 2^20), and nobi (nona
   binary, 2^30); hebi and nobi have no symbols and stay out of tbl-mul. Anchors follow
   the names: a glossary entry's id is its symbol in ASCII (`#Mz`, `#ho`,
@@ -212,7 +216,8 @@ updated as new preferences come up; don't let it grow into a changelog.
   `#ct`, `#mt`, `#ht`, `#kt`, `#nt`, `#Xt`, `#Ct`, `#Mt`, `#At`, `#Bt`, `#Ht`, `#Kt`,
   `#Zt`, `#Nt`), and the first use in the text carries the spelled-out name
   (`#magnazem`, `#hautaur`, `#xiaoday`, `#copia`, `#parallaxhauhet`, `#ayutaturn`). The stroke may be dropped when the bare letter is the same unit applied
-  to days (ƀ→b, ӿ→x, Ȼ→C), never when it is an unrelated Dec unit (ᵽ→p).
+  to days (ƀ→b, ӿ→x, Ȼ→C), or is not a Dec unit. A stroke alone is too easy to miss, so no stroked symbol may share
+  its letter with an unrelated Dec unit; such a symbol is retired, not kept with its stroke.
 - Letters: d day, q quotidie (once per day, 1/d; Mq once per md; p = 1/bd = 10^5 q), b beat,
   p perbeat, o taur (orthodrome), t turn, f inverse turn, v omegar, ʌ upsilonr, z zem,
   y year, w wěi, j jīng, u ounce, g grain or drop, r rose, s second, e egg, i inch, ꭓ octave
