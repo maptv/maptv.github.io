@@ -240,8 +240,10 @@ updated as new preferences come up; don't let it grow into a changelog.
   cop C, tricennium ﾵ (halfwidth Hangul sios), quadricentennial Q. Acronyms: 🝰oW, boW, Woy,
   Wo🝱, 🝰o🝱, bo🝱, 🝱oy, y🝱d, 🝰oB, boB, soB, PoB, 🝰oQ, yoQ, Qoe, 🝰oﾵ, yoﾵ, 🝰oX, piX, niX, miX,
   Xir, 🝰oC, piC, niC (every "day of …" acronym starts with the day symbol 🝰, which has no case, so it is
-  the same at the start of a phrase: "🝰oW 0", "🝰o🝱 1", "🝰oX 3"; to🝰 (time of day) ends
-  with it too, while other acronyms with a d, such as pid and nid, keep it). Anchors, equation
+  the same at the start of a phrase: "🝰oW 0", "🝰o🝱 1", "🝰oX 3"; the night arc acronyms are 🝯aw and 🝯ah (🝯, U+1F76F, the alchemical night);
+  to🝰 (time of day) ends
+  with it too, as do pi🝰, ni🝰, and mi🝰 (positive, negative, and mixed integer 🝰oy); other
+  acronyms whose d is not the day keep it). Anchors, equation
   and section ids, OJS identifiers, CSS classes, and code keep the old lowercase names
   (`#dow`, `#eq-moy`, `#eq-pih`, `dob`, `decDoxGrave`). "days in month" is di🝱
   (a tooltip). The 24-per-day hour, minute, and second are heh, bem, and sis (1/86400 🝰);
@@ -257,7 +259,7 @@ updated as new preferences come up; don't let it grow into a changelog.
   Fonts: `DecTurn` and `DecTurnMono` in `asset/style.css` (DejaVu Sans subsets built by
   `.github/scripts/build_turn_fonts.py`, which also draws ꟍ and ꞙ) must cover every stroked
   letter in the ladder; `.github/scripts/build_symbol_fonts.py` builds the ﾵ subset (Baekil
-  family), the `Alchemy` subset (🝱, 🝮, Noto Sans Symbols), and the cubit 𓂣
+  family), the `Alchemy` subset (🝱, 🝮, 🝯, 🝰, Noto Sans Symbols), and the cubit 𓂣
   (Noto Sans Egyptian Hieroglyphs, in the Alchemy family, narrowed into the 0.6 em cell); FreeMonoSym has ⬠; the binary
   prefix ㎆ comes from the Baekil subset (U+0335 bar by `stroke_binary_font.py`). An SI unit is
   `si` + its SI symbol (`sim`, `sikm`, `sicm³`, `sikm/h` per Dec hour, `sig`, `sikg`, `sil`,

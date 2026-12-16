@@ -31,9 +31,9 @@
         - [dst](#daylightsavingtime){#dst}: daylight saving time
         - [did](#dstinitdoy){#did}: dst initiation 🝰oy, the last 🝰oy before dst
         - [ded](#dstexpdoy){#ded}: dst expiration 🝰oy, the first 🝰oy after dst
-    - [pid](#positiveintegerdoy){#pid}: positive integer day of year, days elapsed since the beginning of the year, 0 to 364 or 365
-    - [nid](#negativeintegerdoy){#nid}: negative integer day of year, pid &minus; syl, -365 or -366 to -1, the negative of the days left in the year
-    - [mid](#mixedintegerdoy){#mid}: mixed integer day of year, an nid rewritten with negative leading digits (marked by a vinculum) and a positive last digit or two
+    - [pi🝰](#positiveintegerdoy){#pid}: positive integer day of year, days elapsed since the beginning of the year, 0 to 364 or 365
+    - [ni🝰](#negativeintegerdoy){#nid}: negative integer day of year, pi🝰 &minus; syl, -365 or -366 to -1, the negative of the days left in the year
+    - [mi🝰](#mixedintegerdoy){#mid}: mixed integer day of year, an ni🝰 rewritten with negative leading digits (marked by a vinculum) and a positive last digit or two
     - [🝰oe](#dayofera){#doe}: day of era, days since the Dec epoch
     - [eda](#epochaldayaggregate){#eda}: epochal day aggregate, 🝰oe + to🝰, days since the Dec epoch including the time of day
     - [edd](#edadifferencedifference){#edd}: eda difference difference, an eda minus a difference, used to recover the year and ada of a past event
@@ -47,20 +47,20 @@
     - 🝰oB~♀~: Decyther day of bimester, 0 to 57 in antes and the post of Q~♀~oh~♀~ 2 or 0 to 58 in the other posts
     - [🝰oﾵ](#dayoftricennium){#dot}: day of tricennium, days since the start of the current 30-year lunar cycle, 0 to 10630
     - [🝰oq~♀~](#dayofquadrimester){#doqvenus}: Decyther day of quadrimester, days since the beginning of a Decyther quadrimester, 0 to 115 or 116
-    - [boq~♀~](#beginningofquadrimester){#boq}: beginning of quadrimester, the pid of 🝰oq~♀~ 0, pid &minus; 🝰oq~♀~
+    - [boq~♀~](#beginningofquadrimester){#boq}: beginning of quadrimester, the pi🝰 of 🝰oq~♀~ 0, pi🝰 &minus; 🝰oq~♀~
     - [q~♀~oh~♀~](#quadrimesterofhexadecimester){#qoh}: quadrimester of hexadecimester, zero-based index of a Decyther quadrimester, 0 to 3
-    - [boB](#beginningofbimester){#bob}: beginning of bimester, the pid of 🝰oB 0, pid &minus; 🝰oB
-    - [bo🝱](#beginningofmonth){#bom}: beginning of month, the pid of the day before the first day of the month, pid &minus; 🝰o🝱
+    - [boB](#beginningofbimester){#bob}: beginning of bimester, the pi🝰 of 🝰oB 0, pi🝰 &minus; 🝰oB
+    - [bo🝱](#beginningofmonth){#bom}: beginning of month, the pi🝰 of the day before the first day of the month, pi🝰 &minus; 🝰o🝱
     - [🝱oh~♀~](#monthofhexadecimester){#mohvenus}: Decyther month of hexadecimester, zero-based index of a Venusian month, 0 to 15
-    - [boW](#beginningofweek){#bow}: beginning of week, the pid of 🝰oW 0, pid &minus; 🝰oW
+    - [boW](#beginningofweek){#bow}: beginning of week, the pi🝰 of 🝰oW 0, pi🝰 &minus; 🝰oW
     - [boy](#beginningofyear){#boy}: beginning of year, midnight at the start of Day 0
     - [boe](#beginningofera){#boe}: beginning of era, midnight at the start of Day 0 of Year 0
     - [boh](#beginningofhexadecimester){#boh}: beginning of hexadecimester, the start of 🝰oh~♀~ 0 and of the first ante in a Decyther hexadecimester
     - [eoy](#endofyear){#eoy}: end of year, midnight at the end of Day 364 or 365
     - [JDN](#Juliandaynumber){#jdn}: Julian day number, days since the start of the Julian period; increments at noon UTC
-    - [lid](#lunarintercalationdifference){#lid}: lunar intercalation difference, a lunar nid that only resets after lunar leap years, -1063 to -1
+    - [lid](#lunarintercalationdifference){#lid}: lunar intercalation difference, a lunar ni🝰 that only resets after lunar leap years, -1063 to -1
     - [ved](#venusianextracalationdifference){#ved}: Venusian extracalation difference, days until the end of 🝰oh~♀~ 349, the last day of the one-day-shorter Q~♀~oh~♀~ 2, Bimester 5, and 🝱oh~♀~ 11, (🝰oh~♀~ + 117) [&LeftFloor;]{.hyphen} 467 &minus; 467, -467 to -1
-    - [mud](#misalignedunitdifference){#mud}: misaligned unit difference, pid &minus; 🝰o🝱 &minus; 🝰oW
+    - [mud](#misalignedunitdifference){#mud}: misaligned unit difference, pi🝰 &minus; 🝰o🝱 &minus; 🝰oW
     - [D🝰](#decaday){#Dd}: decaday, dek for short, 10 days as a duration; the xún (X) is a group of ten days in the calendar
     - [d🝰](#xiaoday){#xd}: deciday, 10^-1^ day, a tenth of a day, 2.4 heh, 2.5 hours, 144 bem, 150 minutes
     - [c🝰](#centiday){#cd}: centiday, a hundredth of a day, 0.24 heh, 0.25 hours, 14.4 bem, 15 minutes
@@ -93,8 +93,8 @@
     - [Mg](#magnagrain){#Mg}: magnagrain or magnadrop, 10^3^ grains or drops, 1 egg, 64 SI grams or 64 SI milliliters
     - [Hg](#hehgrain){#Hg}: hehagrain or hehadrop, 10^6^ grains or drops, 1 keg, 64 SI kilograms or 64 SI liters
 - [C](#copia){#cop}: cop, short for copia, a Dec season, 10 xún, one hundred days; C is Ȼ, 10^2^ turns in general, without its stroke, and the Roman numeral C (centum); formerly written H and, before that, ﾲ, the halfwidth Hangul letter pieup (U+FFB2), which looks like a capital H with a line at the bottom and was inspired by Baek-il (백일), the Korean celebration of the first 100 days of a baby's life, whose first letter is pieup (ㅂ), and 百日宴 (bǎi rì yàn), the Chinese banquet for the same occasion; bǎi (百) is the Pinyin form of the Chinese character for one hundred
-    - [piC](#positiveintegercop){#picop}: positive integer cop, &LeftFloor;pid / 100&RightFloor;, 0 to 3
-    - [niC](#negativeintegercop){#nicop}: negative integer cop, &LeftFloor;nid / 100&RightFloor;, -4 to -1
+    - [piC](#positiveintegercop){#picop}: positive integer cop, &LeftFloor;pi🝰 / 100&RightFloor;, 0 to 3
+    - [niC](#negativeintegercop){#nicop}: negative integer cop, &LeftFloor;ni🝰 / 100&RightFloor;, -4 to -1
 - [𓂣](#cubit){#ell}: cubit, 10/9 zem; the Egyptian hieroglyph of a forearm with the palm down (U+130A3); formerly the ell (ℓ), a symbol that now tells the lilli (l) apart from 1 and I
 - [🝮](#dechour){#h}: hour, the alchemical symbol for hour (U+1F76E), a twenty-fifth of a day, 40 millidays, 60 minutes, 3600 seconds, 0.96 heh, 57.6 bem; written as one b25 digit; as a general turn, 🝮̵, a twenty-fifth of a turn, 4 cent, 40 mil
     - [heh](#hehour){#heh}: Hipparchian equinoctial hour, a twenty-fourth of a day, 41.[♄]{.tool data-bs-toggle="tooltip" data-bs-title="base9 digit 6"} millidays, 25/24 hours, 60 bem, 3600 SI seconds; as a turn, a twenty-fourth of a turn, 15 degrees
@@ -179,10 +179,10 @@
     - [som](#secondofmilliday){#som}: second of milliday, 0 to 89
     - [mst](#meansolartime){#mst}: mean solar time, solar time based only on longitude and the Zone 0 to🝰
     - [ast](#apparentsolartime){#ast}: apparent solar time, mst + eot(toy), solar time based on the actual position of the Sun
-    - [law](#lightarcwhole){#law}: light arc whole, the time from sunrise to sunset, 1 &minus; naw, sunset &minus; sunrise
+    - [law](#lightarcwhole){#law}: light arc whole, the time from sunrise to sunset, 1 &minus; 🝯aw, sunset &minus; sunrise
     - [lah](#lightarchalf){#lah}: light arc half, law/2, the time from sunrise to solar noon or from solar noon to sunset
-    - [naw](#nightarcwhole){#naw}: night arc whole, the time from sunset to sunrise, 1 &minus; law
-    - [nah](#nightarchalf){#nah}: night arc half, naw/2, the time from sunset to solar midnight or from solar midnight to sunrise
+    - [🝯aw](#nightarcwhole){#naw}: night arc whole, the time from sunset to sunrise, 1 &minus; law
+    - [🝯ah](#nightarchalf){#nah}: night arc half, 🝯aw/2, the time from sunset to solar midnight or from solar midnight to sunrise
 - [ﾵ]{#tricennium}: tricennium, a 30-year lunar cycle, 10631 days; the halfwidth Hangul letter sios (ㅅ, U+FFB5), which starts 삽 (sap) and 삼십 (samsip), Korean readings of 卅 (thirty), and looks like Λ, the Greek numeral 30
 - [t](#turn){#t}: turn, 360 degrees, 𝜏 or 2𝜋 radians; as a dimension, shared by quantities measured in turns, such as days (🝰) and omegar (v); the stroke through the symbols of turn multiples and submultiples, like the crossbar of t, marks a general turn rather than a more specific unit such as a day; multiples are uppercase and submultiples lowercase, with or without the stroke; the stroke may be dropped when the bare letter is the same unit applied to days (ł can be written l, because the lilliday is the ł of a day) or is not a Dec unit; a stroke alone is too easy to miss, so no stroked symbol shares its letter with an unrelated Dec unit, and prefixes, as in h🝰 or Mz, have no stroke; one letter serves each power of ten, uppercase for the multiple and lowercase for the submultiple, and each pair of names sets something big or plentiful against something small: D d (10^±1^, deca and deci), C c (10^±2^, copia and centi), M m (10^±3^, magna and milli); A a (10^±4^, ayuta and alpaki); L l (10^±5^, laksa and lilli); H h (10^±6^, heha and hauhi); K k (10^±7^, keka and kauki); Z z (10^±8^, zena and zemi); N n (10^±9^, nona and nani); apart from deca and deci, which are the SI prefixes, the names of multiples end in a, and those of submultiples in i; these long names are prefixes, as in deciday or magnazem, and the short names, such as cop, cent, heh, hau, and nan, stand alone for general turns; all of them are invariable, like cent and mil; the letters draw on several sources: the SI deca and deci for D and d; the Roman numerals C and M; the Sanskrit ayuta (अयुत) for A, laksa (लक्ष), the lakh, for L, alpaka (अल्पक) for a, together with the Polish alpaki, "of an alpaca", and koṭi (कोटि) for K and k; Lilliputian, the Scandinavian lille and lilla (little), and the Chinese 粒 (lì), a grain or small particle, for l; the English zenzizenzizenzic, Robert Recorde's word for the eighth power, for Z, and zem, short for zone equatorial meter, for z; the Egyptian hieroglyph for a million, the kneeling figure of Heh, for H, and the goddesses Hauhet and Kauket for h and k; and the Latin copia and centi for C and c, magna and milli for M and m, and nona for N, with nani, from nano, Greek for dwarf, for n; B and b are not prefixes but the bimester and the beat
     - [ꊰ](#inverseturn){#f .big}: inverse turn, 1/t, also written f; ꊰ is a Yi syllable; the dimension shared by quotidie (q, Mq, Lq) and upsilonr
@@ -229,9 +229,9 @@
 - [ꭓ](#octave){#chroma}: octave, a twofold change in frequency; going up one octave multiplies the frequency by 2, going down one octave multiplies the frequency by 0.5, and ꭓ (Latin chi, U+AB53) looks like the multiplication sign and like chi (χ), the first letter in chroma
   - [dꭓ](#xiaooctave){#xchroma}: decioctave, 10^-1^ octave
 - [X](#xiun){#x}: xún (旬), the Chinese ten-day week, a group of ten days, 2 pentadays; also the Roman numeral X
-    - [piX](#positiveintegerxiun){#pix}: positive integer xún, &LeftFloor;pid / 10&RightFloor;, 0 to 36
-    - [niX](#negativeintegerxiun){#nix}: negative integer xún, &LeftFloor;nid / 10&RightFloor;, -37 to -1
-    - [miX](#mixedintegerxiun){#mix}: mixed integer xún, the first two digits of an niC mid: a negative niC digit under a vinculum followed by the xún elapsed in that cop, which together equal an niX, e.g. 2̄3 = -20 + 3 = -17
+    - [piX](#positiveintegerxiun){#pix}: positive integer xún, &LeftFloor;pi🝰 / 10&RightFloor;, 0 to 36
+    - [niX](#negativeintegerxiun){#nix}: negative integer xún, &LeftFloor;ni🝰 / 10&RightFloor;, -37 to -1
+    - [miX](#mixedintegerxiun){#mix}: mixed integer xún, the first two digits of an niC mi🝰: a negative niC digit under a vinculum followed by the xún elapsed in that cop, which together equal an niX, e.g. 2̄3 = -20 + 3 = -17
     - [Xir](#xiuninterdecilerange){#xir}: xún interdecile range, 🝰oX 1 to 8, the days between 🝰oX 0 and 9
 - [y](#year){#y}: year
     - [Ay]{#Ay}: an ayuta of years, 10^4^ years; the digits of a year number count 10^4^ years (Ay), millennia (My), centuries (Cy), decades (Xy), and years (y): AMCXy
@@ -240,7 +240,7 @@
     - [eya](#epochalyearaggregate){#eya}: epochal year aggregate, yoe + toy, years since the Dec epoch including the fraction of the current year
     - [toy](#timeofyear){#toy}: time of year, the fraction of the year that has elapsed, eya [&LeftFloor;]{.hyphen} 1, ada / syl
     - [y🝱d](#yearmonthday){#ymd}: year month day, a Gregorian calendar date triplet
-    - [syl](#solaryearlength){#syl}: solar year length, 365 or 366 days, pid &minus; nid
+    - [syl](#solaryearlength){#syl}: solar year length, 365 or 366 days, pi🝰 &minus; ni🝰
     - [lyl](#lunaryearlength){#lyl}: lunar year length, 354 or 355 days
     - [cey](#commonerayear){#cey}: common era year, an ISO 8601 (Gregorian calendar) year number
     - [Qoe](#quadricentennialofera){#qoe}: quadricentennial of era, quadricentennials since the Dec epoch
