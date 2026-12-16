@@ -143,9 +143,9 @@ updated as new preferences come up; don't let it grow into a changelog.
   words are also invariable: jīng, wěi, and xiún never take an "s". The short names of turn
   multiples and submultiples are like abbreviations, so they are invariable too: cop,
   cent, mil, sec, nan, xiún, xiǎo, copia, magna, mag, ayuta, ayut, alpaki, alpak, laksa, lak, lilli, lil, heh,
-  hau, kek, kau, zen, nona, non, xiúna, xiǎoi, heha, hauhi, keka, kauki, zena, zemi, nani, pent, penta, and the rest ("4 cent", never "cents"; cop is short for copia, a
+  hau, kek, kau, zen, nona, non, deca, deci, heha, hauhi, keka, kauki, zena, zemi, nani, pent, penta, pemp, pempti, and the rest ("4 cent", never "cents"; cop is short for copia, a
   hundred days). Naturalized English words with Latin or Greek roots
-  (turn, beat, perbeat, degree) pluralize normally.
+  (turn, beat, degree) pluralize normally.
 - Acronym case: acronyms Dec coins are all lowercase (doy, tod, tzo); external acronyms
   keep their standard form (UTC, HSL, HSV, RGB, ISO, JDN, BMI). This applies to link text
   and tooltips, not to anchors like `#utc`. Case can tell them apart: Dec's bpm (beats
@@ -161,7 +161,7 @@ updated as new preferences come up; don't let it grow into a changelog.
   is fine for the ten half-circle lines that separate the Dec time zones (ten full circles
   would make only five lines), so don't swap it for "meridian", which can mean a half or a
   full circle; days in the year is `syl`, not `n` (`n` is the 10^-9 prefix); the inverse of a beat is
-  perbeat (`p`, formerly `þ`), not `iob`; the 400-year period
+  `Lq` (laksaquotidie, 10^5 q), not perbeat (`p`, formerly `þ`, retired) or `iob`; the 400-year period
   is a quadricentennial (`Qoe`, `yoQ`, `doQ`), not a cycle (`coe`, `yoc`, `doc`), because
   Hinnant calls it an era; the 467-day Decyther period is a hexadecimester (`doh♀`, `q♀oh♀`,
   `🝱oh♀`, `boh`), not a cycle. Every Venusian period acronym is written with a ♀ subscript
@@ -175,57 +175,61 @@ updated as new preferences come up; don't let it grow into a changelog.
 
   | power | × turn | ÷ turn | × | ÷ | × name (table) | ÷ name (table) | mnemonic |
   |---|---|---|---|---|---|---|---|
-  | 10^±1 | Ӿ | ӿ (U+04FF) | X | x | xiúna (xiún) | xiǎoi (xiǎo) | 旬 ten-day week; 小 small; Roman X |
+  | 10^±1 | Ӿ | ӿ (U+04FF) | X | x | deca (xiún) | deci (xiǎo) | 旬 ten-day week; 小 small; Roman X |
   | 10^±2 | Ȼ | ȼ | C | c | copia (cop) | centi (cent) | Latin plenty (copious); Roman C |
   | 10^±3 | M̸ | ₥ | M | m | magna (mag) | milli (mil) | Latin great; Roman M |
   | 10^±4 | Ⱥ | ⱥ | A | a | ayuta (ayut) | alpaki (alpak) | Sanskrit myriad; Sanskrit अल्पक (alpaka), minute, and Polish alpaki, of an alpaca (an alpakizem, 10^-4 z, is about a coarse alpaca hair) |
   | 10^±5 | Ł | ł | L | l (also ℓ) | laksa (lak) | lilli (lil) | Sanskrit लक्ष, lakh; Lilliputian, Scandinavian lille/lilla (little), 粒 (lì) grain |
-  | 10^±6 | Ħ | ħ | H | h | heha (heh) | hauhi (hau) | Heh and his consort Hauhet (Egyptian Ogdoad; Heh's figure was the hieroglyph for a million) |
+  | 10^±6 | Ħ | ħ | H | h | heha (heh) | hauhi (hau) | Heh and his consort Hauhet (Egyptian Ogdoad; Heh's figure was the hieroglyph for a million); hexa, six zeros |
   | 10^±7 | Ꝁ | ꝁ | K | k | keka (kek) | kauki (kau) | Kek and his consort Kauket (Egyptian Ogdoad, darkness); also koṭi (Sanskrit crore) |
   | 10^±8 | Ƶ | ƶ | Z | z | zena (zen) | zemi (zem) | zenzizenzizenzic (Recorde's eighth power); zem = 10^-8 o, so zo = z |
   | 10^±9 | Ꞥ | ꞥ | N | n | nona (non) | nani (nan) | Latin ninth (nine zeros); nani from Greek nano, dwarf |
 
-  Turn digits: ꞤƵꝀĦŁȺM̸ȻӾt.ӿȼ₥ⱥłħꝁƶꞥ. Metric prefix names are retired except centi and
-  milli. Long names end in a for multiples (xiúna, copia, magna, ayuta, laksa, heha, keka,
-  zena, nona, and penta for 5) and in i for submultiples (xiǎoi, centi, milli, alpaki,
-  lilli, hauhi, kauki, zemi, nani). The long names are the prefixes; the short names
-  stand alone, without a unit, and mean general turns. Each pair sets a big or plentiful name against a small one. A prefixed unit
-  joins the name to the unit: xiǎoiday (xd), hauhiday (hd), magnazem (Mz), copiazem (Cz),
-  xiúnasecond (Xs), magnagrain (Mg), hehagrain (Hg), magnataur (Mo), nonataur (No), hauhitaur
+  Turn digits: ꞤƵꝀĦŁȺM̸ȻӾt.ӿȼ₥ⱥłħꝁƶꞥ. Metric prefix names are retired except deca, deci, centi, and
+  milli. Long names end in a for multiples (copia, magna, ayuta, laksa, heha, keka,
+  zena, nona, and penta for 5) and in i for submultiples (centi, milli, alpaki,
+  lilli, hauhi, kauki, zemi, nani, and pempti for 1/5). Deca and deci (10^±1) are the exceptions: they keep the
+  SI names, so deci, centi, and milli match SI, while the short names xiún and xiǎo keep the
+  X x letters (with C and M, the Roman numerals). The long names are the prefixes; the short names
+  stand alone, without a unit, and mean general turns (xiún and cop also name day groups). Each pair sets a big or plentiful name against a small one. A prefixed unit
+  joins the name to the unit: deciday (xd), hauhiday (hd), magnazem (Mz), copiazem (Cz),
+  decasecond (Xs), magnagrain (Mg), hehagrain (Hg), magnataur (Mo), nonataur (No), hauhitaur
   (ho), magnaquotidie (Mq), lilliwěi (lw), lilliday (ld); alpaki (ad) names its day unit
   itself, and the beat (b) is a synonym of the lilliday. B and b are not prefixes: B is
-  the bimester and b the beat, and perbeat (p) is the inverse of b. Short turn names, used in tbl-sub and tbl-mul (the text uses the long names as prefixes): xiǎo (ӿ), cent (ȼ), mil (₥), alpak
-  (ⱥ), lil (ł), hau (ħ), kau (ꝁ), zem (ƶ), nan (ꞥ); xiún (Ӿ), cop (Ȼ), mag (M̸), ayut (Ⱥ),
-  lak (Ł), heh (Ħ), kek (Ꝁ), zen (Ƶ), non (Ꞥ). The spelling xiún (not the standard
+  the bimester and b the beat, and Lq (laksaquotidie) is the inverse of b. Short turn names, used in tbl-sub and tbl-mul (the text uses the long names as prefixes): xiǎo (ӿ), cent (ȼ), mil (₥), alpak
+  (ⱥ), lil (ł), hau (ħ), kau (ꝁ), zem (ƶ), nan (ꞥ), pemp (ᵽ); xiún (Ӿ), cop (Ȼ), mag (M̸), ayut (Ⱥ),
+  lak (Ł), heh (Ħ), kek (Ꝁ), zen (Ƶ), non (Ꞥ), pent (Ᵽ). The spelling xiún (not the standard
   pinyin xún) is deliberate: it shows that xiún and xiǎo start with the same sound, so
   don't "correct" it. Other kept names: hour, minute, second, om, the day groups xiún (X) and cop (C, short for copia), and parhau (parallax hauhet; also Welsh for "to
   endure"). Days take explicit prefixes:
   xd, cd, md, ad, ld, hd, nd (anchors `#xd`, `#cd`, `#md`, `#ad`, `#ld`, `#hd`, `#nd`).
   Prefixed units: Xz², Xs, Cz, Mz, Mg (1000 g, an egg), Mo, Mv, Mq, Hg (10^6 g, a keg), No;
-  xz, xj, xw, xs, xꭓ, ho, hw, hd, no. Retired symbols: 🝰 (now d), arcbeat `a` and
+  xz, xj, xw, xs, xꭓ, lw, ld, ho, hw, hd, no. Retired symbols: 🝰 (now d), arcbeat `a` and
   milliarcbeat `ma` (a lil of a circle is ł; of a wěi, lw), line `l`/`ł` (now lilli), ayut and akari (now
   alpaki), bulk `Ƀ`/`ƀ` (now laksa Ł and lil ł), the ell ℓ (now cubit 𓂣),
-  dime `đ`, mic `µ̸`, ॐ̵ (now ꝁ), the turn 🝮 for heh, ↂ̵, Ø, Ǥ, ‰, K and H as kilo and
+  perbeat `p`/`ꝑ` (now Lq; p is pempti, the pemp), dime `đ`, mic `µ̸`, ॐ̵ (now ꝁ), the turn 🝮 for heh, ↂ̵, Ø, Ǥ, ‰, K and H as kilo and
   hecto, and D. The year digits are AMCXy (Ay 10^4 y, My, Cy, Xy, y). Beyond 10^±9 the
   glossary keeps only multiples whose symbols clash with nothing: ter `Ŧ` (the one in
   tbl-mul; heha, nona, and ter recall 6, 9, and 12 zeros), exa `Ɇ`, yot `Ɏ` (not yotta, to match rot; id `#yotta`, since `#yot` is the
   year of tricennium, whose acronym is yoﾵ), and rot `Ɍ`. There are no submultiples below
   10^-9 and no pet, zet, or quet: pic, femt, att, zept, yoct, ront, quect, pet, zet, and quet
-  are retired because their symbols differed from Dec ones only by a stroke (ᵽ/p, a̸/ⱥ,
-  z̸/ƶ, Ᵽ/P, Z̸/Ƶ, Ꝗ/Q; P is the pentaday letter in acronyms). The glossary also keeps the binary mabi `㎆̵`
+  are retired because their symbols differed from Dec ones only by a stroke (a̸/ⱥ,
+  z̸/ƶ, Z̸/Ƶ, Ꝗ/Q). Ᵽ and ᵽ are now the pent and pemp. The glossary also keeps the binary mabi `㎆̵`
   (magna binary, 2^10 t; the megabyte symbol), hebi (heha binary, 2^20), and nobi (nona
   binary, 2^30); hebi and nobi have no symbols and stay out of tbl-mul. Anchors follow
   the names: a glossary entry's id is its symbol in ASCII (`#Mz`, `#ho`,
   `#xd`, `#cop`, `#parhau`), a turn multiple or submultiple is its letter + `t` (`#xt`,
   `#ct`, `#mt`, `#ht`, `#kt`, `#nt`, `#Xt`, `#Ct`, `#Mt`, `#At`, `#Lt`, `#Ht`, `#Kt`,
   `#Zt`, `#Nt`), and the first use in the text carries the spelled-out name
-  (`#magnazem`, `#hautaur`, `#xiaoday`, `#copia`, `#parallaxhauhet`, `#ayutaturn`). The stroke may be dropped when the bare letter is the same unit applied
-  to days (ł→l, ӿ→x, Ȼ→C), or is not a Dec unit. A stroke alone is too easy to miss, so no stroked symbol may share
+  (`#magnazem`, `#copia`, `#parallaxhauhet`, `#ayutaturn`; ids made before the -a/-i long
+  names keep their spelling: `#hautaur`, `#xiaoday`, `#xiaooctave`). The stroke may be dropped when the bare letter is the same unit applied
+  to days (Ӿ→X and Ȼ→C, the day groups xiún and cop; submultiples of a day take explicit
+  prefixes, so ӿ and ł become xd and ld, not x and l), or is not a Dec unit. A stroke alone is too easy to miss, so no stroked symbol may share
   its letter with an unrelated Dec unit; such a symbol is retired, not kept with its stroke.
-- Letters: d day, q quotidie (once per day, 1/d; Mq once per md; p = 1/b = 10^5 q), b beat (a lilliday, not a prefix),
-  p perbeat, o taur (orthodrome), t turn, f inverse turn, v omegar, ʌ upsilonr, z zem,
+- Letters: d day, q quotidie (once per day, 1/d; Mq once per md; Lq = 1/b = 10^5 q), b beat (a lilliday, not a prefix),
+  o taur (orthodrome), t turn, f inverse turn, v omegar, ʌ upsilonr, z zem,
   y year, w wěi, j jīng, u ounce, g grain or drop, r rose, s second, e egg, i inch, ꭓ octave
-  (Latin chi U+AB53, `#chroma`; xiǎoioctave xꭓ, `#xchroma`), 🝮 hour (1/25 d, U+1F76E; as a
+  (Latin chi U+AB53, `#chroma`; decioctave xꭓ, `#xchroma`), 🝮 hour (1/25 d, U+1F76E; as a
   turn 🝮̵), ′ minute, 🝱 month, ⬠ pentaday, Đ Dec. A day and a year are each one turn of
   the Earth, so they stay lowercase; groups of days or years are uppercase or symbols:
   pentaday ⬠ (acronyms use P: PoX, PoB, Pir, doP), week W, xiún X, month 🝱, bimester B,
@@ -241,8 +245,9 @@ updated as new preferences come up; don't let it grow into a changelog.
   a forearm with the palm down; id `#ell`); it was the ell ℓ, and ℓ is now another way to
   write l (lilli) that keeps it apart from 1 and I, just as ꊰ is for f. The cubit
   is a unit, not a prefix, and stays out of tbl-sub and tbl-mul (1 𓂣/s = 1 mv; 1 𓂣/b ≈ 1 knot). The om (orthodrome meter, 10 z = 4 sim) is ॐ
-  (`.mono`, `#om`). The pent (5 t; prefix penta, as in pentaday) is
-  ⬠̸ (`#pt`). Min is ′̵ (1/1500 t), sec ꟍ (1/90000 t), perbeat ꝑ; ħ is 10^-6 t, not an hour.
+  (`.mono`, `#om`). The pent (5 t; prefix penta, letter P, as in the
+  pentaday) is Ᵽ (`#Pt`, first use `#pent`), and its inverse, the pemp (1/5 t; prefix pempti, letter p,
+  Greek πέμπτη, fifth), is ᵽ (`#pt`, first use `#pemptiturn`); both are in tbl-sub/tbl-mul. Min is ′̵ (1/1500 t), sec ꟍ (1/90000 t); ħ is 10^-6 t, not an hour.
   Fonts: `DecTurn` and `DecTurnMono` in `asset/style.css` (DejaVu Sans subsets built by
   `.github/scripts/build_turn_fonts.py`, which also draws ꟍ and ꞙ) must cover every stroked
   letter in the ladder; `.github/scripts/build_symbol_fonts.py` builds the ﾵ subset (Baekil
@@ -300,11 +305,11 @@ updated as new preferences come up; don't let it grow into a changelog.
   them off by one. This mismatch comes from negative UTC offsets, not a weakness in Dec. Dec
   meets people where they are by adjusting dom/dow to their offset, so don't present it as
   a Dec drawback.
-- Declef, the Dec music system (a later article), is built on 14.1275 p for C0 (Octave 0,
+- Declef, the Dec music system (a later article), is built on 14.1275 Lq for C0 (Octave 0,
   Decioctave 0; octave `ꭓ`, decioctave `xꭓ`), as in eq-octa, eq-perb, and the code that uses them. It is deliberately
-  not 440 Hz tuning (exact value 14.1278 p): Declef closely matches C and F♯ to Decioctaves
+  not 440 Hz tuning (exact value 14.1278 Lq): Declef closely matches C and F♯ to Decioctaves
   0 and 5, the notes in between drift, and base24 gives exact standard piano notes when
-  needed. Values derived from it (e.g. 3616.64 p for C8, 113.02 p) are correct; don't flag
+  needed. Values derived from it (e.g. 3616.64 Lq for C8, 113.02 Lq) are correct; don't flag
   them as off from standard pitch.
 - When a review comment argues about science (cosmology, astronomy, climate), base it on
   current evidence and on what the sentence actually claims, and say why.
