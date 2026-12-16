@@ -142,7 +142,7 @@ updated as new preferences come up; don't let it grow into a changelog.
   "2 magnataur" is 2000𝜏r, never "magnataurs" or "milliomegars". Transliterated foreign
   words are also invariable: jīng, wěi, and xiún never take an "s". The short names of turn
   multiples and submultiples are like abbreviations, so they are invariable too: cop,
-  cent, mil, sec, nan, xiún, xiǎo, copia, magna, mag, ayuta, ayut, akari, akar, bulk, heh,
+  cent, mil, sec, nan, xiún, xiǎo, copia, magna, mag, ayuta, ayut, alpaki, alpak, bulk, heh,
   hau, kek, kau, zen, nona, non, and the rest ("4 cent", never "cents"; cop is short for copia, a
   hundred days). Naturalized English words with Latin or Greek roots
   (turn, beat, perbeat, degree) pluralize normally.
@@ -178,7 +178,7 @@ updated as new preferences come up; don't let it grow into a changelog.
   | 10^±1 | Ӿ | ӿ (U+04FF) | X | x | xiún | xiǎo | 旬 ten-day week; 小 small; Roman X |
   | 10^±2 | Ȼ | ȼ | C | c | copia (cop) | centi (cent) | Latin plenty (copious); Roman C |
   | 10^±3 | M̸ | ₥ | M | m | magna (mag) | milli (mil) | Latin great; Roman M |
-  | 10^±4 | Ⱥ | ⱥ | A | a | ayuta (ayut) | akari (akar) | Sanskrit myriad; Greek ἀκαρί, mite |
+  | 10^±4 | Ⱥ | ⱥ | A | a | ayuta (ayut) | alpaki (alpak) | Sanskrit myriad; Sanskrit अल्पक (alpaka), minute, and Polish alpaki, of an alpaca (an alpakizem, 10^-4 z, is about a coarse alpaca hair) |
   | 10^±5 | Ƀ | ƀ | B | b | bulk | beat | |
   | 10^±6 | Ħ | ħ | H | h | heh | hau | Heh and his consort Hauhet (Egyptian Ogdoad; Heh's figure was the hieroglyph for a million) |
   | 10^±7 | Ꝁ | ꝁ | K | k | kek | kau | Kek and his consort Kauket (Egyptian Ogdoad, darkness); also koṭi (Sanskrit crore) |
@@ -189,9 +189,9 @@ updated as new preferences come up; don't let it grow into a changelog.
   and nano. Each pair sets a big or plentiful name against a small one. A prefixed unit
   joins the name to the unit: xiǎoday (xd), hauday (hd), magnazem (Mz), copiazem (Cz),
   xiúnsecond (Xs), magnagrain (Mg), hehgrain (Hg), magnataur (Mo), nonataur (No), hautaur
-  (ho), magnaquotidie (Mq), beatwěi (bw); akari (ad) and beat (bd) name the day units
+  (ho), magnaquotidie (Mq), beatwěi (bw); alpaki (ad) and beat (bd) name the day units
   themselves. Short turn names, used in tbl-sub and tbl-mul (the text may use the longer
-  magna, milli, copia, centi, ayuta, akari, nona, nano): xiǎo (ӿ), cent (ȼ), mil (₥), akar
+  magna, milli, copia, centi, ayuta, alpaki, nona, nano): xiǎo (ӿ), cent (ȼ), mil (₥), alpak
   (ⱥ), beat (ƀ), hau (ħ), kau (ꝁ), zem (ƶ), nan (ꞥ); xiún (Ӿ), cop (Ȼ), mag (M̸), ayut (Ⱥ),
   bulk (Ƀ), heh (Ħ), kek (Ꝁ), zen (Ƶ), non (Ꞥ). The spelling xiún (not the standard
   pinyin xún) is deliberate: it shows that xiún and xiǎo start with the same sound, so
@@ -200,7 +200,7 @@ updated as new preferences come up; don't let it grow into a changelog.
   xd, cd, md, ad, bd, hd, nd (anchors `#xd`, `#cd`, `#md`, `#ad`, `#bd`, `#hd`, `#nd`).
   Prefixed units: Xz², Xs, Cz, Mz, Mg (1000 g, an egg), Mo, Mv, Mq, Hg (10^6 g, a keg), No;
   xz, xj, xw, xs, xꭓ, ho, hw, hd, no. Retired symbols: 🝰 (now d), arcbeat `a` and
-  milliarcbeat `ma` (a beat of a circle is ƀ; of a wěi, bw), line `l`/`ł` and ayut (now akari),
+  milliarcbeat `ma` (a beat of a circle is ƀ; of a wěi, bw), line `l`/`ł` and ayut and akari (now alpaki),
   dime `đ`, mic `µ̸`, ॐ̵ (now ꝁ), the turn 🝮 for heh, ↂ̵, Ł, Ø, Ǥ, ‰, K and H as kilo and
   hecto, and D. The year digits are AMCXy (Ay 10^4 y, My, Cy, Xy, y). Beyond 10^±9 the
   glossary keeps ter `Ŧ`, pet `Ᵽ`, exa `Ɇ`, zet `Z̸`, yotta `Ɏ`, rot `Ɍ`, quet `Ꝗ`, pic `ᵽ`,
@@ -322,7 +322,7 @@ updated as new preferences come up; don't let it grow into a changelog.
   offsets, and static tod may put b9, b10, or b24 glyphs in any slot; the fixed sequence
   is one case of the same value rule. In these, β xd (1 heh), β00 md, and similar are fine.
 - Units: a numeral is in the unit of its last glyph's slot, and dots are optional (the user
-  prefers none). Slots step by 10: 1 xd, 2 cd, 3 md, 4 ad (akari), 5 bd (beat),
+  prefers none). Slots step by 10: 1 xd, 2 cd, 3 md, 4 ad (alpaki), 5 bd (beat),
   6 hd. An offset starts in the xd slot, so its glyph count sets its unit, and leading
   zeros matter: tod−δ = tod−125 (3 heh); a 1-bem offset is tod−000♄η (5 glyphs, bd).
   The kind of glyph shows the radix, so a doy plus a tom needs only one dot:
