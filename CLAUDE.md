@@ -127,8 +127,8 @@ updated as new preferences come up; don't let it grow into a changelog.
   and `asset/glossary.js` sends a backlink to another article when the page lacks it.
   A term that is useful in the text but isn't part of Dec (e.g. "days in month", dim)
   gets a tooltip, not a glossary entry.
-- Day/year units in Dec articles: write "d" (linked like `[d](#d){.tool …}`) for a measured
-  amount or duration after a numeral ("59 d long", "shifts by 1 to 6 d"); spell out "days"
+- Day/year units in Dec articles: write "🝰" (linked like `[🝰](#d){.tool …}`) for a measured
+  amount or duration after a numeral ("59 🝰 long", "shifts by 1 to 6 🝰"); spell out "days"
   in relative-time phrases ("N days ago", "in N days", "days since/until", "N days before")
   and when counting specific days as items ("the first 4 days of the year"); always "1 day"
   and spelled-out numbers ("a day or two"). Years follow the same rule: "y" (linked like
@@ -140,13 +140,13 @@ updated as new preferences come up; don't let it grow into a changelog.
   it never takes an "s", prefixed or not: "2 magnazem" means 2 thousand zone equatorial
   meters. Taur (𝜏r) and omegar (ωr) are readings of formulas, so they are invariable too:
   "2 magnataur" is 2000𝜏r, never "magnataurs" or "milliomegars". Transliterated foreign
-  words are also invariable: jīng, wěi, and xiún never take an "s". The short names of turn
+  words are also invariable: jīng, wěi, and xún never take an "s". The short names of turn
   multiples and submultiples are like abbreviations, so they are invariable too: cop,
-  cent, mil, sec, nan, xiún, xiǎo, copia, magna, mag, ayuta, ayut, alpaki, alpak, laksa, lak, lilli, lil, heh,
+  cent, mil, sec, nan, xún, copia, magna, mag, ayuta, ayut, alpaki, alpak, laksa, lak, lilli, lil, heh,
   hau, kek, kau, zen, nona, non, deca, deci, heha, hauhi, keka, kauki, zena, zemi, nani, pent, penta, pemp, pempti, and the rest ("4 cent", never "cents"; cop is short for copia, a
   hundred days). Naturalized English words with Latin or Greek roots
   (turn, beat, degree) pluralize normally.
-- Acronym case: acronyms Dec coins are all lowercase (doy, tod, tzo); external acronyms
+- Acronym case: acronyms Dec coins are all lowercase (🝰oy, to🝰, tzo); external acronyms
   keep their standard form (UTC, HSL, HSV, RGB, ISO, JDN, BMI). This applies to link text
   and tooltips, not to anchors like `#utc`. Case can tell them apart: Dec's bpm (beats
   per milliday) vs. the external BPM (beats per bem). Beats per minute (the Dec minute)
@@ -154,8 +154,8 @@ updated as new preferences come up; don't let it grow into a changelog.
 - Minus vs. negative: in prose, the binary minus is `&minus;` (as wide as a plus sign in
   every font) and the unary negative sign is a plain hyphen (`-365`), matching
   `\text{x} - \text{y}` vs. `\text{-y}` in LaTeX. Don't use `[-]{.mono}`.
-- Retired names: longitude is in wěi (`w`, `xw`, `mw`), not parallels/λ; latitude is in
-  jīng (`j`, `xj`, `mj`), not meridians (`m`, `mm`) or φ, but geographic terms like "prime
+- Retired names: longitude is in wěi (`w`, `dw`, `mw`), not parallels/λ; latitude is in
+  jīng (`j`, `dj`, `mj`), not meridians (`m`, `mm`) or φ, but geographic terms like "prime
   meridian" and "quarter meridian" stay; "parallel" is fine for explaining what a wěi is,
   and parallels are "circles of latitude", never "lines of latitude"; "lines of longitude"
   is fine for the ten half-circle lines that separate the Dec time zones (ten full circles
@@ -175,7 +175,7 @@ updated as new preferences come up; don't let it grow into a changelog.
 
   | power | × turn | ÷ turn | × | ÷ | × name (table) | ÷ name (table) | mnemonic |
   |---|---|---|---|---|---|---|---|
-  | 10^±1 | Ӿ | ӿ (U+04FF) | X | x | deca (xiún) | deci (xiǎo) | 旬 ten-day week; 小 small; Roman X |
+  | 10^±1 | Đ | đ | D | d | deca (decaturn) | deci (deciturn) | SI deca and deci |
   | 10^±2 | Ȼ | ȼ | C | c | copia (cop) | centi (cent) | Latin plenty (copious); Roman C |
   | 10^±3 | M̸ | ₥ | M | m | magna (mag) | milli (mil) | Latin great; Roman M |
   | 10^±4 | Ⱥ | ⱥ | A | a | ayuta (ayut) | alpaki (alpak) | Sanskrit myriad; Sanskrit अल्पक (alpaka), minute, and Polish alpaki, of an alpaca (an alpakizem, 10^-4 z, is about a coarse alpaca hair) |
@@ -185,30 +185,34 @@ updated as new preferences come up; don't let it grow into a changelog.
   | 10^±8 | Ƶ | ƶ | Z | z | zena (zen) | zemi (zem) | zenzizenzizenzic (Recorde's eighth power); zem = 10^-8 o, so zo = z |
   | 10^±9 | Ꞥ | ꞥ | N | n | nona (non) | nani (nan) | Latin ninth (nine zeros); nani from Greek nano, dwarf |
 
-  Turn digits: ꞤƵꝀĦŁȺM̸ȻӾt.ӿȼ₥ⱥłħꝁƶꞥ. Metric prefix names are retired except deca, deci, centi, and
+  Turn digits: ꞤƵꝀĦŁȺM̸ȻĐt.đȼ₥ⱥłħꝁƶꞥ. Metric prefix names are retired except deca, deci, centi, and
   milli. Long names end in a for multiples (copia, magna, ayuta, laksa, heha, keka,
   zena, nona, and penta for 5) and in i for submultiples (centi, milli, alpaki,
   lilli, hauhi, kauki, zemi, nani, and pempti for 1/5). Deca and deci (10^±1) are the exceptions: they keep the
-  SI names, so deci, centi, and milli match SI, while the short names xiún and xiǎo keep the
-  X x letters (with C and M, the Roman numerals). The long names are the prefixes; the short names
-  stand alone, without a unit, and mean general turns (xiún and cop also name day groups). Each pair sets a big or plentiful name against a small one. A prefixed unit
-  joins the name to the unit: deciday (xd), hauhiday (hd), magnazem (Mz), copiazem (Cz),
-  decasecond (Xs), magnagrain (Mg), hehagrain (Hg), magnataur (Mo), nonataur (No), hauhitaur
-  (ho), magnaquotidie (Mq), lilliwěi (lw), lilliday (ld); alpaki (ad) names its day unit
+  SI names, so deci, centi, and milli match SI. Their general turns are the decaturn Đ and
+  deciturn đ (`#Dt`, `#dt`; first uses `#decaturn`, `#deciturn`), and as prefixes they make D🝰
+  (decaday, dek for short), d🝰, Ds, ds, Dz², dz, dj, dw, dꭓ. A lone d is the deci prefix, never
+  the day, which is 🝰 (q, the quotidie, is an upside-down d). Xiǎo (ӿ) and the turn Ӿ are
+  retired; xún is only X, the ten-day calendar group (🝰oX, PoX, Xir), never a prefix or a
+  turn. Only C and M are Roman numerals now. The long names are the prefixes; the short names
+  stand alone, without a unit, and mean general turns (cop also names a group of days). Each pair sets a big or plentiful name against a small one. A prefixed unit
+  joins the name to the unit: deciday (d🝰), hauhiday (h🝰), magnazem (Mz), copiazem (Cz),
+  decasecond (Ds), magnagrain (Mg), hehagrain (Hg), magnataur (Mo), nonataur (No), hauhitaur
+  (ho), magnaquotidie (Mq), lilliwěi (lw), lilliday (l🝰); alpaki (a🝰) names its day unit
   itself, and the beat (b) is a synonym of the lilliday. B and b are not prefixes: B is
-  the bimester and b the beat, and Lq (laksaquotidie) is the inverse of b. Short turn names, used in tbl-sub and tbl-mul (the text uses the long names as prefixes): xiǎo (ӿ), cent (ȼ), mil (₥), alpak
-  (ⱥ), lil (ł), hau (ħ), kau (ꝁ), zem (ƶ), nan (ꞥ), pemp (ᵽ); xiún (Ӿ), cop (Ȼ), mag (M̸), ayut (Ⱥ),
-  lak (Ł), heh (Ħ), kek (Ꝁ), zen (Ƶ), non (Ꞥ), pent (Ᵽ). The spelling xiún (not the standard
-  pinyin xún) is deliberate: it shows that xiún and xiǎo start with the same sound, so
-  don't "correct" it. Other kept names: hour, minute, second, om, the day groups xiún (X) and cop (C, short for copia), and parhau (parallax hauhet; also Welsh for "to
+  the bimester and b the beat, and Lq (laksaquotidie) is the inverse of b. Short turn names, used in tbl-sub and tbl-mul (the text uses the long names as prefixes): deciturn (đ), cent (ȼ), mil (₥), alpak
+  (ⱥ), lil (ł), hau (ħ), kau (ꝁ), zem (ƶ), nan (ꞥ), pemp (ᵽ); decaturn (Đ), cop (Ȼ), mag (M̸), ayut (Ⱥ),
+  lak (Ł), heh (Ħ), kek (Ꝁ), zen (Ƶ), non (Ꞥ), pent (Ᵽ). Xún (旬) uses the standard pinyin spelling;
+  the former spelling xiún is retired (anchors such as `#xiun` keep it). Other kept names: hour, minute, second, om, the day groups xún (X) and cop (C, short for copia), and parhau (parallax hauhet; also Welsh for "to
   endure"). Days take explicit prefixes:
-  xd, cd, md, ad, ld, hd, nd (anchors `#xd`, `#cd`, `#md`, `#ad`, `#ld`, `#hd`, `#nd`).
-  Prefixed units: Xz², Xs, Cz, Mz, Mg (1000 g, an egg), Mo, Mv, Mq, Hg (10^6 g, a keg), No;
-  xz, xj, xw, xs, xꭓ, lw, ld, ho, hw, hd, no. Retired symbols: 🝰 (now d), arcbeat `a` and
+  d🝰, c🝰, m🝰, a🝰, l🝰, h🝰, n🝰, and D🝰 (anchors `#Dd`, `#xd`, `#cd`, `#md`, `#ad`, `#ld`, `#hd`, `#nd`).
+  Prefixed units: Dz², Ds, Cz, Mz, Mg (1000 g, an egg), Mo, Mv, Mq, Hg (10^6 g, a keg), No;
+  dz, dj, dw, ds, dꭓ, lw, l🝰, ho, hw, h🝰, no. Retired symbols: Đ for Dec (now the decaturn; write "Dec"), xiǎo ӿ and the
+  ten-turn Ӿ (now đ and Đ), arcbeat `a` and
   milliarcbeat `ma` (a lil of a circle is ł; of a wěi, lw), line `l`/`ł` (now lilli), ayut and akari (now
   alpaki), bulk `Ƀ`/`ƀ` (now laksa Ł and lil ł), the ell ℓ (now cubit 𓂣),
-  perbeat `p`/`ꝑ` (now Lq; p is pempti, the pemp), dime `đ`, mic `µ̸`, ॐ̵ (now ꝁ), the turn 🝮 for heh, ↂ̵, Ø, Ǥ, ‰, K and H as kilo and
-  hecto, and D. The year digits are AMCXy (Ay 10^4 y, My, Cy, Xy, y). Beyond 10^±9 the
+  perbeat `p`/`ꝑ` (now Lq; p is pempti, the pemp), mic `µ̸`, ॐ̵ (now ꝁ), the turn 🝮 for heh, ↂ̵, Ø, Ǥ, ‰, K and H as kilo and
+  hecto. The year digits are AMCXy (Ay 10^4 y, My, Cy, Xy, y). Beyond 10^±9 the
   glossary keeps only multiples whose symbols clash with nothing: ter `Ŧ` (the one in
   tbl-mul; heha, nona, and ter recall 6, 9, and 12 zeros), exa `Ɇ`, yot `Ɏ` (not yotta, to match rot; id `#yotta`, since `#yot` is the
   year of tricennium, whose acronym is yoﾵ), and rot `Ɍ`. There are no submultiples below
@@ -223,23 +227,25 @@ updated as new preferences come up; don't let it grow into a changelog.
   `#Zt`, `#Nt`), and the first use in the text carries the spelled-out name
   (`#magnazem`, `#copia`, `#parallaxhauhet`, `#ayutaturn`; ids made before the -a/-i long
   names keep their spelling: `#hautaur`, `#xiaoday`, `#xiaooctave`). The stroke may be dropped when the bare letter is the same unit applied
-  to days (Ӿ→X and Ȼ→C, the day groups xiún and cop; submultiples of a day take explicit
-  prefixes, so ӿ and ł become xd and ld, not x and l), or is not a Dec unit. A stroke alone is too easy to miss, so no stroked symbol may share
+  to days (Ȼ→C, the cop of days; submultiples of a day take explicit
+  prefixes, so đ and ł become d🝰 and l🝰, not d and l), or is not a Dec unit. A stroke alone is too easy to miss, so no stroked symbol may share
   its letter with an unrelated Dec unit; such a symbol is retired, not kept with its stroke.
-- Letters: d day, q quotidie (once per day, 1/d; Mq once per md; Lq = 1/b = 10^5 q), b beat (a lilliday, not a prefix),
+- Letters: 🝰 day, q quotidie (once per day, 1/🝰; Mq once per m🝰; Lq = 1/b = 10^5 q), b beat (a lilliday, not a prefix),
   o taur (orthodrome), t turn, f inverse turn, v omegar, ʌ upsilonr, z zem,
   y year, w wěi, j jīng, u ounce, g grain or drop, r rose, s second, e egg, i inch, ꭓ octave
-  (Latin chi U+AB53, `#chroma`; decioctave xꭓ, `#xchroma`), 🝮 hour (1/25 d, U+1F76E; as a
-  turn 🝮̵), ′ minute, 🝱 month, ⬠ pentaday, Đ Dec. A day and a year are each one turn of
+  (Latin chi U+AB53, `#chroma`; decioctave dꭓ, `#xchroma`), 🝮 hour (1/25 🝰, U+1F76E; as a
+  turn 🝮̵), ′ minute, 🝱 month, ⬠ pentaday. A day and a year are each one turn of
   the Earth, so they stay lowercase; groups of days or years are uppercase or symbols:
-  pentaday ⬠ (acronyms use P: PoX, PoB, Pir, doP), week W, xiún X, month 🝱, bimester B,
-  cop C, tricennium ﾵ (halfwidth Hangul sios), quadricentennial Q. Acronyms: doW, boW, Woy,
-  Wo🝱, do🝱, bo🝱, 🝱oy, y🝱d, doB, boB, soB, PoB, doQ, yoQ, Qoe, doﾵ, yoﾵ, doX, piX, niX, miX,
-  Xir, doC, piC, niC ("DoW 0", "Do🝱 1", "DoX 3" at the start of a phrase). Anchors, equation
+  pentaday ⬠ (acronyms use P: PoX, PoB, Pir, 🝰oP), week W, xún X, month 🝱, bimester B,
+  cop C, tricennium ﾵ (halfwidth Hangul sios), quadricentennial Q. Acronyms: 🝰oW, boW, Woy,
+  Wo🝱, 🝰o🝱, bo🝱, 🝱oy, y🝱d, 🝰oB, boB, soB, PoB, 🝰oQ, yoQ, Qoe, 🝰oﾵ, yoﾵ, 🝰oX, piX, niX, miX,
+  Xir, 🝰oC, piC, niC (every "day of …" acronym starts with the day symbol 🝰, which has no case, so it is
+  the same at the start of a phrase: "🝰oW 0", "🝰o🝱 1", "🝰oX 3"; to🝰 (time of day) ends
+  with it too, while other acronyms with a d, such as pid and nid, keep it). Anchors, equation
   and section ids, OJS identifiers, CSS classes, and code keep the old lowercase names
   (`#dow`, `#eq-moy`, `#eq-pih`, `dob`, `decDoxGrave`). "days in month" is di🝱
-  (a tooltip). The 24-per-day hour, minute, and second are heh, bem, and sis (1/86400 d);
-  s is the Dec second (1/90000 d). Don't use bes; hms, hod, moh mean the conventional triplet.
+  (a tooltip). The 24-per-day hour, minute, and second are heh, bem, and sis (1/86400 🝰);
+  s is the Dec second (1/90000 🝰). Don't use bes; hms, hod, moh mean the conventional triplet.
 - Symbols and fonts: the inverse turn is the Yi syllable ꊰ (with `.big`) or f, both linked
   to `#f`. The cubit (from elbow, 10/9 z) is the Egyptian hieroglyph 𓂣 (U+130A3,
   a forearm with the palm down; id `#ell`); it was the ell ℓ, and ℓ is now another way to
@@ -263,7 +269,7 @@ updated as new preferences come up; don't let it grow into a changelog.
   the pound (8000 g of mass) and the pint (8000 g of volume) split them. The quart (16000 g)
   is also the kebigram and the magnatad; like grain and drop, these are synonyms. Ladder:
   smidgen 2, pinch 4, dash 8, tad 16, barspoon 32, teaspoon 64 (each half the next), then
-  tablespoon 250, ounce `u` 500 (`#u`; never `℥`), egg `e` 1000 (xz³, Mg), cup 4000, pound or
+  tablespoon 250, ounce `u` 500 (`#u`; never `℥`), egg `e` 1000 (dz³, Mg), cup 4000, pound or
   pint 8000, quart 16000, gallon 64000, keg 10^6 (z³, Hg), ton 16×10^6 g. There is no tun,
   wine glass, dram, or scruple. /dec shows them in one 3-column table (`_massvolumetable.qmd`,
   `#tbl-massvolume`, 20 rows in grain, egg, and keg groups): the first column gives the fold
@@ -300,13 +306,13 @@ updated as new preferences come up; don't let it grow into a changelog.
 - Dec has no negative time zone offsets: the international date line and the prime meridian
   coincide, so a negative UTC offset becomes a positive Dec offset by adding 1 day. A
   holiday tied to a Gregorian dom or dow therefore lands 1 day later in the Americas.
-  Christmas is d299 in most of the world but d300 in the Americas, and US Thanksgiving falls
-  on d267–d273, not d266–d272. When checking such dates, apply the offset before calling
+  Christmas is 🝰299 in most of the world but 🝰300 in the Americas, and US Thanksgiving falls
+  on 🝰267–🝰273, not 🝰266–🝰272. When checking such dates, apply the offset before calling
   them off by one. This mismatch comes from negative UTC offsets, not a weakness in Dec. Dec
   meets people where they are by adjusting dom/dow to their offset, so don't present it as
   a Dec drawback.
 - Declef, the Dec music system (a later article), is built on 14.1275 Lq for C0 (Octave 0,
-  Decioctave 0; octave `ꭓ`, decioctave `xꭓ`), as in eq-octa, eq-perb, and the code that uses them. It is deliberately
+  Decioctave 0; octave `ꭓ`, decioctave `dꭓ`), as in eq-octa, eq-perb, and the code that uses them. It is deliberately
   not 440 Hz tuning (exact value 14.1278 Lq): Declef closely matches C and F♯ to Decioctaves
   0 and 5, the notes in between drift, and base24 gives exact standard piano notes when
   needed. Values derived from it (e.g. 3616.64 Lq for C8, 113.02 Lq) are correct; don't flag
@@ -327,38 +333,38 @@ updated as new preferences come up; don't let it grow into a changelog.
   the number of horizontal strokes is the value). Zodiac signs ♈︎…♓︎⛎︎ = 0–12 (b13, Woy
   ranks in dec/date), each followed by VS15 (U+FE0E) for text presentation.
 - Dec hour minute second follows the same value rule: one b25, one b6, one b10, one b6,
-  one b10 glyph (+ a b24 sid glyph): 1 🝮 = 1/25 d = 40 md, 1 ′ = 60 s = 1/1500 d,
-  1 md = 90 s.
+  one b10 glyph (+ a b24 sid glyph): 1 🝮 = 1/25 🝰 = 40 m🝰, 1 ′ = 60 s = 1/1500 🝰,
+  1 m🝰 = 90 s.
 - Value rule (applies everywhere): reading left to right, a glyph's place value is the
   place value of the glyph to its left divided by its own radix; the first slot after the
-  point divides 1 d. So β in the first slot = 1/24 d, and 0000☿ = 1/9 ad = 1 Dec s.
-- Ticking tod (a live clock) uses the fixed sequence 10, 10, 10, 9, 10, 24: xd, cd, md, a
+  point divides 1 🝰. So β in the first slot = 1/24 🝰, and 0000☿ = 1/9 a🝰 = 1 Dec s.
+- Ticking to🝰 (a live clock) uses the fixed sequence 10, 10, 10, 9, 10, 24: d🝰, c🝰, m🝰, a
   b9 digit (tens of Dec s), a Dec-second digit, and a sid digit (1/24 Dec s). Durations,
-  offsets, and static tod may put b9, b10, or b24 glyphs in any slot; the fixed sequence
-  is one case of the same value rule. In these, β xd (1 heh), β00 md, and similar are fine.
+  offsets, and static to🝰 may put b9, b10, or b24 glyphs in any slot; the fixed sequence
+  is one case of the same value rule. In these, β d🝰 (1 heh), β00 m🝰, and similar are fine.
 - Units: a numeral is in the unit of its last glyph's slot, and dots are optional (the user
-  prefers none). Slots step by 10: 1 xd, 2 cd, 3 md, 4 ad (alpaki), 5 ld (lilliday, or beat b),
-  6 hd. An offset starts in the xd slot, so its glyph count sets its unit, and leading
-  zeros matter: tod−δ = tod−125 (3 heh); a 1-bem offset is tod−000♄η (5 glyphs, ld).
-  The kind of glyph shows the radix, so a doy plus a tom needs only one dot:
+  prefers none). Slots step by 10: 1 d🝰, 2 c🝰, 3 m🝰, 4 a🝰 (alpaki), 5 l🝰 (lilliday, or beat b),
+  6 h🝰. An offset starts in the d🝰 slot, so its glyph count sets its unit, and leading
+  zeros matter: to🝰−δ = to🝰−125 (3 heh); a 1-bem offset is to🝰−000♄η (5 glyphs, l🝰).
+  The kind of glyph shows the radix, so a 🝰oy plus a tom needs only one dot:
   227.375♀7 = 227.37530. This convention is intentional; don't push back on it.
-- Examples: 1 heh = β xd = 41♄ ad = 41.♄ md; 3 heh = δ xd = 125 md; 1 bem = ♄η ld
-  (as a fixed tod: 000♄2ν); 1 Dec s = ☿ ld; 1 SI s = ☿β hd.
+- Examples: 1 heh = β d🝰 = 41♄ a🝰 = 41.♄ m🝰; 3 heh = δ d🝰 = 125 m🝰; 1 bem = ♄η l🝰
+  (as a fixed to🝰: 000♄2ν); 1 Dec s = ☿ l🝰; 1 SI s = ☿β h🝰.
 - Shortcut: a glyph right after a decimal digit is worth glyph × 10 / radix of its slot's
-  unit (19υ xs = 190 + 19 ÷ 2.4 = 19 SI s; 41♄ ad = 410 + 6 × 10/9). After another
-  non-decimal glyph, use the value rule instead: ♄η ld = 6/9 + 6/216 md, not
-  66.67 + 2.5 ld. Check with nonzero letters, since α and ☉ hide errors.
-- After the first non-decimal glyph, digits don't convert one for one: β00 md = 41.67 md,
-  and 375♀7 = 37530 ld only because 27 Dec s = 30 beats (375♀8 = 37531.1 ld). A numeral
+  unit (19υ ds = 190 + 19 ÷ 2.4 = 19 SI s; 41♄ a🝰 = 410 + 6 × 10/9). After another
+  non-decimal glyph, use the value rule instead: ♄η l🝰 = 6/9 + 6/216 m🝰, not
+  66.67 + 2.5 l🝰. Check with nonzero letters, since α and ☉ hide errors.
+- After the first non-decimal glyph, digits don't convert one for one: β00 m🝰 = 41.67 m🝰,
+  and 375♀7 = 37530 l🝰 only because 27 Dec s = 30 beats (375♀8 = 37531.1 l🝰). A numeral
   that contains a letter isn't a whole number of its unit.
 - sid digit = (s − sis) × 24 mod 24 = sis mod 24 (round down for a fraction of an SI
-  second). s = sis / 0.96 = xs / 10, and sis = 0.96 s = 0.096 xs.
-- Offsets are submultiples of a day: 0 ≤ offset < 1 d. An offset starts in
-  the xd slot, so by the value rule every glyph is a fraction of 1 d, and
-  even all-maximal glyphs (ω♆…, 99…) only approach 1 d. Whole-day shifts go
-  in the doy, never the offset (hence no negative offsets: UTC−5 → +19 🝮).
+  second). s = sis / 0.96 = ds / 10, and sis = 0.96 s = 0.096 ds.
+- Offsets are submultiples of a day: 0 ≤ offset < 1 🝰. An offset starts in
+  the d🝰 slot, so by the value rule every glyph is a fraction of 1 🝰, and
+  even all-maximal glyphs (ω♆…, 99…) only approach 1 🝰. Whole-day shifts go
+  in the 🝰oy, never the offset (hence no negative offsets: UTC−5 → +19 🝮).
 - To convert an offset to days, divide its value in its unit by 10^L, where
-  L is its glyph count. Read δ / 10 as δ xd (= 1.25 xd) ÷ 10 = 0.125 d, not
-  as the glyph's face value 3 ÷ 10. So δ xd = 3/24 d = 125 md: δ / 10 =
+  L is its glyph count. Read δ / 10 as δ d🝰 (= 1.25 d🝰) ÷ 10 = 0.125 🝰, not
+  as the glyph's face value 3 ÷ 10. So δ d🝰 = 3/24 🝰 = 125 m🝰: δ / 10 =
   125 / 1000. This is the only consistent reading; don't flag it as
   ambiguous or wrong.

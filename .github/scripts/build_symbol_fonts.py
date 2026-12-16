@@ -10,7 +10,7 @@
 # centered in a 0.6 em cell, so it is monospaced wherever it appears.
 # 🝮 🝰 🝱 🝲 🝳 (U+1F76E, U+1F770-1F773, the alchemical symbols for hour, day-night,
 # month, half dram, and half ounce) come from Noto Sans Symbols at weight 400, unchanged.
-# 🝮 is the Dec hour (1/25 day); 🝰 is retired (the day is d) but stays in the subset.
+# 🝮 is the Dec hour (1/25 day); 🝰 is the day.
 # 𓂣 (U+130A3, a forearm with the palm down) is the cubit. Its glyph is 1.4 em wide, so it
 # is narrowed to fill the 0.6 em cell and kept at 80% of its height (an even scale would
 # leave it a quarter em tall), then centered on MID like 🝮.

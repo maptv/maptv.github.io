@@ -56,15 +56,15 @@ decPlot = Plot.plot({
   marginBottom: coloInput && layoInput ? 34 : !coloInput && layoInput ? 37 : 32,
   y: layoInput ? {
     tickSize: 0,
-    label: "Day of xiún    ",
+    label: "Day of xún    ",
     domain: [-1, 0, 1, 2, 3, 4, 5, 6, 7, 8, 9],
     ticks: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9],
     tickPadding: -7,
     labelOffset: 25,
-  } : {interval: 1, ticks: 18, label: "Xiún", type: "band", tickSize: 0, tickPadding: -2, labelOffset: 32},
-  x: layoInput ? {interval: 1, ticks: 18, label: "Xiún", type: "band", tickSize: 0, labelOffset: 32} : {
+  } : {interval: 1, ticks: 18, label: "Xún", type: "band", tickSize: 0, tickPadding: -2, labelOffset: 32},
+  x: layoInput ? {interval: 1, ticks: 18, label: "Xún", type: "band", tickSize: 0, labelOffset: 32} : {
     tickSize: 0,
-    label: "       Day of xiún",
+    label: "       Day of xún",
     domain: [-1, 0, 1, 2, 3, 4, 5, 6, 7, 8, 9],
     ticks: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9],
     tickPadding: -2,
@@ -262,7 +262,7 @@ grePlot = Plot.plot({
 ```
 :::
 
-[First [doW]{.tool data-bs-toggle="tooltip" data-bs-title="day of week"} of the Gregorian calendar year]{.radiotitle}
+[First [🝰oW]{.tool data-bs-toggle="tooltip" data-bs-title="day of week"} of the Gregorian calendar year]{.radiotitle}
 
 ```{ojs}
 //| echo: false

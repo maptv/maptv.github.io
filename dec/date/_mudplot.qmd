@@ -19,7 +19,7 @@ Plot.plot({
     label: null
   },
   color: {
-    domain: ["doy", "boW", "bo🝱", "do🝱", "doW", "mud"],
+    domain: ["🝰oy", "boW", "bo🝱", "🝰o🝱", "🝰oW", "mud"],
     range: ["#2ca02c", "#d62728", "#1f77b4", "#9467bd", "#ff7f0e", "#8c564b"],
     legend: true,
     className: "lineplotlegend"
@@ -37,18 +37,18 @@ Plot.plot({
       x: x => x,
       y: x => x < 200 ? 360 : x < 300 ? 30 : 100,
       title: x => [
-        `doy: ${doy[x]}`,
+        `🝰oy: ${doy[x]}`,
         `boW: ${bow[x]}`,
         `bo🝱: ${bom[x]}`,
         `mud: ${mud[x]}`,
-        `do🝱: ${dom[x]}`,
-        `doW: ${dow[x]}`
+        `🝰o🝱: ${dom[x]}`,
+        `🝰oW: ${dow[x]}`
       ].join("\n")
     })),
     Plot.line(doy, {
       x: x => x,
       y: x => doy[x],
-      stroke: () => "doy",
+      stroke: () => "🝰oy",
       strokeWidth: 3
     }),
     Plot.line(doy, {
@@ -72,19 +72,19 @@ Plot.plot({
     Plot.line(doy, {
       x: x => x,
       y: x => dom[x],
-      stroke: () => "do🝱",
+      stroke: () => "🝰o🝱",
       strokeWidth: 3
     }),
     Plot.line(doy, {
       x: x => x,
       y: x => dow[x],
-      stroke: () => "doW",
+      stroke: () => "🝰oW",
       strokeWidth: 3
     }),
     Plot.dot(doy, Plot.pointerX({
       x: x => x,
       y: x => doy[x],
-      fill: () => "doy",
+      fill: () => "🝰oy",
       r: 6
     })),
     Plot.dot(doy, Plot.pointerX({
@@ -108,13 +108,13 @@ Plot.plot({
     Plot.dot(doy, Plot.pointerX({
       x: x => x,
       y: x => dom[x],
-      fill: () => "do🝱",
+      fill: () => "🝰o🝱",
       r: 6
     })),
     Plot.dot(doy, Plot.pointerX({
       x: x => x,
       y: x => dow[x],
-      fill: () => "doW",
+      fill: () => "🝰oW",
       r: 6
     })),
   ]
@@ -122,7 +122,7 @@ Plot.plot({
 ```
 
 
-[First [doW]{.tool data-bs-toggle="tooltip" data-bs-title="day of week"} of the Decalendar year]{.radiotitle}
+[First [🝰oW]{.tool data-bs-toggle="tooltip" data-bs-title="day of week"} of the Decalendar year]{.radiotitle}
 
 ```{ojs}
 //| echo: false
