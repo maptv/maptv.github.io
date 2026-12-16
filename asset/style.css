@@ -162,7 +162,7 @@ code span.er {
   unicode-range: U+FFB5;
 }
 /* The alchemical symbols for hour (🝮, U+1F76E, the Dec hour),
-   day-night (🝰, U+1F770, retired), month (🝱, U+1F771), half dram (🝲,
+   day-night (🝰, U+1F770, the day), month (🝱, U+1F771), half dram (🝲,
    U+1F772), and half ounce (🝳, U+1F773) are in almost no system font. This subset of
    Noto Sans Symbols (OFL 1.1), instanced at weight 400, is built by
    .github/scripts/build_symbol_fonts.py, which scales 🝮 and 🝰 evenly into

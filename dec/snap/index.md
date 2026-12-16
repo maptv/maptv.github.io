@@ -1,6 +1,6 @@
 # Dec snap
 Martin Laptev
-1776874460
+1797458111
 
 <div id="snapnav">
 
@@ -32,7 +32,7 @@ In between the <span class="yellow">year</span> and
 <span class="lime">zone</span> of a Dec snap🫰is
 <span class="cyan">day.clock</span>, a single number called a
 <span class="cyan">day-of-year</span> (<span class="cyan under tool"
-data-bs-toggle="tooltip" data-bs-title="day-of-year">doy</span>) which
+data-bs-toggle="tooltip" data-bs-title="day-of-year">🝰oy</span>) which
 serves the same purpose as the <span class="azul">month</span>,
 <span class="lightblue">day-of-month</span>
 (<span class="lightblue under tool" data-bs-toggle="tooltip"
@@ -42,11 +42,11 @@ data-bs-title="day-of-month">dom</span>),
 the ISO🌐format. The [integer
 part](https://en.wikipedia.org/wiki/Decimal#:~:text=the%20integer%20written%20to%20the%20left%20of%20the%20decimal%20separator)
 of the <span class="cyan under tool" data-bs-toggle="tooltip"
-data-bs-title="day-of-year">doy</span>, <span class="cyan">day</span>,
+data-bs-title="day-of-year">🝰oy</span>, <span class="cyan">day</span>,
 identifies a specific day in the given year and its
 [fractional](https://en.wikipedia.org/wiki/Fractional_part#:~:text=the%20excess%20beyond%20that%20number%27s%20integer%20part)
 part is the time-of-day (<span class="cyan under tool"
-data-bs-toggle="tooltip" data-bs-title="time-of-day">tod</span>):
+data-bs-toggle="tooltip" data-bs-title="time-of-day">to🝰</span>):
 <span class="cyan">.clock</span>.
 
 The Dec snap🫰in the Zone <span class="lime">0</span> Dec time⏳zone,
@@ -64,7 +64,7 @@ time⏳zone: <span class="yellow">${String(isoYear).padStart(4,
 “0”)}</span>:<span class="olive">${String(isoMinute).padStart(2,
 “0”)}</span>:<span class="purple">${String(isoSecond).padStart(2,
 “0”)}</span>+<span class="teal">00</span>:<span class="olive">00</span>.
-In the current doy, <span class="cyan">${String(decDate).padStart(3,
+In the current 🝰oy, <span class="cyan">${String(decDate).padStart(3,
 “0”)}</span>.<span class="cyan">${decTime.toFixed(5).slice(2)}</span>,
 the integer part, <span class="cyan">${String(decDate).padStart(3,
 “0”)}</span>, corresponds to the ISO🌐<span class="azul">month</span>

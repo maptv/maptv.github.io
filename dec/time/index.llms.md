@@ -59,7 +59,7 @@ $$\begin{split}
 
 ##### Julian date equation
 
-Similarly, [Julian dates](https://en.wikipedia.org/wiki/Julian_day#:~:text=the%20Julian%20day%20number%20plus%20the%20fraction%20of%20a%20day%20since%20the%20preceding%20noon) track the number of days that have gone by since the beginning of the [Julian period](https://en.wikipedia.org/wiki/Julian_day#:~:text=a%20chronological%20interval%20of%207980%C2%A0years%2C%20derived%20from%20three%20multi%2Dyear%20cycles:%20the%20Indiction%2C%20Solar%2C%20and%20Lunar%20cycles). We can produce a Zone 5 [tod](#tod) from a [Julian date](https://en.wikipedia.org/wiki/Julian_day#:~:text=the%20Julian%20day%20number%20plus%20the%20fraction%20of%20a%20day%20since%20the%20preceding%20noon) simply by keeping the remainder after dividing by one. If we want a Zone 0 [tod](#tod) instead, we should add 5 [xd](#xd) to the Julian date, divide the sum by one, and then keep the remainder, as in [Equation 4](#eq-juliantod) below.
+Similarly, [Julian dates](https://en.wikipedia.org/wiki/Julian_day#:~:text=the%20Julian%20day%20number%20plus%20the%20fraction%20of%20a%20day%20since%20the%20preceding%20noon) track the number of days that have gone by since the beginning of the [Julian period](https://en.wikipedia.org/wiki/Julian_day#:~:text=a%20chronological%20interval%20of%207980%C2%A0years%2C%20derived%20from%20three%20multi%2Dyear%20cycles:%20the%20Indiction%2C%20Solar%2C%20and%20Lunar%20cycles). We can produce a Zone 5 [tod](#tod) from a [Julian date](https://en.wikipedia.org/wiki/Julian_day#:~:text=the%20Julian%20day%20number%20plus%20the%20fraction%20of%20a%20day%20since%20the%20preceding%20noon) simply by keeping the remainder after dividing by one. If we want a Zone 0 [tod](#tod) instead, we should add 5 [dd](#xd) to the Julian date, divide the sum by one, and then keep the remainder, as in [Equation 4](#eq-juliantod) below.
 
 $$\text{tod} = (\text{julian} + 0.5) \mathbin{-\mkern-3.5mu\raise{0.073em}{\scriptstyle\lfloor}} 1 \tag{4}$$
 
@@ -71,7 +71,7 @@ $$\text{tod} = \text{unix} / 86400 \mathbin{-\mkern-3.5mu\raise{0.073em}{\script
 
 #### 3 Hour minute second (hms)
 
-According to [Đ](#dec), there are 10 decidays ([xd](#xd)), 25 [hours](https://en.wikipedia.org/wiki/Hour#:~:text=contemporarily%20as%20exactly-,3%2C600%20seconds,-.%20There%20are%2060) ([🝮](#h)), 100 centidays ([cd](#cd)), 1000 millidays ([md](#md)), 1500 [minutes](https://en.wikipedia.org/wiki/Minute#:~:text=a%20unit%20of%20time%20defined%20as%20equal%20to%2060%20seconds) ([′](#m)), 90000 [seconds](https://en.wikipedia.org/wiki/Second#:~:text=a%20unit%20of%20time%20derived%20from%20the%20division%20of%20the%20day) ([s](#s)), 10000 alpaki ([ad](#ad)), or 100000 lillidays or beats ([ld](#ld)) in 1 day ([d](#d)). Whereas [eda](#eda), UNIX times, and Julian dates are each like a date and a time combined into one number, an [hms](https://maptv.github.io/dec/time/#hms) triplet is like a [tod](#tod) that is split into three numbers.
+According to [Đ](#dec), there are 10 decidays ([dd](#xd)), 25 [hours](https://en.wikipedia.org/wiki/Hour#:~:text=contemporarily%20as%20exactly-,3%2C600%20seconds,-.%20There%20are%2060) ([🝮](#h)), 100 centidays ([cd](#cd)), 1000 millidays ([md](#md)), 1500 [minutes](https://en.wikipedia.org/wiki/Minute#:~:text=a%20unit%20of%20time%20defined%20as%20equal%20to%2060%20seconds) ([′](#m)), 90000 [seconds](https://en.wikipedia.org/wiki/Second#:~:text=a%20unit%20of%20time%20derived%20from%20the%20division%20of%20the%20day) ([s](#s)), 10000 alpaki ([ad](#ad)), or 100000 lillidays or beats ([ld](#ld)) in 1 day ([d](#d)). Whereas [eda](#eda), UNIX times, and Julian dates are each like a date and a time combined into one number, an [hms](https://maptv.github.io/dec/time/#hms) triplet is like a [tod](#tod) that is split into three numbers.
 
 A six-digit [tod](#tod) can summarized as [ӿ](#xt)[ȼ](#ct)[₥](#mt)[ⱥ](#a)[ł](#l), where .
 
@@ -231,11 +231,11 @@ Instead of leap seconds, [Đ](#dec) matches [UT](#ut) using a “[universal time
 
 #### 5 Second interval difference (sid)
 
-The equation above divides leap seconds by the number of [sis](#sis) or deciseconds ([xs](#xs)) in a deciday ([xd](#xd)): 8640 [sis](#sis) = 90000 [xs](#xs) = 1 [xd](#xd). To avoid [repeating decimals](https://en.wikipedia.org/wiki/Repeating_decimal#:~:text=the%20same%20sequence%20of%20digits%20is%20repeated%20forever) when turning [sis](#sis) into [xs](#xs), we can display the result as a fraction such as or put a [Đ](#dec) [quadravigesimal](https://en.wikipedia.org/wiki/List_of_numeral_systems#:~:text=24-,Quadravigesimal,-%5B48%5D) (base24) digit in place of the ones digit and decimal part of the [xs](#xs): = × 10 + / 2.4.
+The equation above divides leap seconds by the number of [sis](#sis) or deciseconds ([ds](#xs)) in a deciday ([dd](#xd)): 8640 [sis](#sis) = 90000 [ds](#xs) = 1 [dd](#xd). To avoid [repeating decimals](https://en.wikipedia.org/wiki/Repeating_decimal#:~:text=the%20same%20sequence%20of%20digits%20is%20repeated%20forever) when turning [sis](#sis) into [ds](#xs), we can display the result as a fraction such as or put a [Đ](#dec) [quadravigesimal](https://en.wikipedia.org/wiki/List_of_numeral_systems#:~:text=24-,Quadravigesimal,-%5B48%5D) (base24) digit in place of the ones digit and decimal part of the [ds](#xs): = × 10 + / 2.4.
 
-Known as a “second interval difference” ([sid](#sid)), the base24 ([b24](#b24)) character at the end of is a letter of the [Greek alphabet](https://en.wikipedia.org/wiki/Greek_alphabet#:~:text=the%20writing%20system%20used%20for%20the%20Greek%20language). To display [sis](#sis) in [xs](#xs), we can concatenate the integer part of the [s](#s) we obtain from [Equation 13](#eq-sis) with the [b24](#b24) representation of the [sid](#sid) we get from [Equation 14](#eq-sid). The table beneath these equations lists [base10](https://en.wikipedia.org/wiki/Decimal#:~:text=a%20numeral%20system%20that%20uses%20ten%20as%20its%20radix%20%28base%29) ([b10](#b10)) and [b24](#b24) equivalents.
+Known as a “second interval difference” ([sid](#sid)), the base24 ([b24](#b24)) character at the end of is a letter of the [Greek alphabet](https://en.wikipedia.org/wiki/Greek_alphabet#:~:text=the%20writing%20system%20used%20for%20the%20Greek%20language). To display [sis](#sis) in [ds](#xs), we can concatenate the integer part of the [s](#s) we obtain from [Equation 13](#eq-sis) with the [b24](#b24) representation of the [sid](#sid) we get from [Equation 14](#eq-sid). The table beneath these equations lists [base10](https://en.wikipedia.org/wiki/Decimal#:~:text=a%20numeral%20system%20that%20uses%20ten%20as%20its%20radix%20%28base%29) ([b10](#b10)) and [b24](#b24) equivalents.
 
-$$\text{s} = \dfrac{\text{xs}}{10} = \dfrac{\text{sis}}{0.96}
+$$\text{s} = \dfrac{\text{ds}}{10} = \dfrac{\text{sis}}{0.96}
 \tag{13}$$ $$\begin{split}
 \text{sid} &= \text{sis} \mathbin{-\mkern-3.5mu\raise{0.073em}{\scriptstyle\lfloor}} 24\\
 &= (\text{s} - \text{sis}) \times 24 \mathbin{-\mkern-3.5mu\raise{0.073em}{\scriptstyle\lfloor}} 24
@@ -323,7 +323,7 @@ Table 2
 
 A [tod](#tod) with four [b10](#b10) digits, one [b9](#b9), and one [b24](#b24) digit can match the time represented by any [hms](#hms) triplet, because the product of the bases of its digits is evenly divisible by the number of [sis](#sis) in a day: 10000 × 9 × 24 / 86400 = 2160000 / 86400 = 25. For [hod](#hod), one [b24](#b24) digit is sufficient. The [hms](#hms) triplet selected by the range inputs below corresponds to [Hod](#hod) and [Tod](#tod) .
 
-In [Table 3](#tbl-time) below, the quotidie ([q](#q)) column shows how many multiples of the unit in each row can fit into one day and the [md](#md) column uses endings called [Đ](#dec) terminators to transform the fraction of a day that each unit represents from a repeating decimal into a [terminating decimal](https://en.wikipedia.org/wiki/Repeating_decimal#:~:text=a%20finite%20number%20of%20nonzero%20digits). The [b9](#b9) digit in the terminators in [Table 3](#tbl-time) represents 6 decaseconds ([Xs](#Xs)): 6 / 9 = 0.♄.
+In [Table 3](#tbl-time) below, the quotidie ([q](#q)) column shows how many multiples of the unit in each row can fit into one day and the [md](#md) column uses endings called [Đ](#dec) terminators to transform the fraction of a day that each unit represents from a repeating decimal into a [terminating decimal](https://en.wikipedia.org/wiki/Repeating_decimal#:~:text=a%20finite%20number%20of%20nonzero%20digits). The [b9](#b9) digit in the terminators in [Table 3](#tbl-time) represents 6 decaseconds ([Ds](#Xs)): 6 / 9 = 0.♄.
 
 | Time units  | [q](#q) | [md](#md) |
 |-------------|--------:|:----------|
@@ -390,7 +390,7 @@ Table 5
 
 Since the place value of each digit is the place value of the digit to its left divided by its own base, a hour minute second is a [tod](#tod) written with one [b25](#b25), two [b6](#b6), and two [b10](#b10) digits, plus one [b24](#b24) [sid](#sid) digit when it does not land on a whole [s](#s). When expressed as a [Đ](#dec) [hms](#hms) triplet, the current [tod](#tod) in the [Đ](#dec) time zone selected by the “Offset” range input below is or .
 
-Rather than use a terminator as in [Table 3](#tbl-time), [Đ](#dec) expresses one [heh](#heh) in [xd](#xd) as a single [b24](#b24) digit: 0.41♄ = β. If we add β [xd](#xd) to the Zone 0 [tod](#tod), we get the [tod](#tod) associated with the [UTC+1 offset](https://en.wikipedia.org/wiki/UTC%2B01:00#:~:text=a%20time%20offset%20from%20UTC%20of%20%2B01%3A00): 0. + β / 10 = 0.. Currently, the Zone 0 [Đ](#dec) time is −0 and the UTC+1 [Đ](#dec) time is −β. [Đ](#dec) times consist of a [tod](#tod), a minus sign (−), and an offset.
+Rather than use a terminator as in [Table 3](#tbl-time), [Đ](#dec) expresses one [heh](#heh) in [dd](#xd) as a single [b24](#b24) digit: 0.41♄ = β. If we add β [dd](#xd) to the Zone 0 [tod](#tod), we get the [tod](#tod) associated with the [UTC+1 offset](https://en.wikipedia.org/wiki/UTC%2B01:00#:~:text=a%20time%20offset%20from%20UTC%20of%20%2B01%3A00): 0. + β / 10 = 0.. Currently, the Zone 0 [Đ](#dec) time is −0 and the UTC+1 [Đ](#dec) time is −β. [Đ](#dec) times consist of a [tod](#tod), a minus sign (−), and an offset.
 
 #### 6 Coordinated Universal Time
 
@@ -402,7 +402,7 @@ Out of the [38](https://en.wikipedia.org/wiki/List_of_UTC_offsets) [UTC](#utc) o
 
 Negative [UTC](#utc) offsets only exist in [the Americas](https://en.wikipedia.org/wiki/Americas#:~:text=a%20landmass%20comprising%20the%20totality%20of%20North%20America%20and%20South%20America) and islands in the [Atlantic](https://en.wikipedia.org/wiki/List_of_islands_in_the_Atlantic_Ocean) and [Pacific](https://en.wikipedia.org/wiki/List_of_islands_in_the_Pacific_Ocean) Oceans. Therefore, the bar chart above is essentially comparing the populations of the Americas and the rest of the world. According to 2021 [United Nations Department of Economic and Social Affairs](https://en.wikipedia.org/wiki/United_Nations_Department_of_Economic_and_Social_Affairs#:~:text=part%20of%20the%20United%20Nations%20Secretariat) data, roughly 1 billion out of a total of almost 8 billion people live in the Americas.
 
-[Đ](#dec) forbids the association of dates with negative offsets. Therefore, [Đ](#dec) will add 10 [xd](#xd) to any negative offset and add one day to the date associated with that offset. Negative offset handling has no effect on the [tod](#tod) or the conversion of an [hms](#hms) triplet to a [tod](#tod) and is typically only necessary after a “year month day” ([y🝱d](#ymd)) triplet is converted into a [Đ](#dec) date.
+[Đ](#dec) forbids the association of dates with negative offsets. Therefore, [Đ](#dec) will add 10 [dd](#xd) to any negative offset and add one day to the date associated with that offset. Negative offset handling has no effect on the [tod](#tod) or the conversion of an [hms](#hms) triplet to a [tod](#tod) and is typically only necessary after a “year month day” ([y🝱d](#ymd)) triplet is converted into a [Đ](#dec) date.
 
 If we do not know whether Day 364 belongs to a common or leap year, adding one day to it yields either Day 0 or Day 365 and this uncertainty is expressed as a [multiplication sign](https://en.wikipedia.org/wiki/Multiplication_sign) over the last digit of 365̽. The sign hints that 365̽ is short for 365×`leap`, where 365̽ is either 365 if `leap` is 1 or 0 if `leap` is 0. We can find `leap` by passing any year ([y](#y)) to [Equation 15](#eq-leap) below.
 
@@ -420,7 +420,7 @@ Adding one day to the [doy](#doy) has no effect on the [tod](#tod), but it incre
 
 #### 8 Time zone offset (tzo)
 
-In [Đ](#dec), “time zone offsets” ([tzo](#tzo)) are derived solely from longitude. [Đ](#dec) measures [longitude](https://en.wikipedia.org/wiki/Longitude#:~:text=denoted%20by%20the%20Greek%20letter%20lambda) in [wěi](https://en.wiktionary.org/wiki/%E7%B7%AF#:~:text=(geography)-,latitude,-coordinate%20terms%C2%A0%E2%96%B2) ([w](#w)), or submultiples thereof, such as lilliwěi ([lw](#l)). If we travel East or West until we reach our starting point, we will cover 1 [w](#w) or 10⁵ [lw](#l). A [tzo](#tzo) is essentially a deciwěi ([xw](#xw)) longitude that became a single-digit [b10](#b10) integer via [truncation](https://en.wikipedia.org/wiki/Truncation#Truncation_and_floor_function:~:text=truncation%20is%20limiting%20the%20number%20of%20digits%20right%20of%20the%20decimal%20point) or [flooring](https://en.wikipedia.org/wiki/Floor_and_ceiling_functions#:~:text=takes%20as%20input%20a%20real%20number%20x%2C%20and%20gives%20as%20output%20the%20greatest%20integer%20less%20than%20or%20equal%20to%20x): ⌊ / 100⌋ = .
+In [Đ](#dec), “time zone offsets” ([tzo](#tzo)) are derived solely from longitude. [Đ](#dec) measures [longitude](https://en.wikipedia.org/wiki/Longitude#:~:text=denoted%20by%20the%20Greek%20letter%20lambda) in [wěi](https://en.wiktionary.org/wiki/%E7%B7%AF#:~:text=(geography)-,latitude,-coordinate%20terms%C2%A0%E2%96%B2) ([w](#w)), or submultiples thereof, such as lilliwěi ([lw](#l)). If we travel East or West until we reach our starting point, we will cover 1 [w](#w) or 10⁵ [lw](#l). A [tzo](#tzo) is essentially a deciwěi ([dw](#xw)) longitude that became a single-digit [b10](#b10) integer via [truncation](https://en.wikipedia.org/wiki/Truncation#Truncation_and_floor_function:~:text=truncation%20is%20limiting%20the%20number%20of%20digits%20right%20of%20the%20decimal%20point) or [flooring](https://en.wikipedia.org/wiki/Floor_and_ceiling_functions#:~:text=takes%20as%20input%20a%20real%20number%20x%2C%20and%20gives%20as%20output%20the%20greatest%20integer%20less%20than%20or%20equal%20to%20x): ⌊ / 100⌋ = .
 
 The range input above selects a milliwěi ([mw](#mw)) longitude and the [interval](https://observablehq.com/@mootari/range-slider) input beneath it determines the start and end of “[daylight saving time](https://en.wikipedia.org/wiki/Daylight_saving_time#:~:text=the%20practice%20of%20advancing%20clocks)” ([dst](#dst)) by selecting the “[dst](#dst) initiation [doy](#doy)” ([did](#did)), which is the last [doy](#doy) before [dst](#dst), and the “[dst](#dst) expiration [doy](#doy)” ([ded](#ded)), which is the first [doy](#doy) after [dst](#dst). [Đ](#dec) represents [dst](#dst) by appending a minus sign, and [square brackets](https://en.wikipedia.org/wiki/Iverson_bracket#:~:text=is%20defined%20to%20take%20the%20value%201%20for%20the%20values%20of%20the%20variables%20for%20which%20the%20statement%20is%20true%2C%20and%20takes%20the%20value%200%20otherwise) that contain an [inequality](https://en.wikipedia.org/wiki/Inequality_%28mathematics%29#:~:text=a%20non%2Dequal%20comparison%20between%20two%20numbers%20or%20other%20mathematical%20expressions) to an a [tzo](#tzo), : [tzo](#tzo)−\[[did](#did)\<[doy](#doy)\<[ded](#ded)\].
 
@@ -438,7 +438,7 @@ with is based , on the selections above either with the adjusted [tzo](#tzo): , 
 
 ☿ in [b9](#b9), 1 in [b10](#b10), β in [b24](#b24) true bracket is β and a false one is α. In general, the Iverson bracket always matches the base of the offset that it adjusts. refers to intervals as spans and the terms minuend and subtrahend instead of start and end.
 
-For example, if we want our [tzo](#tzo) to change from 8 gains 1 [xd](#xd) from Day 8 to Day 245 can be written as 8−\[7246\], which currently . Hour offsets work the same way: 500−υ−\[7\<257\<245\] is 500−υ when the inequality is false and 541−υ−β = 541−φ when it is true, which matches the shift from UTC−5 to UTC−4 in the eastern United States.
+For example, if we want our [tzo](#tzo) to change from 8 gains 1 [dd](#xd) from Day 8 to Day 245 can be written as 8−\[7246\], which currently . Hour offsets work the same way: 500−υ−\[7\<257\<245\] is 500−υ when the inequality is false and 541−υ−β = 541−φ when it is true, which matches the shift from UTC−5 to UTC−4 in the eastern United States.
 
 If we want the [tzo](#tzo) selected above to change from to in between Day 7 and Day 245, we can express it as −\[7245\]. If the [inequality](https://en.wikipedia.org/wiki/Inequality_%28mathematics%29#:~:text=a%20non%2Dequal%20comparison%20between%20two%20numbers%20or%20other%20mathematical%20expressions) is true, inside the [Iverson bracket](https://en.wikipedia.org/wiki/Iverson_bracket#:~:text=1%20for%20the%20values%20of%20the%20variables%20for%20which%20the%20statement%20is%20true%2C%20and%20takes%20the%20value%200%20otherwise) The current using this adjusted [tzo](#tzo) is , because the [inequality](https://en.wikipedia.org/wiki/Inequality_%28mathematics%29#:~:text=a%20non%2Dequal%20comparison%20between%20two%20numbers%20or%20other%20mathematical%20expressions) inside the [Iverson bracket](https://en.wikipedia.org/wiki/Iverson_bracket#:~:text=1%20for%20the%20values%20of%20the%20variables%20for%20which%20the%20statement%20is%20true%2C%20and%20takes%20the%20value%200%20otherwise) is . Instead of a [tzo](#tzo), we can use a different offset 500−υ−\[7\<257\<245\] is 500−υ when the inequality is false and 541−υ−β = 541−φ when it is true, which matches the shift from UTC−5 to UTC−4 in the eastern United States.
 
@@ -456,7 +456,7 @@ In [Đ](#dec), any offset can be called a [sto](#sto) or a [uto](#uto), because 
 
 [Đ](#dec) permits any non-negative offset that is less than one day and can be written with a finite number of [b6](#b6), [b9](#b9), [b10](#b10), [b24](#b24), and [b25](#b25) digits. When a [tod](#tod) or an offset does not have a decimal separator, its measurement unit is a submultiple of a day equal to 10^(-[til](#til)) days, where [til](#til) is its “time integer length”, its [level of precision](https://simple.wikipedia.org/wiki/Precision_(numbers)#:~:text=level%20of%20exactness%20in%20a%20number%27s%20digits), or its digit count including any [leading zeros](https://en.wikipedia.org/wiki/Leading_zero#:~:text=any%200%20digit%20that%20comes%20before%20the%20first%20nonzero%20digit).
 
-[Stockholm](https://en.wikipedia.org/wiki/Stockholm#:~:text=the%20capital%20and%20most%20populous%20city%20of%20Sweden), the capital city of [Sweden](https://en.wikipedia.org/wiki/Sweden#:~:text=a%20Nordic%20country%20located%20on%20the%20Scandinavian%20Peninsula%20in%20Northern%20Europe)🇸🇪, is located at ~1 [xw](#xw), almost exactly on the border between Zones 0 and 1. A longitude of 1 [xw](#xw) corresponds to a [sto](#sto) of 05. The [til](#til) of 05 is 2 and therefore its measurement unit is the centiday ([cd](#cd)), which is 10⁻² days. We can use a multiplicative [conversion factor](https://en.wikipedia.org/wiki/Conversion_of_units#:~:text=changes%20the%20unit%20without%20changing%20the%20quantity) of 10⁻² to convert [cd](#cd) to [d](#d): 5 × 10⁻² = 0.05.
+[Stockholm](https://en.wikipedia.org/wiki/Stockholm#:~:text=the%20capital%20and%20most%20populous%20city%20of%20Sweden), the capital city of [Sweden](https://en.wikipedia.org/wiki/Sweden#:~:text=a%20Nordic%20country%20located%20on%20the%20Scandinavian%20Peninsula%20in%20Northern%20Europe)🇸🇪, is located at ~1 [dw](#xw), almost exactly on the border between Zones 0 and 1. A longitude of 1 [dw](#xw) corresponds to a [sto](#sto) of 05. The [til](#til) of 05 is 2 and therefore its measurement unit is the centiday ([cd](#cd)), which is 10⁻² days. We can use a multiplicative [conversion factor](https://en.wikipedia.org/wiki/Conversion_of_units#:~:text=changes%20the%20unit%20without%20changing%20the%20quantity) of 10⁻² to convert [cd](#cd) to [d](#d): 5 × 10⁻² = 0.05.
 
 #### 11 Cent mil
 
@@ -741,13 +741,13 @@ $$\text{solarnoon} = \left(9.55 + \text{tzo} - \text{w} - \text{eot}\right) \mat
 
 #### 15 Cambridge and Cambridge
 
-To compare the solar noon [tod](#tod) in two cities, we can plug the longitude of each city into [Equation 25](#eq-solarnoon) above. If all of the variables other than longitude in [Equation 25](#eq-solarnoon) are set to zero, the resulting solar noon [tod](#tod) is almost 5 [xd](#xd) for [Cambridge, England](https://en.wikipedia.org/wiki/Cambridge#:~:text=a%20city%20and%20non%2Dmetropolitan%20district%20in%20the%20county%20of%20Cambridgeshire%2C%20England) in the [United Kingdom](https://en.wikipedia.org/wiki/United_Kingdom#:~:text=a%20country%20in%20Northwestern%20Europe) and nearly 7 [xd](#xd) for [Cambridge, Massachusetts](https://en.wikipedia.org/wiki/Cambridge,_Massachusetts#:~:text=a%20city%20in%20Middlesex%20County%2C%20Massachusetts%2C%20United%20States) in the [United States](https://en.wikipedia.org/wiki/United_States#:~:text=a%20country%20primarily%20located%20in%20North%20America).
+To compare the solar noon [tod](#tod) in two cities, we can plug the longitude of each city into [Equation 25](#eq-solarnoon) above. If all of the variables other than longitude in [Equation 25](#eq-solarnoon) are set to zero, the resulting solar noon [tod](#tod) is almost 5 [dd](#xd) for [Cambridge, England](https://en.wikipedia.org/wiki/Cambridge#:~:text=a%20city%20and%20non%2Dmetropolitan%20district%20in%20the%20county%20of%20Cambridgeshire%2C%20England) in the [United Kingdom](https://en.wikipedia.org/wiki/United_Kingdom#:~:text=a%20country%20in%20Northwestern%20Europe) and nearly 7 [dd](#xd) for [Cambridge, Massachusetts](https://en.wikipedia.org/wiki/Cambridge,_Massachusetts#:~:text=a%20city%20in%20Middlesex%20County%2C%20Massachusetts%2C%20United%20States) in the [United States](https://en.wikipedia.org/wiki/United_States#:~:text=a%20country%20primarily%20located%20in%20North%20America).
 
 $$4.99635 = (9.55 - 0.050365) \mathbin{-\mkern-3.5mu\raise{0.073em}{\scriptstyle\lfloor}} 1 \times 10 \tag{26}$$
 
 $$6.97516 = (9.55 - 0.852484) \mathbin{-\mkern-3.5mu\raise{0.073em}{\scriptstyle\lfloor}} 1 \times 10 \tag{27}$$
 
-The two homonymous cities are about two [xw](#xw) apart and therefore will always differ by around 2 [xd](#xd) in solar time, regardless of what time zone we use as our frame of reference. England is in Zone 0 and Massachusetts is in Zone 8. From the perspective of Zone 8, solar noon is roughly [Tod](#tod) 5 in Cambridge, MA and about [Tod](#tod) 3 in Cambridge, UK.
+The two homonymous cities are about two [dw](#xw) apart and therefore will always differ by around 2 [dd](#xd) in solar time, regardless of what time zone we use as our frame of reference. England is in Zone 0 and Massachusetts is in Zone 8. From the perspective of Zone 8, solar noon is roughly [Tod](#tod) 5 in Cambridge, MA and about [Tod](#tod) 3 in Cambridge, UK.
 
 $$2.99635 = (9.55 + 0.8 - 0.050365) \mathbin{-\mkern-3.5mu\raise{0.073em}{\scriptstyle\lfloor}} 1 \times 10 \tag{28}$$
 
@@ -989,9 +989,9 @@ When provided with [`nature.csl`](https://github.com/citation-style-language/sty
   - [mo](#millitaur): millitaur, *m*𝜏*r*, a thousandth of a taur, 100 Mz, 40 kilometers
   - [mo²](#squaremillitaur): square millitaur, 10000 square Mz, 625 square miles, 1600 square SI kilometers
   - [ho](#hautaur): hauhitaur, 10⁻⁶ taur, *h*𝜏*r*, 100 zem, 40 meters
-  - [no](#nanotaur): nanitaur, 10⁻⁹ taur, *n*𝜏*r*, 100 mz, 1 xz, 4 centimeters
-  - [no³](#cubicnanotaur): cubic nanitaur, *n*𝜏*r*³, 1 xz³
-- [d](#day): day, a tenth of a xiún, a seventh of a week, a fifth of a pentaday, 10 xd, 24 heh, 25 hours, 100 centidays, 1000 millidays, 1440 bem, 1500 minutes, 10⁴ alpaki, 86400 SI seconds, 90000 seconds, 10⁵ beats; the letter q (the quotidie) flipped vertically
+  - [no](#nanotaur): nanitaur, 10⁻⁹ taur, *n*𝜏*r*, 100 mz, 1 dz, 4 centimeters
+  - [no³](#cubicnanotaur): cubic nanitaur, *n*𝜏*r*³, 1 dz³
+- [d](#day): day, a tenth of a xiún, a seventh of a week, a fifth of a pentaday, 10 dd, 24 heh, 25 hours, 100 centidays, 1000 millidays, 1440 bem, 1500 minutes, 10⁴ alpaki, 86400 SI seconds, 90000 seconds, 10⁵ beats; the letter q (the quotidie) flipped vertically
   - [doX](#dayofxiun): day of xiún
   - [doP](#dayofpentaday): day of pentaday
   - [do🝱](#dayofmonth): day of month
@@ -1031,7 +1031,7 @@ When provided with [`nature.csl`](https://github.com/citation-style-language/sty
   - [lid](#lunarintercalationdifference): lunar intercalation difference, a lunar nid that only resets after lunar leap years, -1063 to -1
   - [ved](#venusianextracalationdifference): Venusian extracalation difference, days until the end of Doh_(♀) 349, the last day of the one-day-shorter Q_(♀)oh_(♀) 2, Bimester 5, and 🝱oh_(♀) 11, (doh_(♀) + 117) −⌊ 467 − 467, -467 to -1
   - [mud](#misalignedunitdifference): misaligned unit difference, pid − do🝱 − doW
-  - [xd](#xiaoday): deciday, 10⁻¹ day, a tenth of a day, 2.4 heh, 2.5 hours, 144 bem, 150 minutes
+  - [dd](#xiaoday): deciday, 10⁻¹ day, a tenth of a day, 2.4 heh, 2.5 hours, 144 bem, 150 minutes
   - [cd](#centiday): centiday, a hundredth of a day, 0.24 heh, 0.25 hours, 14.4 bem, 15 minutes
   - [md](#milliday): milliday, a thousandth of a day, 1.44 bem, 1.5 minutes, 90 seconds
   - [ad](#alpakiday): alpaki, 10⁻⁴ day, 10 beats, 8640 SI milliseconds
@@ -1044,7 +1044,7 @@ When provided with [`nature.csl`](https://github.com/citation-style-language/sty
   - [g°](#greenwichdegrees): Greenwich degree, a longitude in degrees East (positive) or West (negative) of the Greenwich meridian, -180 to 180
   - [h°](#huedegree): hue degree
   - [°C](#degreecelsius): degree Celsius, the unit of temperature on the Celsius scale, which Dec does not redefine
-- [e](#egg): egg, the weight or volume of 1 xz³ of water, 1000 grains or drops, 2 ounces, 64 SI grams or milliliters, a sixteenth of a quart
+- [e](#egg): egg, the weight or volume of 1 dz³ of water, 1000 grains or drops, 2 ounces, 64 SI grams or milliliters, a sixteenth of a quart
   - tablespoon: tablespoon, half an ounce, 250 grains or drops, 16 SI grams or milliliters
   - cup: cup, 4 eggs, 8 ounces, 4000 grains or drops, 256 SI grams or milliliters
   - pound: pound, 16 ounces of mass, 8000 grains, half a kebigram, 512 SI grams; with the pint, the only pair of units that separates mass from volume
@@ -1073,7 +1073,7 @@ When provided with [`nature.csl`](https://github.com/citation-style-language/sty
 - [i](#inch): inch, a sixteenth of a zem, 25 millimeters
 - [ISO](#internationalorganizationforstandardization): [International Organization for Standardization](https://en.wikipedia.org/wiki/International_Organization_for_Standardization), the body behind ISO 8601 dates such as 1970-01-01 (ISO month date) and 1970-W01-4 (ISO week date)
 - [j](#jing): jīng (经), a full circle around the Earth moving North or South through both Poles, a measure of latitude; short for 经圈 (jīngquān), “meridian circle,” to emphasize a full circle rather than a meridian, which can be a half circle; an uppercase “J” without a serif is a vertical line drawn from top to bottom, like a jīng running from the North Pole to the South Pole, with a curve at the bottom where the jīng turns to come back up the other side of the Earth; although not the same as the jīng in Běijīng (北京) and Nánjīng (南京), jīng (经) is related to North (Běi) and South (Nán); on a loom, 经 is the warp, the threads that run lengthwise
-  - [xj](#xiaojing): decijīng, 10⁻¹ jīng (经)
+  - [dj](#xiaojing): decijīng, 10⁻¹ jīng (经)
   - [mj](#millijing): millijīng, a thousandth of a jīng (经)
 - [a](#alpaki): alpaki, coined from अल्पक (alpaka), Sanskrit for minute, and alpaki, Polish for “of an alpaca”; 10⁻⁴ day (ad), 10 beats; as a general turn, ⱥ (alpak), 10⁻⁴ turn, a tenth of a mil; an alpakizem, 10⁻⁴ zem, is about the width of a coarse alpaca hair; a is also the 10⁻⁴ prefix, and A, the 10⁴ prefix, is ayuta (अयुत), the Sanskrit myriad
 - [l](#lilliturn): lilli, the 10⁻⁵ prefix, as in lilliday (ld), the beat (b), and lilliwěi (lw); also written ℓ to tell it apart from 1 and I; from Lilliputian, the Scandinavian lille and lilla (little), and 粒 (lì), Chinese for a grain or small particle; as a general turn, ł (lil, short for lilli), 10⁻⁵ turn (as an angle, 0.0036 degrees, 12.96 arcseconds), a tenth of an alpak; L, the 10⁵ prefix, is laksa (लक्ष), the Sanskrit lakh
@@ -1088,7 +1088,7 @@ When provided with [`nature.csl`](https://github.com/citation-style-language/sty
 - [mip](#multiplicativeinversepair): multiplicative inverse pair, two units whose product is 1, such as b and Lq, d and q, or md and Mq, or v and ʌ
 - 🝱: month, a Gregorian calendar month, 28 to 31 days; the alchemical symbol for month (U+1F771), because a month is not a fixed number of days
 - [NOAA](#nationaloceanicandatmosphericadministration): [National Oceanic and Atmospheric Administration](https://www.noaa.gov), source of the General Solar Position Calculations document
-- [ॐ](#orthodromemeter): om, orthodrome meter, Xz, 10 zem, 4 SI meters, about a ten-millionth of an orthodrome; the Devanagari om (U+0950); a ten-millionth of a turn is ꝁ (kau)
+- [ॐ](#orthodromemeter): om, orthodrome meter, Dz, 10 zem, 4 SI meters, about a ten-millionth of an orthodrome; the Devanagari om (U+0950); a ten-millionth of a turn is ꝁ (kau)
 - [parhau](#parallaxhauhet): parallax hauhet, the distance at which 1 astronomical unit spans a hau (ħ, 10⁻⁶ turn), 3.74 No / 𝜏, about 595.239 Ho or 2.51667 light years; parhau is also Welsh for “to continue” or “to endure”
 - [q](#quotidie): quotidie (Latin for daily), once per day, the inverse of a day, 10⁻⁵ Lq; the letter q can be flipped vertically to produce d, the day
   - [Mq](#magnaquotidie): magnaquotidie, 1000 quotidie, once per milliday, a hundredth of an Lq
@@ -1100,8 +1100,8 @@ When provided with [`nature.csl`](https://github.com/citation-style-language/sty
 - [rad](#radian): radian, 1/𝜏 turns, 360/𝜏 degrees, 1/𝜋 turns, 180/𝜋 degrees
 - [RGB](#redgreenblue): red green blue
 - [s](#second): second, a sixtieth of a minute, 1/90 millidays, 10/9 beats, 1 second = 0.96 SI seconds; as a general turn, sec, ꟍ, a ninety-thousandth of a turn
-  - [Xs](#xiunsecond): decasecond, 10 seconds, 1/9 millidays, 9.6 SI seconds
-  - [xs](#xiaosecond): decisecond, 10⁻¹ second, 1/900 millidays, 1/9 beats, 96 SI milliseconds
+  - [Ds](#xiunsecond): decasecond, 10 seconds, 1/9 millidays, 9.6 SI seconds
+  - [ds](#xiaosecond): decisecond, 10⁻¹ second, 1/900 millidays, 1/9 beats, 96 SI milliseconds
   - [sid](#secondintervaldifference): second interval difference, 1 SI second − 1 second, 1/24 second, 1/25 SI second, 40 SI milliseconds
   - [sis](#sisecond): SI second, a sixtieth of a bem, 25/24 seconds, 1/86.4 millidays, 1/86400 days
 - [soi](#spinorbitinterval): spin orbit interval, a lunar day, 1.03505 days
@@ -1121,7 +1121,7 @@ When provided with [`nature.csl`](https://github.com/citation-style-language/sty
 - [sikm/h](#kilometersperhour): SI kilometers per hour, 1 sikm/h = 0.625 mv
 - [sim²](#squaremeter): square SI meter, 6.25 square zem
   - [sicm²](#squarecentimeter): square SI centimeter, 6.25 square centizem
-  - [sidm²](#squaredecimeter): square SI decimeter, 6.25 xz²
+  - [sidm²](#squaredecimeter): square SI decimeter, 6.25 dz²
   - [sikm²](#squarekilometer): square SI kilometer, 6.25 Mz²
   - [sicm³](#cubiccentimeter): cubic SI centimeter, 1 SI milliliter, a thousandth of an SI liter, 15.625 drops
 - [sol](#speedoflight): speed of light, 647551709.28 mv, 299792458 sim per sis
@@ -1181,7 +1181,7 @@ When provided with [`nature.csl`](https://github.com/citation-style-language/sty
   - [ꞥ](#nanoturn): nan, short for nani, 10⁻⁹ turn; n for nani, from nano, Greek for dwarf, and nine
 - [tzo](#timezoneoffset): time zone offset
 - [u](#ounce): ounce (uncia in Latin), half an egg, 2 tablespoons, a sixteenth of a pound or pint, 500 grains or drops, 32 SI grams or milliliters
-- [uto](#universaltimeoffset): universal time offset, the offset in xd that turns a Zone 0 tod into Universal Time; a tzo is an integer uto
+- [uto](#universaltimeoffset): universal time offset, the offset in dd that turns a Zone 0 tod into Universal Time; a tzo is an integer uto
   - [sto](#solartimeoffset): solar time offset, any offset added to a Zone 0 tod, can be combined with a tod to make a tod−sto Dec time; represents a single longitude, whereas a tzo is one of the ten single-digit offsets of the Dec time zones
 - [UTC](#coordinateduniversaltime): [Coordinated Universal Time](https://en.wikipedia.org/wiki/Coordinated_Universal_Time#:~:text=the%20primary%20time%20standard%20globally%20used%20to%20regulate%20clocks%20and%20time)
 - [US](#unitedstates): [United States](https://en.wikipedia.org/wiki/Imperial_and_US_customary_measurement_systems)
@@ -1192,11 +1192,11 @@ When provided with [`nature.csl`](https://github.com/citation-style-language/sty
 - [ʌ](#upsilonr): upsilonr, the inverse of an omegar, 1/v, d/o, b/Mz, a unit of slowness; **upsi**lonr is symbolized by an **upsi**de-down v (ʌ); the letter ʊ is called [Latin upsilon](https://en.wikipedia.org/wiki/Latin_upsilon#:~:text=called%20Latin%20upsilon%20or%20sometimes%20inverted%20omega) or [**upsi**de-down omega](https://en.wiktionary.org/wiki/%E2%84%A7#:~:text=An-,upside%2Ddown%20omega,-or%20ohm%20sign); using the International Phonetic Alphabet, the English pronunciation of “[up](https://en.wiktionary.org/wiki/up#Pronunciation:~:29%3A%20/-,%CA%8Cp,-/%2C%20%5B%CA%8Cp%CC%9A%5D&text=%29%3A%20/-,%CA%8Cp,-/%2C%20%5B%CA%8C%CA%94p)” can be written as ʌp
 - W: week, 7 days; uppercase like other groups of days
 - [w](#wei): wěi (纬), parallel, a full circle around the Earth moving East or West at the same latitude, a measure of longitude; short for 纬圈 (wěiquān), “latitude circle”; can be thought of as a measure of the **w**idth of a jīng on **E**arth; “w” is written from left to right, like a wěi running from **W**est to **E**ast across a map, starts the word “width,” as in the width of a map, and is one of the widest letters in proportional fonts; on a loom, 纬 is the weft, the threads that run crosswise
-  - [xw](#xiaowei): deciwěi, 10⁻¹ wěi (纬), a tenth of a parallel
+  - [dw](#xiaowei): deciwěi, 10⁻¹ wěi (纬), a tenth of a parallel
   - [mw](#milliwei): milliwěi, a thousandth of a wěi (纬), a thousandth of a parallel
   - [hw](#hauwei): hauhiwěi, 10⁻⁶ wěi (纬), a millionth of a parallel
 - [ꭓ](#octave): octave, a twofold change in frequency; going up one octave multiplies the frequency by 2, going down one octave multiplies the frequency by 0.5, and ꭓ (Latin chi, U+AB53) looks like the multiplication sign and like chi (χ), the first letter in chroma
-  - [xꭓ](#xiaooctave): decioctave, 10⁻¹ octave
+  - [dꭓ](#xiaooctave): decioctave, 10⁻¹ octave
 - [X](#xiun): xiún (旬), the Chinese ten-day week, a group of ten days, 2 pentadays; X is Ӿ, ten turns in general, without its stroke, and the Roman numeral X
   - [piX](#positiveintegerxiun): positive integer xiún, ⌊pid / 10⌋, 0 to 36
   - [niX](#negativeintegerxiun): negative integer xiún, ⌊nid / 10⌋, -37 to -1
@@ -1224,12 +1224,12 @@ When provided with [`nature.csl`](https://github.com/citation-style-language/sty
   - [Mz](#magnazem): magnazem, 1000 zem, 400 meters, a quarter mile
   - [z²](#squarezem): square zem, 16 square decimeters, 1.♅ square feet, 256 square inches
   - [cz²](#squarecentizem): square centizem, a ten-thousandth of a square zem, 16 square millimeters
-  - [Xz²](#squarexiunzem): square decazem, 16 square meters, 19.75 square yards, 100 square zem
+  - [Dz²](#squarexiunzem): square decazem, 16 square meters, 19.75 square yards, 100 square zem
   - [z³](#cubiczem): cubic zem, 1 keg, the weight or volume of a cubic zem of water, 64 SI kilograms or liters, 1000 eggs, a million grains or drops, half a barrel
     - ton: ton, 16 kegs, 1000 quarts, 16 Hg, 1024 SI kilograms or liters
-  - [xz³](#cubicxiaozem): cubic decizem, 1000 drops, 64 SI milliliters, 2 ounces, 1 egg
+  - [dz³](#cubicxiaozem): cubic decizem, 1000 drops, 64 SI milliliters, 2 ounces, 1 egg
   - [cz³](#cubiccentizem): cubic centizem, 1 drop, 64 SI microliters
-  - [xz](#xiaozem): decizem, 10⁻¹ zem, 4 centimeters
+  - [dz](#xiaozem): decizem, 10⁻¹ zem, 4 centimeters
   - [cz](#centizem): centizem, a hundredth of a zem, 4 millimeters
   - [mz](#millizem): millizem, a thousandth of a zem, 0.4 millimeters
 
