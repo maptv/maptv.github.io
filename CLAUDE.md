@@ -142,8 +142,8 @@ updated as new preferences come up; don't let it grow into a changelog.
   "2 magnataur" is 2000𝜏r, never "magnataurs" or "milliomegars". Transliterated foreign
   words are also invariable: jīng, wěi, and xiún never take an "s". The short names of turn
   multiples and submultiples are like abbreviations, so they are invariable too: cop,
-  cent, mil, sec, nan, xiún, xiǎo, copia, magna, mag, ayuta, ayut, alpaki, alpak, bulk, heh,
-  hau, kek, kau, zen, nona, non, and the rest ("4 cent", never "cents"; cop is short for copia, a
+  cent, mil, sec, nan, xiún, xiǎo, copia, magna, mag, ayuta, ayut, alpaki, alpak, laksa, lak, lilli, lil, heh,
+  hau, kek, kau, zen, nona, non, xiúna, xiǎoi, heha, hauhi, keka, kauki, zena, zemi, nani, pent, penta, and the rest ("4 cent", never "cents"; cop is short for copia, a
   hundred days). Naturalized English words with Latin or Greek roots
   (turn, beat, perbeat, degree) pluralize normally.
 - Acronym case: acronyms Dec coins are all lowercase (doy, tod, tzo); external acronyms
@@ -175,53 +175,57 @@ updated as new preferences come up; don't let it grow into a changelog.
 
   | power | × turn | ÷ turn | × | ÷ | × name (table) | ÷ name (table) | mnemonic |
   |---|---|---|---|---|---|---|---|
-  | 10^±1 | Ӿ | ӿ (U+04FF) | X | x | xiún | xiǎo | 旬 ten-day week; 小 small; Roman X |
+  | 10^±1 | Ӿ | ӿ (U+04FF) | X | x | xiúna (xiún) | xiǎoi (xiǎo) | 旬 ten-day week; 小 small; Roman X |
   | 10^±2 | Ȼ | ȼ | C | c | copia (cop) | centi (cent) | Latin plenty (copious); Roman C |
   | 10^±3 | M̸ | ₥ | M | m | magna (mag) | milli (mil) | Latin great; Roman M |
   | 10^±4 | Ⱥ | ⱥ | A | a | ayuta (ayut) | alpaki (alpak) | Sanskrit myriad; Sanskrit अल्पक (alpaka), minute, and Polish alpaki, of an alpaca (an alpakizem, 10^-4 z, is about a coarse alpaca hair) |
-  | 10^±5 | Ƀ | ƀ | B | b | bulk | beat | |
-  | 10^±6 | Ħ | ħ | H | h | heh | hau | Heh and his consort Hauhet (Egyptian Ogdoad; Heh's figure was the hieroglyph for a million) |
-  | 10^±7 | Ꝁ | ꝁ | K | k | kek | kau | Kek and his consort Kauket (Egyptian Ogdoad, darkness); also koṭi (Sanskrit crore) |
-  | 10^±8 | Ƶ | ƶ | Z | z | zen | zem | zenzizenzizenzic (Recorde's eighth power); zem = 10^-8 o, so zo = z |
-  | 10^±9 | Ꞥ | ꞥ | N | n | nona (non) | nano (nan) | Latin ninth (nine zeros); Greek dwarf |
+  | 10^±5 | Ł | ł | L | l (also ℓ) | laksa (lak) | lilli (lil) | Sanskrit लक्ष, lakh; Lilliputian, Scandinavian lille/lilla (little), 粒 (lì) grain |
+  | 10^±6 | Ħ | ħ | H | h | heha (heh) | hauhi (hau) | Heh and his consort Hauhet (Egyptian Ogdoad; Heh's figure was the hieroglyph for a million) |
+  | 10^±7 | Ꝁ | ꝁ | K | k | keka (kek) | kauki (kau) | Kek and his consort Kauket (Egyptian Ogdoad, darkness); also koṭi (Sanskrit crore) |
+  | 10^±8 | Ƶ | ƶ | Z | z | zena (zen) | zemi (zem) | zenzizenzizenzic (Recorde's eighth power); zem = 10^-8 o, so zo = z |
+  | 10^±9 | Ꞥ | ꞥ | N | n | nona (non) | nani (nan) | Latin ninth (nine zeros); nani from Greek nano, dwarf |
 
-  Turn digits: ꞤƵꝀĦɃȺM̸ȻӾt.ӿȼ₥ⱥƀħꝁƶꞥ. Metric prefix names are retired except centi, milli,
-  and nano. Each pair sets a big or plentiful name against a small one. A prefixed unit
-  joins the name to the unit: xiǎoday (xd), hauday (hd), magnazem (Mz), copiazem (Cz),
-  xiúnsecond (Xs), magnagrain (Mg), hehgrain (Hg), magnataur (Mo), nonataur (No), hautaur
-  (ho), magnaquotidie (Mq), beatwěi (bw); alpaki (ad) and beat (bd) name the day units
-  themselves. Short turn names, used in tbl-sub and tbl-mul (the text may use the longer
-  magna, milli, copia, centi, ayuta, alpaki, nona, nano): xiǎo (ӿ), cent (ȼ), mil (₥), alpak
-  (ⱥ), beat (ƀ), hau (ħ), kau (ꝁ), zem (ƶ), nan (ꞥ); xiún (Ӿ), cop (Ȼ), mag (M̸), ayut (Ⱥ),
-  bulk (Ƀ), heh (Ħ), kek (Ꝁ), zen (Ƶ), non (Ꞥ). The spelling xiún (not the standard
+  Turn digits: ꞤƵꝀĦŁȺM̸ȻӾt.ӿȼ₥ⱥłħꝁƶꞥ. Metric prefix names are retired except centi and
+  milli. Long names end in a for multiples (xiúna, copia, magna, ayuta, laksa, heha, keka,
+  zena, nona, and penta for 5) and in i for submultiples (xiǎoi, centi, milli, alpaki,
+  lilli, hauhi, kauki, zemi, nani). The long names are the prefixes; the short names
+  stand alone, without a unit, and mean general turns. Each pair sets a big or plentiful name against a small one. A prefixed unit
+  joins the name to the unit: xiǎoiday (xd), hauhiday (hd), magnazem (Mz), copiazem (Cz),
+  xiúnasecond (Xs), magnagrain (Mg), hehagrain (Hg), magnataur (Mo), nonataur (No), hauhitaur
+  (ho), magnaquotidie (Mq), lilliwěi (lw), lilliday (ld); alpaki (ad) names its day unit
+  itself, and the beat (b) is a synonym of the lilliday. B and b are not prefixes: B is
+  the bimester and b the beat, and perbeat (p) is the inverse of b. Short turn names, used in tbl-sub and tbl-mul (the text uses the long names as prefixes): xiǎo (ӿ), cent (ȼ), mil (₥), alpak
+  (ⱥ), lil (ł), hau (ħ), kau (ꝁ), zem (ƶ), nan (ꞥ); xiún (Ӿ), cop (Ȼ), mag (M̸), ayut (Ⱥ),
+  lak (Ł), heh (Ħ), kek (Ꝁ), zen (Ƶ), non (Ꞥ). The spelling xiún (not the standard
   pinyin xún) is deliberate: it shows that xiún and xiǎo start with the same sound, so
   don't "correct" it. Other kept names: hour, minute, second, om, the day groups xiún (X) and cop (C, short for copia), and parhau (parallax hauhet; also Welsh for "to
   endure"). Days take explicit prefixes:
-  xd, cd, md, ad, bd, hd, nd (anchors `#xd`, `#cd`, `#md`, `#ad`, `#bd`, `#hd`, `#nd`).
+  xd, cd, md, ad, ld, hd, nd (anchors `#xd`, `#cd`, `#md`, `#ad`, `#ld`, `#hd`, `#nd`).
   Prefixed units: Xz², Xs, Cz, Mz, Mg (1000 g, an egg), Mo, Mv, Mq, Hg (10^6 g, a keg), No;
   xz, xj, xw, xs, xꭓ, ho, hw, hd, no. Retired symbols: 🝰 (now d), arcbeat `a` and
-  milliarcbeat `ma` (a beat of a circle is ƀ; of a wěi, bw), line `l`/`ł` and ayut and akari (now alpaki),
-  dime `đ`, mic `µ̸`, ॐ̵ (now ꝁ), the turn 🝮 for heh, ↂ̵, Ł, Ø, Ǥ, ‰, K and H as kilo and
+  milliarcbeat `ma` (a lil of a circle is ł; of a wěi, lw), line `l`/`ł` (now lilli), ayut and akari (now
+  alpaki), bulk `Ƀ`/`ƀ` (now laksa Ł and lil ł), the ell ℓ (now cubit 𓂣),
+  dime `đ`, mic `µ̸`, ॐ̵ (now ꝁ), the turn 🝮 for heh, ↂ̵, Ø, Ǥ, ‰, K and H as kilo and
   hecto, and D. The year digits are AMCXy (Ay 10^4 y, My, Cy, Xy, y). Beyond 10^±9 the
   glossary keeps only multiples whose symbols clash with nothing: ter `Ŧ` (the one in
-  tbl-mul; heh, nona, and ter recall 6, 9, and 12 zeros), exa `Ɇ`, yot `Ɏ` (not yotta, to match rot; id `#yotta`, since `#yot` is the
+  tbl-mul; heha, nona, and ter recall 6, 9, and 12 zeros), exa `Ɇ`, yot `Ɏ` (not yotta, to match rot; id `#yotta`, since `#yot` is the
   year of tricennium, whose acronym is yoﾵ), and rot `Ɍ`. There are no submultiples below
   10^-9 and no pet, zet, or quet: pic, femt, att, zept, yoct, ront, quect, pet, zet, and quet
   are retired because their symbols differed from Dec ones only by a stroke (ᵽ/p, a̸/ⱥ,
   z̸/ƶ, Ᵽ/P, Z̸/Ƶ, Ꝗ/Q; P is the pentaday letter in acronyms). The glossary also keeps the binary mabi `㎆̵`
-  (magna binary, 2^10 t; the megabyte symbol), hebi (heh binary, 2^20), and nobi (nona
+  (magna binary, 2^10 t; the megabyte symbol), hebi (heha binary, 2^20), and nobi (nona
   binary, 2^30); hebi and nobi have no symbols and stay out of tbl-mul. Anchors follow
   the names: a glossary entry's id is its symbol in ASCII (`#Mz`, `#ho`,
   `#xd`, `#cop`, `#parhau`), a turn multiple or submultiple is its letter + `t` (`#xt`,
-  `#ct`, `#mt`, `#ht`, `#kt`, `#nt`, `#Xt`, `#Ct`, `#Mt`, `#At`, `#Bt`, `#Ht`, `#Kt`,
+  `#ct`, `#mt`, `#ht`, `#kt`, `#nt`, `#Xt`, `#Ct`, `#Mt`, `#At`, `#Lt`, `#Ht`, `#Kt`,
   `#Zt`, `#Nt`), and the first use in the text carries the spelled-out name
   (`#magnazem`, `#hautaur`, `#xiaoday`, `#copia`, `#parallaxhauhet`, `#ayutaturn`). The stroke may be dropped when the bare letter is the same unit applied
-  to days (ƀ→b, ӿ→x, Ȼ→C), or is not a Dec unit. A stroke alone is too easy to miss, so no stroked symbol may share
+  to days (ł→l, ӿ→x, Ȼ→C), or is not a Dec unit. A stroke alone is too easy to miss, so no stroked symbol may share
   its letter with an unrelated Dec unit; such a symbol is retired, not kept with its stroke.
-- Letters: d day, q quotidie (once per day, 1/d; Mq once per md; p = 1/bd = 10^5 q), b beat,
+- Letters: d day, q quotidie (once per day, 1/d; Mq once per md; p = 1/b = 10^5 q), b beat (a lilliday, not a prefix),
   p perbeat, o taur (orthodrome), t turn, f inverse turn, v omegar, ʌ upsilonr, z zem,
   y year, w wěi, j jīng, u ounce, g grain or drop, r rose, s second, e egg, i inch, ꭓ octave
-  (Latin chi U+AB53, `#chroma`; xiǎooctave xꭓ, `#xchroma`), 🝮 hour (1/25 d, U+1F76E; as a
+  (Latin chi U+AB53, `#chroma`; xiǎoioctave xꭓ, `#xchroma`), 🝮 hour (1/25 d, U+1F76E; as a
   turn 🝮̵), ′ minute, 🝱 month, ⬠ pentaday, Đ Dec. A day and a year are each one turn of
   the Earth, so they stay lowercase; groups of days or years are uppercase or symbols:
   pentaday ⬠ (acronyms use P: PoX, PoB, Pir, doP), week W, xiún X, month 🝱, bimester B,
@@ -233,16 +237,17 @@ updated as new preferences come up; don't let it grow into a changelog.
   (a tooltip). The 24-per-day hour, minute, and second are heh, bem, and sis (1/86400 d);
   s is the Dec second (1/90000 d). Don't use bes; hms, hod, moh mean the conventional triplet.
 - Symbols and fonts: the inverse turn is the Yi syllable ꊰ (with `.big`) or f, both linked
-  to `#f`. The ell (from elbow, 10/9 z) is l, written ℓ for readability, just as ꊰ is
-  for f. Its counterpart, leg (short for legion, L = 9 × 10^7, the number of ell in a
-  taur), is on hold. Both are units, not prefixes, and stay out of tbl-sub and tbl-mul
-  (1 l/s = 1 mv; 1 l/b ≈ 1 knot). The om (orthodrome meter, 10 z = 4 sim) is ॐ
-  (`.mono`, `#om`). The pent (5 t) is
+  to `#f`. The cubit (from elbow, 10/9 z) is the Egyptian hieroglyph 𓂣 (U+130A3,
+  a forearm with the palm down; id `#ell`); it was the ell ℓ, and ℓ is now another way to
+  write l (lilli) that keeps it apart from 1 and I, just as ꊰ is for f. The cubit
+  is a unit, not a prefix, and stays out of tbl-sub and tbl-mul (1 𓂣/s = 1 mv; 1 𓂣/b ≈ 1 knot). The om (orthodrome meter, 10 z = 4 sim) is ॐ
+  (`.mono`, `#om`). The pent (5 t; prefix penta, as in pentaday) is
   ⬠̸ (`#pt`). Min is ′̵ (1/1500 t), sec ꟍ (1/90000 t), perbeat ꝑ; ħ is 10^-6 t, not an hour.
   Fonts: `DecTurn` and `DecTurnMono` in `asset/style.css` (DejaVu Sans subsets built by
   `.github/scripts/build_turn_fonts.py`, which also draws ꟍ and ꞙ) must cover every stroked
   letter in the ladder; `.github/scripts/build_symbol_fonts.py` builds the ﾵ subset (Baekil
-  family) and the `Alchemy` subset (🝱, 🝮, Noto Sans Symbols); FreeMonoSym has ⬠; the binary
+  family), the `Alchemy` subset (🝱, 🝮, Noto Sans Symbols), and the cubit 𓂣
+  (Noto Sans Egyptian Hieroglyphs, in the Alchemy family, narrowed into the 0.6 em cell); FreeMonoSym has ⬠; the binary
   prefix ㎆ comes from the Baekil subset (U+0335 bar by `stroke_binary_font.py`). An SI unit is
   `si` + its SI symbol (`sim`, `sikm`, `sicm³`, `sikm/h` per Dec hour, `sig`, `sikg`, `sil`,
   `siml`, `sis`; ids `#sikm`, `#sicm3`). SI case is kept after `si`, and the plain SI column
@@ -327,19 +332,19 @@ updated as new preferences come up; don't let it grow into a changelog.
   offsets, and static tod may put b9, b10, or b24 glyphs in any slot; the fixed sequence
   is one case of the same value rule. In these, β xd (1 heh), β00 md, and similar are fine.
 - Units: a numeral is in the unit of its last glyph's slot, and dots are optional (the user
-  prefers none). Slots step by 10: 1 xd, 2 cd, 3 md, 4 ad (alpaki), 5 bd (beat),
+  prefers none). Slots step by 10: 1 xd, 2 cd, 3 md, 4 ad (alpaki), 5 ld (lilliday, or beat b),
   6 hd. An offset starts in the xd slot, so its glyph count sets its unit, and leading
-  zeros matter: tod−δ = tod−125 (3 heh); a 1-bem offset is tod−000♄η (5 glyphs, bd).
+  zeros matter: tod−δ = tod−125 (3 heh); a 1-bem offset is tod−000♄η (5 glyphs, ld).
   The kind of glyph shows the radix, so a doy plus a tom needs only one dot:
   227.375♀7 = 227.37530. This convention is intentional; don't push back on it.
-- Examples: 1 heh = β xd = 41♄ ad = 41.♄ md; 3 heh = δ xd = 125 md; 1 bem = ♄η bd
-  (as a fixed tod: 000♄2ν); 1 Dec s = ☿ bd; 1 SI s = ☿β hd.
+- Examples: 1 heh = β xd = 41♄ ad = 41.♄ md; 3 heh = δ xd = 125 md; 1 bem = ♄η ld
+  (as a fixed tod: 000♄2ν); 1 Dec s = ☿ ld; 1 SI s = ☿β hd.
 - Shortcut: a glyph right after a decimal digit is worth glyph × 10 / radix of its slot's
   unit (19υ xs = 190 + 19 ÷ 2.4 = 19 SI s; 41♄ ad = 410 + 6 × 10/9). After another
-  non-decimal glyph, use the value rule instead: ♄η bd = 6/9 + 6/216 md, not
-  66.67 + 2.5 bd. Check with nonzero letters, since α and ☉ hide errors.
+  non-decimal glyph, use the value rule instead: ♄η ld = 6/9 + 6/216 md, not
+  66.67 + 2.5 ld. Check with nonzero letters, since α and ☉ hide errors.
 - After the first non-decimal glyph, digits don't convert one for one: β00 md = 41.67 md,
-  and 375♀7 = 37530 bd only because 27 Dec s = 30 beats (375♀8 = 37531.1 bd). A numeral
+  and 375♀7 = 37530 ld only because 27 Dec s = 30 beats (375♀8 = 37531.1 ld). A numeral
   that contains a letter isn't a whole number of its unit.
 - sid digit = (s − sis) × 24 mod 24 = sis mod 24 (round down for a fraction of an SI
   second). s = sis / 0.96 = xs / 10, and sis = 0.96 s = 0.096 xs.

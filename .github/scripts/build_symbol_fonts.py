@@ -1,12 +1,19 @@
-# Rebuild asset/NotoSansKR-FFB5.woff2 and asset/NotoSansSymbols-alchemy.woff2 (with the 🝮̵ stroke).
-# Usage: python3 build_symbol_fonts.py NotoSansKR[wght].ttf NotoSansSymbols[wght].ttf asset
-#   (needs fonttools + brotli; both fonts are SIL OFL 1.1, from github.com/google/fonts)
+# Rebuild asset/NotoSansKR-FFB5.woff2, asset/NotoSansSymbols-alchemy.woff2 (with the 🝮̵ stroke),
+# and asset/NotoSansEgyptianHieroglyphs-cubit.woff2.
+# Usage: python3 build_symbol_fonts.py NotoSansKR[wght].ttf NotoSansSymbols[wght].ttf asset \
+#            [NotoSansEgyptianHieroglyphs-Regular.ttf]
+#   (needs fonttools + brotli; all three fonts are SIL OFL 1.1, from github.com/google/fonts;
+#   macOS also ships the hieroglyph font in /System/Library/Fonts/Supplemental). Pass - for
+#   either of the first two fonts to skip that subset.
 # ﾵ (U+FFB5, halfwidth Hangul sios) is the tricennium symbol. Like the ﾲ subset
 # (NotoSansKR-FFB2.woff2), it is Noto Sans KR at weight 400, narrowed (to 85%, ﾲ to 90%) and
 # centered in a 0.6 em cell, so it is monospaced wherever it appears.
 # 🝮 🝰 🝱 🝲 🝳 (U+1F76E, U+1F770-1F773, the alchemical symbols for hour, day-night,
 # month, half dram, and half ounce) come from Noto Sans Symbols at weight 400, unchanged.
 # 🝮 is the Dec hour (1/25 day); 🝰 is retired (the day is d) but stays in the subset.
+# 𓂣 (U+130A3, a forearm with the palm down) is the cubit. Its glyph is 1.4 em wide, so it
+# is narrowed to fill the 0.6 em cell and kept at 80% of its height (an even scale would
+# leave it a quarter em tall), then centered on MID like 🝮.
 import sys
 from fontTools.ttLib import TTFont
 from fontTools.varLib import instancer
@@ -16,11 +23,14 @@ from fontTools.pens.boundsPen import BoundsPen
 from fontTools import subset
 
 KR, SYM, OUT = sys.argv[1], sys.argv[2], sys.argv[3]
+EGY = sys.argv[4] if len(sys.argv) > 4 else None
 CELL = 600   # 0.6 em at 1000 units per em, as in the other Baekil subsets
 
 
 def cut(src, chars):
-    f = instancer.instantiateVariableFont(TTFont(src), {"wght": 400})
+    f = TTFont(src)
+    if "fvar" in f:
+        f = instancer.instantiateVariableFont(f, {"wght": 400})
     opts = subset.Options(); opts.flavor = "woff2"; opts.layout_features = []
     opts.hinting = False; opts.name_IDs = [0, 1, 2, 3, 4, 5, 6]
     s = subset.Subsetter(opts); s.populate(unicodes=[ord(c) for c in chars]); s.subset(f)
@@ -33,47 +43,65 @@ def save(f, out):
 
 
 # ﾵ: squeeze and center its outline in the cell, like ﾲ
-f = cut(KR, " ﾵ")
-gs = f.getGlyphSet(); G = f["glyf"]
-name = f.getBestCmap()[0xFFB5]
-bp = BoundsPen(gs); gs[name].draw(bp); x0, _, x1, _ = bp.bounds
-k = 0.85   # ㅅ is wider than ㅂ, so it gets a little more squeeze to keep side bearings
-dx = CELL / 2 - (x0 + x1) / 2 * k
-pen = TTGlyphPen(gs); gs[name].draw(TransformPen(pen, (k, 0, 0, 1, dx, 0)))
-G[name] = pen.glyph(); G[name].recalcBounds(G)
-f["hmtx"][name] = (CELL, G[name].xMin)
-f["hmtx"][f.getBestCmap()[0x20]] = (CELL, 0)
-save(f, OUT + "/NotoSansKR-FFB5.woff2")
-
-# 🝮 and 🝰 are monospaced like ॐ: each is scaled evenly (a squeeze in width alone would
-# distort their loops) to fit the 0.6 em cell with side bearings, centered in it, and
-# centered vertically on MID, the middle of the cap height. 🝱 🝲 🝳 stay as they are.
-f = cut(SYM, "🝮🝰🝱🝲🝳")
-gs = f.getGlyphSet(); G = f["glyf"]; MID, FILL = 357, 560
-for cp in (0x1F76E, 0x1F770):
-    name = f.getBestCmap()[cp]
-    bp = BoundsPen(gs); gs[name].draw(bp); x0, y0, x1, y1 = bp.bounds
-    k = FILL / (x1 - x0)
+f = cut(KR, " ﾵ") if KR != "-" else None
+if f:
+    gs = f.getGlyphSet(); G = f["glyf"]
+    name = f.getBestCmap()[0xFFB5]
+    bp = BoundsPen(gs); gs[name].draw(bp); x0, _, x1, _ = bp.bounds
+    k = 0.85   # ㅅ is wider than ㅂ, so it gets a little more squeeze to keep side bearings
     dx = CELL / 2 - (x0 + x1) / 2 * k
-    dy = MID - (y0 + y1) / 2 * k
-    pen = TTGlyphPen(gs); gs[name].draw(TransformPen(pen, (k, 0, 0, k, dx, dy)))
+    pen = TTGlyphPen(gs); gs[name].draw(TransformPen(pen, (k, 0, 0, 1, dx, 0)))
     G[name] = pen.glyph(); G[name].recalcBounds(G)
     f["hmtx"][name] = (CELL, G[name].xMin)
-# 🝮̵ (the hour as a general turn, 1/25 t) is 🝮 + U+0335. Browsers draw a letter and its
-# combining mark from one font, so the stroke lives here, as a zero-width mark drawn
-# back over the preceding 0.6 em cell. 🝮 already has a bar through its middle, so the
-# stroke is a second bar through the upper loop, as Ħ adds a bar above H.
-name = f.getBestCmap()[0x1F76E]
-y0, y1 = G[name].yMin, G[name].yMax
-mid, half, reach = y0 + 0.77 * (y1 - y0), 22, 217   # bar as thick as 🝮's own (43 units)
-pen = TTGlyphPen(None)
-L, R = round(CELL / 2 - reach) - CELL, round(CELL / 2 + reach) - CELL
-B, T = round(mid - half), round(mid + half)
-pen.moveTo((L, B)); pen.lineTo((L, T)); pen.lineTo((R, T)); pen.lineTo((R, B)); pen.closePath()
-G["uni0335"] = pen.glyph(); G["uni0335"].recalcBounds(G)
-f["hmtx"]["uni0335"] = (0, L)
-if "vmtx" in f: f["vmtx"]["uni0335"] = (f["vmtx"][name][0], f["vmtx"][name][1] + G[name].yMax - T)
-if "uni0335" not in f.getGlyphOrder(): f.getGlyphOrder().append("uni0335")
-for t in f["cmap"].tables:
-    if t.isUnicode(): t.cmap[0x335] = "uni0335"
-save(f, OUT + "/NotoSansSymbols-alchemy.woff2")
+    f["hmtx"][f.getBestCmap()[0x20]] = (CELL, 0)
+    save(f, OUT + "/NotoSansKR-FFB5.woff2")
+
+if SYM != "-":
+    # 🝮 and 🝰 are monospaced like ॐ: each is scaled evenly (a squeeze in width alone would
+    # distort their loops) to fit the 0.6 em cell with side bearings, centered in it, and
+    # centered vertically on MID, the middle of the cap height. 🝱 🝲 🝳 stay as they are.
+    f = cut(SYM, "🝮🝰🝱🝲🝳")
+    gs = f.getGlyphSet(); G = f["glyf"]; MID, FILL = 357, 560
+    for cp in (0x1F76E, 0x1F770):
+        name = f.getBestCmap()[cp]
+        bp = BoundsPen(gs); gs[name].draw(bp); x0, y0, x1, y1 = bp.bounds
+        k = FILL / (x1 - x0)
+        dx = CELL / 2 - (x0 + x1) / 2 * k
+        dy = MID - (y0 + y1) / 2 * k
+        pen = TTGlyphPen(gs); gs[name].draw(TransformPen(pen, (k, 0, 0, k, dx, dy)))
+        G[name] = pen.glyph(); G[name].recalcBounds(G)
+        f["hmtx"][name] = (CELL, G[name].xMin)
+    # 🝮̵ (the hour as a general turn, 1/25 t) is 🝮 + U+0335. Browsers draw a letter and its
+    # combining mark from one font, so the stroke lives here, as a zero-width mark drawn
+    # back over the preceding 0.6 em cell. 🝮 already has a bar through its middle, so the
+    # stroke is a second bar through the upper loop, as Ħ adds a bar above H.
+    name = f.getBestCmap()[0x1F76E]
+    y0, y1 = G[name].yMin, G[name].yMax
+    mid, half, reach = y0 + 0.77 * (y1 - y0), 22, 217   # bar as thick as 🝮's own (43 units)
+    pen = TTGlyphPen(None)
+    L, R = round(CELL / 2 - reach) - CELL, round(CELL / 2 + reach) - CELL
+    B, T = round(mid - half), round(mid + half)
+    pen.moveTo((L, B)); pen.lineTo((L, T)); pen.lineTo((R, T)); pen.lineTo((R, B)); pen.closePath()
+    G["uni0335"] = pen.glyph(); G["uni0335"].recalcBounds(G)
+    f["hmtx"]["uni0335"] = (0, L)
+    if "vmtx" in f: f["vmtx"]["uni0335"] = (f["vmtx"][name][0], f["vmtx"][name][1] + G[name].yMax - T)
+    if "uni0335" not in f.getGlyphOrder(): f.getGlyphOrder().append("uni0335")
+    for t in f["cmap"].tables:
+        if t.isUnicode(): t.cmap[0x335] = "uni0335"
+    save(f, OUT + "/NotoSansSymbols-alchemy.woff2")
+
+# 𓂣: narrowed to the cell, 80% of its height, centered on MID (the cap-height middle)
+if EGY:
+    MID = 357
+    f = cut(EGY, " \U000130A3")
+    gs = f.getGlyphSet(); G = f["glyf"]
+    name = f.getBestCmap()[0x130A3]
+    bp = BoundsPen(gs); gs[name].draw(bp); x0, y0, x1, y1 = bp.bounds
+    kx, ky = 560 / (x1 - x0), 0.8
+    dx = CELL / 2 - (x0 + x1) / 2 * kx
+    dy = MID - (y0 + y1) / 2 * ky
+    pen = TTGlyphPen(gs); gs[name].draw(TransformPen(pen, (kx, 0, 0, ky, dx, dy)))
+    G[name] = pen.glyph(); G[name].recalcBounds(G)
+    f["hmtx"][name] = (CELL, G[name].xMin)
+    f["hmtx"][f.getBestCmap()[0x20]] = (CELL, 0)
+    save(f, OUT + "/NotoSansEgyptianHieroglyphs-cubit.woff2")

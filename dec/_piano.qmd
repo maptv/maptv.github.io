@@ -3,5 +3,5 @@
 //| label: wavinput
 //| class: freqcomponent
 // https://observablehq.com/@spattana/color-from-wavelength-and-correlated-temperature
-viewof wavelength = Inputs.range([950, 1950], {label: "Nanozem", value: 1549.2, step: .1})
+viewof wavelength = Inputs.range([950, 1950], {label: "Nanizem", value: 1549.2, step: .1})
 ```
