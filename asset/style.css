@@ -162,7 +162,7 @@ code span.er {
   unicode-range: U+FFB5;
 }
 /* The alchemical symbols for hour (🝮, U+1F76E, the Dec hour),
-   day-night (🝰, U+1F770, the day), month (🝱, U+1F771), half dram (🝲,
+   night (🝯, U+1F76F, naw and nah), day-night (🝰, U+1F770, the day), month (🝱, U+1F771), half dram (🝲,
    U+1F772), and half ounce (🝳, U+1F773) are in almost no system font. This subset of
    Noto Sans Symbols (OFL 1.1), instanced at weight 400, is built by
    .github/scripts/build_symbol_fonts.py, which scales 🝮 and 🝰 evenly into
@@ -173,7 +173,7 @@ code span.er {
 @font-face {
   font-family: "Alchemy";
   src: url("NotoSansSymbols-alchemy.woff2") format("woff2");
-  unicode-range: U+1F76E, U+1F770-1F773, U+0335;
+  unicode-range: U+1F76E-1F773, U+0335;
 }
 /* The cubit 𓂣 (U+130A3, a forearm with the palm down) joins the Alchemy family, so
    every font stack that lists Alchemy draws it. The subset of Noto Sans Egyptian
