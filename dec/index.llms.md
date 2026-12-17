@@ -128,7 +128,7 @@ The highway🛣️speed of a car🚗is roughly tenfold slower than the cruising 
 
 #### 11 Beat (b)
 
-Dec refers to lillidays (\[l🝰(#ld){.tool data-bs-toggle=“tooltip” data-bs-title=“lillidays”}) as beats ([b](#b)) because they are similar in duration to heart❤️beats or [musical beats](https://en.wikipedia.org/wiki/Beat_(music)#:~:text=I-,n%20music%20and%20music%20theory%2C%20the%20beat%20is%20the%20basic%20unit%20of%20time,-%2C%20the). In Dec, 1 [🝰](#d) can be split into 100 centidays ([c🝰](#cd)) or 100000 (10⁵) [b](#b) and 1 [mo](#mo) can be divided into 100 magnazem ([Mz](#Mz)) or 10⁵ [z](#z). The [magna](https://en.wiktionary.org/wiki/magnus#Adjective:~:text=literally%29%3A-,great%2C%20large%2C%20big,-%3B%20%28of) prefix means a thousand (10³). By changing prefixes and units, we can adapt [mv](#mv) for different [magnitudes](https://en.wikipedia.org/wiki/Magnitude_%28mathematics%29#:~:text=a%20property%20which%20determines%20whether%20the%20object%20is%20larger%20or%20smaller%20than%20other%20objects%20of%20the%20same%20kind): [mv](#mv) = [mo](#mo)/[🝰](#d) = [Mz](#Mz)/[c🝰](#cd) = [z](#z)/[b](#b).
+Dec refers to [l🝰](#ld) as beats ([b](#b)) because they last about as long as heart❤️beats or [musical beats](https://en.wikipedia.org/wiki/Beat_(music)#:~:text=I-,n%20music%20and%20music%20theory%2C%20the%20beat%20is%20the%20basic%20unit%20of%20time,-%2C%20the). In Dec, 1 [🝰](#d) can be split into 100 centidays ([c🝰](#cd)) or 100000 (10⁵) [b](#b) and 1 [mo](#mo) can be divided into 100 magnazem ([Mz](#Mz)) or 10⁵ [z](#z). The [magna](https://en.wiktionary.org/wiki/magnus#Adjective:~:text=literally%29%3A-,great%2C%20large%2C%20big,-%3B%20%28of) prefix means a thousand (10³). By changing prefixes and units, we can adapt [mv](#mv) for different [magnitudes](https://en.wikipedia.org/wiki/Magnitude_%28mathematics%29#:~:text=a%20property%20which%20determines%20whether%20the%20object%20is%20larger%20or%20smaller%20than%20other%20objects%20of%20the%20same%20kind): [mv](#mv) = [mo](#mo)/[🝰](#d) = [Mz](#Mz)/[c🝰](#cd) = [z](#z)/[b](#b).
 
 #### 12 Marathon and lap
 
@@ -138,21 +138,21 @@ $$\textsf{ʌ} = \textsf{v}^{\text{-1}} = \dfrac{1}{\textsf{v}} = \dfrac{\textsf{
 
 As shown in [Equation 1](#eq-v) above, [ʌ](#ur) is the inverse of [v](#v) and is equivalent to [🝰](#d) per [o](#o), [m🝰](#md) per [mo](#mo), or [b](#b) per [Mz](#Mz). To summarize world records in running, we can either divide distance by time to get mean speed, such as [1000](https://en.wikipedia.org/wiki/400_metres#:~:text=a%20sprint%20event%20in%20track%20and%20field%20competitions) [z](#z) / 50 [b](#b) = 20 [mv](#mv) and [4000](https://en.wikipedia.org/wiki/1600_meters#:~:text=a%20middle%20distance%20track%20and%20field%20running%20event) [z](#z) / 256 [b](#b) = 15.625 [mv](#mv), or divide time by distance to get mean slowness, such as 50 [b](#b) / [1](https://en.wikipedia.org/wiki/400_metres#:~:text=a%20sprint%20event%20in%20track%20and%20field%20competitions) [Mz](#Mz) = 50 [ʌ](#ur) and 256 [b](#b) / [4](https://en.wikipedia.org/wiki/1600_meters#:~:text=a%20middle%20distance%20track%20and%20field%20running%20event) [Mz](#Mz) = 64 [ʌ](#ur).
 
-Whereas an [mo](#mo) is a marathon, a [Mz](#Mz) is a [lap](https://en.wiktionary.org/wiki/lap#Noun_2:~:text=One%20circuit%20around%20a%20race%20track) around a standard [running track](https://en.wikipedia.org/wiki/Running_track#Measurement_of_a_track:~:text=running%20track%20is-,400%C2%A0m,-%281%2C312.3%C2%A0ft) using its [innermost lane](https://en.wikipedia.org/wiki/Running_track#Lane_measurement:~:text=Delta%20%28800m%29-,1,400.000%20m,-36.80%20m). Humans usually [transition from walking to running](https://en.wikipedia.org/wiki/Transition_from_walking_to_running#Preferred_transition_speed:~:text=typically%20occurs%20around-,2.0%C2%A0m/s,-%287.2%C2%A0km) at a speed of around 4.3 [mv](#mv). The approximate range of [preferred walking speeds](https://en.wikipedia.org/wiki/Preferred_walking_speed) for humans is [2.4](https://en.wikipedia.org/wiki/Preferred_walking_speed#:~:text=%C2%A0km/h%3B-,2.5%C2%A0mph,-%3B%203.6%C2%A0ft) to [3.6](https://en.wikipedia.org/wiki/Preferred_walking_speed#:~:text=%C2%A0km/h%3B-,3.7%C2%A0mph,-%3B%205.4%C2%A0ft) [mv](#mv). A walking speed of 3 [mv](#mv) and a step length of 2 [z](#z) correspond to a [cadence](https://en.wikipedia.org/wiki/Gait_%28human%29#:~:text=rate%20at%20which%20someone%20walks%20that%20is%20measured%20in%20steps%20per%20minute) of 150 per milliday ([Mq](#Mq)).
+Whereas an [mo](#mo) is a marathon, a [Mz](#Mz) is a [lap](https://en.wiktionary.org/wiki/lap#Noun_2:~:text=One%20circuit%20around%20a%20race%20track) around a standard [running track](https://en.wikipedia.org/wiki/Running_track#Measurement_of_a_track:~:text=running%20track%20is-,400%C2%A0m,-%281%2C312.3%C2%A0ft) using its [innermost lane](https://en.wikipedia.org/wiki/Running_track#Lane_measurement:~:text=Delta%20%28800m%29-,1,400.000%20m,-36.80%20m). Humans usually [transition from walking to running](https://en.wikipedia.org/wiki/Transition_from_walking_to_running#Preferred_transition_speed:~:text=typically%20occurs%20around-,2.0%C2%A0m/s,-%287.2%C2%A0km) at a speed of around 4.3 [mv](#mv). The approximate range of [preferred walking speeds](https://en.wikipedia.org/wiki/Preferred_walking_speed) for humans is [2.4](https://en.wikipedia.org/wiki/Preferred_walking_speed#:~:text=%C2%A0km/h%3B-,2.5%C2%A0mph,-%3B%203.6%C2%A0ft) to [3.6](https://en.wikipedia.org/wiki/Preferred_walking_speed#:~:text=%C2%A0km/h%3B-,3.7%C2%A0mph,-%3B%205.4%C2%A0ft) [mv](#mv). A walking speed of 3 [mv](#mv) = 300 [z](#z)/[m🝰](#md) and a [step length](https://en.wikipedia.org/wiki/Effect_of_gait_parameters_on_energetic_cost#Step_Length:~:text=a%20measure%20of%20the%20distance%2C%20parallel%20to%20the%20direction%20of%20travel%2C%20between%20the%20initial%20point%20of%20contact%20of%20one%20foot%20and%20the%20successive%20initial%20point%20of%20contact%20of%20the%20opposite%20foot) of 2 [z](#z) correspond to a [cadence](https://en.wikipedia.org/wiki/Gait_%28human%29#:~:text=rate%20at%20which%20someone%20walks%20that%20is%20measured%20in%20steps%20per%20minute) of 150 steps per [m🝰](#md).
 
 #### 13 Heart rate tempo
 
-Equations [2](#eq-q), [3](#eq-kq), and [4](#eq-p) below show that a quotidie ([q](#q)) is once per [🝰](#d), a [Mq](#Mq) is once per [m🝰](#md) or 1000 [q](#q), and a laksaquotidie ([Lq](#Lq)) is once per [b](#b), 100 [Mq](#Mq), or 10⁵ [q](#q). A [normal resting heart rate](https://en.wikipedia.org/wiki/Heart_rate#:~:text=heart%20rate%20is-,60%E2%80%93100%20bpm,-.%20An%20ultra%2Dtrained) is between 86.4 and 144 [Mq](#Mq). I used the [`librosa`](https://librosa.org) [Python](https://www.python.org) [library](https://en.wikipedia.org/wiki/Library_%28computing%29#:~:text=a%20collection%20of%20resources%20that%20can%20be%20used%20during%20software%20development) to estimate that the 1976 song “[Turn the beat around](https://en.wikipedia.org/wiki/Turn_the_Beat_Around#:~:text=a%20disco%20song%20written%20by%20Gerald%20Jackson%20and%20Peter%20Jackson%2C%20and%20performed%20by%20American%20actress%20and%20singer%20Vicki%20Sue%20Robinson%20in%201976)”, which is the unofficial anthem of Dec, has a [tempo](https://en.wikipedia.org/wiki/Tempo#:~:text=pace%20of%20a%20given%20composition) of about 186 [Mq](#Mq).
+Equations [2](#eq-q), [3](#eq-kq), and [4](#eq-p) below show that a [quotidie](https://en.wiktionary.org/wiki/quotidie#:~:text=at%20his%20house-,every%20day,-.) ([q](#q)) is once per [🝰](#d), a [Mq](#Mq) is once per [m🝰](#md) or 1000 [q](#q), and a laksaquotidie ([Lq](#Lq)) is once per [b](#b), 100 [Mq](#Mq), or 10⁵ [q](#q). The [laksa](https://en.wikipedia.org/wiki/Lakh#Etymology_and_regional_variants:~:text=%2C%20romanized%3A-,lak%E1%B9%A3a,-%2C%20originally%20denoting%20%22mark) prefix means a hundred thousand (10⁵). A [normal resting heart rate](https://en.wikipedia.org/wiki/Heart_rate#:~:text=heart%20rate%20is-,60%E2%80%93100%20bpm,-.%20An%20ultra%2Dtrained) is between 86.4 and 144 [Mq](#Mq). The 1976 song “[Turn the beat around](https://en.wikipedia.org/wiki/Turn_the_Beat_Around#:~:text=a%20disco%20song%20written%20by%20Gerald%20Jackson%20and%20Peter%20Jackson%2C%20and%20performed%20by%20American%20actress%20and%20singer%20Vicki%20Sue%20Robinson%20in%201976)”, which is the unofficial anthem of Dec, has a [tempo](https://en.wikipedia.org/wiki/Tempo#:~:text=pace%20of%20a%20given%20composition) of about 186 [Mq](#Mq).
 
-$$\textsf{q} = \dfrac{1}{\textsf{🝰}} \tag{2}$$
+$$\textsf{q} = \dfrac{1}{\style{position:relative;top:-0.3em;}{\text{🝰}}} \tag{2}$$
 
-$$\textsf{Mq} = \dfrac{1}{\textsf{m🝰}} = \dfrac{1000}{\textsf{🝰}} \tag{3}$$
+$$\textsf{Mq} = \dfrac{1}{\style{position:relative;top:-0.3em;}{\text{m🝰}}} = \dfrac{1000}{\style{position:relative;top:-0.3em;}{\text{🝰}}} \tag{3}$$
 
-$$\textsf{Lq} = \dfrac{1}{\textsf{b}} = \dfrac{100}{\textsf{m🝰}} = \dfrac{10^5}{\textsf{🝰}} \tag{4}$$
+$$\textsf{Lq} = \dfrac{1}{\textsf{b}} = \dfrac{100}{\style{position:relative;top:-0.3em;}{\text{m🝰}}} = \dfrac{10^5}{\style{position:relative;top:-0.3em;}{\text{🝰}}} \tag{4}$$
 
 #### 14 Frequency period wavelength
 
-Dec uses [Lq](#Lq), [b](#b), and [z](#z), often with metric prefixes, to measure the [frequency](https://en.wikipedia.org/wiki/Frequency#:~:text=the%20number%20of%20occurrences%20of%20a%20repeating%20event%20per%20unit%20of%20time), [period](https://en.wikipedia.org/wiki/Frequency#:~:text=the%20reciprocal%20of%20the%20frequency), and [wavelength](https://en.wikipedia.org/wiki/Wavelength#:~:text=the%20distance%20over%20which%20the%20wave%27s%20shape%20repeats), respectively, of a sound or light wave. Equations [5](#eq-freq), [6](#eq-peri), and [7](#eq-wave) below show how frequency, period, and wavelength are related to each other and to speed. The speed of light ([sol](#sol)) is 64755170928 [Mz](#Mz) per [🝰](#d){.lower tool data-bs-toggle=“tooltip” data-bs-title=“days”}, which is about 880965 times faster than the [sos](#sos).
+Dec uses [q](#q), [b](#b), and [z](#z), often with unit prefixes, to measure the [frequency](https://en.wikipedia.org/wiki/Frequency#:~:text=the%20number%20of%20occurrences%20of%20a%20repeating%20event%20per%20unit%20of%20time), [period](https://en.wikipedia.org/wiki/Frequency#:~:text=the%20reciprocal%20of%20the%20frequency), and [wavelength](https://en.wikipedia.org/wiki/Wavelength#:~:text=the%20distance%20over%20which%20the%20wave%27s%20shape%20repeats), respectively, of a sound or light wave. Equations [5](#eq-freq), [6](#eq-peri), and [7](#eq-wave) below show how frequency, period, and wavelength are related to each other and to speed. The speed of light ([sol](#sol)) is 64755170928 [Mz](#Mz) per [🝰](#d), which is approximately 880965 times faster than the [sos](#sos).
 
 $$\text{frequency} = \dfrac{\text{speed}}{\text{wavelength}} = \dfrac{1}{\text{period}} \tag{5}$$
 
@@ -162,7 +162,7 @@ $$\text{wavelength} = \text{speed} \times \text{period} = \dfrac{\text{speed}}{\
 
 #### 15 Visible audible frequencies
 
-The approximate frequency limits of human senses are 328.32 to 682.56 trillion [Lq](#Lq) for [visible](https://en.wikipedia.org/wiki/Visible_spectrum#:~:text=the%20band%20of%20the%20electromagnetic%20spectrum%20that%20is%20visible%20to%20the%20human%20eye) light and [17.28](https://en.wikipedia.org/wiki/Hearing_range#:~:text=commonly%20given%20as%2020%20to%2020%2C000) to [17280](https://en.wikipedia.org/wiki/Hearing_range#:~:text=commonly%20given%20as%2020%20to%2020%2C000) [Lq](#Lq) for [audible](https://en.wikipedia.org/wiki/Hearing_range#:~:text=the%20frequency%20range%20that%20can%20be%20heard%20by%20humans) sound. The range inputs below control the sound player beneath them. The first range input below represents a frequency: [Lq](#Lq), a period: 1 / [Lq](#Lq) = millibeats ([mb](#mb)), and a wavelength: 735.048 [mv](#mv) / [Lq](#Lq) = [z](#z).
+The approximate frequency limits of human senses are 328.32 to 682.56 trillion [Lq](#Lq) for [visible](https://en.wikipedia.org/wiki/Visible_spectrum#:~:text=the%20band%20of%20the%20electromagnetic%20spectrum%20that%20is%20visible%20to%20the%20human%20eye) light and [17.28](https://en.wikipedia.org/wiki/Hearing_range#:~:text=commonly%20given%20as%2020%20to%2020%2C000) to [17280](https://en.wikipedia.org/wiki/Hearing_range#:~:text=commonly%20given%20as%2020%20to%2020%2C000) [Lq](#Lq) for [audible](https://en.wikipedia.org/wiki/Hearing_range#:~:text=the%20frequency%20range%20that%20can%20be%20heard%20by%20humans) sound. The range inputs below control the sound player beneath them. The first range input below represents a frequency of [Lq](#Lq), a period of 1 / [Lq](#Lq) = millibeats ([mb](#mb)), and a wavelength of 735.048 [mv](#mv) / [Lq](#Lq) = [z](#z).
 
 #### 16 Octave note
 
@@ -181,7 +181,7 @@ laksaquotidie(x) = 14.1275 * 2.0^x
     laksaquotidie (generic function with 1 method)
 
 ``` julia
-octave(p) = log2(p / 14.1275)
+octave(Lq) = log2(Lq / 14.1275)
 ```
 
     octave (generic function with 1 method)
@@ -202,7 +202,7 @@ laksaquotidie(3)
 
 ``` js
 laksaquotidie = x => 14.1275 * 2 ** x;
-octave = p => Math.log2(p / 14.1275);
+octave = Lq => Math.log2(Lq / 14.1275);
 octave(113.02)
 ```
 
@@ -213,9 +213,9 @@ laksaquotidie(3)
 ## Python
 
 ``` python
-import math
+from math import log2
 laksaquotidie = lambda x: 14.1275 * 2 ** x
-octave = lambda p: math.log2(p / 14.1275)
+octave = lambda Lq: log2(Lq / 14.1275)
 octave(113.02)
 ```
 
@@ -231,7 +231,7 @@ laksaquotidie(3)
 
 ``` downlit
 laksaquotidie <- \(x) 14.1275 * 2^x
-octave <- \(p) log2(p / 14.1275)
+octave <- \(Lq) log2(Lq / 14.1275)
 octave(113.02)
 ```
 
@@ -249,25 +249,25 @@ Each [dꭓ](#xchroma) has a corresponding musical note that determines its Decol
 
 The lollipops🍭in the chart below represent the ten Dec notes in Octave 4. The lollipops and the [dꭓ](#xchroma) values above them are labeled with the ten main Decolors. Beneath each lollipop is its frequency rounded to the nearest [Lq](#Lq). Click a lollipop to hear its associated Dec [chime](https://en.wikipedia.org/wiki/Chime#:~:text=the%20sounds%20produced%20by%20a%20striking%20clock%20to%20announce%20the%20hours) (Dechime). The chart demonstrates that data points can be labeled with both color and sound.
 
-We can measure period in [b](#b) or [🝰](#d), length in [o](#o) or [z](#z), and frequency in [Lq](#Lq) or [q](#q). Whereas [o](#o) and [🝰](#d) are turns ([t](#t)), [b](#b) and [z](#z) are [t](#t) [submultiples](https://en.wikipedia.org/wiki/Multiple_%28mathematics%29#:~:text=of%20%22a%20being-,a%20unit%20fraction,-of%20b%22%20%28a), a [Lq](#Lq) is an inverse turn ([ꊰ](#f)) multiple, and so is a [q](#q). The symbol for inverse turns can either be the [Yi syllable](https://en.wikipedia.org/wiki/Yi_Syllables#Syllables:~:text=the%20Liangshan%20Standard%20Yi%20script%20for%20writing%20the%20Nuosu%20%28or%20Northern%20Yi%2C%20Sichuan%20Yi%29%20language) [ꊰ](#f) or the letter [f](#f). [Equation 10](#eq-f) below converts [t](#t) to [ꊰ](#f), but could instead turn [ꊰ](#f) into [t](#t) if [ꊰ](#f) and [t](#t) swapped places: [t](#t) = [ꊰ](#f)⁻¹ = 1/[ꊰ](#f).
+We can measure period in [b](#b) or [🝰](#d), length in [o](#o) or [z](#z), and frequency in [q](#q). Whereas [o](#o) and [🝰](#d) are turns ([t](#t)), [b](#b) and [z](#z) are [t](#t) [submultiples](https://en.wikipedia.org/wiki/Multiple_%28mathematics%29#:~:text=of%20%22a%20being-,a%20unit%20fraction,-of%20b%22%20%28a), [q](#q) are inverse turns ([ꊰ](#f)), and [Lq](#Lq) are inverse turn multiples. The symbol for inverse turns can either be the [Yi syllable](https://en.wikipedia.org/wiki/Yi_Syllables#Syllables:~:text=the%20Liangshan%20Standard%20Yi%20script%20for%20writing%20the%20Nuosu%20%28or%20Northern%20Yi%2C%20Sichuan%20Yi%29%20language) [ꊰ](#f) or the letter [f](#f). [Equation 10](#eq-f) below converts [t](#t) to [ꊰ](#f), but could instead turn [ꊰ](#f) into [t](#t) if [ꊰ](#f) and [t](#t) swapped places: [t](#t) = [ꊰ](#f)⁻¹ = 1/[ꊰ](#f).
 
 $${\large\textsf{ꊰ}} = \textsf{t}^{\text{-1}} = \dfrac{1}{\textsf{t}} \tag{10}$$
 
 #### 18 Multiples and submultiples
 
-[Table 3](#tbl-sub) below lists the names, symbols, and [ꊰ](#f) values of [t](#t) submultiples. Outside of Dec, [hours](https://en.wikipedia.org/wiki/Hour#:~:text=contemporarily%20as%20exactly-,3%2C600%20seconds,-.%20There%20are%2060) ([🝮](#h)), [minutes](https://en.wikipedia.org/wiki/Minute#:~:text=a%20unit%20of%20time%20defined%20as%20equal%20to%2060%20seconds) ([′](#m)), and [seconds](https://en.wikipedia.org/wiki/Second#:~:text=a%20unit%20of%20time%20derived%20from%20the%20division%20of%20the%20day) ([s](#s)) are used for both angular and time measurement. Dec extends this flexibility beyond angles and time. For example, a millibeat ([mb](#mb)) and a [z](#z) can represent the same angle, distance, duration, length, orientation, and position: 1 [mb](#mb) = 1 [z](#z).
+[Table 3](#tbl-sub) below lists the names, symbols, and [ꊰ](#f) values of [t](#t) submultiples. Outside of Dec, [hours](https://en.wikipedia.org/wiki/Hour#:~:text=contemporarily%20as%20exactly-,3%2C600%20seconds,-.%20There%20are%2060) ([🝮](#h)), [minutes](https://en.wikipedia.org/wiki/Minute#:~:text=a%20unit%20of%20time%20defined%20as%20equal%20to%2060%20seconds) ([′](#m)), and [seconds](https://en.wikipedia.org/wiki/Second#:~:text=a%20unit%20of%20time%20derived%20from%20the%20division%20of%20the%20day) ([s](#s)) are used for both angular and time measurement. Dec extends this flexibility beyond angles and time. For example, an [mb](#mb) and a [z](#z) can represent the same angle, distance, duration, length, orientation, and position: 1 [mb](#mb) = 1 [z](#z).
 
 | name | symbol | [ꊰ](#f) |
 |----|----|---:|
 | [pemp](https://en.wiktionary.org/wiki/%CF%80%CE%AD%CE%BC%CF%80%CF%84%CE%BF%CF%82#Ancient_Greek:~:text=declension-,fifth) | [ᵽ](#pt) | 5 |
-| [deciturn](https://en.wikipedia.org/wiki/Deci-#:~:text=denoting%20a%20factor%20of%20one%20tenth) | [đ](#dt) | 10 |
+| [dec](https://en.wikipedia.org/wiki/Deci-#:~:text=denoting%20a%20factor%20of%20one%20tenth) | [đ](#dt) | 10 |
 | [hour](https://en.wikipedia.org/wiki/Hour#:~:text=defined%20contemporarily%20as%20exactly%203%2C600%20seconds) | [🝮̵](#h) | 25 |
 | [cent](https://en.wikipedia.org/wiki/Centi-#:~:text=a%20factor%20of%20one%20hundredth) | [ȼ](#ct) | 10² |
 | [mil](https://en.wikipedia.org/wiki/Milli-#:~:text=a%20factor%20of%20one%20thousandth) | [₥](#mt) | 10³ |
 | [min](https://en.wikipedia.org/wiki/Second#Etymology:~:text=prima%2C%20meaning%20%27-,first%20small%20part,-%27%2C%20i.e.%20first) | [′̵](#m) | 1.5 × 10³ |
 | [alp](https://en.wiktionary.org/wiki/%E0%A4%85%E0%A4%B2%E0%A5%8D%E0%A4%AA#Sanskrit) | [ⱥ](#a) | 10⁴ |
 | [sec](https://en.wikipedia.org/wiki/Second#Etymology:~:text=minuta%20secunda%2C%20%27-,second%20small%20part,-%27%2C%20dividing%20again%20into) | [ꟍ](#s) | 9 × 10⁴ |
-| [lil](https://en.wikipedia.org/wiki/Lilliput_and_Blefuscu) | [ł](#l) | 10⁵ |
+| [lil](https://en.wiktionary.org/wiki/lilliputian#:~:text=A-,very%20small,-person%20or%20being) | [ł](#l) | 10⁵ |
 | [hau](https://en.wikipedia.org/wiki/Heh_%28god%29#:~:text=his%20female%20counterpart%20%E1%B8%A4au%E1%B8%A5et) | [ħ](#ht) | 10⁶ |
 | [kau](https://en.wikipedia.org/wiki/Kek_%28mythology%29#:~:text=Kek%27s%20female%20counterpart) | [ꝁ](#kt) | 10⁷ |
 | [zem](https://en.wikipedia.org/wiki/History_of_the_metre#:~:text=one%20ten%2Dmillionth%20of%20the%20Earth%20quadrant) | [ƶ](#z) | 10⁸ |
@@ -275,30 +275,26 @@ $${\large\textsf{ꊰ}} = \textsf{t}^{\text{-1}} = \dfrac{1}{\textsf{t}} \tag{10}
 
 Table 3
 
-Apart from [🝮̵](#h), [′̵](#m), [ꟍ](#s), [ł](#l), and [ƶ](#z), [Table 3](#tbl-sub) also contains two units with [currency](https://en.wikipedia.org/wiki/Currency#:~:text=a%20standardized%20form%20of%20money%20used%20as%20a%20medium%20of%20exchange) names, cent ([ȼ](#ct)) and mil ([₥](#mt)). The names and symbols in [Table 3](#tbl-sub) can replace more specific unit names and symbols. For example, mil can stand for **mil**liwěi, **mil**lijīng, **mil**liroses, **mil**litaur, **mil**lidays, or **mil**liomegar. Instead of combining prefixes like centi and milli.
+The names and symbols in [Table 3](#tbl-sub) can replace those of more specific units. For example, **mil** ([₥](#mt)) is short for **mil**liturn and can stand for **mil**liwěi, **mil**lijīng, **mil**liroses, **mil**litaur, **mil**lidays, or **mil**liomegar, but not [**mil**libeats](#mb), because a [beat](#b) is a turn submultiple and not a turn. More specifically, a [beat](#b) is a type of lilliturn and therefore can be referred to as a [lil](https://en.wiktionary.org/wiki/lilliputian#:~:text=A-,very%20small,-person%20or%20being) ([ł](#l)).
 
-Some of the names and symbols in [Table 3](#tbl-sub) avoid . The best example of this is [ł](#l) instead of 100.
-
-Instead of combining the centi and milli prefixes the nan ([ꞥ](#nt)), whose name recalls both nano and nine, and three units named after small things: the alpaki ([ⱥ](#a), from the Sanskrit alpaka, minute, and the Polish alpaki, of an alpaca), the hau ([ħ](#ht), short for Hauhet, an Egyptian goddess of infinity), and the kau ([ꝁ](#kt), short for Kauket, an Egyptian goddess of darkness).
-
-In Dec, it is easy to convert [đ](#dt) to [hours](#h): 1 [đ](#dt) = 2.5 [🝮̵](#h), [hours](#h) to [cent](#ct), [mil](#mt), or [min](#m): 1 [🝮̵](#h) = 4 [ȼ](#ct) = 40 [₥](#mt) = 60 [′̵](#m), [cent](#ct) to [hours](#h), [mil](#mt), or [min](#m): 1 [ȼ](#ct) = [0.25](https://en.wiktionary.org/wiki/quarter-hour#:~:text=quarter%20of%20an%20hour%3B%20period%20of%20time%20equal%20to%2015%20minutes) [🝮̵](#h) = 15 [′̵](#m) = 10 [₥](#mt), [mil](#mt) to [min](#m), sec, or lil: 1 [₥](#mt) = 1.5 [′̵](#m) = 90 [ꟍ](#s) = 100 [ł](#l), min to sec: 1 [′̵](#m) = 60 [ꟍ](#s), and sec to lil: 1 [ꟍ](#s) = 10/9 [ł](#l). To convert to [t](#t), we divide a [t](#t) submultiple by its [ꊰ](#f) value: [₥](#mt) / 10³ = 0. [t](#d).
+Similarly, [dec](https://en.wikipedia.org/wiki/Deci-#:~:text=denoting%20a%20factor%20of%20one%20tenth) ([đ](#dt)) is short for [deci](https://en.wikipedia.org/wiki/Deci-#:~:text=denoting%20a%20factor%20of%20one%20tenth)turn and [cent](https://en.wikipedia.org/wiki/Centi-#:~:text=a%20unit%20prefix%20in%20the%20metric%20system%20denoting%20a%20factor%20of%20one%20hundredth) ([ȼ](#ct)) is an abbreviation of [centi](https://en.wikipedia.org/wiki/Centi-#:~:text=a%20unit%20prefix%20in%20the%20metric%20system%20denoting%20a%20factor%20of%20one%20hundredth)turn. In Dec, it is easy to convert [dec](https://en.wikipedia.org/wiki/Deci-#:~:text=denoting%20a%20factor%20of%20one%20tenth) to [hours](#h): 1 [đ](#dt) = 2.5 [🝮̵](#h), [hours](#h) to [cent](#ct), [mil](#mt), or [min](#m): 1 [🝮̵](#h) = 4 [ȼ](#ct) = 40 [₥](#mt) = 60 [′̵](#m), [cent](#ct) to [hours](#h), [mil](#mt), or [min](#m): 1 [ȼ](#ct) = [0.25](https://en.wiktionary.org/wiki/quarter-hour#:~:text=quarter%20of%20an%20hour%3B%20period%20of%20time%20equal%20to%2015%20minutes) [🝮̵](#h) = 15 [′̵](#m) = 10 [₥](#mt), [mil](#mt) to [min](#m), sec, or lil: 1 [₥](#mt) = 1.5 [′̵](#m) = 90 [ꟍ](#s) = 100 [ł](#l), min to sec: 1 [′̵](#m) = 60 [ꟍ](#s), and sec to lil: 1 [ꟍ](#s) = 10/9 [ł](#l). To convert to [t](#t), we divide a [t](#t) submultiple by its [ꊰ](#f) value: [₥](#mt) / 10³ = 0. [t](#d).
 
 ##### Hour minute second
 
 The Dec “time of day” ([to🝰](#tod)) can be expressed in [ł](#l): , [₥](#mt) and [s](#s): , or [🝮](#h), [′](#m), and [s](#s): . The five digits in the [ł](#l) representation of the [to🝰](#tod) can be summarized as [đ](#dt)[ȼ](#ct)[₥](#mt)[ⱥ](#a)[ł](#l). Changing the [tzo](#tzo) using the “Zone” range input above only affects the [đ](#dt) digit, one or both of the [🝮](#h) digits, and possibly the first of the two [′](#m) digits, but not the [ȼ](#ct), [₥](#mt), [ⱥ](#a), [ł](#l), or [s](#s) digits.
 
-[Table 4](#tbl-mul) below shows the names, symbols, and [t](#t) values of Dec turn [multiples](https://en.wikipedia.org/wiki/Multiple_%28mathematics%29#:~:text=the%20product%20of%20any%20quantity%20and%20an%20integer). Tables [3](#tbl-sub) and [4](#tbl-mul) are like [mirror images](https://en.wikipedia.org/wiki/Mirror_image#:~:text=a%20reflected%20duplication%20of%20an%20object%20that%20appears%20almost%20identical). Instead of most metric prefix names, Dec gives each power of ten one letter, uppercase for the multiple and lowercase for the submultiple, and pairs a name for something big or plentiful with a name for something small: D d (10^(±1)) are deca and deci, the SI prefixes, as in decaday ([D🝰](#Dd)) and deciday ([d🝰](#xd)); C c (10^(±2)) are copia, Latin for plenty, and centi; M m (10^(±3)) are magna, Latin for great, and milli; the letters C and M are also [Roman numerals](https://en.wikipedia.org/wiki/Roman_numerals); A a (10^(±4)) are ayuta, the Sanskrit myriad, and alpaki, from the Sanskrit alpaka, minute, and the Polish alpaki, of an alpaca; L l (10^(±5)) are laksa, the Sanskrit lakh, and lilli, after Lilliputian, the Scandinavian lille and lilla, and 粒 (lì), Chinese for a grain; B and b are not prefixes but the bimester and the beat; H h (10^(±6)) are heha and hauhi, after Heh, the Egyptian god of infinity whose kneeling figure was the hieroglyph for a million, and his consort Hauhet; K k (10^(±7)) are keka and kauki, after Kek, the Egyptian god of darkness, and his consort Kauket, with K also recalling koṭi, the Sanskrit crore; Z z (10^(±8)) are zena and zemi, after zenzizenzizenzic, Robert Recorde’s word for the eighth power, and the zem; and N n (10^(±9)) are nona, Latin for ninth, for nine zeros, and nani, from nano, Greek for dwarf. Apart from deca and deci, the names of multiples end in a, and those of submultiples in i, so the submultiples deci, centi, and milli are the SI prefixes. These long names are prefixes, as in deciday or magnazem, and penta, as in pentaday, joins them. The short names in Tables [3](#tbl-sub) and [4](#tbl-mul), such as cent, mag, and pent, stand alone for general turns. The stroke through the symbols in Tables [3](#tbl-sub) and [4](#tbl-mul) is reminiscent of the crossbar in the letter t and marks a general turn rather than a more specific unit, such as a day.
+[Table 4](#tbl-mul) below shows the names, symbols, and [t](#t) values of Dec turn [multiples](https://en.wikipedia.org/wiki/Multiple_%28mathematics%29#:~:text=the%20product%20of%20any%20quantity%20and%20an%20integer). Tables [3](#tbl-sub) and [4](#tbl-mul) are like [mirror images](https://en.wikipedia.org/wiki/Mirror_image#:~:text=a%20reflected%20duplication%20of%20an%20object%20that%20appears%20almost%20identical). Instead of most unit prefix names, Dec gives each power of ten one letter, uppercase for the multiple and lowercase for the submultiple, and pairs a name for something big or plentiful with a name for something small: D d (10^(±1)) are deca and deci, the SI prefixes, as in decaday ([D🝰](#Dd)) and deciday ([d🝰](#xd)); C c (10^(±2)) are copia, Latin for plenty, and centi; M m (10^(±3)) are magna, Latin for great, and milli; the letters C and M are also [Roman numerals](https://en.wikipedia.org/wiki/Roman_numerals); A a (10^(±4)) are [ayut](https://en.wikipedia.org/wiki/Numeral_prefix#Table_of_number_prefixes_in_English:~:text=64%5D%0Adecakiskhiliosto%2D-,ayuta,-%E2%80%93), the Sanskrit myriad, and alpaki, from the Sanskrit alpaka, minute, and the Polish alpaki, of an alpaca; L l (10^(±5)) are laksa, the Sanskrit lakh, and lilli, after Lilliputian, the Scandinavian lille and lilla, and 粒 (lì), Chinese for a grain; B and b are not prefixes but the bimester and the beat; H h (10^(±6)) are heha and hauhi, after Heh, the Egyptian god of infinity whose kneeling figure was the hieroglyph for a million, and his consort Hauhet; K k (10^(±7)) are keka and kauki, after Kek, the Egyptian god of darkness, and his consort Kauket, with K also recalling koṭi, the Sanskrit crore; Z z (10^(±8)) are zena and zemi, after zenzizenzizenzic, Robert Recorde’s word for the eighth power, and the zem; and N n (10^(±9)) are nona, Latin for ninth, for nine zeros, and nani, from nano, Greek for dwarf. Apart from deca and deci, the names of multiples end in a, and those of submultiples in i, so the submultiples deci, centi, and milli are the SI prefixes. These long names are prefixes, as in deciday or magnazem, and penta, as in pentaday, joins them. The short names in Tables [3](#tbl-sub) and [4](#tbl-mul), such as cent, mag, and pent, stand alone for general turns. The stroke through the symbols in Tables [3](#tbl-sub) and [4](#tbl-mul) is reminiscent of the crossbar in the letter t and marks a general turn rather than a more specific unit, such as a day.
 
 For example, [ł](#l) is 10⁻⁵ turn, whereas [l](#l) can be 10⁻⁵ day, wěi, or jīng. The stroke may be dropped when the bare letter is the same unit applied to days: [ł](#l) can be written as l (or ℓ). Prefixes do not have a stroke, as in [h🝰](#hd) or [Mz](#Mz). Without its stroke, [Ȼ](#Ct) becomes the symbol for a cop of days ([C](#cop)), just as a group of ten days is a xún ([X](#x)), whereas [🝮](#h) remains the symbol for an hour.
 
 | name | symbol | [t](#t) |
 |----|----|---:|
 | [pent](https://en.wikipedia.org/wiki/Numeral_prefix#Table_of_number_prefixes_in_English:~:text=%5B18%5D-,penta,-%2D) | [Ᵽ](#Pt) | 5 |
-| [decaturn](https://en.wikipedia.org/wiki/Deca-#:~:text=denoting%20a%20factor%20of%20ten) | [Đ](#Dt) | 10 |
+| [dek](https://en.wikipedia.org/wiki/Deca-#:~:text=denoting%20a%20factor%20of%20ten) | [Đ](#Dt) | 10 |
 | [cop](https://en.wiktionary.org/wiki/copia#Latin:~:text=plenty%2C%20fulness%2C%20multitude) | [Ȼ](#Ct) | 10² |
 | [mag](https://en.wiktionary.org/wiki/magnus#Latin:~:text=great) | [M̸](#Mt) | 10³ |
 | [mabi](https://en.wikipedia.org/wiki/Binary_prefix#kibi:~:text=10%20scientific%20notation-,kibi,-Ki) | [㎆̵](#mabi) | 1.024 × 10³ |
-| [ayut](https://en.wiktionary.org/wiki/%E0%A4%85%E0%A4%AF%E0%A5%81%E0%A4%A4#:~:text=a%20myriad%2C%20ten%20thousand) | [Ⱥ](#At) | 10⁴ |
+| [ayut](https://en.wikipedia.org/wiki/Numeral_prefix#Table_of_number_prefixes_in_English:~:text=64%5D%0Adecakiskhiliosto%2D-,ayuta,-%E2%80%93) | [Ⱥ](#At) | 10⁴ |
 | [lak](https://en.wikipedia.org/wiki/Lakh#:~:text=equal%20to%20one%20hundred%20thousand) | [Ł](#Lt) | 10⁵ |
 | [heh](https://en.wikipedia.org/wiki/Heh_%28god%29#:~:text=the%20personification%20of%20infinity%20or%20eternity) | [Ħ](#Ht) | 10⁶ |
 | [kek](https://en.wikipedia.org/wiki/Kek_%28mythology%29#:~:text=the%20deification%20of%20the%20concept%20of%20primordial%20darkness) | [Ꝁ](#Kt) | 10⁷ |
@@ -348,7 +344,7 @@ As a scientist of European origin, I have a strong preference for the [Internati
 
 Dec redefines [US](#us) customary units to facilitate their [conversion](https://en.wikipedia.org/wiki/Conversion_of_units#:~:text=the%20conversion%20of%20the%20unit%20of%20measurement%20in%20which%20a%20quantity%20is%20expressed) to and from [SI](#si) or Dec units. The values in the first column of the tables below are approximate [fold changes](https://en.wikipedia.org/wiki/Fold_change#:~:text=measure%20describing%20how%20much%20a%20quantity%20changes%20between%20an%20original%20and%20a%20subsequent%20measurement) from original to redefined [US](#us) customary units. A fold change of 1 means 0 [change](https://en.wikipedia.org/wiki/Relative_change#:~:text=compare%20two%20quantities%20while%20taking%20into%20account%20the%20%22sizes%22%20of%20the%20things%20being%20compared) is required for alignment with the Dec and [SI](#si) units displayed in the second and third columns, respectively.
 
-Unlike Dec and [SI](#si), the [US](#us) customary measurement system does not use metric prefixes to scale units by [powers of ten](https://en.wikipedia.org/wiki/Power_of_10#:~:text=any%20of%20the%20integer%20powers%20of%20the%20number%20ten). Redefined [US](#us) customary units can serve as convenient reference points and provide intuitive names for certain multiples and submultiples of Dec and [SI](#si) units. For example, after being redefined, one hand is equal to 1 [sidm](#sidm) or 0.25 [z](#z).
+Unlike Dec and [SI](#si), the [US](#us) customary measurement system does not use unit prefixes to scale units by [powers of ten](https://en.wikipedia.org/wiki/Power_of_10#:~:text=any%20of%20the%20integer%20powers%20of%20the%20number%20ten). Redefined [US](#us) customary units can serve as convenient reference points and provide intuitive names for certain multiples and submultiples of Dec and [SI](#si) units. For example, after being redefined, one hand is equal to 1 [sidm](#sidm) or 0.25 [z](#z).
 
 #### 24 Length and distance
 
@@ -454,11 +450,11 @@ In 1788, [Claude Boniface Collignon](https://en.wikipedia.org/wiki/Claude_Bonifa
 
 #### Summary
 
-This article introduces the Dec measurement system and describes how Dec uses the properties of the planet Earth to define units based on turns for geographic coordinates, compass directions, distances, speeds, areas, volumes, weights, frequencies, wavelengths, and periods. Dec units can be combined with metric prefixes to form multiples or submultiples.
+This article introduces the Dec measurement system and describes how Dec uses the properties of the planet Earth to define units based on turns for geographic coordinates, compass directions, distances, speeds, areas, volumes, weights, frequencies, wavelengths, and periods. Dec units can be combined with unit prefixes to form multiples or submultiples.
 
 Dec attempts to bridge the gap, improve interoperability, and facilitate conversion between the [US](#us) customary and [SI](#si) measurement systems by redefining units. Dec redefines [SI](#si) seconds ([sis](#sis)) to be 4% shorter, human-based [US](#us) customary length units to be about 1.58% shorter and [US](#us) customary surveying distance units to be roughly 0.58% shorter.
 
-Decolor labels can convey an impression of a value at a glance👀. Dechime labels allow us to hear and estimate a value without even having to look at it🙈. Both types of labels can help avoid confusion when [decimal separators](https://en.wikipedia.org/wiki/Decimal_separator#:~:text=In%20English%2Dspeaking%20countries%2C%20the%20decimal%20point%20is%20usually%20a%20small%20dot%20%28.%29%20placed%20either%20on%20the%20baseline) appear, disappear, or move due to a measurement unit change such as the addition, removal, or replacement of a metric prefix.
+Decolor labels can convey an impression of a value at a glance👀. Dechime labels allow us to hear and estimate a value without even having to look at it🙈. Both types of labels can help avoid confusion when [decimal separators](https://en.wikipedia.org/wiki/Decimal_separator#:~:text=In%20English%2Dspeaking%20countries%2C%20the%20decimal%20point%20is%20usually%20a%20small%20dot%20%28.%29%20placed%20either%20on%20the%20baseline) appear, disappear, or move due to a measurement unit change such as the addition, removal, or replacement of a unit prefix.
 
 #### Next
 
@@ -608,7 +604,7 @@ In alphabetical order below, you will find a list of the [Observable](https://ob
   - [l🝰](#lilliday): lilliday, 10⁻⁵ day, a beat (b), 864 SI milliseconds
   - [h🝰](#hauday): hauhiday, 10⁻⁶ day, 86.4 SI milliseconds
   - [n🝰](#nanoday): naniday, 10⁻⁹ day, 86.4 SI microseconds
-- [Dec](#decmeasurementsystem): Dec measurement system; portmanteaus such as Decalendar and Decolor keep the letters Dec
+- [Dec](#decmeasurementsystem): Dec measurement system, named after its eponymous prefix, dec; pronounced det͡s in IPA, or дэц in Cyrillic, like dec, the deciturn (đ); Dec is always capitalized when it names the measurement system, and dec is always lowercase when it names a deciturn: “Dec is a measurement system.” but “A dec is a deciturn.”; portmanteaus such as Decalendar and Decolor keep the letters Dec
 - [°](#degree): degree, 1/360 turns, 180/𝜋 or 360/𝜏 radians
   - [c°](#compassdegree): compass degree
   - [g°](#greenwichdegrees): Greenwich degree, a longitude in degrees East (positive) or West (negative) of the Greenwich meridian, -180 to 180
@@ -740,10 +736,10 @@ In alphabetical order below, you will find a list of the [Observable](https://ob
   - [M̸](#magnaturn): mag, short for magna, 10³ turns; M for magna, Latin for great, and the Roman numeral M (mille); a M̸ of days is M
     - [㎆̵](#mabiturn): mabi, magna binary, 2¹⁰ or 1024 turns, the binary counterpart of M̸; the square megabyte symbol ㎆ (U+3386) with a stroke
   - [Ȼ](#copiaturn): cop, short for copia, 10² turns; C for copia, Latin for plenty, as in copious, and the Roman numeral C (centum); a Ȼ of days is a cop, [C](#cop)
-  - [Đ](#decaturn): decaturn, 10 turns; D with a stroke (U+0110), D for deca
+  - [Đ](#decaturn): dek, short for decaturn, 10 turns; D with a stroke (U+0110), D for deca; a Đ of days is a dek, a decaday, [D🝰](#Dd)
   - [Ᵽ](#pent): pent, short for penta, a pentaturn, five turns, the inverse of ᵽ; P with a stroke (U+2C63), P for penta, Greek for five; a pent of days is a pentaday, [⬠](#p)
   - [ᵽ](#pemptiturn): pemp, short for pempti, a fifth of a turn, 2 deciturns, 72 degrees, 𝜏/5 or 2𝜋/5 radians, the inverse of Ᵽ; p with a stroke (U+1D7D), p for pempti, from Greek πέμπτη, fifth
-  - [đ](#deciturn): deciturn, 10⁻¹ turn, 36 degrees, 𝜏/10 or 𝜋/5 radians; d with a stroke (U+0111), d for deci
+  - [đ](#deciturn): dec, short for deciturn, 10⁻¹ turn, 36 degrees, 𝜏/10 or 𝜋/5 radians; d with a stroke (U+0111), d for deci
   - [ȼ](#centiturn): cent, centiturn, a hundredth of a turn, 3.6 degrees, 𝜏/100 or 𝜋/50 radians
   - [₥](#milliturn): mil, milliturn, a thousandth of a turn, 0.36 degrees, 𝜏/1000 or 𝜋/500 radians
   - [ħ](#hauturn): hau, short for hauhi, 10⁻⁶ turn; h for Hauhet, the consort of Heh and an Egyptian goddess of infinity

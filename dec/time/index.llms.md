@@ -1039,7 +1039,7 @@ When provided with [`nature.csl`](https://github.com/citation-style-language/sty
   - [l🝰](#lilliday): lilliday, 10⁻⁵ day, a beat (b), 864 SI milliseconds
   - [h🝰](#hauday): hauhiday, 10⁻⁶ day, 86.4 SI milliseconds
   - [n🝰](#nanoday): naniday, 10⁻⁹ day, 86.4 SI microseconds
-- [Dec](#decmeasurementsystem): Dec measurement system; portmanteaus such as Decalendar and Decolor keep the letters Dec
+- [Dec](#decmeasurementsystem): Dec measurement system, named after its eponymous prefix, dec; pronounced det͡s in IPA, or дэц in Cyrillic, like dec, the deciturn (đ); Dec is always capitalized when it names the measurement system, and dec is always lowercase when it names a deciturn: “Dec is a measurement system.” but “A dec is a deciturn.”; portmanteaus such as Decalendar and Decolor keep the letters Dec
 - [°](#degree): degree, 1/360 turns, 180/𝜋 or 360/𝜏 radians
   - [c°](#compassdegree): compass degree
   - [g°](#greenwichdegrees): Greenwich degree, a longitude in degrees East (positive) or West (negative) of the Greenwich meridian, -180 to 180
@@ -1171,10 +1171,10 @@ When provided with [`nature.csl`](https://github.com/citation-style-language/sty
   - [M̸](#magnaturn): mag, short for magna, 10³ turns; M for magna, Latin for great, and the Roman numeral M (mille); a M̸ of days is M
     - [㎆̵](#mabiturn): mabi, magna binary, 2¹⁰ or 1024 turns, the binary counterpart of M̸; the square megabyte symbol ㎆ (U+3386) with a stroke
   - [Ȼ](#copiaturn): cop, short for copia, 10² turns; C for copia, Latin for plenty, as in copious, and the Roman numeral C (centum); a Ȼ of days is a cop, [C](#cop)
-  - [Đ](#decaturn): decaturn, 10 turns; D with a stroke (U+0110), D for deca
+  - [Đ](#decaturn): dek, short for decaturn, 10 turns; D with a stroke (U+0110), D for deca; a Đ of days is a dek, a decaday, [D🝰](#Dd)
   - [Ᵽ](#pent): pent, short for penta, a pentaturn, five turns, the inverse of ᵽ; P with a stroke (U+2C63), P for penta, Greek for five; a pent of days is a pentaday, [⬠](#p)
   - [ᵽ](#pemptiturn): pemp, short for pempti, a fifth of a turn, 2 deciturns, 72 degrees, 𝜏/5 or 2𝜋/5 radians, the inverse of Ᵽ; p with a stroke (U+1D7D), p for pempti, from Greek πέμπτη, fifth
-  - [đ](#deciturn): deciturn, 10⁻¹ turn, 36 degrees, 𝜏/10 or 𝜋/5 radians; d with a stroke (U+0111), d for deci
+  - [đ](#deciturn): dec, short for deciturn, 10⁻¹ turn, 36 degrees, 𝜏/10 or 𝜋/5 radians; d with a stroke (U+0111), d for deci
   - [ȼ](#centiturn): cent, centiturn, a hundredth of a turn, 3.6 degrees, 𝜏/100 or 𝜋/50 radians
   - [₥](#milliturn): mil, milliturn, a thousandth of a turn, 0.36 degrees, 𝜏/1000 or 𝜋/500 radians
   - [ħ](#hauturn): hau, short for hauhi, 10⁻⁶ turn; h for Hauhet, the consort of Heh and an Egyptian goddess of infinity
