@@ -141,9 +141,9 @@ updated as new preferences come up; don't let it grow into a changelog.
   meters. Taur (𝜏r) and omegar (ωr) are readings of formulas, so they are invariable too:
   "2 magnataur" is 2000𝜏r, never "magnataurs" or "milliomegars". Transliterated foreign
   words are also invariable: jīng, wěi, and xún never take an "s". The short names of turn
-  multiples and submultiples are like abbreviations, so they are invariable too: cop,
-  dek, dec, cent, mil, sec, nan, xún, copia, magna, mag, ayuta, ayut, alpaki, alpak, laksa, lak, lilli, lil, heh,
-  hau, kek, kau, zen, nona, non, deca, deci, heha, hauhi, keka, kauki, zena, zemi, nani, pent, penta, pemp, pempti, and the rest ("4 cent", never "cents"; cop is short for copia, a
+  multiples and submultiples are like abbreviations, so they are invariable too: cot,
+  dek, dec, cent, mil, sec, nan, xún, cotta, magna, mag, ayuta, ayut, alpaki, alpak, laksa, lak, lilli, lil, heh,
+  hau, kek, kau, zen, nona, non, deca, deci, heha, hauhi, keka, kauki, zena, zemi, nani, pent, penta, pemp, pempti, and the rest ("4 cent", never "cents"; cot is short for cotta, a
   hundred days). Naturalized English words with Latin or Greek roots
   (turn, beat, degree) pluralize normally.
 - Acronym case: acronyms Dec coins are all lowercase (🝰oy, to🝰, tzo); external acronyms
@@ -176,7 +176,7 @@ updated as new preferences come up; don't let it grow into a changelog.
   | power | × turn | ÷ turn | × | ÷ | × name (table) | ÷ name (table) | mnemonic |
   |---|---|---|---|---|---|---|---|
   | 10^±1 | Đ | đ | D | d | deca (decaturn) | deci (deciturn) | SI deca and deci |
-  | 10^±2 | Ȼ | ȼ | C | c | copia (cop) | centi (cent) | Latin plenty (copious); Roman C |
+  | 10^±2 | Ȼ | ȼ | C | c | cotta (cot) | centi (cent) | Cottus, one of the hundred-handed Centimanes of Greek and Roman myth; Roman C |
   | 10^±3 | M̸ | ₥ | M | m | magna (mag) | milli (mil) | Latin great; Roman M |
   | 10^±4 | Ⱥ | ⱥ | A | a | ayuta (ayut) | alpaki (alpak) | Sanskrit myriad; Sanskrit अल्पक (alpaka), minute, and Polish alpaki, of an alpaca (an alpakizem, 10^-4 z, is about a coarse alpaca hair) |
   | 10^±5 | Ł | ł | L | l (also ℓ) | laksa (lak) | lilli (lil) | Sanskrit लक्ष, lakh; Lilliputian, Scandinavian lille/lilla (little), 粒 (lì) grain |
@@ -186,7 +186,7 @@ updated as new preferences come up; don't let it grow into a changelog.
   | 10^±9 | Ꞥ | ꞥ | N | n | nona (non) | nani (nan) | Latin ninth (nine zeros); nani from Greek nano, dwarf |
 
   Turn digits: ꞤƵꝀĦŁȺM̸ȻĐt.đȼ₥ⱥłħꝁƶꞥ. Metric prefix names are retired except deca, deci, centi, and
-  milli. Long names end in a for multiples (copia, magna, ayuta, laksa, heha, keka,
+  milli. Long names end in a for multiples (cotta, magna, ayuta, laksa, heha, keka,
   zena, nona, and penta for 5) and in i for submultiples (centi, milli, alpaki,
   lilli, hauhi, kauki, zemi, nani, and pempti for 1/5). Deca and deci (10^±1) are the exceptions: they keep the
   SI names, so deci, centi, and milli match SI. Their general turns are the decaturn Đ (dek for short) and
@@ -195,19 +195,21 @@ updated as new preferences come up; don't let it grow into a changelog.
   the day, which is 🝰 (q, the quotidie, is an upside-down d). Xiǎo (ӿ) and the turn Ӿ are
   retired; xún is only X, the ten-day calendar group (🝰oX, PoX, Xir), never a prefix or a
   turn. Only C and M are Roman numerals now. The long names are the prefixes; the short names
-  stand alone, without a unit, and mean general turns (cop also names a group of days). Each pair sets a big or plentiful name against a small one. A prefixed unit
-  joins the name to the unit: deciday (d🝰), hauhiday (h🝰), magnazem (Mz), copiazem (Cz),
+  stand alone, without a unit, and mean general turns (cot also names a group of days). Cot is also the usual abbreviation of cotangent; where
+  the two could clash, write cotangent as 1/tan(x) or tan(x)^-1, since it is the
+  multiplicative inverse (reciprocal) of tangent. Each pair sets a big or plentiful name against a small one. A prefixed unit
+  joins the name to the unit: deciday (d🝰), hauhiday (h🝰), magnazem (Mz), cottazem (Cz),
   decasecond (Ds), magnagrain (Mg), hehagrain (Hg), magnataur (Mo), nonataur (No), hauhitaur
   (ho), magnaquotidie (Mq), lilliwěi (lw), lilliday (l🝰); alpaki (a🝰) names its day unit
   itself, and the beat (b) is a synonym of the lilliday. B and b are not prefixes: B is
   the bimester and b the beat, and Lq (laksaquotidie) is the inverse of b. Short turn names, used in tbl-sub and tbl-mul (the text uses the long names as prefixes): dec (đ), cent (ȼ), mil (₥), alpak
-  (ⱥ), lil (ł), hau (ħ), kau (ꝁ), zem (ƶ), nan (ꞥ), pemp (ᵽ); dek (Đ), cop (Ȼ), mag (M̸), ayut (Ⱥ),
+  (ⱥ), lil (ł), hau (ħ), kau (ꝁ), zem (ƶ), nan (ꞥ), pemp (ᵽ); dek (Đ), cot (Ȼ), mag (M̸), ayut (Ⱥ),
   lak (Ł), heh (Ħ), kek (Ꝁ), zen (Ƶ), non (Ꞥ), pent (Ᵽ). Xún (旬) uses the standard pinyin spelling;
-  the former spelling xiún is retired (anchors such as `#xiun` keep it). Other kept names: hour, minute, second, om, the day groups xún (X) and cop (C, short for copia), and parhau (parallax hauhet; also Welsh for "to
+  the former spelling xiún is retired (anchors such as `#xiun` keep it). Other kept names: hour, minute, second, om, the day groups xún (X) and cot (C, short for cotta), and parhau (parallax hauhet; also Welsh for "to
   endure"). Days take explicit prefixes:
   d🝰, c🝰, m🝰, a🝰, l🝰, h🝰, n🝰, and D🝰 (anchors `#Dd`, `#xd`, `#cd`, `#md`, `#ad`, `#ld`, `#hd`, `#nd`).
   Prefixed units: Dz², Ds, Cz, Mz, Mg (1000 g, an egg), Mo, Mv, Mq, Hg (10^6 g, a keg), No;
-  dz, dj, dw, ds, dꭓ, lw, l🝰, ho, hw, h🝰, no. Retired symbols: Đ for Dec (now the decaturn; write "Dec"), xiǎo ӿ and the
+  dz, dj, dw, ds, dꭓ, lw, l🝰, ho, hw, h🝰, no. Retired names: copia and cop (now cotta and cot). Retired symbols: Đ for Dec (now the decaturn; write "Dec"), xiǎo ӿ and the
   ten-turn Ӿ (now đ and Đ), arcbeat `a` and
   milliarcbeat `ma` (a lil of a circle is ł; of a wěi, lw), line `l`/`ł` (now lilli), ayut and akari (now
   alpaki), bulk `Ƀ`/`ƀ` (now laksa Ł and lil ł), the ell ℓ (now cubit 𓂣),
@@ -222,12 +224,12 @@ updated as new preferences come up; don't let it grow into a changelog.
   (magna binary, 2^10 t; the megabyte symbol), hebi (heha binary, 2^20), and nobi (nona
   binary, 2^30); hebi and nobi have no symbols and stay out of tbl-mul. Anchors follow
   the names: a glossary entry's id is its symbol in ASCII (`#Mz`, `#ho`,
-  `#xd`, `#cop`, `#parhau`), a turn multiple or submultiple is its letter + `t` (`#xt`,
+  `#xd`, `#cot`, `#parhau`), a turn multiple or submultiple is its letter + `t` (`#xt`,
   `#ct`, `#mt`, `#ht`, `#kt`, `#nt`, `#Xt`, `#Ct`, `#Mt`, `#At`, `#Lt`, `#Ht`, `#Kt`,
   `#Zt`, `#Nt`), and the first use in the text carries the spelled-out name
-  (`#magnazem`, `#copia`, `#parallaxhauhet`, `#ayutaturn`; ids made before the -a/-i long
+  (`#magnazem`, `#cotta`, `#parallaxhauhet`, `#ayutaturn`; ids made before the -a/-i long
   names keep their spelling: `#hautaur`, `#xiaoday`, `#xiaooctave`). The stroke may be dropped when the bare letter is the same unit applied
-  to days (Ȼ→C, the cop of days; submultiples of a day take explicit
+  to days (Ȼ→C, the cot of days; submultiples of a day take explicit
   prefixes, so đ and ł become d🝰 and l🝰, not d and l), or is not a Dec unit. A stroke alone is too easy to miss, so no stroked symbol may share
   its letter with an unrelated Dec unit; such a symbol is retired, not kept with its stroke.
 - Dec and dec: the measurement system is named after its eponymous prefix, dec, the short
@@ -241,7 +243,7 @@ updated as new preferences come up; don't let it grow into a changelog.
   turn 🝮̵), ′ minute, 🝱 month, ⬠ pentaday. A day and a year are each one turn of
   the Earth, so they stay lowercase; groups of days or years are uppercase or symbols:
   pentaday ⬠ (acronyms use P: PoX, PoB, Pir, 🝰oP), week W, xún X, month 🝱, bimester B,
-  cop C, tricennium ﾵ (halfwidth Hangul sios), quadricentennial Q. Acronyms: 🝰oW, boW, Woy,
+  cot C, tricennium ﾵ (halfwidth Hangul sios), quadricentennial Q. Acronyms: 🝰oW, boW, Woy,
   Wo🝱, 🝰o🝱, bo🝱, 🝱oy, y🝱d, 🝰oB, boB, soB, PoB, 🝰oQ, yoQ, Qoe, 🝰oﾵ, yoﾵ, 🝰oX, piX, niX, miX,
   Xir, 🝰oC, piC, niC (every "day of …" acronym starts with the day symbol 🝰, which has no case, so it is
   the same at the start of a phrase: "🝰oW 0", "🝰o🝱 1", "🝰oX 3"; the night arc acronyms are 🝯aw and 🝯ah (🝯, U+1F76F, the alchemical night);
