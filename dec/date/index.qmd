@@ -590,13 +590,13 @@ Schedule [L]{.color14by32 .tool data-bs-toggle="tooltip" data-bs-title="duotrige
 ::::: {.column-margin}
 
 ::: {.hand #fingerbinarysvg}
-![](../../asset/Hand_apaumy_couped_base32.svg)
+![](../../asset/Hand_apaumy_couped_base32.svg){.lightbox}
 :::
 [[Wikimedia](https://commons.wikimedia.org/wiki/File:Hand_apaumy_couped.svg)]{.handlabel}
 
 
 ::: {.hand #fingerbinarygif}
-![](../../asset/Finger_binary.gif)
+![](../../asset/Finger_binary.gif){.lightbox}
 :::
 [[Wikimedia](https://commons.wikimedia.org/wiki/File:Finger_binary.gif)]{.handlabel}
 
@@ -1045,8 +1045,8 @@ $$\text{bo🝱} = \text{pi🝰} - \text{🝰o🝱}$$ {#eq-bom}
 We can find every possible [bo🝱](#bom){.tool data-bs-toggle="tooltip" data-bs-title="beginning of month"} by counting index☝️and ring💍fingers as 30 [🝰](#d){.tool data-bs-toggle="tooltip" data-bs-title="days"} and other fingers as 31 [🝰](#d){.tool data-bs-toggle="tooltip" data-bs-title="days"}, as shown by the hands🤲depicted below. For positive [UTC](#utc){.tool data-bs-toggle="tooltip" data-bs-title="Coordinated Universal Time"} offsets, we start counting from -1, which is the [🝰oy](#doy){.tool data-bs-toggle="tooltip" data-bs-title="day of year"} that precedes the first "month of year" ([🝱oy](#moy){#monthofyear .tool data-bs-toggle="tooltip" data-bs-title="month of year"}): [🝱oy](#moy){.tool data-bs-toggle="tooltip" data-bs-title="month of year"} [0]{.color0}. To cover twelve months with only ten fingers, the first and last finger each represent two months.
 
 :::{.hand}
-![](/asset/left.svg){.lefthand}
-![](/asset/right.svg){.righthand}
+![](/asset/left.svg){.lightbox .lefthand}
+![](/asset/right.svg){.lightbox .righthand}
 :::
 [[Wikimedia](https://commons.wikimedia.org/wiki/File:Typing-colour_for-finger-positions.svg)]{.handlabel}
 
@@ -1082,8 +1082,8 @@ $$ {#eq-cey}
 A similar adjustment is needed when dealing with negative [UTC](#utc){.tool data-bs-toggle="tooltip" data-bs-title="Coordinated Universal Time"} offsets. Dec does not permit "time zone offsets" ([tzo](#tzo){#timezoneoffset .tool data-bs-toggle="tooltip" data-bs-title="time zone offsets"}) to be negative and therefore adds one day to every negative [tzo](#tzo){.tool data-bs-toggle="tooltip" data-bs-title="time zone offset"}. @eq-moy2bom takes into account the possibility of a negative [UTC](#utc){.tool data-bs-toggle="tooltip" data-bs-title="Coordinated Universal Time"} offset and adjusts the [bo🝱](#bom){.tool data-bs-toggle="tooltip" data-bs-title="beginning of month"} accordingly. Starting from zero, we can count every adjusted [bo🝱](#bom){.tool data-bs-toggle="tooltip" data-bs-title="beginning of month"} on our fingers.
 
 :::{.hand}
-![](/asset/leftnegtzo.svg){.lefthand}
-![](/asset/rightnegtzo.svg){.righthand}
+![](/asset/leftnegtzo.svg){.lightbox .lefthand}
+![](/asset/rightnegtzo.svg){.lightbox .righthand}
 :::
 [[Wikimedia](https://commons.wikimedia.org/wiki/File:Typing-colour_for-finger-positions.svg)]{.handlabel}
 

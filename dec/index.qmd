@@ -96,14 +96,14 @@ viewof costype = Inputs.radio(["turns", "radians", "degrees"], {label: "Cosine i
 # Zone equatorial meter (zem) {.hiddenheading #sec-zem}
 
 :::{.column-page-right fig-align="center" style="text-align:center;font-size:.825rem;" id="zemmodulor" .lighthouse}
-![](../asset/Modulor_measurements.svg){#zModu}
+![](../asset/Modulor_measurements.svg){#zModu .lightbox}
 [Wikimedia](https://commons.m.wikimedia.org/wiki/File:Modulor_measurements.svg#mw-jump-to-license)
 :::
 
 Apart from [o](#o){.tool data-bs-toggle="tooltip" data-bs-title="taur"}, Dec also measures distance using a unit called the **z**one **e**quatorial **m**eter (zem). An [o](#o){.tool data-bs-toggle="tooltip" data-bs-title="taur"} is ten million ([10^7^]{.tool data-bs-toggle="tooltip" data-bs-title="ten million"}) zem ([z](#z){#zoneequatorialmeter .tool data-bs-toggle="tooltip" data-bs-title="zem"}). The width of a Dec time zone at the Equator is approximately ten million ([~10^7^]{.tool data-bs-toggle="tooltip" data-bs-title="approximately ten million"}) [z](#z){.tool data-bs-toggle="tooltip" data-bs-title="zem"}. Similarly, the distance from the Equator to one of the Poles is [~10^7^]{.tool data-bs-toggle="tooltip" data-bs-title="approximately ten million"} [SI](#si){#internationalsystemofunits .tool data-bs-toggle="tooltip" data-bs-title="International System of Units"} [meters](https://en.wikipedia.org/wiki/Metre#Definition:~:text=the%20base%20unit%20of%20length%20in%20the%20International%20System%20of%20Units) ([sim](#sim){#simeter .tool data-bs-toggle="tooltip" data-bs-title="SI meters"}). A [decijīng]{.tool data-bs-toggle="tooltip" data-bs-title="a tenth of a jīng"} ([dj](#xj){#xiaojing .tool data-bs-toggle="tooltip" data-bs-title="decijīng"}) is [~10^7^]{.tool data-bs-toggle="tooltip" data-bs-title="approximately ten million"} [z](#z){.tool data-bs-toggle="tooltip" data-bs-title="zem"} long and a [quarter meridian](https://en.wikipedia.org/wiki/Meridian_arc#Full_meridian_%28polar_perimeter%29:~:text=The%20distance%20from%20the%20equator%20to%20the%20pole) is [~10^7^]{.tool data-bs-toggle="tooltip" data-bs-title="approximately ten million"} [sim](#sim){.tool data-bs-toggle="tooltip" data-bs-title="SI meters"} long.
 
 :::{.column-margin fig-align="center" style="text-align:center;" .zemhands .hand}
-![](../asset/hands.svg)
+![](../asset/hands.svg){.lightbox}
 [[Wikimedia](https://commons.wikimedia.org/wiki/File:Typing-colour_for-finger-positions.svg)]{.handlabel}
 :::
 
@@ -112,19 +112,19 @@ Apart from [o](#o){.tool data-bs-toggle="tooltip" data-bs-title="taur"}, Dec als
 You can approximate a [z](#z){.tool data-bs-toggle="tooltip" data-bs-title="zem"} using your hands🤲. With your palms flat on a table in front of you and the tips of your thumbs👍touching, the maximum distance between the tips of your pinkies is [~]{.tool data-bs-toggle="tooltip" data-bs-title="approximately"}1 [z](#z){.tool data-bs-toggle="tooltip" data-bs-title="zem"}. When you spread out the fingers on one hand✋, make the [ILY](https://en.wikipedia.org/wiki/ILY_sign#:~:text=a%20sign%20from%20a%20combination%20of%20the%20signs%20for%20the%20letters%20I%2C%20L%2C%20and%20Y%20%28for%20%22I%20love%20you%22%29)🤟sign, or the "[call me](https://en.wikipedia.org/wiki/Shaka_sign#:~:text=the%20gesture%20is%20commonly%20understood%20to%20mimic%20the%20handset%20of%20a%20traditional%20landline%20telephone)", "[drink](https://en.wikipedia.org/wiki/Shaka_sign#:~:text=placing%20the%20thumb%20to%20the%20mouth%20and%20motioning%20the%20little%20finger%20upward%20as%20if%20tipping%20up%20a%20bottle%27s%20bottom%20end)", or "[shaka](https://en.wikipedia.org/wiki/Shaka_sign#:~:text=a%20gesture%20with%20friendly%20intent%20often%20associated%20with%20Hawaii%20and%20surf%20culture)"🤙sign, your thumb and pinky tips are roughly 0.5 [z](#z){.tool data-bs-toggle="tooltip" data-bs-title="zem"} apart.
 
 :::{.column-margin fig-align="center" style="text-align:center;" #zemarms}
-![](../asset/squareZem.svg){#zArms}
+![](../asset/squareZem.svg){#zArms .lightbox}
 [Wikimedia](https://commons.wikimedia.org/wiki/File:Extended_arm.jpg){#armlabel}
 :::
 
 To visualize a square [zem]{.tool data-bs-toggle="tooltip" data-bs-title="zone equatorial meter"} ([z&sup2;](#z2){#squarezem .tool data-bs-toggle="tooltip" data-bs-title="square zem"}), imagine two people making a square with their forearms💪. Each of the two people creates a corner and two sides of the square by holding their right elbow with their left hand, like [John Wayne](https://en.wikipedia.org/wiki/John_Wayne#:~:text=Wayne%2C%20was-,an%20American%20actor,-.%20Nicknamed%20%22Duke) at the end of the [1956]{.color56by100} film [The Searchers](https://en.wikipedia.org/wiki/The_Searchers#:~:text=a%201956%20American%20epic%20Western%20film), and then completes the square by placing their right hand on the right elbow of the other person.
 
 :::{.column-margin fig-align="center" style="max-width:200px;margin-inline:auto;text-align:center;" #zemjohn}
-![](../asset/Big-John-holding-his-arm_scaled.png){#zJohn}
+![](../asset/Big-John-holding-his-arm_scaled.png){#zJohn .lightbox}
 [True West](https://www.truewestmagazine.com/article/the-searchers-2/#:~:text=he%20grabbed%20his%20right%20arm%20with%20his%20left%20hand%20at%20the%20elbow){#johnlabel}
 :::
 
 :::{.column-margin fig-align="center" style="text-align:center;" #zemlift}
-![](../asset/Man_Lifting_Barbell_Cartoon.svg){#zLift}
+![](../asset/Man_Lifting_Barbell_Cartoon.svg){#zLift .lightbox}
 [Wikimedia](https://commons.wikimedia.org/wiki/File:Man_Lifting_Barbell_Cartoon.svg){#liftlabel}
 :::
 
@@ -331,8 +331,8 @@ The names in Tables -@tbl-sub and -@tbl-mul can be used on their own, just as ki
 The [astronomical unit](https://en.wikipedia.org/wiki/Astronomical_unit#:~:text=length%20defined%20as-,149597870700%C2%A0m,-.%5B1) ([au](#au){#astronomicalunit .tool data-bs-toggle="tooltip" data-bs-title="astronomical unit"}) represents the average distance between the Sun and the Earth and is defined by Dec to be 3.74 [magnataur]{.tool data-bs-toggle="tooltip" data-bs-title="thousand taur"} ([Mo](#Mo){#magnataur .tool data-bs-toggle="tooltip" data-bs-title="magnataur"}). For astronomy, Dec defines a new unit called a "parallax hauhet" ([parhau](#parhau){#parallaxhauhet .tool data-bs-toggle="tooltip" data-bs-title="parallax hauhet"}) as 3.74 [nonataur]{.tool data-bs-toggle="tooltip" data-bs-title="billion taur"} ([No](#No){#nonataur .tool data-bs-toggle="tooltip" data-bs-title="nonataur"}) divided by [𝜏](#2pi){#tau .tool data-bs-toggle="tooltip" data-bs-title="tau"}. The prefix nona means one billion ([10^9^]{.tool data-bs-toggle="tooltip" data-bs-title="one billion"}), [𝜏](#2pi){.tool data-bs-toggle="tooltip" data-bs-title="tau"} is the number of radians in a turn, and 1 [parhau](#parhau){.tool data-bs-toggle="tooltip" data-bs-title="parallax hauhet"} is about 0.59524 [No](#No){.tool data-bs-toggle="tooltip" data-bs-title="nonataur"}.
 
 :::{fig-align="center" style="text-align:center;"}
-![](../asset/Degree-Radian_Conversion_tau.svg){.light-content fig-alt="Unit circle marked in degrees and radians, with each key angle labeled as a fraction of pi, of tau, and of a turn, the signs of the six trigonometric functions in each quadrant, and corner diagrams for converting between turns, radians, and degrees."}
-![](../asset/Degree-Radian_Conversion_tau_dark.svg){.dark-content fig-alt="Unit circle marked in degrees and radians, with each key angle labeled as a fraction of pi, of tau, and of a turn, the signs of the six trigonometric functions in each quadrant, and corner diagrams for converting between turns, radians, and degrees."}
+![](../asset/Degree-Radian_Conversion_tau.svg){.lightbox .light-content fig-alt="Unit circle marked in degrees and radians, with each key angle labeled as a fraction of pi, of tau, and of a turn, the signs of the six trigonometric functions in each quadrant, and corner diagrams for converting between turns, radians, and degrees."}
+![](../asset/Degree-Radian_Conversion_tau_dark.svg){.lightbox .dark-content fig-alt="Unit circle marked in degrees and radians, with each key angle labeled as a fraction of pi, of tau, and of a turn, the signs of the six trigonometric functions in each quadrant, and corner diagrams for converting between turns, radians, and degrees."}
 [Wikimedia](https://commons.wikimedia.org/wiki/File:Degree-Radian_Conversion_tau.svg)
 :::
 
@@ -352,8 +352,8 @@ The image below is based on the [2011]{.color11by100} article entitled "Circle d
 stroke rehabilitation: an explorative study" [@krabben2011circle] and is an overhead depiction of a person with their right arm extended in front of them and the tip of the middle finger of their right hand about 200 [cz](#cz){.tool data-bs-toggle="tooltip" data-bs-title="centizem"} ahead of their right shoulder joint.
 
 :::{fig-align="center" style="text-align:center;" #humanarm}
-![](../asset/human_axes.png){.light-content width="400" fig-alt="Overhead view of a person with the right arm stretched straight ahead, on axes in centizem; the shoulder is at 0 and the middle fingertip reaches about 200 centizem."}
-![](../asset/human_axes_dark.png){.dark-content width="400" fig-alt="Overhead view of a person with the right arm stretched straight ahead, on axes in centizem; the shoulder is at 0 and the middle fingertip reaches about 200 centizem."}
+![](../asset/human_axes.png){.lightbox .light-content width="400" fig-alt="Overhead view of a person with the right arm stretched straight ahead, on axes in centizem; the shoulder is at 0 and the middle fingertip reaches about 200 centizem."}
+![](../asset/human_axes_dark.png){.lightbox .dark-content width="400" fig-alt="Overhead view of a person with the right arm stretched straight ahead, on axes in centizem; the shoulder is at 0 and the middle fingertip reaches about 200 centizem."}
 :::
 
 In the image, the eyes are around 40 [cz](#cz){.tool data-bs-toggle="tooltip" data-bs-title="centizem"} in front of the shoulder joints and therefore the tip of the middle finger of the right hand is roughly 160 [cz](#cz){.tool data-bs-toggle="tooltip" data-bs-title="centizem"} ahead of the eyes. Each finger of the right hand represents an [arc length](https://en.wikipedia.org/wiki/Arc_length#:~:text=the%20length%20of%20a%20curve%20from%20beginning%20to%20end) of 10 [cz](#cz){.tool data-bs-toggle="tooltip" data-bs-title="centizem"} and an angle of 1 [ȼ](#ct){.mono .tool data-bs-toggle="tooltip" data-bs-title="cent"}. With 20 hands, we could make a circle with an approximate radius of 160 [cz](#cz){.tool data-bs-toggle="tooltip" data-bs-title="centizem"} and a circumference of about 1000 [cz](#cz){.tool data-bs-toggle="tooltip" data-bs-title="centizem"}.
@@ -361,7 +361,7 @@ In the image, the eyes are around 40 [cz](#cz){.tool data-bs-toggle="tooltip" da
 Plugging 1 [cz](#cz){.tool data-bs-toggle="tooltip" data-bs-title="centizem"} as the actual diameter and 160 [cz](#cz){.tool data-bs-toggle="tooltip" data-bs-title="centizem"} as the distance into @eq-angdiam gives us an approximate apparent diameter of 1 [₥](#mt){.mono .tool data-bs-toggle="tooltip" data-bs-title="milliturn"} &asymp; 1 [cz](#cz){.tool data-bs-toggle="tooltip" data-bs-title="centizem"} / [𝜏](#2pi){.tool data-bs-toggle="tooltip" data-bs-title="tau"} / 160 [cz](#cz){.tool data-bs-toggle="tooltip" data-bs-title="centizem"}. At a distance of 160 [cz](#cz){.tool data-bs-toggle="tooltip" data-bs-title="centizem"}, the approximate actual and apparent diameters are 25 [cz](#cz){.tool data-bs-toggle="tooltip" data-bs-title="centizem"} and 25 [₥](#mt){.mono .tool data-bs-toggle="tooltip" data-bs-title="milliturns"} for one fist, 50 [cz](#cz){.tool data-bs-toggle="tooltip" data-bs-title="centizem"} and 50 [₥](#mt){.mono .tool data-bs-toggle="tooltip" data-bs-title="milliturns"} for one hand with its fingers spread out, and 1 [z](#z){.tool data-bs-toggle="tooltip" data-bs-title="zem"} and 1 [đ](#dt){.mono .tool data-bs-toggle="tooltip" data-bs-title="a tenth of a turn"} for two spread out hands.
 
 :::{.column-margin fig-align="center" style="text-align:center;" .zemhands .hand}
-![](../asset/Measurements_of_the_hand.svg)
+![](../asset/Measurements_of_the_hand.svg){.lightbox}
 [[Wikimedia](https://commons.wikimedia.org/wiki/File:Measurements_of_the_hand.svg)]{.handlabel}
 :::
 
@@ -369,7 +369,7 @@ Plugging 1 [cz](#cz){.tool data-bs-toggle="tooltip" data-bs-title="centizem"} as
 
 As a scientist of European origin, I have a strong preference for the [International System of Units](https://en.wikipedia.org/wiki/International_System_of_Units#:~:text=the%20world%27s%20most%20widely%20used%20system%20of%20measurement) ([SI](#si){.tool data-bs-toggle="tooltip" data-bs-title="International System of Units"}) over the United States🇺🇸([US](#us){#unitedstates .tool data-bs-toggle="tooltip" data-bs-title="United States"}) [customary measurement system](https://en.wikipedia.org/wiki/Imperial_and_US_customary_measurement_systems). Nevertheless, having grown up in the [US](#us){.tool data-bs-toggle="tooltip" data-bs-title="United States"}, I understand the animosity towards unfamiliar measurement units expressed by Grandpa Simpson in "A Star Is Burns", Season 6 Episode 18 of [The Simpsons](https://en.wikipedia.org/wiki/The_Simpsons#:~:text=an%20American%20animated%20sitcom).
 
-![](/asset/metric.jpg){fig-alt="Grandpa Simpson shaking his fist, captioned: The metric system is the tool of the devil! My car gets forty rods to the hoghead and that's the way I likes it!"}
+![](/asset/metric.jpg){.lightbox fig-alt="Grandpa Simpson shaking his fist, captioned: The metric system is the tool of the devil! My car gets forty rods to the hoghead and that's the way I likes it!"}
 
 # US customary units {.hiddenheading #sec-ucu}
 
@@ -408,7 +408,7 @@ Dec and [SI](#si){.tool data-bs-toggle="tooltip" data-bs-title="International Sy
 A [z&sup3;](#z3){.tool data-bs-toggle="tooltip" data-bs-title="cubic zem"} is 1 keg. A keg of water weighs 64 [sikg](#sikg){.tool data-bs-toggle="tooltip" data-bs-title="SI kilograms"} or 1000 [magnagrains]{.tool data-bs-toggle="tooltip" data-bs-title="thousands of grains"} ([Mg](#Mg){#magnagrain .tool data-bs-toggle="tooltip" data-bs-title="magnagrains"}). If [Leonardo da Vinci](https://en.wikipedia.org/wiki/Leonardo_da_Vinci#:~:text=an%20Italian%20polymath%20of%20the%20High%20Renaissance)'s [Vitruvian Man](https://en.wikipedia.org/wiki/Vitruvian_Man#:~:text=a%20drawing%20by%20the%20Italian%20Renaissance%20artist%20and%20scientist%20Leonardo%20da%20Vinci) were 4 [z](#z){.tool data-bs-toggle="tooltip" data-bs-title="zem"} tall, we could measure 1 [z](#z){.tool data-bs-toggle="tooltip" data-bs-title="zem"} from his knees to his feet or from his elbows to his fingertips. If he also weighed 1000 [Mg](#Mg){.tool data-bs-toggle="tooltip" data-bs-title="magnagrains"}, his [body mass index](https://en.wikipedia.org/wiki/Body_mass_index#:~:text=the%20body%20mass%20divided%20by%20the%20square%20of%20the%20body%20height) ([BMI](#bmi){#bodymassindex .tool data-bs-toggle="tooltip" data-bs-title="body mass index"}) would be 62.5 [Mg](#Mg){.tool data-bs-toggle="tooltip" data-bs-title="magnagrains"} per [z&sup2;](#z2){.tool data-bs-toggle="tooltip" data-bs-title="square zem"} ([Mg](#Mg){.tool data-bs-toggle="tooltip" data-bs-title="magnagrains"}/[z&sup2;](#z2){.tool data-bs-toggle="tooltip" data-bs-title="square zem"}) or 25 [sikg](#sikg){.tool data-bs-toggle="tooltip" data-bs-title="SI kilograms"} per [sim&sup2;](#sim2){#squaremeter .tool data-bs-toggle="tooltip" data-bs-title="square meters"} ([sikg](#sikg){.tool data-bs-toggle="tooltip" data-bs-title="SI kilograms"}/[sim&sup2;](#sim2){.tool data-bs-toggle="tooltip" data-bs-title="square meters"}), which is the upper limit of a normal [BMI](#bmi){.tool data-bs-toggle="tooltip" data-bs-title="body mass index"}. 
 
 :::{.column-margin fig-align="center" style="text-align:center;"}
-![](../asset/vitruvianMan.svg){#vitruvian}
+![](../asset/vitruvianMan.svg){#vitruvian .lightbox}
 [Wikimedia](https://commons.wikimedia.org/wiki/File:Da_Vinci_Vitruve_Luc_Viatour_2.svg)
 :::
 
@@ -433,7 +433,7 @@ viewof zems = Inputs.range([0, 10], {label: "Height", value: 4, step: 0.01})
 The length of the ruler📏depicted in the image below is 1 [dz](#xz){.tool data-bs-toggle="tooltip" data-bs-title="decizem"}, 1 [no](#no){.tool data-bs-toggle="tooltip" data-bs-title="nanitaur"}, 4 [SI](#si){.tool data-bs-toggle="tooltip" data-bs-title="International System of Units"} [centimeters]{.tool data-bs-toggle="tooltip" data-bs-title="hundredths of a meter"} ([sicm](#sicm){#centimeter .tool data-bs-toggle="tooltip" data-bs-title="centimeters"}), or 8/5 inches ([i](#i){#inch .tool data-bs-toggle="tooltip" data-bs-title="inches"}). The shortest length that the depicted ruler could measure is 1/2 [mz](#mz){#millizem .tool data-bs-toggle="tooltip" data-bs-title="millizem"}, 1/5 [SI](#si){.tool data-bs-toggle="tooltip" data-bs-title="International System of Units"} [millimeters]{.tool data-bs-toggle="tooltip" data-bs-title="thousandths of an SI meter"}, 1/125 [i](#i){.tool data-bs-toggle="tooltip" data-bs-title="inches"}, or 1/127 [US](#us){.tool data-bs-toggle="tooltip" data-bs-title="United States"} customary inches. A [US](#us){.tool data-bs-toggle="tooltip" data-bs-title="United States"} customary inch is 127/2 [mz](#mz){.tool data-bs-toggle="tooltip" data-bs-title="millizem"}, 127/5 [SI](#si){.tool data-bs-toggle="tooltip" data-bs-title="International System of Units"} millimeters, or 127/125 [i](#i){.tool data-bs-toggle="tooltip" data-bs-title="inches"}. An inch is 5/2 [sicm](#sicm){.tool data-bs-toggle="tooltip" data-bs-title="centimeters"}. A [sicm](#sicm){.tool data-bs-toggle="tooltip" data-bs-title="SI centimeter"} is 5/2 [cz](#cz){.tool data-bs-toggle="tooltip" data-bs-title="centizem"}. A [z](#z){.tool data-bs-toggle="tooltip" data-bs-title="zem"} is 4 [sidm](#sidm){.tool data-bs-toggle="tooltip" data-bs-title="decimeters"} or 16 [i](#i){.tool data-bs-toggle="tooltip" data-bs-title="inches"}.
 
 ::: {.column-page-right fig-align="left" style="text-align:center;font-size:.825rem;"}
-![](../asset/ruler1dz.svg){#ruler}
+![](../asset/ruler1dz.svg){#ruler .lightbox}
 [Wikimedia](https://commons.wikimedia.org/wiki/File:Ruler_illustration.svg)
 :::
 

@@ -453,3 +453,12 @@ div.equationgroup {
 #mudplot svg g[aria-label="tip"] {
   fill: black;
 }
+
+/* A lightbox slide is a new img that keeps only the src, not the id or class
+   that inverts the image in the page, so match the inverted images by file. */
+.gslide-image img:is([src$="/Modulor_measurements.svg"], [src$="/hands.svg"], [src$="/Measurements_of_the_hand.svg"], [src$="/vitruvianMan.svg"], [src$="/ruler1dz.svg"], [src$="/left.svg"], [src$="/right.svg"], [src$="/leftnegtzo.svg"], [src$="/rightnegtzo.svg"], [src$="/Hand_apaumy_couped_base32.svg"], [src$="/Finger_binary.gif"]) {
+  filter: invert(100%);
+}
+.gslide-image img[src$="/cubicZem.svg"] {
+  background: #000;
+}
