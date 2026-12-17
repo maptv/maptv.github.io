@@ -3465,7 +3465,7 @@ h4.hiddenheading, h5.hiddenheading {
 h4.anchored {
   margin: 8px 0px 8px 0px;
 }
-#zemcubic svg {
+#zemcubic svg, #zemcubic img {
   max-width: 100%;
   height: 220px;
 }
