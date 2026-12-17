@@ -627,6 +627,7 @@ decTimes60 = Math.floor(decTime * 9e4) % 60
 decTimecmdHsl = () => textcolor(String(decTimecmd).padStart(5, "0"), `hsl(${d3.hsl(piecewiseColor(decTime)).h}` + slStr)
 decTimemilHsl = () => textcolor(String(decTimemil).padStart(3, "0"), `hsl(${d3.hsl(piecewiseColor(decTime)).h}` + slStr)
 decTimeintHsl = () => textcolor(parseInt(decTimemil), `hsl(${d3.hsl(piecewiseColor(decTime)).h}` + slStr)
+decTimelilHsl = () => textcolor(String(decTimecmd % 100).padStart(2, "0"), `hsl(${d3.hsl(piecewiseColor(decTime * 1e3 % 1)).h}` + slStr)
 decTimes90Hsl = () => textcolor(String(Math.floor(decTime * 9e4) % 90).padStart(2, "0"), `hsl(${d3.hsl(piecewiseColor(decTime * 1e3 % 1)).h}` + slStr)
 decTimeh25Hsl = () => textcolor(String(decTimeh25).padStart(2, "0"), `hsl(${d3.hsl(piecewiseColor(decTime)).h}` + slStr)
 decTimem60Hsl = () => textcolor(String(decTimem60).padStart(2, "0"), `hsl(${d3.hsl(piecewiseColor(decTime * 25 % 1)).h}` + slStr)
