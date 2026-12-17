@@ -142,7 +142,7 @@ updated as new preferences come up; don't let it grow into a changelog.
   "2 magnataur" is 2000𝜏r, never "magnataurs" or "milliomegars". Transliterated foreign
   words are also invariable: jīng, wěi, and xún never take an "s". The short names of turn
   multiples and submultiples are like abbreviations, so they are invariable too: cop,
-  cent, mil, sec, nan, xún, copia, magna, mag, ayuta, ayut, alpaki, alpak, laksa, lak, lilli, lil, heh,
+  dek, dec, cent, mil, sec, nan, xún, copia, magna, mag, ayuta, ayut, alpaki, alpak, laksa, lak, lilli, lil, heh,
   hau, kek, kau, zen, nona, non, deca, deci, heha, hauhi, keka, kauki, zena, zemi, nani, pent, penta, pemp, pempti, and the rest ("4 cent", never "cents"; cop is short for copia, a
   hundred days). Naturalized English words with Latin or Greek roots
   (turn, beat, degree) pluralize normally.
@@ -189,8 +189,8 @@ updated as new preferences come up; don't let it grow into a changelog.
   milli. Long names end in a for multiples (copia, magna, ayuta, laksa, heha, keka,
   zena, nona, and penta for 5) and in i for submultiples (centi, milli, alpaki,
   lilli, hauhi, kauki, zemi, nani, and pempti for 1/5). Deca and deci (10^±1) are the exceptions: they keep the
-  SI names, so deci, centi, and milli match SI. Their general turns are the decaturn Đ and
-  deciturn đ (`#Dt`, `#dt`; first uses `#decaturn`, `#deciturn`), and as prefixes they make D🝰
+  SI names, so deci, centi, and milli match SI. Their general turns are the decaturn Đ (dek for short) and
+  deciturn đ (dec for short) (`#Dt`, `#dt`; first uses `#decaturn`, `#deciturn`), and as prefixes they make D🝰
   (decaday, dek for short), d🝰, Ds, ds, Dz², dz, dj, dw, dꭓ. A lone d is the deci prefix, never
   the day, which is 🝰 (q, the quotidie, is an upside-down d). Xiǎo (ӿ) and the turn Ӿ are
   retired; xún is only X, the ten-day calendar group (🝰oX, PoX, Xir), never a prefix or a
@@ -200,8 +200,8 @@ updated as new preferences come up; don't let it grow into a changelog.
   decasecond (Ds), magnagrain (Mg), hehagrain (Hg), magnataur (Mo), nonataur (No), hauhitaur
   (ho), magnaquotidie (Mq), lilliwěi (lw), lilliday (l🝰); alpaki (a🝰) names its day unit
   itself, and the beat (b) is a synonym of the lilliday. B and b are not prefixes: B is
-  the bimester and b the beat, and Lq (laksaquotidie) is the inverse of b. Short turn names, used in tbl-sub and tbl-mul (the text uses the long names as prefixes): deciturn (đ), cent (ȼ), mil (₥), alpak
-  (ⱥ), lil (ł), hau (ħ), kau (ꝁ), zem (ƶ), nan (ꞥ), pemp (ᵽ); decaturn (Đ), cop (Ȼ), mag (M̸), ayut (Ⱥ),
+  the bimester and b the beat, and Lq (laksaquotidie) is the inverse of b. Short turn names, used in tbl-sub and tbl-mul (the text uses the long names as prefixes): dec (đ), cent (ȼ), mil (₥), alpak
+  (ⱥ), lil (ł), hau (ħ), kau (ꝁ), zem (ƶ), nan (ꞥ), pemp (ᵽ); dek (Đ), cop (Ȼ), mag (M̸), ayut (Ⱥ),
   lak (Ł), heh (Ħ), kek (Ꝁ), zen (Ƶ), non (Ꞥ), pent (Ᵽ). Xún (旬) uses the standard pinyin spelling;
   the former spelling xiún is retired (anchors such as `#xiun` keep it). Other kept names: hour, minute, second, om, the day groups xún (X) and cop (C, short for copia), and parhau (parallax hauhet; also Welsh for "to
   endure"). Days take explicit prefixes:
@@ -230,6 +230,10 @@ updated as new preferences come up; don't let it grow into a changelog.
   to days (Ȼ→C, the cop of days; submultiples of a day take explicit
   prefixes, so đ and ł become d🝰 and l🝰, not d and l), or is not a Dec unit. A stroke alone is too easy to miss, so no stroked symbol may share
   its letter with an unrelated Dec unit; such a symbol is retired, not kept with its stroke.
+- Dec and dec: the measurement system is named after its eponymous prefix, dec, the short
+  name of the deciturn. Both are pronounced det͡s (IPA), дэц in Cyrillic. Dec is always
+  capitalized for the system and dec is always lowercase for the deciturn, even at the
+  start of a sentence: "Dec is a measurement system." but "A dec is a deciturn."
 - Letters: 🝰 day, q quotidie (once per day, 1/🝰; Mq once per m🝰; Lq = 1/b = 10^5 q), b beat (a lilliday, not a prefix),
   o taur (orthodrome), t turn, f inverse turn, v omegar, ʌ upsilonr, z zem,
   y year, w wěi, j jīng, u ounce, g grain or drop, r rose, s second, e egg, i inch, ꭓ octave
