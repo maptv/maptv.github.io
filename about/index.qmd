@@ -9,7 +9,7 @@ format:
   html:
     include-after-body:
       - ../asset/stamp.html
-      - ../asset/style.html
+      - ../asset/home.html
       - ../asset/tooltip.html
 about:
   template: trestles

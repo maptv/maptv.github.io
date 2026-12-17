@@ -12,6 +12,7 @@ filters:
   - asset/mermaid-viewbox.lua
   - asset/combining.lua
   - asset/hiddencode.lua
+  - mobile-toc
 project:
   type: website
   # Without this, a full-project render/publish reliably drops any file it
@@ -222,3 +223,4 @@ toc: true
 #     repo: maptv/maptv.github.io
 profile:
   default: knitr
+engine: knitr
