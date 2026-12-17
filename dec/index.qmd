@@ -123,21 +123,21 @@ To visualize a square [zem]{.tool data-bs-toggle="tooltip" data-bs-title="zone e
 [True West](https://www.truewestmagazine.com/article/the-searchers-2/#:~:text=he%20grabbed%20his%20right%20arm%20with%20his%20left%20hand%20at%20the%20elbow){#johnlabel}
 :::
 
+You can also imagine a [z&sup2;](#z2){.tool data-bs-toggle="tooltip" data-bs-title="square zem"} to be a square pillow that fits in between your knees and feet🦶when you are sitting or lying on a couch🛋️or a bed🛏️ and extends from your knees to either your ankles or the soles of your feet. Each of side of the imaginary pillow is 1 [z](#z){.tool data-bs-toggle="tooltip" data-bs-title="zem"}, 4 [SI](#si){.tool data-bs-toggle="tooltip" data-bs-title="International System of Units"} [decimeters]{.tool data-bs-toggle="tooltip" data-bs-title="tenths of a meter"} ([sidm](#sidm){#decimeter .tool data-bs-toggle="tooltip" data-bs-title="decimeters"}), or 16 Dec inches long, which is probably about the width of your hips or shoulders.
+
 :::{.column-margin fig-align="center" style="text-align:center;" #zemlift}
 ![](../asset/Man_Lifting_Barbell_Cartoon.svg){#zLift .lightbox}
 [Wikimedia](https://commons.wikimedia.org/wiki/File:Man_Lifting_Barbell_Cartoon.svg){#liftlabel}
 :::
 
-You can also imagine a [z&sup2;](#z2){.tool data-bs-toggle="tooltip" data-bs-title="square zem"} to be a square pillow that fits in between your knees and feet🦶when you are sitting or lying on a couch🛋️or a bed🛏️ and extends from your knees to either your ankles or the soles of your feet. Each of side of the imaginary pillow is 1 [z](#z){.tool data-bs-toggle="tooltip" data-bs-title="zem"}, 4 [SI](#si){.tool data-bs-toggle="tooltip" data-bs-title="International System of Units"} [decimeters]{.tool data-bs-toggle="tooltip" data-bs-title="tenths of a meter"} ([sidm](#sidm){#decimeter .tool data-bs-toggle="tooltip" data-bs-title="decimeters"}), or 16 Dec inches long, which is probably about the width of your hips or shoulders.
+# Typical seat height {.hiddenheading #sec-tsh}
+
+According to [dimensions.com](https://www.dimensions.com), 115 [centizem](#cz){.tool data-bs-toggle="tooltip" data-bs-title="hundredths of a zem"} ([cz](#cz){#centizem .tool data-bs-toggle="tooltip" data-bs-title="centizem"}) is the [typical seat height](https://www.dimensions.com/element/sitting-female-side-1#:~:text=Seat%20Height%20(Typical)%3A-,18%E2%80%9D%20%7C%2046%20cm,-Style%3A%20Casual) for both men and women in the age range of 25 to 45 [y](#y){.tool data-bs-toggle="tooltip" data-bs-title="years"}. The [centi](https://en.wikipedia.org/wiki/Centi-#:~:text=a%20factor%20of%20one%20hundredth) prefix means a hundredth ([10^-2^]{.tool data-bs-toggle="tooltip" data-bs-title="a hundredth"}). A box📦or [cube pouf](https://www.dimensions.com/element/cube-poufs#:~:text=simple%20forms%20great%20for%20sitting%2C%20foot%20rests%20or%20temporary%20side%20tables) that is the size of a cubic [zem]{.tool data-bs-toggle="tooltip" data-bs-title="zone equatorial meter"} ([z&sup3;](#z3){#cubiczem .tool data-bs-toggle="tooltip" data-bs-title="cubic zem"}) would likely fit under a typical chair or in between the shins of two people sitting in front of each other with their knees and feet 1 [z](#z){.tool data-bs-toggle="tooltip" data-bs-title="zem"} apart.
 
 :::{.column-margin fig-align="center" style="text-align:center;" id="zemcubic"}
 {{< include _cubic.qmd >}}
 [Dimensions.com](https://www.dimensions.com/element/sitting-male-side-1){#cubiclabel}
 :::
-
-# Typical seat height {.hiddenheading #sec-tsh}
-
-According to [dimensions.com](https://www.dimensions.com), 115 [centizem](#cz){.tool data-bs-toggle="tooltip" data-bs-title="hundredths of a zem"} ([cz](#cz){#centizem .tool data-bs-toggle="tooltip" data-bs-title="centizem"}) is the [typical seat height](https://www.dimensions.com/element/sitting-female-side-1#:~:text=Seat%20Height%20(Typical)%3A-,18%E2%80%9D%20%7C%2046%20cm,-Style%3A%20Casual) for both men and women in the age range of 25 to 45 [y](#y){.tool data-bs-toggle="tooltip" data-bs-title="years"}. The [centi](https://en.wikipedia.org/wiki/Centi-#:~:text=a%20factor%20of%20one%20hundredth) prefix means a hundredth ([10^-2^]{.tool data-bs-toggle="tooltip" data-bs-title="a hundredth"}). A box📦or [cube pouf](https://www.dimensions.com/element/cube-poufs#:~:text=simple%20forms%20great%20for%20sitting%2C%20foot%20rests%20or%20temporary%20side%20tables) that is the size of a cubic [zem]{.tool data-bs-toggle="tooltip" data-bs-title="zone equatorial meter"} ([z&sup3;](#z3){#cubiczem .tool data-bs-toggle="tooltip" data-bs-title="cubic zem"}) would likely fit under a typical chair or in between the shins of two people sitting in front of each other with their knees and feet 1 [z](#z){.tool data-bs-toggle="tooltip" data-bs-title="zem"} apart.
 
 # Perpetually setting sun {.hiddenheading #sec-pss}
 
