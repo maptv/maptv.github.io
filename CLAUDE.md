@@ -275,7 +275,12 @@ updated as new preferences come up; don't let it grow into a changelog.
 - Mass and volume: `g` is both the grain (granum) and the drop (gutta), and almost every
   Dec unit measures both mass and volume (the weight or volume of that much water). Only
   the pound (8000 g of mass) and the pint (8000 g of volume) split them. The quart (16000 g)
-  is also the kebigram and the magnatad; like grain and drop, these are synonyms. Ladder:
+  is also the hexayutagrain (hag) and the magnatad (1000 tads); like grain and drop, these
+  are synonyms. A hag is 64 tablespoons, 32 ounces, 16 eggs, 4 cups, or 2 pounds. Hag is an
+  acronym, so it is invariable ("2 hag"). The kebigram (binary prefix + grain) is retired.
+  Hexayuta = 16000 is modeled on hexadeca = 16 (hexadecagon, hexadecimal: six and ten, not
+  six times ten): hexa adds 6 of the next power down to the 1 of ayuta, so 1.6 × 10^4.
+  Sixteen ayuta (16 × 10^4) would be hexadecayuta. Don't flag the name as 10 times off. Ladder:
   smidgen 2, pinch 4, dash 8, tad 16, barspoon 32, teaspoon 64 (each half the next), then
   tablespoon 250, ounce `u` 500 (`#u`; never `℥`), egg `e` 1000 (dz³, Mg), cup 4000, pound or
   pint 8000, quart 16000, gallon 64000, keg 10^6 (z³, Hg), ton 16×10^6 g. There is no tun,
@@ -296,7 +301,7 @@ updated as new preferences come up; don't let it grow into a changelog.
   heh, bem, and sis. Only when a non-Dec unit must be named, call it US customary, e.g.
   US customary mile (ucm).
 - Clashes with other systems are intentional, not problems to flag: `Mg` is 1000 grains
-  (an egg), not the megagram, and Dec has no kilogram (a kilogram-sized unit is the kebigram,
+  (an egg), not the megagram, and Dec has no kilogram (a kilogram-sized unit is the hag,
   16 Mg, also called a quart or magnatad); `o` is the taur (𝜏r, short for orthodrome, a full circle; anchor `#o`; never `c`),
   and the c in E = mc² is a constant, not a unit (the speed of light is `sol`).
 - The mod operator is written as a minus joined to a left floor (x − y⌊x/y⌋): in LaTeX

@@ -78,9 +78,9 @@
 - [e](#egg){#e}: egg, the weight or volume of 1 dz&sup3; of water, 1000 grains or drops, 2 ounces, 64 SI grams or milliliters, a sixteenth of a quart
     - [tablespoon]{#tablespoon}: tablespoon, half an ounce, 250 grains or drops, 16 SI grams or milliliters
     - [cup]{#cup}: cup, 4 eggs, 8 ounces, 4000 grains or drops, 256 SI grams or milliliters
-    - [pound]{#pound}: pound, 16 ounces of mass, 8000 grains, half a kebigram, 512 SI grams; with the pint, the only pair of units that separates mass from volume
+    - [pound]{#pound}: pound, 16 ounces of mass, 8000 grains, half a hag, 512 SI grams; with the pint, the only pair of units that separates mass from volume
     - [pint]{#pint}: pint, 16 ounces of volume, 8000 drops, half a quart, 512 SI milliliters; the volume counterpart of the pound
-    - [quart]{#quart}: quart, also called a kebigram or a magnatad, 2 pounds or pints, 16 eggs, 16000 grains or drops, 1024 SI grams or milliliters; the three names are synonyms, like grain and drop
+    - [quart]{#quart}: quart, also called a hag (hexayutagrain) or a magnatad, 2 pounds or pints, 4 cups, 16 eggs, 32 ounces, 64 tablespoons, 16000 grains or drops, 1024 SI grams or milliliters; the three names are synonyms, like grain and drop
     - [gallon]{#gallon}: gallon, 4 quarts, 64 eggs, 64000 grains or drops, 4096 SI grams or milliliters
 - [eot](#equationoftime){#eot}: equation of time, ast &minus; mst as a function of toy, about -9.8 to 11.4 millidays
 - [g](#gutta){#g}: drop (gutta in Latin) or grain (granum in Latin), 64 SI microliters or 64 SI milligrams
@@ -91,6 +91,7 @@
     - [barspoon]{#barspoon}: barspoon, 32 grains or drops, half a teaspoon, 2.048 SI grams or milliliters
     - [teaspoon]{#teaspoon}: teaspoon, 64 grains or drops, the weight or volume of (4 cz)&sup3; of water, 4.096 SI grams or milliliters
     - [Mg](#magnagrain){#Mg}: magnagrain or magnadrop, 10^3^ grains or drops, 1 egg, 64 SI grams or 64 SI milliliters
+    - [hag](#hexayutagrain){#hag}: hexayutagrain or hexayutadrop, 16 &times; 10^3^ grains or drops, 1 quart or magnatad (1000 tads), 2 pounds or pints, 4 cups, 16 eggs, 32 ounces, 64 tablespoons, 1024 SI grams or milliliters
     - [Hg](#hehgrain){#Hg}: hehagrain or hehadrop, 10^6^ grains or drops, 1 keg, 64 SI kilograms or 64 SI liters
 - [C](#cotta){#cot}: cot, short for cotta, a Dec season, 10 xún, one hundred days; the [cornucopia](https://en.wikipedia.org/wiki/Cornucopia), the horn of plenty overflowing with the fruits and vegetables of the autumn harvest, links cot with the seasons; C is Ȼ, 10^2^ turns in general, without its stroke, and the Roman numeral C (centum); formerly written H and, before that, ﾲ, the halfwidth Hangul letter pieup (U+FFB2), which looks like a capital H with a line at the bottom and was inspired by Baek-il (백일), the Korean celebration of the first 100 days of a baby's life, whose first letter is pieup (ㅂ), and 百日宴 (bǎi rì yàn), the Chinese banquet for the same occasion; bǎi (百) is the Pinyin form of the Chinese character for one hundred
     - [piC](#positiveintegercot){#picot}: positive integer cot, &LeftFloor;pi🝰 / 100&RightFloor;, 0 to 3
