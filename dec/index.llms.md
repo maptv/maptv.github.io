@@ -392,7 +392,7 @@ Table 7
 
 [US](#us) customary tridimensional (3D) volume units tend to scale by [powers of two](https://en.wikipedia.org/wiki/Power_of_two#:~:text=a%20number%20of%20the%20form%202n%20where%20n%20is%20an%20integer). A cubic (cu.) decizem ([dz³](#xz3)) is like a double shot, either of espresso☕️or of liquor🥃, and is equal to 1 cu. nanitaur ([no³](#no3)), 1 egg ([e](#e)), 1 [wine🍷glass](https://en.wikipedia.org/wiki/Wine_glass#Capacity_measure:~:text=2%20US%20customary%20fluid%20ounces), 2 ounces ([u](#u)), 4 tablespoons (table🥄), 64 cu. [SI](#si) centimeters ([sicm³](#sicm3)), 64 [SI](#si) milliliters ([siml](#siml)), 1000 drops ([g](#g)), or 1000 cu. centizem ([cz³](#cz3)).
 
-Dec and [SI](#si) measurements of mass are based on volumes of water🌊. A [dz³](#xz3) of water weighs 1 [e](#e), 1/16 kebigrams, 1/8 pounds, 64 [sig](#sig), or 1000 [g](#g). One [u](#u) of water weighs 1/16 pounds, 500 [g](#g), or 32 [sig](#sig). In Dec, [g](#g) is short for both [*granum*](https://en.wiktionary.org/wiki/granum) and [*gutta*](https://en.wiktionary.org/wiki/gutta), the Latin words for grain and drop, respectively. Similarly, the ounce symbol [u](#u) originates from [*uncia*](https://en.wiktionary.org/wiki/uncia), the Latin word for “a twelfth”.
+Dec and [SI](#si) measurements of mass are based on volumes of water🌊. A [dz³](#xz3) of water weighs 1 [e](#e), 1/8 pounds, 64 [sig](#sig), or 1000 [g](#g). One [u](#u) of water weighs 1/16 pounds, 500 [g](#g), or 32 [sig](#sig). In Dec, [g](#g) is short for both [*granum*](https://en.wiktionary.org/wiki/granum) and [*gutta*](https://en.wiktionary.org/wiki/gutta), the Latin words for grain and drop, respectively. Similarly, the ounce symbol [u](#u) originates from [*uncia*](https://en.wiktionary.org/wiki/uncia), the Latin word for “a twelfth”.
 
 | [US](#us) unit | [g](#g) | [sig](#sig) or [siml](#siml) |
 |----|----|----|
@@ -602,9 +602,9 @@ In alphabetical order below, you will find a list of the [Observable](https://ob
 - [e](#egg): egg, the weight or volume of 1 dz³ of water, 1000 grains or drops, 2 ounces, 64 SI grams or milliliters, a sixteenth of a quart
   - tablespoon: tablespoon, half an ounce, 250 grains or drops, 16 SI grams or milliliters
   - cup: cup, 4 eggs, 8 ounces, 4000 grains or drops, 256 SI grams or milliliters
-  - pound: pound, 16 ounces of mass, 8000 grains, half a kebigram, 512 SI grams; with the pint, the only pair of units that separates mass from volume
+  - pound: pound, 16 ounces of mass, 8000 grains, half a hag, 512 SI grams; with the pint, the only pair of units that separates mass from volume
   - pint: pint, 16 ounces of volume, 8000 drops, half a quart, 512 SI milliliters; the volume counterpart of the pound
-  - quart: quart, also called a kebigram or a magnatad, 2 pounds or pints, 16 eggs, 16000 grains or drops, 1024 SI grams or milliliters; the three names are synonyms, like grain and drop
+  - quart: quart, also called a hag (hexayutagrain) or a magnatad, 2 pounds or pints, 4 cups, 16 eggs, 32 ounces, 64 tablespoons, 16000 grains or drops, 1024 SI grams or milliliters; the three names are synonyms, like grain and drop
   - gallon: gallon, 4 quarts, 64 eggs, 64000 grains or drops, 4096 SI grams or milliliters
 - [eot](#equationoftime): equation of time, ast − mst as a function of toy, about -9.8 to 11.4 millidays
 - [g](#gutta): drop (gutta in Latin) or grain (granum in Latin), 64 SI microliters or 64 SI milligrams
@@ -615,6 +615,7 @@ In alphabetical order below, you will find a list of the [Observable](https://ob
   - barspoon: barspoon, 32 grains or drops, half a teaspoon, 2.048 SI grams or milliliters
   - teaspoon: teaspoon, 64 grains or drops, the weight or volume of (4 cz)³ of water, 4.096 SI grams or milliliters
   - [Mg](#magnagrain): magnagrain or magnadrop, 10³ grains or drops, 1 egg, 64 SI grams or 64 SI milliliters
+  - [hag](#hexayutagrain): hexayutagrain or hexayutadrop, 16 × 10³ grains or drops, 1 quart or magnatad (1000 tads), 2 pounds or pints, 4 cups, 16 eggs, 32 ounces, 64 tablespoons, 1024 SI grams or milliliters
   - [Hg](#hehgrain): hehagrain or hehadrop, 10⁶ grains or drops, 1 keg, 64 SI kilograms or 64 SI liters
 - [C](#cotta): cot, short for cotta, a Dec season, 10 xún, one hundred days; the [cornucopia](https://en.wikipedia.org/wiki/Cornucopia), the horn of plenty overflowing with the fruits and vegetables of the autumn harvest, links cot with the seasons; C is Ȼ, 10² turns in general, without its stroke, and the Roman numeral C (centum); formerly written H and, before that, ﾲ, the halfwidth Hangul letter pieup (U+FFB2), which looks like a capital H with a line at the bottom and was inspired by Baek-il (백일), the Korean celebration of the first 100 days of a baby’s life, whose first letter is pieup (ㅂ), and 百日宴 (bǎi rì yàn), the Chinese banquet for the same occasion; bǎi (百) is the Pinyin form of the Chinese character for one hundred
   - [piC](#positiveintegercot): positive integer cot, ⌊pi🝰 / 100⌋, 0 to 3
