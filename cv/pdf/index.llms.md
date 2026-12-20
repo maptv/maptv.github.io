@@ -2,10 +2,6 @@
 
 Code
 
-Author
-
-[Martin Laptev](https://maptv.github.io)
-
 Published
 
 1725581207000

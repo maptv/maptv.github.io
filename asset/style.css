@@ -74,7 +74,7 @@ div[data-code-copy="false"] button.code-copy-button {
    the first "="), and overflow-x scrolls the equation only as a fallback. */
 .alc {
   overflow-x: auto;
-  text-align: center;
+  text-align: left;
   font-variant-numeric: tabular-nums;
   margin: 0px;
 }
@@ -191,6 +191,16 @@ code span.er {
    keeps Tahoma first for everything else, so headings look the same. */
 h1, h2, h3, h4, h5, h6, .h1, .h2, .h3, .h4, .h5, .h6 {
   font-family: inherit;
+}
+/* The day 🝰 and the cubit 𓂣 are bold wherever they are linked: [🝰](#d),
+   a prefixed day such as [m[🝰]{.lower}](#md) (every .lower span sits inside
+   one of these links and holds only 🝰), and [𓂣](#ell), plus their glossary
+   entries. The selectors match the end of href because the page turns each
+   href into an absolute URL. Alchemy has only weight 400, so the browser
+   emboldens the glyph. */
+a[href$="#d"], a[href$="#day"], a > span.lower,
+a[href$="#ell"], a[href$="#cubit"] {
+  font-weight: bold;
 }
 /* The binary prefix symbols ㎅ ㎆ ㎇ (kibi, mebi, gibi; U+3385-3387, square
    kb, mb, gb) are East Asian Wide: every font that has them, CJK fallbacks

@@ -96,41 +96,44 @@ div.contact > ul {
   .shiftup {
   margin-bottom: -3.7px;
   width: 14px;
-}
-.phone {
-  width: 13.2px;
-  margin-bottom: -2.6px;
-}
-.linkedin {
-  width: 12px;
-  margin-bottom: -2.7px;
-}
+  }
+  .phone {
+    width: 13.2px;
+    margin-bottom: -2.6px;
+  }
+  .linkedin {
+    width: 12px;
+    margin-bottom: -2.7px;
+  }
 }
 
 @media screen {
-main#quarto-document-content > div.contact > ul > li > a {
-  text-decoration-thickness: 1px;
-  text-underline-offset: 1.5px;
-}
-ul {
-  padding-left: 24px;
-}
+  main#quarto-document-content > div.contact > ul > li > a {
+    text-decoration-thickness: 1px;
+    text-underline-offset: 1.5px;
+  }
+  ul {
+    padding-left: 24px;
+  }
 }
 
 @media only screen and (max-width: 1110px) {
-div.contact > ul {
-  flex-direction: column;
-}
-div.contact > ul > li {
-  text-align: center;
-}
+  div.contact > ul {
+    flex-direction: column;
+  }
+  div.contact > ul > li {
+    text-align: center;
+  }
 }
 
 h3.anchored {
-    margin: 8px 0px;
-
+  margin: 8px 0px;
 }
 
 p, li {
   text-align: left;
+}
+
+.quarto-title-meta, .quarto-title-meta-heading, .quarto-title-meta-contents {
+  display: none;
 }

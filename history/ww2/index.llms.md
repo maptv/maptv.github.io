@@ -2,10 +2,6 @@
 
 Code
 
-Author
-
-[Martin Laptev](https://maptv.github.io)
-
 Published
 
 1725860445
@@ -35,8 +31,8 @@ Back to top
 BibTeX citation:
 
 ``` quarto-appendix-bibtex
-@online{laptev2024,
-  author = {Laptev, Martin},
+@online{2024,
+  author = {},
   title = {World {War} 2},
   date = {2024-09-09},
   url = {https://maptv.github.io/history/ww2},
@@ -46,4 +42,4 @@ BibTeX citation:
 
 For attribution, please cite this work as:
 
-Laptev, Martin. 2024. “World War 2.” September 9. <https://maptv.github.io/history/ww2>.
+“World War 2.” 2024. September 9. <https://maptv.github.io/history/ww2>.

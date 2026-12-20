@@ -238,9 +238,9 @@ pages:
 ## `_quarto.yml`
 
 ``` yaml
-author:
-  - name: Martin Laptev
-    url: https://maptv.github.io
+date-format: X
+date: last-modified
+date-modified: last-modified
 ```
 
 By default, GitLab Pages includes a random hash in site [URLs](https://en.wikipedia.org/wiki/URL#:~:text=A%20Uniform%20Resource%20Locator%20(URL)%2C%20colloquially%20known%20as%20an%20address%20on%20the%20Web). To shorten the URL of my GitLab Pages site to \<maptv.gitlab.io\>, I had to uncheck **Use unique domain** under `Deploy > Pages` in the GitLab sidebar.
@@ -425,10 +425,10 @@ I wanted to my blog’s [listing page](https://maptv.github.io/blog) to show dat
 ## `_quarto.yml`
 
 ``` yaml
-author:
-  - name: Martin Laptev
-    url: https://maptv.github.io
 date-format: X
+date: last-modified
+date-modified: last-modified
+bibliography: asset/ref.yml
 ```
 
 ## `date.py`

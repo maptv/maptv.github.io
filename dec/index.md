@@ -3617,7 +3617,7 @@ href="https://en.wikipedia.org/wiki/Approximate_measures">tads</a></td>
 </tr>
 <tr>
 <td><span class="colorTsp">0.8310</span> <a
-href="https://en.wikipedia.org/wiki/Approximate_measures">barspoons</a></td>
+href="https://en.wikipedia.org/wiki/Approximate_measures">bar🥄</a></td>
 <td>32</td>
 <td>2.048</td>
 </tr>
@@ -3666,38 +3666,38 @@ href="https://en.wikipedia.org/wiki/Pint">pints</a></td>
 <tr>
 <td><span class="colorFlOz">1.0820</span> <a
 href="https://en.wikipedia.org/wiki/Quart">quarts</a></td>
-<td>16 × 10<sup>3</sup></td>
-<td>1.024 × 10<sup>3</sup></td>
+<td>16×10<sup>3</sup></td>
+<td>2<sup>10</sup></td>
 </tr>
 <tr>
 <td><span class="colorFlOz">1.0820</span> <a
 href="https://en.wikipedia.org/wiki/Gallon">gallons</a></td>
-<td>64 × 10<sup>3</sup></td>
-<td>4.096 × 10<sup>3</sup></td>
+<td>64×10<sup>3</sup></td>
+<td>2<sup>12</sup></td>
 </tr>
 <tr>
 <td><span class="colorBarr">1.0735</span> <a
 href="https://en.wikipedia.org/wiki/Keg#Specifications_for_a_U.S._1%E2%81%842_barrel_keg">kegs</a></td>
-<td>1 × 10<sup>6</sup></td>
-<td>64 × 10<sup>3</sup></td>
+<td>1×10<sup>6</sup></td>
+<td>2<sup>6</sup>×10<sup>3</sup></td>
 </tr>
 <tr>
 <td><span class="colorBarr">1.0735</span> <a
 href="https://en.wikipedia.org/wiki/Barrel_(unit)">barrels</a></td>
-<td>2 × 10<sup>6</sup></td>
-<td>128 × 10<sup>3</sup></td>
+<td>2×10<sup>6</sup></td>
+<td>2<sup>7</sup>×10<sup>3</sup></td>
 </tr>
 <tr>
 <td><span class="colorBarr">1.0735</span> <a
 href="https://en.wikipedia.org/wiki/Hogshead">hogsheads</a></td>
-<td>4 × 10<sup>6</sup></td>
-<td>256 × 10<sup>3</sup></td>
+<td>4×10<sup>6</sup></td>
+<td>2<sup>8</sup>×10<sup>3</sup></td>
 </tr>
 <tr>
 <td><span class="colorAvOz">1.1288</span> <a
 href="https://en.wikipedia.org/wiki/Short_ton">tons</a></td>
-<td>16 × 10<sup>6</sup></td>
-<td>1.024 × 10<sup>6</sup></td>
+<td>16×10<sup>6</sup></td>
+<td>2<sup>10</sup>×10<sup>3</sup></td>
 </tr>
 </tbody>
 </table>

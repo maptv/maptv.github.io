@@ -1,20 +1,16 @@
-Author
-
-[Martin Laptev](https://maptv.github.io)
-
 ![](../asset/colorWheelCompass.svg)
 
 ##### Dec Measurement System
 
-46 min
+38 min
 
 Introducing Dec, a measurement system that combines prefixes inspired by the metric system with units based on turns instead of radians or degrees.
 
 |            |             |
 |------------|-------------|
-| Word Count | 9,171 words |
+| Word Count | 7,597 words |
 
-1797547871
+1797783426
 
 ![](../asset/cal16.svg)
 
@@ -28,7 +24,7 @@ Introducing Decalendar, a solar calendar which measures time in years and days w
 |------------|--------------|
 | Word Count | 53,828 words |
 
-1797543459
+1797782533
 
 ![](../asset/daywide.svg)
 
@@ -42,7 +38,7 @@ Introducing Declock, a timekeeping system that displays time in decimal days and
 |------------|--------------|
 | Word Count | 10,893 words |
 
-1797543459
+1797782564
 
 ![](../asset/1939ww2europe.svg)
 
