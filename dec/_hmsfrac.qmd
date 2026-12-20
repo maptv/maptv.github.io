@@ -18,7 +18,7 @@ hmsFrac = {
     window.bootstrap?.Tooltip.getOrCreateInstance(el);
   // When rows wrap onto new lines, line up each wrapped row's leading
   // relation sign under the first row's "=", then shrink the body to fit
-  // so the whole equation stays centered.
+  // its rows.
   div.alignRels = () => {
     const rows = [...body.querySelectorAll(".alcrow")];
     body.style.width = "";

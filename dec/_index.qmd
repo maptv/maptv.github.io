@@ -645,6 +645,10 @@ parLen = textcolor(parseFloat(parCos.toFixed(3)), `hsl(${d3.hsl(piecewiseColor(p
 conversionFactor = costype === "turns" ? "" : costype === "radians" ?  tex`\,\tau\!` : tex`\times360`
 zemsLeft = 1000 - 50 * Math.floor(now / 86400000 % 1 * 1000 % 1 * 100 % 21)
 zLeft = textcolor(zemsLeft, `hsl(${d3.hsl(piecewiseColor(zemsLeft / 1000)).h}` + slStr)
+// Pad the countdown to the width of 1000 with figure spaces (U+2007), which
+// are as wide as a digit and do not break, so the line never rewraps as
+// the number of digits changes: 0 after 1000, 1 after 950 to 100, 2 after 50.
+zPad = "\u2007".repeat(4 - String(zemsLeft).length)
 point0long = long2turn(Place_A[0], 1)
 point1long = long2turn(Place_B[0], 1)
 point0zone = Math.floor(point0long)
@@ -855,10 +859,10 @@ function worldMapCoordinates(config = {}, dimensions) {
     // https://www.freecodecamp.org/news/javascript-keycode-list-keypress-event-key-codes#heading-a-full-list-of-key-event-values
       9, 13, 27
     ].includes(ev.which)) {
-      lonA = turn2long(liveTable[0].Milliwěi);
-      latA = turn2degr(liveTable[0].Millijīng);
-      lonB = turn2long(liveTable[1].Milliwěi);
-      latB = turn2degr(liveTable[1].Millijīng);
+      lonA = turn2long(liveTable[0].Miliwěi);
+      latA = turn2degr(liveTable[0].Milijīng);
+      lonB = turn2long(liveTable[1].Miliwěi);
+      latB = turn2degr(liveTable[1].Milijīng);
       const point0bear = Math.round(lati2turn(coor2bear([lonA, latA], [lonB, latB])))
       set(viewof colorD, point0bear)
       table.rows[1].cells[1].innerHTML = createCellDiv(long2turn(lonA), 10)
@@ -873,10 +877,10 @@ function worldMapCoordinates(config = {}, dimensions) {
     // https://www.freecodecamp.org/news/javascript-keycode-list-keypress-event-key-codes#heading-a-full-list-of-key-event-values
       8, 46, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 109, 189
     ].includes(ev.which)) {
-      lonA = turn2long(liveTable[0].Milliwěi);
-      latA = turn2degr(liveTable[0].Millijīng);
-      lonB = turn2long(liveTable[1].Milliwěi);
-      latB = turn2degr(liveTable[1].Millijīng);
+      lonA = turn2long(liveTable[0].Miliwěi);
+      latA = turn2degr(liveTable[0].Milijīng);
+      lonB = turn2long(liveTable[1].Miliwěi);
+      latB = turn2degr(liveTable[1].Milijīng);
       const point0bear = Math.round(lati2turn(coor2bear([lonA, latA], [lonB, latB])))
       set(viewof colorD, point0bear)
       table.rows[1].cells[3].innerHTML = createCellDiv(point0bear, 10)
@@ -2212,7 +2216,7 @@ addXAxisTo = (svg, tones, config) => {
     .attr("text-anchor", "middle")
     .attr("font-size", config.axisTitleFontSize ?? ("font-size", width < 600 ? "20px" : width < 650 ? "22px" : width < 700 ? "24px" : width < 750 ? "26px" : width < 800 ? "28px" : width < 850 ? "30px" : width < 900 ? "32px" : width < 950 ? "34px" : "36px"))
     .attr("fill", config.axisTextColor ?? axisColor)
-    .text(config.xAxisTitle ?? "Laksaquotidie (once per beat)");
+    .text(config.xAxisTitle ?? "Lakhaquotidie (once per beat)");
 }
 addConnectionsTo = (svg, tones, config) => {
   const connections = ToneConnections.generate(tones, config);
@@ -3350,6 +3354,22 @@ div.coloropp canvas {
   height: 240px !important;
   overflow: visible;
 }
+/* Color compass controls (the color bar and the hue, saturation, and
+   lightness sliders), stacked 4px apart like the map controls (.marginInputs
+   in asset/style.css). */
+.colorInputs {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  line-height: 1;
+}
+.colorInputs .cell-output, .colorInputs .cell {
+  margin: 0 !important;
+  padding: 0 !important;
+}
+.colorInputs form {
+  margin: 0 !important;
+}
 div.slider, div.colorslider, div#colorbar {
   max-width: 100%;
   overflow-x: visible;
@@ -3505,6 +3525,11 @@ img#zModu {
 }
 .unittable table {
   text-align: left;
+}
+/* Keep each value on one line on phones; the headers may still wrap. Both
+   tables fit a 360px viewport this way. */
+#tbl-massvolume td, #tbl-speed td {
+  white-space: nowrap;
 }
 #tbl-map {
   margin-bottom: 0px;

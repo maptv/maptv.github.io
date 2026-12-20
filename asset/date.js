@@ -38,7 +38,7 @@ document.addEventListener("DOMContentLoaded", () => {
       const minutes = parseInt(div.textContent.trim(), 10);
       if (!isNaN(minutes)) {
         const millidays = Math.floor(minutes / 1.44);
-        div.textContent = `${millidays} milliday`;
+        div.textContent = `${millidays} miliday`;
       }
     }
   });

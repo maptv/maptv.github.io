@@ -333,10 +333,10 @@ rstbtn.node();
 //| echo: false
 //| label: maptable
 table = createTable([
-  { Milliwěi: 500, Millijīng: 0 },
+  { Miliwěi: 500, Milijīng: 0 },
 ], { headerEditable: false, appendRows: false })
-//   {Point: 0, Milliwěi: `${Math.floor(long2turn(Place_A[0], 3))}`, Millijīng: `${Math.floor(lati2turn(Place_A[1], 3))}`, Milliwindrose: `${Math.floor(lati2turn(coor2bear(Place_A, Place_B)))}`},
-//   {Point: 1, Milliwěi: `${Math.floor(long2turn(Place_B[0], 3))}`, Millijīng: `${Math.floor(lati2turn(Place_B[1], 3))}`, Milliwindrose: `${Math.floor(lati2turn(coor2bear(Place_B, Place_A)))}`},
+//   {Point: 0, Miliwěi: `${Math.floor(long2turn(Place_A[0], 3))}`, Milijīng: `${Math.floor(lati2turn(Place_A[1], 3))}`, Miliwindrose: `${Math.floor(lati2turn(coor2bear(Place_A, Place_B)))}`},
+//   {Point: 1, Miliwěi: `${Math.floor(long2turn(Place_B[0], 3))}`, Milijīng: `${Math.floor(lati2turn(Place_B[1], 3))}`, Miliwindrose: `${Math.floor(lati2turn(coor2bear(Place_B, Place_A)))}`},
 // ], {headerEditable: false, appendRows: false})
 ```
 

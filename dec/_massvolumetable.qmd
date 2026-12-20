@@ -7,7 +7,7 @@
 | [0.8310]{.colorTsp} [pinches](https://en.wikipedia.org/wiki/Approximate_measures) | 4 | 0.256 |
 | [0.8310]{.colorTsp} [dashes](https://en.wikipedia.org/wiki/Approximate_measures) | 8 | 0.512 |
 | [0.8310]{.colorTsp} [tads](https://en.wikipedia.org/wiki/Approximate_measures) | 16 | 1.024 |
-| [0.8310]{.colorTsp} [barspoons](https://en.wikipedia.org/wiki/Approximate_measures) | 32 | 2.048 |
+| [0.8310]{.colorTsp} [bar🥄](https://en.wikipedia.org/wiki/Approximate_measures) | 32 | 2.048 |
 | [0.8310]{.colorTsp} [tea🥄](https://en.wikipedia.org/wiki/Teaspoon) | 64 | 4.096 |
 | [1.0820]{.colorFlOz} [table🥄](https://en.wikipedia.org/wiki/Tablespoon) | 250 | 16 |
 | [1.1288]{.colorAvOz} [ounces](https://en.wikipedia.org/wiki/Ounce) | 500 | 32 |
@@ -15,11 +15,11 @@
 | [1.0820]{.colorFlOz} [cups](https://en.wikipedia.org/wiki/Cup_(unit)) | 4000 | 256 |
 | [1.1288]{.colorAvOz} [pounds](https://en.wikipedia.org/wiki/Pound_(mass)) | 8000 | 512 |
 | [1.0820]{.colorFlOz} [pints](https://en.wikipedia.org/wiki/Pint) | 8000 | 512 |
-| [1.0820]{.colorFlOz} [quarts](https://en.wikipedia.org/wiki/Quart) | 16 &times; 10^3^ | 1.024 &times; 10^3^ |
-| [1.0820]{.colorFlOz} [gallons](https://en.wikipedia.org/wiki/Gallon) | 64 &times; 10^3^ | 4.096 &times; 10^3^ |
-| [1.0735]{.colorBarr} [kegs](https://en.wikipedia.org/wiki/Keg#Specifications_for_a_U.S._1%E2%81%842_barrel_keg) | 1 &times; 10^6^ | 64 &times; 10^3^ |
-| [1.0735]{.colorBarr} [barrels](https://en.wikipedia.org/wiki/Barrel_(unit)) | 2 &times; 10^6^ | 128 &times; 10^3^ |
-| [1.0735]{.colorBarr} [hogsheads](https://en.wikipedia.org/wiki/Hogshead) | 4 &times; 10^6^ | 256 &times; 10^3^ |
-| [1.1288]{.colorAvOz} [tons](https://en.wikipedia.org/wiki/Short_ton) | 16 &times; 10^6^ | 1.024 &times; 10^6^ |
+| [1.0820]{.colorFlOz} [quarts](https://en.wikipedia.org/wiki/Quart) | 16&times;10^3^ | 2^10^ |
+| [1.0820]{.colorFlOz} [gallons](https://en.wikipedia.org/wiki/Gallon) | 64&times;10^3^ | 2^12^ |
+| [1.0735]{.colorBarr} [kegs](https://en.wikipedia.org/wiki/Keg#Specifications_for_a_U.S._1%E2%81%842_barrel_keg) | 1&times;10^6^ | 2^6^&times;10^3^ |
+| [1.0735]{.colorBarr} [barrels](https://en.wikipedia.org/wiki/Barrel_(unit)) | 2&times;10^6^ | 2^7^&times;10^3^ |
+| [1.0735]{.colorBarr} [hogsheads](https://en.wikipedia.org/wiki/Hogshead) | 4&times;10^6^ | 2^8^&times;10^3^ |
+| [1.1288]{.colorAvOz} [tons](https://en.wikipedia.org/wiki/Short_ton) | 16&times;10^6^ | 2^10^&times;10^3^ |
 :::
 
