@@ -1637,7 +1637,7 @@ class SoundBuffer {
       <div class="icons">
         <span class="button play-button" style="font-size:18px;">▶</span>
         <span class="button stop-button" style="font-size:18px;">◼</span>&nbsp;&nbsp;
-        <span class="duration">Frequency: ${this.frequency} ib, Duration: ${Math.round(this.duration / .864)} b</span>
+        <span class="duration">Frequency: ${this.frequency} Lq, Duration: ${Math.round(this.duration / .864)} b</span>
       </div>
     </div>`;
     const cursor = ui.querySelector('.cursor');
@@ -3368,6 +3368,24 @@ div.coloropp canvas {
   padding: 0 !important;
 }
 .colorInputs form {
+  margin: 0 !important;
+}
+/* The other inputs in the text (class: slider or radiobuttons) match the
+   map and color controls: no form margin, line height 1, 4px between
+   consecutive inputs, and 0.5em below the last one. */
+div.cell.slider, div.cell.radiobuttons {
+  line-height: 1;
+  margin: 0 0 0.5em;
+}
+div.cell.slider:has(+ div.cell.slider, + div.cell.radiobuttons),
+div.cell.radiobuttons:has(+ div.cell.slider, + div.cell.radiobuttons) {
+  margin-bottom: 4px;
+}
+div.cell.slider .cell-output, div.cell.radiobuttons .cell-output {
+  margin: 0 !important;
+  padding: 0 !important;
+}
+div.cell.slider form, div.cell.radiobuttons form {
   margin: 0 !important;
 }
 div.slider, div.colorslider, div#colorbar {

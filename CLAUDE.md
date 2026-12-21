@@ -100,6 +100,9 @@ updated as new preferences come up; don't let it grow into a changelog.
   a second definition is a runtime error.
 - Every display equation gets an `{#eq-…}` label.
 - Single range inputs use `//| class: slider` so they share the /dec slider layout.
+- Inputs in /dec share one compact style: no form margin, line height 1, 4px between
+  stacked inputs, and 0.5em below the last one (map controls `.marginInputs`, color
+  controls `.colorInputs`, and `div.cell.slider`/`.radiobuttons` in `dec/_index.qmd`).
 
 ## Content edits
 
@@ -240,7 +243,9 @@ updated as new preferences come up; don't let it grow into a changelog.
   capitalized for the system and dec is always lowercase for the deciturn, even at the
   start of a sentence: "Dec is a measurement system." but "A dec is a deciturn."
 - Letters: 🝰 day, q quotidie (once per day, 1/🝰; Mq once per m🝰; Lq = 1/b = 10^5 q), b beat (a liliday, not a prefix),
-  o orth (orthodrome), t turn, f inverse turn, v vel, ʌ tar, z zem,
+  o orth (orthodrome), t turn, f inverse turn, v vel, ʌ tar, 🜃 grav (gravitās; 18.3 mv/b,
+  rounded standard gravity; U+1F703, the alchemical earth; `#grav`, first use `#gravitas`;
+  invariable like vel and tar), z zem,
   y year, w wěi, j jīng, u ounce, g grain or drop, r rose, s second, e egg, i inch, ꭓ octave
   (Latin chi U+AB53, `#chroma`; decioctave dꭓ, `#xchroma`), 🝮 hour (1/25 🝰, U+1F76E; as a
   turn 🝮̵), ′ minute, 🝱 month, ⬠ pentaday. A day and a year are each one turn of
@@ -266,15 +271,18 @@ updated as new preferences come up; don't let it grow into a changelog.
   is a unit, not a prefix, and stays out of tbl-sub and tbl-mul (1 𓂣/s = 1 mv; 1 𓂣/b ≈ 1 knot). The om (orthodrome meter, 10 z = 4 sim) is ॐ
   (`.mono`, `#om`). The pent (5 t; prefix penta, letter P, as in the
   pentaday) is Ᵽ (`#Pt`, first use `#pent`), and its inverse, the pemp (1/5 t; prefix pempti, letter p,
-  Greek πέμπτη, fifth), is ᵽ (`#pt`, first use `#pemptiturn`); both are in tbl-sub/tbl-mul. Min is ′̵ (1/1500 t), sec ꟍ (1/90000 t); ħ is 10^-6 t, not an hour.
+  Greek πέμπτη, fifth), is ᵽ (`#pt`, first use `#pemptiturn`); both are only in the glossary, not in tbl-sub/tbl-mul or the /dec text (the pent
+  will matter in dec/date and the pemp perhaps in dec/time). Min is ′̵ (1/1500 t), sec ꟍ (1/90000 t); ħ is 10^-6 t, not an hour.
   Fonts: `DecTurn` and `DecTurnMono` in `asset/style.css` (DejaVu Sans subsets built by
   `.github/scripts/build_turn_fonts.py`, which also draws ꟍ and ꞙ) must cover every stroked
   letter in the ladder; `.github/scripts/build_symbol_fonts.py` builds the ﾵ subset (Baekil
-  family), the `Alchemy` subset (🝱, 🝮, 🝯, 🝰, Noto Sans Symbols), and the cubit 𓂣
+  family), the `Alchemy` subset (🝱, 🝮, 🝯, 🝰, 🜃, Noto Sans Symbols), and the cubit 𓂣
   (Noto Sans Egyptian Hieroglyphs, in the Alchemy family, narrowed into the 0.6 em cell); FreeMonoSym has ⬠; the binary
   prefix ㎆ comes from the Baekil subset (U+0335 bar by `stroke_binary_font.py`). An SI unit is
   `si` + its SI symbol (`sim`, `sikm`, `sicm³`, `sikm/h` per Dec hour, `sig`, `sikg`, `sil`,
-  `siml`, `sis`; ids `#sikm`, `#sicm3`). SI case is kept after `si`, and the plain SI column
+  `siml`, `sis`, `siN`, `siJ`, `siW`; ids `#sikm`, `#sicm3`, `#siN`). Force, energy, and
+  power have no named Dec units: /dec writes them as products of the grav (Mg&middot;🜃,
+  Mg&middot;🜃&middot;z, Mg&middot;🜃&middot;z/b). SI case is kept after `si`, and the plain SI column
   of `_kegtable.qmd` stays SI. µ (U+00B5) appears only in SI units (si&micro;l); the Greek
   μ (U+03BC) is the base24 digit 11.
 - Mass and volume: `g` is both the grain (granum) and the drop (gutta), and almost every
@@ -288,8 +296,8 @@ updated as new preferences come up; don't let it grow into a changelog.
   Sixteen ayuta (16 × 10^4) would be hexadecayuta. Don't flag the name as 10 times off. Ladder:
   smidgen 2, pinch 4, dash 8, tad 16, barspoon 32, teaspoon 64 (each half the next), then
   tablespoon 250, ounce `u` 500 (`#u`; never `℥`), egg `e` 1000 (dz³, Mg), cup 4000, pound or
-  pint 8000, quart 16000, gallon 64000, keg 10^6 (z³, Hg), ton 16×10^6 g. There is no tun,
-  wine glass, dram, or scruple. /dec shows them in one 3-column table (`_massvolumetable.qmd`,
+  pint 8000, quart 16000, gallon 64000, keg 10^6 (z³, Hg), ton 16×10^6 g. There is no tun, dram,
+  or scruple, and the wine glass is only a linked comparison, not a unit. /dec shows them in one 3-column table (`_massvolumetable.qmd`,
   `#tbl-massvolume`, 20 rows in grain, egg, and keg groups): the first column gives the fold
   change against the US unit it names (US mass values for the grain, ounce, egg, pound, and
   ton; US volume values otherwise). From the quart down the table, counts have no spaces so
@@ -307,7 +315,11 @@ updated as new preferences come up; don't let it grow into a changelog.
   their plain names without "Dec": mile, inch, pound, ounce, grain, hour, minute,
   second, and so on (1 mph, a mile per hour, = 1 mv). The conventional time units are
   heh, bem, and sis. Only when a non-Dec unit must be named, call it US customary, e.g.
-  US customary mile (ucm).
+  US customary mile (ucm). Exceptions: /dec keeps "16 Dec inches", "15625 Dec grains",
+  and "a Dec hexayutagrain", which contrast Dec units with SI ones (and the inches come
+  before the paragraphs on redefined units). The glossary describes speeds in Dec terms
+  (1 Mv = 1000 orth per day, 1 Mo per day), never with SI-prefixed meters such as
+  megameters per hour or gigameters per hour.
 - Clashes with other systems are intentional, not problems to flag: `Mg` is 1000 grains
   (an egg), not the megagram, and Dec has no kilogram (a kilogram-sized unit is the hag,
   16 Mg, also called a quart or magnatad); `o` is the orth (𝜏r, short for orthodrome, a full circle; anchor `#o`; never `c`),
@@ -331,7 +343,9 @@ updated as new preferences come up; don't let it grow into a changelog.
   on 🝰267–🝰273, not 🝰266–🝰272. When checking such dates, apply the offset before calling
   them off by one. This mismatch comes from negative UTC offsets, not a weakness in Dec. Dec
   meets people where they are by adjusting dom/dow to their offset, so don't present it as
-  a Dec drawback.
+  a Dec drawback. The same applies to dates of sources from the Americas: Howard
+  Hinnant (Vermont) dated his article 2021-09-01, so its Dec date is 2021+185 (not 184)
+  while the tooltip still says September 1, 2021.
 - Declef, the Dec music system (a later article), is built on 14.1275 Lq for C0 (Octave 0,
   Decioctave 0; octave `ꭓ`, decioctave `dꭓ`), as in eq-octa, eq-perb, and the code that uses them. It is deliberately
   not 440 Hz tuning (exact value 14.1278 Lq): Declef closely matches C and F♯ to Decioctaves
@@ -340,6 +354,15 @@ updated as new preferences come up; don't let it grow into a changelog.
   them as off from standard pitch.
 - When a review comment argues about science (cosmology, astronomy, climate), base it on
   current evidence and on what the sentence actually claims, and say why.
+- Before flagging a figure as outdated, read the text fragment in its link (`#:~:text=`):
+  it often holds the current source value (the 2026 marathon record, 1:59:30 by Sabastian
+  Sawe, is 83 m🝰).
+- Review choices the user has settled, not to flag again: human-based units are "one size
+  fits all" (a 4 z Vitruvian Man has a 1 z forearm though the cubit is 10/9 z); units that
+  aren't essential to an article live only in the glossary (om, pent, pemp, °C); a symbol
+  defined in the paragraph right after a table may appear in that table first;
+  approximate ranges may round (A0 is 7.5 dꭓ, written 8); the dz³ list keeps its wine
+  glass link.
 - When a request quotes broken markdown syntax verbatim (e.g. a link written as
   `"text" (url)` instead of `[text](url)`), fix the escaped/underlying issue in the source
   qmd rather than treating the quote as literal prose to preserve.

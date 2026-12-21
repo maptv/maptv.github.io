@@ -11,6 +11,8 @@
 # 🝮 🝯 🝰 🝱 🝲 🝳 (U+1F76E-1F773, the alchemical symbols for hour, night, day-night,
 # month, half dram, and half ounce) come from Noto Sans Symbols at weight 400, unchanged.
 # 🝮 is the Dec hour (1/25 day); 🝰 is the day; 🝯 is the night (naw, nah).
+# 🜃 (U+1F703, the alchemical symbol for earth) is the grav, the Earth-based unit of
+# acceleration (18.3 mv per beat); it is scaled into the cell like 🝰.
 # 𓂣 (U+130A3, a forearm with the palm down) is the cubit. Its glyph is 1.4 em wide, so it
 # is narrowed to fill the 0.6 em cell and kept at 80% of its height (an even scale would
 # leave it a quarter em tall), then centered on MID like 🝮.
@@ -57,12 +59,12 @@ if f:
     save(f, OUT + "/NotoSansKR-FFB5.woff2")
 
 if SYM != "-":
-    # 🝮, 🝯, and 🝰 are monospaced like ॐ: each is scaled evenly (a squeeze in width alone would
+    # 🝮, 🝯, 🝰, and 🜃 are monospaced like ॐ: each is scaled evenly (a squeeze in width alone would
     # distort their loops) to fit the 0.6 em cell with side bearings, centered in it, and
     # centered vertically on MID, the middle of the cap height. 🝱 🝲 🝳 stay as they are.
-    f = cut(SYM, "🝮🝯🝰🝱🝲🝳")
+    f = cut(SYM, "🜃🝮🝯🝰🝱🝲🝳")
     gs = f.getGlyphSet(); G = f["glyf"]; MID, FILL = 357, 560
-    for cp in (0x1F76E, 0x1F76F, 0x1F770):
+    for cp in (0x1F703, 0x1F76E, 0x1F76F, 0x1F770):
         name = f.getBestCmap()[cp]
         bp = BoundsPen(gs); gs[name].draw(bp); x0, y0, x1, y1 = bp.bounds
         k = FILL / (x1 - x0)
