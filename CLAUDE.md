@@ -144,7 +144,9 @@ updated as new preferences come up; don't let it grow into a changelog.
   meters. Orth (𝜏r, short for orthodrome), vel (ωr, short for vēlōcitās), and tar (short
   for tarditās) are invariable too: "2 magnaorth" is 2000𝜏r, never "magnaorths" or
   "milivels". They replace the retired names taur, omegar, and upsilonr. Transliterated foreign
-  words are also invariable: jīng, wěi, and xún never take an "s". The short names of turn
+  words are also invariable: jīng, wěi, and xún never take an "s". The perbeat (p) is a
+  rate, like "per beat" or "hertz", so it is invariable too ("380 perbeat", never
+  "perbeats"), as are quotidie and its prefixed forms (lakhaquotidie, magnaquotidie). The short names of turn
   multiples and submultiples are like abbreviations, so they are invariable too:
   cott, dek, dec, cent, mil, sec, nan, xún, cotta, magna, magn, ayuta, ayut, alpi, alp, lakha, lakh, lili, lil, heh,
   hauh, kek, kauk, zen, nona, non, deka, deci, heha, hauhi, keka, kauki, zena, zemi, nani, pent, penta, and the rest ("4 cent", never "cents"). Season is an English
