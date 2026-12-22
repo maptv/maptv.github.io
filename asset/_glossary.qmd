@@ -13,6 +13,7 @@
 - [b10](#base10){#b10}: base10, decimal, the digits 0 to 9
 - [b24](#base24){#b24}: base24, 24 digits written as the lowercase Greek letters α to ω; counts sid after a number of seconds or heh after a UTC offset
 - [b25](#base25){#b25}: base25, pentavigesimal, 25 digits written as Ogham letters; zero-based digits run from the Ogham space mark ([&#x1680;]{.ogham}) for 0 through ᚁ (Beith) for 1 to ᚘ (Ifin) for 24, and one-based digits put ᚙ (Eamhancholl) for 25 in place of the space mark; counts hours
+- [calorie](#gravcalorie){#calorie}: calorie, 4 joules, 16 e&times;🜃&times;z, about 4.02 SI joules, the heat that warms 15 grains of water by 1 °C at about 17 °C; a Calorie, the unit on food labels, is 1000 calories or 16000 e&times;🜃&times;z; to remember it, 1 calorie is 4 joules or 16 e&times;🜃&times;z, as 1 zem is 4 SI decimeters or 16 inches
 - [o](#taur){#o}: orth, short for orthodrome (o), 𝜏*r*, a full circle; to remember it, a lowercase o looks like a circle, and an orthodrome, from Greek ὀρθός (orthós, straight) and δρόμος (drómos, course), is the straightest course around the Earth, a great circle; 10^5^ Mz, 40000 kilometers, nearly the circumference of the Earth, roughly the product of 𝜏 and the radius of the Earth, approximately the dividend of the surface area and the diameter of the Earth
     - [No](#nonataur){#No}: nonaorth, 10^9^ orth
     - [Mo](#magnataur){#Mo}: magnaorth, 10^3^ orth, 10^8^ Mz
@@ -93,7 +94,7 @@
     - [Mg](#magnagrain){#Mg}: magnagrain or magnadrop, 10^3^ grains or drops, 1 egg, 64 SI grams or 64 SI milliliters
     - [hag](#hexayutagrain){#hag}: hexayutagrain or hexayutadrop, 16 &times; 10^3^ grains or drops, 1 quart or magnatad (1000 tads), 2 pounds or pints, 4 cups, 16 eggs, 32 ounces, 64 tablespoons, 1024 SI grams or milliliters
     - [Hg](#hehgrain){#Hg}: hehagrain or hehadrop, 10^6^ grains or drops, 1 keg, 64 SI kilograms or 64 SI liters
-- [🜃](#gravitas){#grav}: grav, short for gravitās, Latin for heaviness, an Earth-based unit of acceleration, 18.3 mv per beat or 18.3 zem per beat squared, standard gravity rounded to within 0.01% (9.80665 SI meters per SI second squared); to remember it, gravitās (grav) is like "gravity", and like vel and tar, it is a Latin clipping; 🜃 is the alchemical symbol for earth (U+1F703); the force of gravity on a magnagrain (an egg) is 1 Mg&middot;🜃, about 0.63 SI newtons; lifting an egg 1 zem takes 1 Mg&middot;🜃&middot;z, about 0.25 SI joules; 1 Mg&middot;🜃&middot;z per beat is about 0.29 SI watts
+- [🜃](#gravitas){#grav}: grav, short for gravitās, Latin for heaviness, an Earth-based unit of acceleration, 18.3 mv per beat or 18.3 zem per beat squared, standard gravity rounded to within 0.01% (9.80665 SI meters per SI second squared); to remember it, gravitās (grav) is like "gravity", and like vel and tar, it is a Latin clipping; 🜃 is the alchemical symbol for earth (U+1F703); the force of gravity on an egg is 1 e&times;🜃, about 0.63 SI newtons; lifting an egg 1 zem takes 1 e&times;🜃&times;z, about 0.25 SI joules; 1 e&times;🜃&times;z per beat is about 0.29 SI watts
 - [S](#cotta){#cot}: season, a group of one hundred days, 10 xún; S for season; the [cornucopia](https://en.wikipedia.org/wiki/Cornucopia), the horn of plenty overflowing with the fruits and vegetables of the autumn harvest, links the hundred days of a season with the harvest; S and s are unrelated, like B and b: S is the season and s the second, even though a season is 9 million seconds, just as B is the bimester and b the beat, even though a bimester is 5.9 or 6 million beats; formerly called cot (C, short for cotta), a name that now belongs to 10^2^ turns in general (Ȼ, cott); before that written H and, earlier still, ﾲ, the halfwidth Hangul letter pieup (U+FFB2), which looks like a capital H with a line at the bottom and was inspired by Baek-il (백일), the Korean celebration of the first 100 days of a baby's life, whose first letter is pieup (ㅂ), and 百日宴 (bǎi rì yàn), the Chinese banquet for the same occasion; bǎi (百) is the Pinyin form of the Chinese character for one hundred
     - [piS](#positiveintegercot){#picot}: positive integer season, &LeftFloor;pi🝰 / 100&RightFloor;, 0 to 3
     - [niS](#negativeintegercot){#nicot}: negative integer season, &LeftFloor;ni🝰 / 100&RightFloor;, -4 to -1
@@ -105,6 +106,7 @@
 - [HSV](#huesaturationvalue){#hsv}: hue saturation value
 - [i](#inch){#i}: inch, a sixteenth of a zem, 25 millimeters
 - [ISO](#internationalorganizationforstandardization){#iso}: [International Organization for Standardization](https://en.wikipedia.org/wiki/International_Organization_for_Standardization), the body behind ISO 8601 dates such as 1970-01-01 (ISO month date) and 1970-W01-4 (ISO week date)
+- [joule](#gravjoule){#joule}: joule, 4 e&times;🜃&times;z, the energy needed to lift 4 eggs 1 zem, about 1.004 SI joules, a quarter of a calorie
 - [j](#jing){#j}: jīng (经), a full circle around the Earth moving North or South through both Poles, a measure of latitude; short for 经圈 (jīngquān), "meridian circle," to emphasize a full circle rather than a meridian, which can be a half circle; an uppercase "J" without a serif is a vertical line drawn from top to bottom, like a jīng running from the North Pole to the South Pole, with a curve at the bottom where the jīng turns to come back up the other side of the Earth; although not the same as the jīng in Běijīng (北京) and Nánjīng (南京), jīng (经) is related to North (Běi) and South (Nán); on a loom, 经 is the warp, the threads that run lengthwise
     - [dj](#xiaojing){#xj}: decijīng, 10^-1^ jīng (经)
     - [mj](#millijing){#mj}: milijīng, a thousandth of a jīng (经)
@@ -118,14 +120,15 @@
     - [PoB](#pentadayofbimester){#pob}: pentaday of bimester, &LeftFloor;🝰oB / 5&RightFloor;, 0 to 11
     - [Pir](#pentadayinterquintilerange){#pir}: pentaday interquintile range, 🝰oP 1 to 3, the three days between two lim
     - [lim](#liminalinterconnectingmargin){#lim}: liminal interconnecting margin, the pair of days between two Pir, 🝰oP 4 and the following 🝰oP 0
-- [mip](#multiplicativeinversepair){#mip}: multiplicative inverse pair, two units whose product is 1, such as b and Lq, 🝰 and q, or m🝰 and Mq, or v and ʌ
+- [mip](#multiplicativeinversepair){#mip}: multiplicative inverse pair, two units whose product is 1, such as b and p (Lq), 🝰 and q, or m🝰 and Mq, or v and ʌ
 - [🝱]{#month}: month, a Gregorian calendar month, 28 to 31 days; the alchemical symbol for month (U+1F771), because a month is not a fixed number of days
 - [NOAA](#nationaloceanicandatmosphericadministration){#noaa}: [National Oceanic and Atmospheric Administration](https://www.noaa.gov), source of the General Solar Position Calculations document
 - [ॐ](#orthodromemeter){#om .mono}: om, orthodrome meter, Dz, 10 zem, 4 SI meters, a ten-millionth of an orth; the Devanagari om (U+0950); a ten-millionth of a turn is ꝁ (kauk)
+- [p](#perbeat){#per}: perbeat, once per beat, 1/b, the inverse of a beat, also written Lq (lakhaquotidie, 10^5^ quotidie); p is b flipped top to bottom, as the quotidie (q) is an upside-down d; products of e, z, and p give force (e&times;z&times;p^2^), energy (e&times;z^2^&times;p^2^), and power (e&times;z^2^&times;p^3^), and 1 🜃 is 18.3 z&times;p^2^
 - [parhau](#parallaxhauhet){#parhau}: parallax hauhet, the distance at which 1 astronomical unit spans a hauh (ħ, 10^-6^ turn), 3.74 No / 𝜏, about 595.239 Ho or 2.51667 light years; parhau is also Welsh for "to continue" or "to endure"
 - [q](#quotidie){#q}: quotidie (Latin for daily), once per day, the inverse of a day, 10^-5^ Lq; the letter q is an upside-down d, as the quotidie is the inverse of a day
     - [Mq](#magnaquotidie){#Mq}: magnaquotidie, 1000 quotidie, once per miliday, a hundredth of an Lq
-    - [Lq](#laksaquotidie){#Lq}: lakhaquotidie, 10^5^ quotidie, once per beat (liliday), 100 Mq, the inverse of a beat; with Mq, it replaces the retired perbeat as a unit of frequency
+    - [Lq](#laksaquotidie){#Lq}: lakhaquotidie, 10^5^ quotidie, once per beat (liliday), 100 Mq, the inverse of a beat, also called the perbeat (p)
 - [Q]{#quadricentennial}: quadricentennial, 400 years, 146097 days, 20871 weeks, after which the Gregorian calendar repeats; uppercase like other groups of days, and unlike q, the quotidie
 - [r](#rose){#r}: compass rose, a full **r**otation along the horizon, 360 compass degrees
     - [saa](#solarazimuthangle){#saa}: solar azimuth angle, the direction of the Sun along the horizon measured clockwise from North
@@ -156,9 +159,9 @@
     - [sicm&sup2;](#squarecentimeter){#sicm2}: square SI centimeter, 6.25 square centizem
     - [sikm&sup2;](#squarekilometer){#sikm2}: square SI kilometer, 6.25 Mz&sup2;
     - [sicm&sup3;](#cubiccentimeter){#sicm3}: cubic SI centimeter, 1 SI milliliter, a thousandth of an SI liter, 15.625 drops
-- [siN](#sinewton){#siN}: SI newton, the force that accelerates 1 SI kilogram by 1 SI meter per SI second squared, about 1.59 Mg&middot;🜃
-- [siJ](#sijoule){#siJ}: SI joule, 1 SI newton times 1 SI meter, about 3.98 Mg&middot;🜃&middot;z
-- [siW](#siwatt){#siW}: SI watt, 1 SI joule per SI second, about 3.44 Mg&middot;🜃&middot;z per beat
+- [siN](#sinewton){#siN}: SI newton, the force that accelerates 1 SI kilogram by 1 SI meter per SI second squared, about 1.59 e&times;🜃
+- [siJ](#sijoule){#siJ}: SI joule, 1 SI newton times 1 SI meter, about 3.98 e&times;🜃&times;z or 0.996 joules
+- [siW](#siwatt){#siW}: SI watt, 1 SI joule per SI second, about 3.44 e&times;🜃&times;z per beat or 0.86 watts
 - [sol](#speedoflight){#sol}: speed of light, 647551709.28 mv, 299792458 sim per sis
 - [sos](#speedofsound){#sos}: speed of sound at 15 degrees Celsius, 735.048 milivel, 326.688 meters per second, 340.3 meters per SI second
 - [sda](#solardeclinationangle){#sda}: solar declination angle, the latitude at which the Sun is directly overhead
@@ -206,8 +209,7 @@
         - [㎆̵](#mabiturn){#mabi}: mabi, magna binary, 2^10^ or 1024 turns, the binary counterpart of M̸; the square megabyte symbol ㎆ (U+3386) with a stroke
     - [Ȼ](#cottaturn){#Ct .mono}: cott, short for cotta, 10^2^ turns; cott is the first four letters of Cottus; after Cottus, one of the three hundred-handed giants of Greek and Roman mythology, the Hecatoncheires, whom the Romans called Centimanes (Latin centimani, hundred-handed), so that cotta and its partner centi both recall the hundred hands of the Centimanes, just as heha and hauhi recall Heh and Hauhet; C is also the Roman numeral C (centum); 100 days make a season, [S](#cot)
     - [Đ](#decaturn){#Dt .mono}: dek, short for dekaturn, 10 turns; D with a stroke (U+0110), D for deka, spelled with a k like δέκα (déka), Greek for ten; a Đ of days is a dek, a dekaday, [D🝰](#Dd)
-    - [Ᵽ](#pent){#Pt .mono}: pent, short for penta, a pentaturn, five turns, the inverse of ᵽ; P with a stroke (U+2C63), P for penta, Greek for five; a pent of days is a pentaday, [⬠](#p)
-    - [ᵽ](#pemptiturn){#pt .mono}: pemp, short for pempti, a fifth of a turn, 2 deciturns, 72 degrees, 𝜏/5 or 2𝜋/5 radians, the inverse of Ᵽ; p with a stroke (U+1D7D), p for pempti, from Greek πέμπτη, fifth
+    - [Ᵽ](#pent){#Pt .mono}: pent, short for penta, a pentaturn, five turns, P with a stroke (U+2C63), P for penta, Greek for five; a pent of days is a pentaday, [⬠](#p)
     - [đ](#deciturn){#dt .mono}: dec, short for deciturn, 10^-1^ turn, 36 degrees, 𝜏/10 or 𝜋/5 radians; d with a stroke (U+0111), d for deci
     - [ȼ](#centiturn){#ct .mono}: cent, centiturn, a hundredth of a turn, 3.6 degrees, 𝜏/100 or 𝜋/50 radians
     - [₥](#milliturn){#mt .mono}: mil, militurn, a thousandth of a turn, 0.36 degrees, 𝜏/1000 or 𝜋/500 radians
@@ -225,6 +227,7 @@
     - [Mv](#magnaomegar){#Mv}: magnavel, 10^3^ vel, *M*ωr, 1000 orth per day, 1 Mo per day, approximately 0.1544% of the speed of light
     - [mv](#milliomegar){#mv}: milivel, mωr, 1 mile per hour (m/🝮), 1.6 kilometers per hour, 0.[♂]{.tool data-bs-toggle="tooltip" data-bs-title="base9 digit 4"} meters per second, 1 zem per beat, approximately 0.136% of the speed of sound
 - [ʌ](#upsilonr){#ur}: tar, short for tarditās, Latin for slowness, the inverse of a vel, 1/v, 🝰/o, b/Mz, a unit of slowness; to remember it, tarditās (tar) is like "tardy", and moving across a tar pit is slow; vel and tar are three-letter Latin clippings that pair fast with slow; symbolized by an upside-down v (ʌ), because a tar turns a vel upside down; using the International Phonetic Alphabet, the English pronunciation of "[up](https://en.wiktionary.org/wiki/up#Pronunciation:~:29%3A%20/-,%CA%8Cp,-/%2C%20%5B%CA%8Cp%CC%9A%5D&text=%29%3A%20/-,%CA%8Cp,-/%2C%20%5B%CA%8C%CA%94p)" can be written as ʌp
+- [watt](#gravwatt){#watt}: watt, 1 joule per beat, 4 e&times;🜃&times;z per beat, about 1.16 SI watts; to remember it, a joule is 4 e&times;🜃&times;z and a watt is 4 e&times;🜃&times;z per beat; a person who eats 2000 Calories a day averages 80 watts
 - [W]{#week}: week, 7 days; uppercase like other groups of days
 - [w](#wei){#w}: wěi (纬), parallel, a full circle around the Earth moving East or West at the same latitude, a measure of longitude; short for 纬圈 (wěiquān), "latitude circle"; can be thought of as a measure of the **w**idth of a jīng on **E**arth; "w" is written from left to right, like a wěi running from **W**est to **E**ast across a map, starts the word "width," as in the width of a map, and is one of the widest letters in proportional fonts; on a loom, 纬 is the weft, the threads that run crosswise
     - [dw](#xiaowei){#xw}: deciwěi, 10^-1^ wěi (纬), a tenth of a parallel

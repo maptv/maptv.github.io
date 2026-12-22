@@ -147,7 +147,7 @@ updated as new preferences come up; don't let it grow into a changelog.
   words are also invariable: jīng, wěi, and xún never take an "s". The short names of turn
   multiples and submultiples are like abbreviations, so they are invariable too:
   cott, dek, dec, cent, mil, sec, nan, xún, cotta, magna, magn, ayuta, ayut, alpi, alp, lakha, lakh, lili, lil, heh,
-  hauh, kek, kauk, zen, nona, non, deka, deci, heha, hauhi, keka, kauki, zena, zemi, nani, pent, penta, pemp, pempti, and the rest ("4 cent", never "cents"). Season is an English
+  hauh, kek, kauk, zen, nona, non, deka, deci, heha, hauhi, keka, kauki, zena, zemi, nani, pent, penta, and the rest ("4 cent", never "cents"). Season is an English
   word, so it pluralizes ("2 seasons"), but its symbol S does not. Naturalized English words with Latin or Greek roots
   (turn, beat, degree) pluralize normally.
 - Acronym case: acronyms Dec coins are all lowercase (🝰oy, to🝰, tzo); external acronyms
@@ -165,7 +165,7 @@ updated as new preferences come up; don't let it grow into a changelog.
   is fine for the ten half-circle lines that separate the Dec time zones (ten full circles
   would make only five lines), so don't swap it for "meridian", which can mean a half or a
   full circle; days in the year is `syl`, not `n` (`n` is the 10^-9 prefix); the inverse of a beat is
-  `Lq` (lakhaquotidie, 10^5 q), not perbeat (`p`, formerly `þ`, retired) or `iob`; the 400-year period
+  the perbeat `p` (glossary `#per`, first use `#perbeat`; b flipped top to bottom), also written `Lq` (lakhaquotidie, 10^5 q), not `þ` or `iob`; the 400-year period
   is a quadricentennial (`Qoe`, `yoQ`, `doQ`), not a cycle (`coe`, `yoc`, `doc`), because
   Hinnant calls it an era; the 467-day Decyther period is a hexadecimester (`doh♀`, `q♀oh♀`,
   `🝱oh♀`, `boh`), not a cycle. Every Venusian period acronym is written with a ♀ subscript
@@ -192,8 +192,7 @@ updated as new preferences come up; don't let it grow into a changelog.
   Turn digits: ꞤƵꝀĦŁȺM̸ȻĐt.đȼ₥ⱥłħꝁƶꞥ. Metric prefix names are retired except deci and centi; deca and
   milli are respelled deka and mili. Every long name is its short name plus a for
   multiples (deka, cotta, magna, ayuta, lakha, heha, keka, zena, nona, and penta for 5)
-  or i for submultiples (deci, centi, mili, alpi, lili, hauhi, kauki, zemi, nani, and
-  pempti for 1/5): dek/deka, mil/mili, lakh/lakha, hauh/hauhi. Prefixed units follow the
+  or i for submultiples (deci, centi, mili, alpi, lili, hauhi, kauki, zemi, and nani): dek/deka, mil/mili, lakh/lakha, hauh/hauhi. Prefixed units follow the
   prefix spelling everywhere in Dec (miliday, liliday, lakhaquotidie, dekaday), but SI
   units keep SI spelling (millimeter, milliliter, SI milliseconds). Tables tbl-sub and
   tbl-mul have name, prefix, symbol, and value columns. Their general turns are the dekaturn Đ (dek for short) and
@@ -208,8 +207,8 @@ updated as new preferences come up; don't let it grow into a changelog.
   joins the name to the unit: deciday (d🝰), hauhiday (h🝰), magnazem (Mz), cottazem (Cz),
   dekasecond (Ds), magnagrain (Mg), hehagrain (Hg), magnaorth (Mo), nonaorth (No), hauhiorth
   (ho), magnaquotidie (Mq), liliwěi (lw), liliday (l🝰); alpiday (a🝰; its short name is alp, as dec/time says), and the beat (b) is a synonym of the liliday. B and b are not prefixes: B is
-  the bimester and b the beat, and Lq (lakhaquotidie) is the inverse of b. S and s are unrelated in the same way: S is the season (100 days) and s the second, even though a season is 9 million seconds, as a bimester is 5.9 or 6 million beats. The /dec code examples name the Lq function `lakhaq`. Short turn names, used in tbl-sub and tbl-mul (the text uses the long names as prefixes): dec (đ), cent (ȼ), mil (₥), alp
-  (ⱥ), lil (ł), hauh (ħ), kauk (ꝁ), zem (ƶ), nan (ꞥ), pemp (ᵽ); dek (Đ), cott (Ȼ), magn (M̸), ayut (Ⱥ),
+  the bimester and b the beat, and p (the perbeat, also Lq) is the inverse of b; P and p are likewise unrelated (pent and perbeat). S and s are unrelated in the same way: S is the season (100 days) and s the second, even though a season is 9 million seconds, as a bimester is 5.9 or 6 million beats. The /dec code examples name the Lq function `lakhaq`. Short turn names, used in tbl-sub and tbl-mul (the text uses the long names as prefixes): dec (đ), cent (ȼ), mil (₥), alp
+  (ⱥ), lil (ł), hauh (ħ), kauk (ꝁ), zem (ƶ), nan (ꞥ); dek (Đ), cott (Ȼ), magn (M̸), ayut (Ⱥ),
   lakh (Ł), heh (Ħ), kek (Ꝁ), zen (Ƶ), non (Ꞥ), pent (Ᵽ). Xún (旬) uses the standard pinyin spelling;
   the former spelling xiún is retired (anchors such as `#xiun` keep it). Other kept names: hour, minute, second, om, the day groups xún (X) and season (S), and parhau (parallax hauhet; also Welsh for "to
   endure"). Days take explicit prefixes:
@@ -219,14 +218,14 @@ updated as new preferences come up; don't let it grow into a changelog.
   ten-turn Ӿ (now đ and Đ), arcbeat `a` and
   milliarcbeat `ma` (a lil of a circle is ł; of a wěi, lw), line `l`/`ł` (now lili), ayut and akari (now
   alpi), bulk `Ƀ`/`ƀ` (now lakha Ł and lil ł), the ell ℓ (now cubit 𓂣),
-  perbeat `p`/`ꝑ` (now Lq; p is pempti, the pemp), mic `µ̸`, ॐ̵ (now ꝁ), the turn 🝮 for heh, ↂ̵, Ø, Ǥ, ‰, K and H as kilo and
+  `ꝑ` (the perbeat is a plain p), the pemp `ᵽ` and its prefix pempti (p is the perbeat), mic `µ̸`, ॐ̵ (now ꝁ), the turn 🝮 for heh, ↂ̵, Ø, Ǥ, ‰, K and H as kilo and
   hecto. The year digits are AMCXy (Ay 10^4 y, My, Cy, Xy, y). Beyond 10^±9 the
   glossary keeps only multiples whose symbols clash with nothing: ter `Ŧ` (the one in
   tbl-mul; heha, nona, and ter recall 6, 9, and 12 zeros), exa `Ɇ`, yot `Ɏ` (not yotta, to match rot; id `#yotta`, since `#yot` is the
   year of tricennium, whose acronym is yoﾵ), and rot `Ɍ`. There are no submultiples below
   10^-9 and no pet, zet, or quet: pic, femt, att, zept, yoct, ront, quect, pet, zet, and quet
   are retired because their symbols differed from Dec ones only by a stroke (a̸/ⱥ,
-  z̸/ƶ, Z̸/Ƶ, Ꝗ/Q). Ᵽ and ᵽ are now the pent and pemp. The glossary also keeps the binary mabi `㎆̵`
+  z̸/ƶ, Z̸/Ƶ, Ꝗ/Q). Ᵽ is now the pent; it has no stroked inverse. The glossary also keeps the binary mabi `㎆̵`
   (magna binary, 2^10 t; the megabyte symbol), hebi (heha binary, 2^20), and nobi (nona
   binary, 2^30); hebi and nobi have no symbols and stay out of tbl-mul. Anchors follow
   the names: a glossary entry's id is its symbol in ASCII (`#Mz`, `#ho`,
@@ -242,7 +241,7 @@ updated as new preferences come up; don't let it grow into a changelog.
   name of the deciturn. Both are pronounced det͡s (IPA), дэц in Cyrillic. Dec is always
   capitalized for the system and dec is always lowercase for the deciturn, even at the
   start of a sentence: "Dec is a measurement system." but "A dec is a deciturn."
-- Letters: 🝰 day, q quotidie (once per day, 1/🝰; Mq once per m🝰; Lq = 1/b = 10^5 q), b beat (a liliday, not a prefix),
+- Letters: 🝰 day, q quotidie (once per day, 1/🝰; Mq once per m🝰; p perbeat = Lq = 1/b = 10^5 q), b beat (a liliday, not a prefix),
   o orth (orthodrome), t turn, f inverse turn, v vel, ʌ tar, 🜃 grav (gravitās; 18.3 mv/b,
   rounded standard gravity; U+1F703, the alchemical earth; `#grav`, first use `#gravitas`;
   invariable like vel and tar), z zem,
@@ -270,9 +269,8 @@ updated as new preferences come up; don't let it grow into a changelog.
   write l (lili) that keeps it apart from 1 and I, just as ꊰ is for f. The cubit
   is a unit, not a prefix, and stays out of tbl-sub and tbl-mul (1 𓂣/s = 1 mv; 1 𓂣/b ≈ 1 knot). The om (orthodrome meter, 10 z = 4 sim) is ॐ
   (`.mono`, `#om`). The pent (5 t; prefix penta, letter P, as in the
-  pentaday) is Ᵽ (`#Pt`, first use `#pent`), and its inverse, the pemp (1/5 t; prefix pempti, letter p,
-  Greek πέμπτη, fifth), is ᵽ (`#pt`, first use `#pemptiturn`); both are only in the glossary, not in tbl-sub/tbl-mul or the /dec text (the pent
-  will matter in dec/date and the pemp perhaps in dec/time). Min is ′̵ (1/1500 t), sec ꟍ (1/90000 t); ħ is 10^-6 t, not an hour.
+  pentaday) is Ᵽ (`#Pt`, first use `#pent`); it is only in the glossary, not in tbl-sub/tbl-mul or the /dec text (it
+  will matter in dec/date). The pemp (ᵽ, 1/5 t) and its prefix pempti are retired: p is the perbeat. Min is ′̵ (1/1500 t), sec ꟍ (1/90000 t); ħ is 10^-6 t, not an hour.
   Fonts: `DecTurn` and `DecTurnMono` in `asset/style.css` (DejaVu Sans subsets built by
   `.github/scripts/build_turn_fonts.py`, which also draws ꟍ and ꞙ) must cover every stroked
   letter in the ladder; `.github/scripts/build_symbol_fonts.py` builds the ﾵ subset (Baekil
@@ -281,8 +279,14 @@ updated as new preferences come up; don't let it grow into a changelog.
   prefix ㎆ comes from the Baekil subset (U+0335 bar by `stroke_binary_font.py`). An SI unit is
   `si` + its SI symbol (`sim`, `sikm`, `sicm³`, `sikm/h` per Dec hour, `sig`, `sikg`, `sil`,
   `siml`, `sis`, `siN`, `siJ`, `siW`; ids `#sikm`, `#sicm3`, `#siN`). Force, energy, and
-  power have no named Dec units: /dec writes them as products of the grav (Mg&middot;🜃,
-  Mg&middot;🜃&middot;z, Mg&middot;🜃&middot;z/b). SI case is kept after `si`, and the plain SI column
+  power have no named Dec units (names and symbols are tabled) except the grav-based joule
+  (4 e&times;🜃&times;z, 1.004 siJ; `#joule`, first use `#gravjoule`) and calorie (4 joules, 16 e&times;🜃&times;z,
+  4.02 siJ, warms 15 g of water by 1 °C at about 17 °C; a food Calorie is 1000 calories; `#calorie`, first use
+  `#gravcalorie`), and the watt (1 joule per beat, 4 e&times;🜃&times;z/b, 1.16 siW; `#watt`, first use
+  `#gravwatt`); there is no Dec newton (force stays e&times;🜃). Otherwise, /dec writes them as products of the grav
+  (e&times;🜃, e&times;🜃&times;z, e&times;🜃&times;z/b) and, coherently, of e, z, and p with exponents
+  (e&times;z&times;p², e&times;z²&times;p², e&times;z²&times;p³; 1 🜃 = 18.3 z&times;p²), never as letter strings like "zzepp",
+  which read as prefixes (zz = zemizem). SI case is kept after `si`, and the plain SI column
   of `_kegtable.qmd` stays SI. µ (U+00B5) appears only in SI units (si&micro;l); the Greek
   μ (U+03BC) is the base24 digit 11.
 - Mass and volume: `g` is both the grain (granum) and the drop (gutta), and almost every
@@ -359,7 +363,7 @@ updated as new preferences come up; don't let it grow into a changelog.
   Sawe, is 83 m🝰).
 - Review choices the user has settled, not to flag again: human-based units are "one size
   fits all" (a 4 z Vitruvian Man has a 1 z forearm though the cubit is 10/9 z); units that
-  aren't essential to an article live only in the glossary (om, pent, pemp, °C); a symbol
+  aren't essential to an article live only in the glossary (om, pent, °C); a symbol
   defined in the paragraph right after a table may appear in that table first;
   approximate ranges may round (A0 is 7.5 dꭓ, written 8); the dz³ list keeps its wine
   glass link.
