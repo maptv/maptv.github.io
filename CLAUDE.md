@@ -150,7 +150,14 @@ updated as new preferences come up; don't let it grow into a changelog.
   hauh, kek, kauk, zen, nona, non, deka, deci, heha, hauhi, keka, kauki, zena, zemi, nani, pent, penta, and the rest ("4 cent", never "cents"). Season is an English
   word, so it pluralizes ("2 seasons"), but its symbol S does not. Naturalized English words with Latin or Greek roots
   (turn, beat, degree) pluralize normally.
-- Acronym case: acronyms Dec coins are all lowercase (🝰oy, to🝰, tzo); external acronyms
+- Acronym length: Dec aims for three-letter name acronyms (doy, tod, Gez, Jab, Gab) and two-letter
+  unit symbols (a prefix letter plus a unit letter: Mz, dz, Hg); the single-letter prefixes
+  never need to combine (no centimilli), so two letters suffice. The letters of a name
+  acronym stand for words, not unit symbols (the o in 🝰oy and doy is "of", not the orth),
+  but a name that can take a prefix must not start with a Dec unit letter: Mgez would
+  read as Mg (egg) + ez and Hgez as Hg (keg) + ez, hence Gez with a capital G.
+- Acronym case: acronyms Dec coins are all lowercase (🝰oy, to🝰, tzo), except Gez, Gab, and
+  Jab, whose G is the grav and J the joule; external acronyms
   keep their standard form (UTC, HSL, HSV, RGB, ISO, JDN, BMI). This applies to link text
   and tooltips, not to anchors like `#utc`. Case can tell them apart: Dec's bpm (beats
   per miliday) vs. the external BPM (beats per bem). Beats per minute (the Dec minute)
@@ -244,7 +251,8 @@ updated as new preferences come up; don't let it grow into a changelog.
 - Letters: 🝰 day, q quotidie (once per day, 1/🝰; Mq once per m🝰; p perbeat = Lq = 1/b = 10^5 q), b beat (a liliday, not a prefix),
   o orth (orthodrome), t turn, f inverse turn, v vel, ʌ tar, 🜃 grav (gravitās; 18.3 mv/b,
   rounded standard gravity; U+1F703, the alchemical earth; `#grav`, first use `#gravitas`;
-  invariable like vel and tar), z zem,
+  invariable like vel and tar; also written G, its typable form, as f is for ꊰ and l for ℓ),
+  z zem,
   y year, w wěi, j jīng, u ounce, g grain or drop, r rose, s second, e egg, i inch, ꭓ octave
   (Latin chi U+AB53, `#chroma`; decioctave dꭓ, `#xchroma`), 🝮 hour (1/25 🝰, U+1F76E; as a
   turn 🝮̵), ′ minute, 🝱 month, ⬠ pentaday. A day and a year are each one turn of
@@ -256,7 +264,12 @@ updated as new preferences come up; don't let it grow into a changelog.
   the same at the start of a phrase: "🝰oW 0", "🝰o🝱 1", "🝰oX 3"; the night arc acronyms are 🝯aw and 🝯ah (🝯, U+1F76F, the alchemical night);
   to🝰 (time of day) ends
   with it too, as do pi🝰, ni🝰, and mi🝰 (positive, negative, and mixed integer 🝰oy); other
-  acronyms whose d is not the day keep it). Anchors, equation
+  acronyms whose d is not the day keep it). In acronyms d is the deciday and 🝰 the day: doy
+  is the deciday of year and tod the time of deciday, beside 🝰oy (day of year) and to🝰
+  (time of day). dec/time uses doy, to🝰, and tod; /dec uses only 🝰oy. `#doy` and `#tod`
+  already belong to 🝰oy and to🝰, so the deciday ones use `#ddoy` and `#todd` (first uses `#decidayofyear`,
+  `#timeofdeciday`). The day needs its own symbol 🝰 so that D and d stay free for deka
+  and deci, the pair whose pattern every other prefix pair continues. Anchors, equation
   and section ids, OJS identifiers, CSS classes, and code keep the old lowercase names
   (`#dow`, `#eq-moy`, `#eq-pih`, `dob`, `decDoxGrave`). "days in month" is di🝱
   (a tooltip). The 24-per-day hour, minute, and second are heh, bem, and sis (1/86400 🝰);
@@ -279,14 +292,26 @@ updated as new preferences come up; don't let it grow into a changelog.
   prefix ㎆ comes from the Baekil subset (U+0335 bar by `stroke_binary_font.py`). An SI unit is
   `si` + its SI symbol (`sim`, `sikm`, `sicm³`, `sikm/h` per Dec hour, `sig`, `sikg`, `sil`,
   `siml`, `sis`, `siN`, `siJ`, `siW`; ids `#sikm`, `#sicm3`, `#siN`). Force, energy, and
-  power have no named Dec units (names and symbols are tabled) except the grav-based joule
-  (4 e&times;🜃&times;z, 1.004 siJ; `#joule`, first use `#gravjoule`) and calorie (4 joules, 16 e&times;🜃&times;z,
-  4.02 siJ, warms 15 g of water by 1 °C at about 17 °C; a food Calorie is 1000 calories; `#calorie`, first use
-  `#gravcalorie`), and the watt (1 joule per beat, 4 e&times;🜃&times;z/b, 1.16 siW; `#watt`, first use
-  `#gravwatt`); there is no Dec newton (force stays e&times;🜃). Otherwise, /dec writes them as products of the grav
-  (e&times;🜃, e&times;🜃&times;z, e&times;🜃&times;z/b) and, coherently, of e, z, and p with exponents
-  (e&times;z&times;p², e&times;z²&times;p², e&times;z²&times;p³; 1 🜃 = 18.3 z&times;p²), never as letter strings like "zzepp",
-  which read as prefixes (zz = zemizem). SI case is kept after `si`, and the plain SI column
+  power units are grav-based. Force: gravegg `Ge` (e&middot;🜃, the weight of an egg, 0.628 siN;
+  `#Ge`, first use `#gravegg`; mnemonic German Gewalt); there is no Dec newton, and 1 siN is
+  about 1.6 Ge. Jerk: grav a beat `Gab` (🜃/b; `#Gab`, first use `#gravabeat`; mnemonic "that
+  jerk sure has the gift of gab"). Energy: grav egg zem `Gez`, also written 🜃ez (Ge&middot;z,
+  0.251 siJ; `#Gez`, first use `#graveggzem`; Gez is typable, 🜃ez stands out; mnemonic: Gez
+  sounds like "gas", and stepping on the gas pedal spends energy); joule `J` (4 Gez, 1.004 siJ;
+  `#J`, first use `#gravjoule`; J and j, the jīng, are unrelated like B and b); calorie (4 J,
+  16 Gez, 4.02 siJ, warms 15 g of water by 1 °C at about 17 °C; a food Calorie is 1000
+  calories; `#calorie`, first use `#gravcalorie`; no symbol, since "cal" reads as prefixes).
+  Power: watt (1 J per Dec second, 3.6 Gez/b, 1.046 siW; `#watt`, first use `#gravwatt`) and
+  joule a beat `Jab` (1 J/b, 4 Gez/b, 10/9 watt, 1.162 siW; `#Jab`, first use `#jouleabeat`;
+  a 2000-Calorie day averages 80 Jab). Patterns: 1 calorie = 4 J = 16 Gez (like 1 z = 4 sidm
+  = 16 i). Gez, Gab, and Jab are capitalized (G is the grav, J the joule) so prefixed forms
+  read one way (MGez, not Mg + ez). "A"/"an" can replace "per" in Dec names, as in "60 miles
+  an hour" (Jab, Gab); more names may follow this pattern. The ab in Jab and Gab is not the
+  alpibeat, which can be written as a naniday instead. The coherent forms use e, z, and p
+  with exponents (Ge = 18.3 e&middot;z&middot;p², Gez = 18.3 e&middot;z²&middot;p², Jab = 73.2 e&middot;z²&middot;p³; 1 🜃 =
+  18.3 z&middot;p²), never letter strings like "zzepp", which read as prefixes (zz = zemizem).
+  Products of units take a middle dot (`&middot;` in prose, `\cdot` in LaTeX); × is only
+  for multiplying numbers (16&times;10^3^, 18.3 mv/b &times; 1 b). SI case is kept after `si`, and the plain SI column
   of `_kegtable.qmd` stays SI. µ (U+00B5) appears only in SI units (si&micro;l); the Greek
   μ (U+03BC) is the base24 digit 11.
 - Mass and volume: `g` is both the grain (granum) and the drop (gutta), and almost every
