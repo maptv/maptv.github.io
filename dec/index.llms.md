@@ -168,15 +168,15 @@ $$\text{wavelength} = \text{speed} \times \text{period} = \dfrac{\text{speed}}{\
 
 #### 17 Visible audible frequencies
 
-The approximate frequency limits of human senses are 328.32 to 682.56 trillion [Lq](#Lq) for [visible](https://en.wikipedia.org/wiki/Visible_spectrum#:~:text=the%20band%20of%20the%20electromagnetic%20spectrum%20that%20is%20visible%20to%20the%20human%20eye) light and [17.28](https://en.wikipedia.org/wiki/Hearing_range#:~:text=commonly%20given%20as%2020%20to%2020%2C000) to [17280](https://en.wikipedia.org/wiki/Hearing_range#:~:text=commonly%20given%20as%2020%20to%2020%2C000) [Lq](#Lq) for [audible](https://en.wikipedia.org/wiki/Hearing_range#:~:text=the%20frequency%20range%20that%20can%20be%20heard%20by%20humans) sound. The range inputs below control the sound player beneath them. The first range input below represents a frequency of [Lq](#Lq), a period of 1 / [Lq](#Lq) = milibeats ([mb](#mb)), and a wavelength of 735.048 [mv](#mv) / [Lq](#Lq) = [z](#z).
+The approximate frequency limits of human senses are 328.32 to 682.56 trillion [p](#per) for [visible](https://en.wikipedia.org/wiki/Visible_spectrum#:~:text=the%20band%20of%20the%20electromagnetic%20spectrum%20that%20is%20visible%20to%20the%20human%20eye) light and [17.28](https://en.wikipedia.org/wiki/Hearing_range#:~:text=commonly%20given%20as%2020%20to%2020%2C000) to [17280](https://en.wikipedia.org/wiki/Hearing_range#:~:text=commonly%20given%20as%2020%20to%2020%2C000) [p](#per) for [audible](https://en.wikipedia.org/wiki/Hearing_range#:~:text=the%20frequency%20range%20that%20can%20be%20heard%20by%20humans) sound. The range inputs below control the sound player beneath them. The first range input below represents a frequency of [p](#per), a period of 1 / [p](#per) = milibeats ([mb](#mb)), and a wavelength of 735.048 [mv](#mv) / [p](#per) = [z](#z).
 
 #### 18 Octave and note
 
-In addition to [Lq](#Lq), we can also express frequencies in [octaves](https://en.wikipedia.org/wiki/Octave#:~:text=an%20interval%20between%20two%20notes%2C%20one%20having%20twice%20the%20frequency%20of%20vibration%20of%20the%20other) ([ꭓ](#chroma)), which are twofold changes (doublings) in frequency, or decioctaves ([dꭓ](#xchroma)), which are tenths of a [ꭓ](#chroma). The approximate frequency limits are 3 to 103 [dꭓ](#xchroma) for human hearing and 23.76 to 3616.64 [Lq](#Lq) or 8 to 80 [dꭓ](#xchroma) for an 88-key piano🎹. Equations [8](#eq-octa) and [9](#eq-perb) and the [source code](https://en.wikipedia.org/wiki/Source_code#:~:text=human%20readable%20plain%20text%20that%20eventually%20results%20in%20controlling%20the%20behavior%20of%20a%20computer) below convert between [ꭓ](#chroma) and [Lq](#Lq).
+In addition to [p](#per), we can also express frequencies in [octaves](https://en.wikipedia.org/wiki/Octave#:~:text=an%20interval%20between%20two%20notes%2C%20one%20having%20twice%20the%20frequency%20of%20vibration%20of%20the%20other) ([ꭓ](#chroma)), which are twofold changes (doublings) in frequency, or decioctaves ([dꭓ](#xchroma)), which are tenths of a [ꭓ](#chroma). The approximate frequency limits are 3 to 103 [dꭓ](#xchroma) for human hearing and 23.76 to 3616.64 [p](#per) or 8 to 80 [dꭓ](#xchroma) for an 88-key piano🎹. Equations [8](#eq-octa) and [9](#eq-perb) and the [source code](https://en.wikipedia.org/wiki/Source_code#:~:text=human%20readable%20plain%20text%20that%20eventually%20results%20in%20controlling%20the%20behavior%20of%20a%20computer) below convert between [ꭓ](#chroma) and [p](#per).
 
-$$\text{ꭓ} = \log_2\!\left(\frac{\text{Lq}}{14.1275}\right) \tag{8}$$
+$$\text{ꭓ} = \log_2\!\left(\frac{\text{p}}{14.1275}\right) \tag{8}$$
 
-$$\text{Lq} = 14.1275 \times 2^{\text{ꭓ}} \tag{9}$$
+$$\text{p} = 14.1275 \times 2^{\text{ꭓ}} \tag{9}$$
 
 ## Julia
 
@@ -187,7 +187,7 @@ lakhaq(x) = 14.1275 * 2.0^x
     lakhaq (generic function with 1 method)
 
 ``` julia
-octave(Lq) = log2(Lq / 14.1275)
+octave(p) = log2(p / 14.1275)
 ```
 
     octave (generic function with 1 method)
@@ -208,7 +208,7 @@ lakhaq(3)
 
 ``` js
 lakhaq = x => 14.1275 * 2 ** x;
-octave = Lq => Math.log2(Lq / 14.1275);
+octave = p => Math.log2(p / 14.1275);
 octave(113.02)
 ```
 
@@ -221,7 +221,7 @@ lakhaq(3)
 ``` python
 from math import log2
 lakhaq = lambda x: 14.1275 * 2 ** x
-octave = lambda Lq: log2(Lq / 14.1275)
+octave = lambda p: log2(p / 14.1275)
 octave(113.02)
 ```
 
@@ -237,7 +237,7 @@ lakhaq(3)
 
 ``` downlit
 lakhaq <- \(x) 14.1275 * 2^x
-octave <- \(Lq) log2(Lq / 14.1275)
+octave <- \(p) log2(p / 14.1275)
 octave(113.02)
 ```
 
@@ -253,11 +253,11 @@ lakhaq(3)
 
 Each [dꭓ](#xchroma) has a corresponding musical note that determines its Decolor label. The idea of linking colors and musical notes dates back to the 1704 book by [Isaac Newton](https://en.wikipedia.org/wiki/Isaac_Newton#:~:text=an%20English%20polymath) entitled [Opticks](https://en.wikipedia.org/wiki/Opticks#:~:text=a%20collection%20of%20three%20books%20by%20Isaac%20Newton)[^1]. On 2025+080, I read [The Color of Sound](https://www.flutopedia.com/sound_color.htm) by [Clint Goss](https://www.clintgoss.com)[^2], which presents a mathematical method of associating musical notes with colors by matching sound and light frequencies.
 
-The lollipops🍭in the chart below represent the ten Dec notes in Octave 4. The lollipops and the [dꭓ](#xchroma) values above them are labeled with the ten main Decolors. Beneath each lollipop is its frequency rounded to the nearest [Lq](#Lq). Click a lollipop to hear its associated Dec [chime](https://en.wikipedia.org/wiki/Chime#:~:text=the%20sounds%20produced%20by%20a%20striking%20clock%20to%20announce%20the%20hours) (Dechime). The chart demonstrates that data points can be labeled with both color and sound.
+The lollipops🍭in the chart below represent the ten Dec notes in Octave 4. The lollipops and the [dꭓ](#xchroma) values above them are labeled with the ten main Decolors. Beneath each lollipop is its frequency rounded to the nearest [p](#per). Click a lollipop to hear its associated Dec [chime](https://en.wikipedia.org/wiki/Chime#:~:text=the%20sounds%20produced%20by%20a%20striking%20clock%20to%20announce%20the%20hours) (Dechime). The chart demonstrates that data points can be labeled with both color and sound.
 
 #### 20 Multiples and submultiples
 
-We can measure period in [b](#b) or [🝰](#d), length in [o](#o) or [z](#z), and frequency in [q](#q). Whereas [o](#o) and [🝰](#d) are turns ([t](#t)), [b](#b) and [z](#z) are [t](#t) [submultiples](https://en.wikipedia.org/wiki/Multiple_%28mathematics%29#:~:text=of%20%22a%20being-,a%20unit%20fraction,-of%20b%22%20%28a), [q](#q) are inverse turns ([ꊰ](#f)), and [Lq](#Lq) are inverse turn multiples. The symbol for inverse turns can either be the [Yi syllable](https://en.wikipedia.org/wiki/Yi_Syllables#Syllables:~:text=the%20Liangshan%20Standard%20Yi%20script%20for%20writing%20the%20Nuosu%20%28or%20Northern%20Yi%2C%20Sichuan%20Yi%29%20language) [ꊰ](#f) or the letter [f](#f). [Equation 10](#eq-f) below converts [t](#t) to [ꊰ](#f), but could instead turn [ꊰ](#f) into [t](#t) if [ꊰ](#f) and [t](#t) swapped places: [t](#t) = [ꊰ](#f)⁻¹ = 1/[ꊰ](#f).
+We can measure period in [b](#b) or [🝰](#d), length in [o](#o) or [z](#z), and frequency in [q](#q). Whereas [o](#o) and [🝰](#d) are turns ([t](#t)), [b](#b) and [z](#z) are [t](#t) [submultiples](https://en.wikipedia.org/wiki/Multiple_%28mathematics%29#:~:text=of%20%22a%20being-,a%20unit%20fraction,-of%20b%22%20%28a), [q](#q) are inverse turns ([ꊰ](#f)), and [p](#per) are inverse turn multiples. The symbol for inverse turns can either be the [Yi syllable](https://en.wikipedia.org/wiki/Yi_Syllables#Syllables:~:text=the%20Liangshan%20Standard%20Yi%20script%20for%20writing%20the%20Nuosu%20%28or%20Northern%20Yi%2C%20Sichuan%20Yi%29%20language) [ꊰ](#f) or the letter [f](#f). [Equation 10](#eq-f) below converts [t](#t) to [ꊰ](#f), but could instead turn [ꊰ](#f) into [t](#t) if [ꊰ](#f) and [t](#t) swapped places: [t](#t) = [ꊰ](#f)⁻¹ = 1/[ꊰ](#f).
 
 $${\large\textsf{ꊰ}} = \textsf{t}^{\text{-1}} = \dfrac{1}{\textsf{t}} \tag{10}$$
 
@@ -437,7 +437,9 @@ A normal [BMI](#bmi) ranges from 46.25 to under 62.5 [e](#e)/[z²](#z2) or 18.5 
 
 #### 31 Force energy power
 
-A person whose [mass](https://en.wikipedia.org/wiki/Mass#:~:text=the%20strength%20of%20an%20object%27s%20gravitational%20attraction%20to%20other%20bodies) is 1000 [e](#e) presses on the ground with a [force](https://en.wikipedia.org/wiki/Force) of 1000 [e](#e)×[🜃](#grav). Dec calls the weight of an [e](#e) a gravegg ([Ge](#Ge)), so this force is 1000 [Ge](#Ge), 1 [MGe](#Ge), or about 630 [SI](#si) newtons ([siN](#siN)); 1 [siN](#siN) is about 1.6 [Ge](#Ge). Lifting an [e](#e) 1 [z](#z) takes 1 [Ge](#Ge)×[z](#z) of [energy](https://en.wikipedia.org/wiki/Energy), which Dec calls a grav egg zem ([Gez](#Gez), also written 🜃ez), about 0.25 [SI](#si) joules ([siJ](#siJ)). Dec defines a joule ([J](#J)) as 4 [Gez](#Gez), about 1.004 [siJ](#siJ), and a [calorie](#calorie) as 4 [J](#J) or 16 [Gez](#Gez), about 4.02 [siJ](#siJ), which is the heat that warms 15 [g](#g) of water by 1 [°C](#degc) at about 17 [°C](#degc). A [Calorie](#calorie), the unit on food labels, is 1000 calories or 16000 [Gez](#Gez). For [power](https://en.wikipedia.org/wiki/Power_(physics)), Dec defines a [watt](#watt) as 1 [J](#J) per [s](#s), about 1.05 [SI](#si) watts ([siW](#siW)), and a joule a beat ([Jab](#Jab)) as 1 [J](#J) per [b](#b), 4 [Gez](#Gez) per [b](#b), or 10/9 watts. Averaged over a whole day, a person who eats 2000 [Calories](#calorie) uses 80 [Jab](#Jab) or about 89 watts, roughly the power of an old 100 [siW](#siW) [incandescent light bulb](https://en.wikipedia.org/wiki/Incandescent_light_bulb)💡, which uses about 96 watts. Since 1 [🜃](#grav) is 18.3 [z](#z)×[p](#per)², these units can also be written without the [🜃](#grav): 1 [Ge](#Ge) is 18.3 [e](#e)×[z](#z)×[p](#per)², 1 [Gez](#Gez) is 18.3 [e](#e)×[z](#z)²×[p](#per)², and 1 [Jab](#Jab) is 73.2 [e](#e)×[z](#z)²×[p](#per)³.
+A person whose [mass](https://en.wikipedia.org/wiki/Mass#:~:text=the%20strength%20of%20an%20object%27s%20gravitational%20attraction%20to%20other%20bodies) is 1000 [e](#e) presses on the ground with a [force](https://en.wikipedia.org/wiki/Force) of 1000 [e](#e)×[🜃](#grav).
+
+Dec bases a unit of force called a gravegg ([Ge](#Ge)) on the [weight](https://en.wikipedia.org/wiki/Weight) of an [e](#e). A [Ge](#Ge) is roughly 0.63 [SI](#si) newtons ([siN](#siN)). Lifting an [e](#e) 1 [z](#z) takes 1 [Ge](#Ge)×[z](#z) of [energy](https://en.wikipedia.org/wiki/Energy), which Dec calls a “grav egg zem” ([Gez](#Gez), also written 🜃ez), about 0.25 [SI](#si) joules ([siJ](#siJ)). Dec defines a joule ([J](#J)) as 4 [Gez](#Gez), about 1.004 [siJ](#siJ), and a [calorie](#calorie) as 4 [J](#J) or 16 [Gez](#Gez), about 4.02 [siJ](#siJ), which is the heat that warms 15 [g](#g) of water by 1 [°C](#degc) at about 17 [°C](#degc). A [Calorie](#calorie), the unit on food labels, is 1000 calories or 16000 [Gez](#Gez). For [power](https://en.wikipedia.org/wiki/Power_(physics)), Dec defines a [watt](#watt) as 1 [J](#J) per [s](#s), about 1.05 [SI](#si) watts ([siW](#siW)), and a joule a beat ([Jab](#Jab)) as 1 [J](#J) per [b](#b), 4 [Gez](#Gez) per [b](#b), or 10/9 watts. Averaged over a whole day, a person who eats 2000 [Calories](#calorie) uses 80 [Jab](#Jab) or about 89 watts, roughly the power of an old 100 [siW](#siW) [incandescent light bulb](https://en.wikipedia.org/wiki/Incandescent_light_bulb)💡, which uses about 96 watts. Since 1 [🜃](#grav) is 18.3 [z](#z)×[p](#per)², these units can also be written without the [🜃](#grav): 1 [Ge](#Ge) is 18.3 [e](#e)×[z](#z)×[p](#per)², 1 [Gez](#Gez) is 18.3 [e](#e)×[z](#z)²×[p](#per)², and 1 [Jab](#Jab) is 73.2 [e](#e)×[z](#z)²×[p](#per)³.
 
 #### 32 Centizem centimeter inch
 
@@ -451,7 +453,7 @@ In 1788, [Claude Boniface Collignon](https://en.wikipedia.org/wiki/Claude_Bonifa
 
 #### Summary
 
-This article introduces the Dec measurement system and describes how Dec uses the properties of the planet Earth to define units based on turns for geographic coordinates, compass directions, distances, speeds, accelerations, areas, volumes, weights, frequencies, wavelengths, and periods. The orth, vel, grav, day, and year come from the size, rotation, gravity, and orbit of the Earth. Dec units can be combined with unit prefixes to form multiples or submultiples. Each power of ten from 10⁻⁹ to 10⁹ has one letter, lowercase for the submultiple and uppercase for the multiple, and two names: a long name that serves as a prefix, such as mili or magna, and a short name that stands alone for a turn submultiple or multiple, such as mil or magn. Every unit has a multiplicative inverse: the quotidie ([q](#q)) is the inverse of the day, the [Lq](#Lq) is the inverse of the beat, and the tar ([ʌ](#ur)), a unit of slowness, is the inverse of the vel.
+This article introduces the Dec measurement system and describes how Dec uses the properties of the planet Earth to define units based on turns for geographic coordinates, compass directions, distances, speeds, accelerations, areas, volumes, weights, frequencies, wavelengths, and periods. The orth, vel, grav, day, and year come from the size, rotation, gravity, and orbit of the Earth. Dec units can be combined with unit prefixes to form multiples or submultiples. Each power of ten from 10⁻⁹ to 10⁹ has one letter, lowercase for the submultiple and uppercase for the multiple, and two names: a long name that serves as a prefix, such as mili or magna, and a short name that stands alone for a turn submultiple or multiple, such as mil or magn. Every unit has a multiplicative inverse: the quotidie ([q](#q)) is the inverse of the day, the perbeat ([p](#per)) is the inverse of the beat, and the tar ([ʌ](#ur)), a unit of slowness, is the inverse of the vel (v).
 
 Dec attempts to bridge the gap, improve interoperability, and facilitate conversion between the [US](#us) customary and [SI](#si) measurement systems by redefining units. In Dec, [s](#s) are 4% shorter than in [SI](#si), but there are 60 [s](#s) per [′](#m) and 60 [′](#m) per [🝮](#h) in both systems. Rather than combining [s](#s) with [′](#m) and [🝮](#h), it is simpler to pair [s](#s) with [m🝰](#md). By default, Dec uses [b](#b) instead of [s](#s).
 
@@ -659,15 +661,14 @@ In alphabetical order below, you will find a list of the [Observable](https://ob
   - [PoB](#pentadayofbimester): pentaday of bimester, ⌊🝰oB / 5⌋, 0 to 11
   - [Pir](#pentadayinterquintilerange): pentaday interquintile range, 🝰oP 1 to 3, the three days between two lim
   - [lim](#liminalinterconnectingmargin): liminal interconnecting margin, the pair of days between two Pir, 🝰oP 4 and the following 🝰oP 0
-- [mip](#multiplicativeinversepair): multiplicative inverse pair, two units whose product is 1, such as b and p (Lq), 🝰 and q, or m🝰 and Mq, or v and ʌ
+- [mip](#multiplicativeinversepair): multiplicative inverse pair, two units whose product is 1, such as b and p, 🝰 and q, or m🝰 and Mq, or v and ʌ
 - 🝱: month, a Gregorian calendar month, 28 to 31 days; the alchemical symbol for month (U+1F771), because a month is not a fixed number of days
 - [NOAA](#nationaloceanicandatmosphericadministration): [National Oceanic and Atmospheric Administration](https://www.noaa.gov), source of the General Solar Position Calculations document
 - [ॐ](#orthodromemeter): om, orthodrome meter, Dz, 10 zem, 4 SI meters, a ten-millionth of an orth; the Devanagari om (U+0950); a ten-millionth of a turn is ꝁ (kauk)
-- [p](#perbeat): perbeat, once per beat, 1/b, the inverse of a beat, also written Lq (lakhaquotidie, 10⁵ quotidie); p is b flipped top to bottom, as the quotidie (q) is an upside-down d; products of e, z, and p give force (e·z·p²), energy (e·z²·p²), and power (e·z²·p³), and 1 🜃 is 18.3 z·p²
+- [p](#perbeat): perbeat, once per beat, 1/b, the inverse of a beat; p is b flipped top to bottom, as the quotidie (q) is an upside-down d; products of e, z, and p give force (e·z·p²), energy (e·z²·p²), and power (e·z²·p³), and 1 🜃 is 18.3 z·p²
 - [parhau](#parallaxhauhet): parallax hauhet, the distance at which 1 astronomical unit spans a hauh (ħ, 10⁻⁶ turn), 3.74 No / 𝜏, about 595.239 Ho or 2.51667 light years; parhau is also Welsh for “to continue” or “to endure”
-- [q](#quotidie): quotidie (Latin for daily), once per day, the inverse of a day, 10⁻⁵ Lq; the letter q is an upside-down d, as the quotidie is the inverse of a day
-  - [Mq](#magnaquotidie): magnaquotidie, 1000 quotidie, once per miliday, a hundredth of an Lq
-  - [Lq](#laksaquotidie): lakhaquotidie, 10⁵ quotidie, once per beat (liliday), 100 Mq, the inverse of a beat, also called the perbeat (p)
+- [q](#quotidie): quotidie (Latin for daily), once per day, the inverse of a day, 10⁻⁵ p; the letter q is an upside-down d, as the quotidie is the inverse of a day
+  - [Mq](#magnaquotidie): magnaquotidie, 1000 quotidie, once per miliday, a hundredth of an p also called the perbeat (p)
 - Q: quadricentennial, 400 years, 146097 days, 20871 weeks, after which the Gregorian calendar repeats; uppercase like other groups of days, and unlike q, the quotidie
 - [r](#rose): compass rose, a full **r**otation along the horizon, 360 compass degrees
   - [saa](#solarazimuthangle): solar azimuth angle, the direction of the Sun along the horizon measured clockwise from North
@@ -731,7 +732,7 @@ In alphabetical order below, you will find a list of the [Observable](https://ob
   - [🝯ah](#nightarchalf): night arc half, 🝯aw/2, the time from sunset to solar midnight or from solar midnight to sunrise
 - ﾵ: tricennium, a 30-year lunar cycle, 10631 days; the halfwidth Hangul letter sios (ㅅ, U+FFB5), which starts 삽 (sap) and 삼십 (samsip), Korean readings of 卅 (thirty), and looks like Λ, the Greek numeral 30
 - [t](#turn): turn, 360 degrees, 𝜏 or 2𝜋 radians; as a dimension, shared by quantities measured in turns, such as days (🝰) and vel (v); the stroke through the symbols of turn multiples and submultiples, like the crossbar of t, marks a general turn rather than a more specific unit such as a day; multiples are uppercase and submultiples lowercase, with or without the stroke; the stroke may be dropped when the bare letter is the same unit applied to days (ł can be written l, because the liliday is the ł of a day) or is not a Dec unit; a stroke alone is too easy to miss, so no stroked symbol shares its letter with an unrelated Dec unit, and prefixes, as in h🝰 or Mz, have no stroke; one letter serves each power of ten, uppercase for the multiple and lowercase for the submultiple, and each pair of names sets something big or plentiful against something small: D d (10^(±1), deka and deci), C c (10^(±2), cotta and centi), M m (10^(±3), magna and mili); A a (10^(±4), ayuta and alpi); L l (10^(±5), lakha and lili); H h (10^(±6), heha and hauhi); K k (10^(±7), keka and kauki); Z z (10^(±8), zena and zemi); N n (10^(±9), nona and nani); the names of multiples end in a and those of submultiples in i, each formed by adding that vowel to the short name (dek and deka, mil and mili, lakh and lakha); these long names are prefixes, as in deciday or magnazem, and the short names, such as cott, cent, heh, hauh, and nan, stand alone for general turns; all of them are invariable, like cent and mil; the letters draw on several sources: the SI deka and deci for D and d; the Roman numerals C and M; the Sanskrit ayuta (अयुत) for A, the lakh (लक्ष) for L, alpaka (अल्पक) for a, together with the Polish alpaki, “of an alpaca”, the Hebrew arba (אַרְבַּע), four, for the four zeros of A and a, and koṭi (कोटि) for K and k; Lilliputian, the Scandinavian lille and lilla (little), and the Chinese 粒 (lì), a grain or small particle, for l; the English zenzizenzizenzic, Robert Recorde’s word for the eighth power, for Z, and zem, short for zone equatorial meter, for z; the Egyptian hieroglyph for a million, the kneeling figure of Heh, for H, and the goddesses Hauhet and Kauket for h and k; and the Latin cotta and centi for C and c, magna and mille for M and m, and nona for N, with nani, from nano, Greek for dwarf, for n; B and b are not prefixes but the bimester and the beat
-  - [ꊰ](#inverseturn): inverse turn, 1/t, also written f; ꊰ is a Yi syllable; the dimension shared by quotidie (q, Mq, Lq) and tar
+  - [ꊰ](#inverseturn): inverse turn, 1/t, also written f; ꊰ is a Yi syllable; the dimension shared by quotidie (q, Mq, p) and tar
   - Ɍ: rot, ronnaturn, 10²⁷ turns
   - Ɏ: yot, 10²⁴ turns
   - Ɇ: exa, exaturn, 10¹⁸ turns

@@ -8,9 +8,9 @@ Introducing Dec, a measurement system that combines prefixes inspired by the met
 
 |            |             |
 |------------|-------------|
-| Word Count | 8,390 words |
+| Word Count | 8,374 words |
 
-1797970400
+1797973481
 
 ![](../asset/cal16.svg)
 
