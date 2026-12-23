@@ -13,7 +13,7 @@
 - [b10](#base10){#b10}: base10, decimal, the digits 0 to 9
 - [b24](#base24){#b24}: base24, 24 digits written as the lowercase Greek letters α to ω; counts sid after a number of seconds or heh after a UTC offset
 - [b25](#base25){#b25}: base25, pentavigesimal, 25 digits written as Ogham letters; zero-based digits run from the Ogham space mark ([&#x1680;]{.ogham}) for 0 through ᚁ (Beith) for 1 to ᚘ (Ifin) for 24, and one-based digits put ᚙ (Eamhancholl) for 25 in place of the space mark; counts hours
-- [calorie](#gravcalorie){#calorie}: calorie, 4 J, 16 Gez, about 4.02 SI joules, the heat that warms 15 grains of water by 1 °C at about 17 °C; a Calorie, the unit on food labels, is 1000 calories or 16000 Gez; to remember it, 1 calorie is 4 J or 16 Gez, as 1 zem is 4 SI decimeters or 16 inches
+- [calorie](#gravcalorie){#calorie}: calorie, 4 J, 16 Gez, the energy needed to lift a liter of water 1 zem, about 4.02 SI joules, the heat that warms 15 grains of water by 1 °C at about 17 °C; a Calorie, the unit on food labels, is 1000 calories or 16000 Gez; to remember it, 1 calorie is 4 J or 16 Gez, as 1 zem is 4 SI decimeters or 16 inches
 - [o](#taur){#o}: orth, short for orthodrome (o), 𝜏*r*, a full circle; to remember it, a lowercase o looks like a circle, and an orthodrome, from Greek ὀρθός (orthós, straight) and δρόμος (drómos, course), is the straightest course around the Earth, a great circle; 10^5^ Mz, 40000 kilometers, nearly the circumference of the Earth, roughly the product of 𝜏 and the radius of the Earth, approximately the dividend of the surface area and the diameter of the Earth
     - [No](#nonataur){#No}: nonaorth, 10^9^ orth
     - [Mo](#magnataur){#Mo}: magnaorth, 10^3^ orth, 10^8^ Mz
@@ -76,32 +76,37 @@
     - [g°](#greenwichdegrees){#gdeg}: Greenwich degree, a longitude in degrees East (positive) or West (negative) of the Greenwich meridian, -180 to 180
     - [h°](#huedegree){#hdeg}: hue degree
     - [°C](#degreecelsius){#degc}: degree Celsius, the unit of temperature on the Celsius scale, which Dec does not redefine
-- [e](#egg){#e}: egg, the weight or volume of 1 dz&sup3; of water, 1000 grains or drops, 2 ounces, 64 SI grams or milliliters, a sixteenth of a quart
-    - [tablespoon]{#tablespoon}: tablespoon, half an ounce, 250 grains or drops, 16 SI grams or milliliters
-    - [cup]{#cup}: cup, 4 eggs, 8 ounces, 4000 grains or drops, 256 SI grams or milliliters
-    - [pound]{#pound}: pound, 16 ounces of mass, 8000 grains, half a hag, 512 SI grams; with the pint, the only pair of units that separates mass from volume
+    - [arcminute](#decarcminute){#arcminute}: arcminute, 1/22500 turns, 60 arcseconds, the angle that the Earth rotates in 4 seconds; an hour of rotation is 900 arcminutes, just as a heh of rotation is 900 of the original arcminutes, which are 1/21600 turns; 1 arcminute of latitude is 1 nautical mile
+- [e](#egg){#e}: egg, the weight or volume of 1 dz&sup3; of water, 1000 grains or drops, 2 ounces, 64 SI grams or SI milliliters, a sixteenth of a quart
+    - [tablespoon]{#tablespoon}: tablespoon, half an ounce, 250 grains or drops, 16 SI grams or SI milliliters
+    - [cup]{#cup}: cup, 4 eggs, 8 ounces, 4000 grains or drops, 256 SI grams or SI milliliters
+    - [pound]{#pound}: pound, 16 ounces of mass, 8000 grains, half the weight of a liter of water, 512 SI grams; with the pint, the only pair of units that separates mass from volume
     - [pint]{#pint}: pint, 16 ounces of volume, 8000 drops, half a quart, 512 SI milliliters; the volume counterpart of the pound
-    - [quart]{#quart}: quart, also called a hag (hexayutagrain) or a magnatad, 2 pounds or pints, 4 cups, 16 eggs, 32 ounces, 64 tablespoons, 16000 grains or drops, 1024 SI grams or milliliters; the three names are synonyms, like grain and drop
-    - [gallon]{#gallon}: gallon, 4 quarts, 64 eggs, 64000 grains or drops, 4096 SI grams or milliliters
+    - [quart]{#quart}: quart, also called a liter or a magnatad (1000 tads), 2 pounds or pints, 4 cups, 16 eggs, 32 ounces, 64 tablespoons, 16000 grains or drops, 1024 SI grams or SI milliliters; the three names are synonyms, like grain and drop
+    - [liter](#decliter){#liter}: liter, 1 quart, 4 cups, 16 eggs, 16000 drops, 1000 tads, 1.024 SI liters; redefined so that it is a whole number of cups and eggs; to remember it, 1 liter is 4 cups or 16 eggs, as 1 zem is 4 SI decimeters or 16 inches; it has no symbol, because l is lili
+    - [gallon]{#gallon}: gallon, 4 quarts, 64 eggs, 64000 grains or drops, 4096 SI grams or SI milliliters
 - [eot](#equationoftime){#eot}: equation of time, ast &minus; mst as a function of toy, about -9.8 to 11.4 milidays
 - [g](#gutta){#g}: drop (gutta in Latin) or grain (granum in Latin), 64 SI microliters or 64 SI milligrams
-    - [smidgen]{#smidgen}: smidgen, 2 grains or drops, a thirty-second of a teaspoon, 0.128 SI grams or milliliters
-    - [pinch]{#pinch}: pinch, 4 grains or drops, a sixteenth of a teaspoon, 0.256 SI grams or milliliters
-    - [dash]{#dash}: dash, 8 grains or drops, an eighth of a teaspoon, 0.512 SI grams or milliliters
-    - [tad]{#tad}: tad, 16 grains or drops, a quarter teaspoon, a thousandth of a quart (a magnatad is a quart), 1.024 SI grams or milliliters
-    - [barspoon]{#barspoon}: barspoon, 32 grains or drops, half a teaspoon, 2.048 SI grams or milliliters
-    - [teaspoon]{#teaspoon}: teaspoon, 64 grains or drops, the weight or volume of (4 cz)&sup3; of water, 4.096 SI grams or milliliters
+    - [smidgen]{#smidgen}: smidgen, 2 grains or drops, a thirty-second of a teaspoon, 0.128 SI grams or SI milliliters
+    - [pinch]{#pinch}: pinch, 4 grains or drops, a sixteenth of a teaspoon, 0.256 SI grams or SI milliliters
+    - [dash]{#dash}: dash, 8 grains or drops, an eighth of a teaspoon, 0.512 SI grams or SI milliliters
+    - [tad]{#tad}: tad, 16 grains or drops, a quarter teaspoon, 1 gram of mass, a thousandth of a quart (a magnatad is a quart), 1.024 SI grams or SI milliliters
+    - [gram](#decgram){#gram}: gram, 1 tad, 16 grains, the weight of a thousandth of a liter of water, 1.024 SI grams; it has no symbol, because g is the grain or drop
+    - [barspoon]{#barspoon}: barspoon, 32 grains or drops, half a teaspoon, 2.048 SI grams or SI milliliters
+    - [teaspoon]{#teaspoon}: teaspoon, 64 grains or drops, the weight or volume of (4 cz)&sup3; of water, 4.096 SI grams or SI milliliters
     - [Mg](#magnagrain){#Mg}: magnagrain or magnadrop, 10^3^ grains or drops, 1 egg, 64 SI grams or 64 SI milliliters
-    - [hag](#hexayutagrain){#hag}: hexayutagrain or hexayutadrop, 16 &times; 10^3^ grains or drops, 1 quart or magnatad (1000 tads), 2 pounds or pints, 4 cups, 16 eggs, 32 ounces, 64 tablespoons, 1024 SI grams or milliliters
     - [Hg](#hehgrain){#Hg}: hehagrain or hehadrop, 10^6^ grains or drops, 1 keg, 64 SI kilograms or 64 SI liters
-- [Ge](#gravegg){#Ge}: gravegg, a unit of force, e&middot;🜃, the weight of an egg, 18.3 e&middot;z&middot;p^2^, about 0.63 SI newtons; a person whose mass is 1000 eggs weighs 1 MGe; to remember it, Ge begins the German Gewalt, force or power
-- [Gab](#gravabeat){#Gab}: grav a beat, a unit of jerk, 1 🜃 per beat, 18.3 z&middot;p^3^; smooth elevators keep their jerk below about 0.2 Gab; "a beat" means per beat, as in "60 miles an hour"; to remember it, "I have to admit... that jerk sure has the gift of gab"
-- [Gez](#graveggzem){#Gez}: grav egg zem, also written 🜃ez, a unit of energy, Ge&middot;z, e&middot;🜃&middot;z, the energy needed to lift an egg 1 zem, 18.3 e&middot;z^2^&middot;p^2^, about 0.25 SI joules; 4 Gez is a joule (J) and 16 Gez a calorie; to remember it, Gez sounds like "gas", and stepping on the gas pedal spends energy to accelerate; G is the typable form of 🜃, and the capital G keeps prefixed forms such as HGez from reading as Hg (keg)
-- [🜃](#gravitas){#grav}: grav, also written G, its typable form, as f is for ꊰ and l for ℓ, short for gravitās, Latin for heaviness, an Earth-based unit of acceleration, 18.3 mv per beat or 18.3 zem per beat squared, standard gravity rounded to within 0.01% (9.80665 SI meters per SI second squared); to remember it, gravitās (grav) is like "gravity", and like vel and tar, it is a Latin clipping; 🜃 is the alchemical symbol for earth (U+1F703); the force of gravity on an egg is 1 gravegg (Ge), about 0.63 SI newtons; lifting an egg 1 zem takes 1 Gez (Ge&middot;z), about 0.25 SI joules; 1 grav per beat is 1 Gab
+- [Ge](#gravegg){#Ge}: gravegg, a unit of force, e&times;🜃, the weight of an egg, 18.3 e&times;z&times;p^2^, about 0.63 SI newtons; a person whose mass is 1000 eggs weighs 1 MGe; to remember it, Ge begins the German Gewalt, force or power
+    - [newton]{#newton}: newton, a unit of force, 1.6 Ge, the weight of 100 grams, about 1.004 SI newtons; pushing with a force of 1 newton over a distance of 1 SI meter takes 1 joule; a liter of water weighs 10 newtons and a pound weighs 5 newtons; it has no symbol, because N is the nona prefix
+- [Gab](#gravabeat){#Gab}: grav a beat, a unit of jerk, 1 🜃 per beat, 18.3 z&times;p^3^; smooth elevators keep their jerk below about 0.2 Gab; "a beat" means per beat, as in "60 miles an hour"; to remember it, "I have to admit... that jerk sure has the gift of gab"
+- [Gez](#graveggzem){#Gez}: grav egg zem, also written 🜃ez, a unit of energy and torque, Ge&times;z, e&times;🜃&times;z, the energy needed to lift an egg 1 zem, 18.3 e&times;z^2^&times;p^2^, about 0.25 SI joules; 4 Gez is a joule (J) and 16 Gez a calorie; in terms of torque, a foot-pound is 6 Gez; to remember it, Gez sounds like "gas", and stepping on the gas pedal spends energy to accelerate; G is the typable form of 🜃, and the capital G keeps prefixed forms such as HGez from reading as Hg (keg)
+- [🜃](#gravitas){#grav}: grav, also written G, its typable form, as f is for ꊰ and l for ℓ, short for gravitās, Latin for heaviness, an Earth-based unit of acceleration, 18.3 mv per beat or 18.3 zem per beat squared, standard gravity rounded to within 0.01% (9.80665 SI meters per SI second squared); to remember it, gravitās (grav) is like "gravity", and like vel and tar, it is a Latin clipping; 🜃 is the alchemical symbol for earth (U+1F703); the force of gravity on an egg is 1 gravegg (Ge), about 0.63 SI newtons; lifting an egg 1 zem takes 1 Gez (Ge&times;z), about 0.25 SI joules; 1 grav per beat is 1 Gab
 - [S](#cotta){#cot}: season, a group of one hundred days, 10 xún; S for season; the [cornucopia](https://en.wikipedia.org/wiki/Cornucopia), the horn of plenty overflowing with the fruits and vegetables of the autumn harvest, links the hundred days of a season with the harvest; S and s are unrelated, like B and b: S is the season and s the second, even though a season is 9 million seconds, just as B is the bimester and b the beat, even though a bimester is 5.9 or 6 million beats; formerly called cot (C, short for cotta), a name that now belongs to 10^2^ turns in general (Ȼ, cott); before that written H and, earlier still, ﾲ, the halfwidth Hangul letter pieup (U+FFB2), which looks like a capital H with a line at the bottom and was inspired by Baek-il (백일), the Korean celebration of the first 100 days of a baby's life, whose first letter is pieup (ㅂ), and 百日宴 (bǎi rì yàn), the Chinese banquet for the same occasion; bǎi (百) is the Pinyin form of the Chinese character for one hundred
     - [piS](#positiveintegercot){#picot}: positive integer season, &LeftFloor;pi🝰 / 100&RightFloor;, 0 to 3
     - [niS](#negativeintegercot){#nicot}: negative integer season, &LeftFloor;ni🝰 / 100&RightFloor;, -4 to -1
 - [𓂣](#cubit){#ell}: cubit, 10/9 zem; the Egyptian hieroglyph of a forearm with the palm down (U+130A3), the length from elbow to fingertip that a cubit measures, and cubit comes from Latin cubitum, elbow; formerly the ell (ℓ), a symbol that now tells the lili (l) apart from 1 and I
+    - [knot](#decknot){#knot}: knot, a unit of speed, 1 cubit per beat, 1 nautical mile per hour, 10/9 miles per hour, within 0.01% of the original knot
+    - [nautical mile](#decnauticalmile){#nauticalmile}: nautical mile, 4000 cubits, 10/9 miles, 1/22500 orth, 1 arcminute of latitude, about 1778 SI meters, the distance traveled in an hour at 1 knot; 4% shorter than the original nautical mile, because an hour is 4% shorter than a heh
 - [🝮](#dechour){#h}: hour, the alchemical symbol for hour (U+1F76E), a twenty-fifth of a day, 40 milidays, 60 minutes, 3600 seconds, 0.96 heh, 57.6 bem; written as one b25 digit; as a general turn, 🝮̵, a twenty-fifth of a turn, 4 cent, 40 mil
     - [heh](#hehour){#heh}: Hipparchian equinoctial hour, a twenty-fourth of a day, 41.[♄]{.tool data-bs-toggle="tooltip" data-bs-title="base9 digit 6"} milidays, 25/24 hours, 60 bem, 3600 SI seconds; as a turn, a twenty-fourth of a turn, 15 degrees
 - [hex](#hexadecimal){#hex}: hexadecimal, base 16
@@ -114,7 +119,7 @@
     - [dj](#xiaojing){#xj}: decijīng, 10^-1^ jīng (经)
     - [mj](#millijing){#mj}: milijīng, a thousandth of a jīng (经)
 - [a](#alpaki){#a}: alpi, the 10^-4^ prefix, coined from अल्पक (alpaka), Sanskrit for minute, and alpaki, Polish for "of an alpaca"; a for alpi and arba (אַרְבַּע), Hebrew for four, for its four zeros; 10^-4^ day is an alpiday (a🝰), 10 beats; as a general turn, ⱥ (alp, short for alpiturn), 10^-4^ turn, a tenth of a mil; an alpizem, 10^-4^ zem, is about the width of a coarse alpaca hair; A, the 10^4^ prefix, is ayuta (अयुत), the Sanskrit myriad
-- [l](#lilliturn){#l}: lili, the 10^-5^ prefix, as in liliday (l🝰), the beat (b), and liliwěi (lw); also written ℓ to tell it apart from 1 and I; from Lilliputian, the Scandinavian lille and lilla (little), and 粒 (lì), Chinese for a grain or small particle; as a general turn, ł (lil, short for liliturn), 10^-5^ turn (as an angle, 0.0036 degrees, 12.96 arcseconds), a tenth of an alp; L, the 10^5^ prefix, is lakha, after the lakh (Sanskrit लक्ष, lakṣa), a hundred thousand
+- [l](#lilliturn){#l}: lili, the 10^-5^ prefix, as in liliday (l🝰), the beat (b), and liliwěi (lw); also written ℓ to tell it apart from 1 and I; from Lilliputian, the Scandinavian lille and lilla (little), and 粒 (lì), Chinese for a grain or small particle; as a general turn, ł (lil, short for liliturn), 10^-5^ turn (as an angle, 0.0036 degrees, 13.5 arcseconds), a tenth of an alp; L, the 10^5^ prefix, is lakha, after the lakh (Sanskrit लक्ष, lakṣa), a hundred thousand
 - [ly](#lightyear){#ly}: light year, the distance light travels in 365.25 days, 23651826181452 Mz, about 0.23652 No
 - [′](#decminute){#m}: minute, a fifteen-hundredth of a day, a sixtieth of an hour, 60 seconds, 0.[♄]{.tool data-bs-toggle="tooltip" data-bs-title="base9 digit 6"} milidays, 0.96 bem, 57.6 SI seconds; written as one b6 digit followed by one b10 digit; the prime (′) can be a minute of time or of a coordinate; as a general turn, ′̵, a prime with a stroke, a fifteen-hundredth of a turn, 60 sec
     - [bem](#birunianequinoctialminute){#bem}: Birunian equinoctial minute, a sixtieth of a heh, a fourteen-hundred-fortieth of a day, 0.[♄]{.tool data-bs-toggle="tooltip" data-bs-title="base9 digit 6"}[η]{.tool data-bs-toggle="tooltip" data-bs-title="base24 digit 6"} milidays, 25/24 minutes, 60 SI seconds
@@ -122,12 +127,16 @@
     - [PoX](#pentadayofxiun){#pox}: pentaday of xún, 0 for 🝰oX 0 to 4 and 1 for 🝰oX 5 to 9
     - [PoB](#pentadayofbimester){#pob}: pentaday of bimester, &LeftFloor;🝰oB / 5&RightFloor;, 0 to 11
     - [Pir](#pentadayinterquintilerange){#pir}: pentaday interquintile range, 🝰oP 1 to 3, the three days between two lim
+- [pascal](#decpascal){#pascal}: pascal, a unit of pressure, 1 milijoule per liter, 0.25 Ge/z&sup2;, about 0.98 SI pascals; a magnapascal is 1 joule per liter, the pressure of a quarter zem or 4 inches of water; the pressure of 1 SI centimeter of water is 100 pascals; to remember it, 1 zem of water is 4 magnapascals or 16 inches of water, as 1 zem is 4 SI decimeters or 16 inches; it has no symbol, because P is the pent
+    - [bar](#decbar){#bar}: bar, also called an atmosphere, a unit of pressure, 100 magnapascals, 10^5^ pascals, the pressure of 25 zem or 400 inches of water, about 0.98 SI bars, about 12.2 psi; within 0.01% of a technical atmosphere, the pressure of 10 SI meters of water; a standard atmosphere, which is close to the mean air pressure at sea level, is about 1.033 bars, 103.3 magnapascals, or 25.83 zem of water; not to be confused with a [barspoon](#barspoon)
+    - [psi](#poundpersquareinch){#psi}: pound per square inch, a unit of pressure, 2048 Ge/z&sup2;, 8192 (2^13^) pascals, 2.048 zem of water, about 1.165 US customary pounds per square inch
+    - [mmHg](#simillimeterofmercury){#mmHg}: SI millimeter of mercury, a unit of pressure used for blood pressure, about 136 pascals; practically the same as a torr, 1/760 of a standard atmosphere
     - [lim](#liminalinterconnectingmargin){#lim}: liminal interconnecting margin, the pair of days between two Pir, 🝰oP 4 and the following 🝰oP 0
 - [mip](#multiplicativeinversepair){#mip}: multiplicative inverse pair, two units whose product is 1, such as b and p, 🝰 and q, or m🝰 and Mq, or v and ʌ
 - [🝱]{#month}: month, a Gregorian calendar month, 28 to 31 days; the alchemical symbol for month (U+1F771), because a month is not a fixed number of days
 - [NOAA](#nationaloceanicandatmosphericadministration){#noaa}: [National Oceanic and Atmospheric Administration](https://www.noaa.gov), source of the General Solar Position Calculations document
 - [ॐ](#orthodromemeter){#om .mono}: om, orthodrome meter, Dz, 10 zem, 4 SI meters, a ten-millionth of an orth; the Devanagari om (U+0950); a ten-millionth of a turn is ꝁ (kauk)
-- [p](#perbeat){#per}: perbeat, once per beat, 1/b, the inverse of a beat; p is b flipped top to bottom, as the quotidie (q) is an upside-down d; products of e, z, and p give force (e&middot;z&middot;p^2^), energy (e&middot;z^2^&middot;p^2^), and power (e&middot;z^2^&middot;p^3^), and 1 🜃 is 18.3 z&middot;p^2^
+- [p](#perbeat){#per}: perbeat, once per beat, 1/b, the inverse of a beat; p is b flipped top to bottom, as the quotidie (q) is an upside-down d; products of e, z, and p give force (e&times;z&times;p^2^), energy (e&times;z^2^&times;p^2^), and power (e&times;z^2^&times;p^3^), and 1 🜃 is 18.3 z&times;p^2^
 - [parhau](#parallaxhauhet){#parhau}: parallax hauhet, the distance at which 1 astronomical unit spans a hauh (ħ, 10^-6^ turn), 3.74 No / 𝜏, about 595.239 Ho or 2.51667 light years; parhau is also Welsh for "to continue" or "to endure"
 - [q](#quotidie){#q}: quotidie (Latin for daily), once per day, the inverse of a day, 10^-5^ p; the letter q is an upside-down d, as the quotidie is the inverse of a day
     - [Mq](#magnaquotidie){#Mq}: magnaquotidie, 1000 quotidie, once per miliday, a hundredth of an p
@@ -147,14 +156,15 @@ also called the perbeat (p)
     - [soy](#soiofyear){#soy}: soi of year
     - [soB](#soiofbimester){#sob}: soi of bimester
 - [SI](#internationalsystemofunits){#si}: [International System of Units](https://en.wikipedia.org/wiki/International_System_of_Units#:~:text=the%20world%27s%20most%20widely%20used%20system%20of%20measurement)
-- [sig](#sigram){#sig}: SI gram, a thousandth of an SI kilogram, 15.625 grains, 15.625 cubic centizem of water, 1000 SI milligrams
+- [sig](#sigram){#sig}: SI gram, a thousandth of an SI kilogram, 15.625 grains, 0.9765625 grams, 15.625 cubic centizem of water, 1000 SI milligrams
     - [simg](#similligram){#simg}: SI milligram, a thousandth of an SI gram, 1/64 grain
     - [sikg](#sikilogram){#sikg}: SI kilogram, the base unit of mass in the International System of Units, 15.625 Mg, 15625 cubic centizem of water, 1000 SI grams
-- [sil](#siliter){#sil}: SI liter, a cubic decimeter, 15625 drops
+- [sil](#siliter){#sil}: SI liter, a cubic decimeter, 15625 drops, 0.9765625 liters
     - [siml](#similliliter){#siml}: SI milliliter, a cubic centimeter, a thousandth of an SI liter, 15.625 drops
     - [si&micro;l](#simicroliter){#siul}: SI microliter, a cubic millimeter, a millionth of an SI liter, 0.015625 drops
 - [sim](#simeter){#sim}: SI meter, the base unit of length in the International System of Units, 2.5 zem, 10 decimeters
     - [sikm](#kilometer){#sikm}: SI kilometer, 1000 SI meters, 2500 zem, 2.5 Mz
+    - [sihm](#sihectometer){#sihm}: SI hectometer, 100 SI meters, 250 zem, a quarter Mz, a sixteenth of a mile
     - [sidm](#decimeter){#sidm}: SI decimeter, a tenth of an SI meter, 25 centizem, a quarter zem, 4 inches
     - [sicm](#centimeter){#sicm}: SI centimeter, a hundredth of an SI meter, 2.5 centizem, 0.4 inches
 - [sikm/🝮](#kilometersperhour){#kmph}: SI kilometers per hour, 1 sikm/🝮 = 0.625 mv; a mile per hour (m/🝮) is 1 mv or 1.6 sikm/🝮
@@ -162,9 +172,13 @@ also called the perbeat (p)
     - [sicm&sup2;](#squarecentimeter){#sicm2}: square SI centimeter, 6.25 square centizem
     - [sikm&sup2;](#squarekilometer){#sikm2}: square SI kilometer, 6.25 Mz&sup2;
     - [sicm&sup3;](#cubiccentimeter){#sicm3}: cubic SI centimeter, 1 SI milliliter, a thousandth of an SI liter, 15.625 drops
-- [siN](#sinewton){#siN}: SI newton, the force that accelerates 1 SI kilogram by 1 SI meter per SI second squared, about 1.6 Ge; Dec has no newton of its own
+- [siN](#sinewton){#siN}: SI newton, the force that accelerates 1 SI kilogram by 1 SI meter per SI second squared, about 1.593 Ge or 0.996 newtons
+    - [siPa](#sipascal){#siPa}: SI pascal, a unit of pressure, 1 SI newton per square SI meter, a thousandth of an SI joule per SI liter, about 1.02 pascals
 - [siJ](#sijoule){#siJ}: SI joule, 1 SI newton times 1 SI meter, about 3.98 Gez or 0.996 J
 - [siW](#siwatt){#siW}: SI watt, 1 SI joule per SI second, about 0.96 watts or 0.86 Jab
+- [siV](#sivolt){#siV}: SI volt, 1 SI joule per coulomb, about 0.996 volts
+- [siA](#siampere){#siA}: SI ampere, 1 coulomb per SI second, 0.96 amperes
+- [siΩ](#sielectricalohm){#siohm}: SI ohm, 1 SI volt per SI ampere, about 1.037 ohms
 - [sol](#speedoflight){#sol}: speed of light, 647551709.28 mv, 299792458 sim per sis
 - [sos](#speedofsound){#sos}: speed of sound at 15 degrees Celsius, 735.048 milivel, 326.688 meters per second, 340.3 meters per SI second
 - [sda](#solardeclinationangle){#sda}: solar declination angle, the latitude at which the Sun is directly overhead
@@ -220,7 +234,7 @@ also called the perbeat (p)
     - [ꝁ]{#kt .mono}: kauk, short for kauki, 10^-7^ turn; kauk is the first four letters of Kauket; k for Kauket, the consort of Kek and an Egyptian goddess of darkness, and for koṭi (कोटि), the Sanskrit crore
     - [ꞥ](#nanoturn){#nt .mono}: nan, short for nani, 10^-9^ turn; n for nani, from nano, Greek for dwarf, and nine
 - [tzo](#timezoneoffset){#tzo}: time zone offset
-- [u](#ounce){#u}: ounce (uncia in Latin), half an egg, 2 tablespoons, a sixteenth of a pound or pint, 500 grains or drops, 32 SI grams or milliliters
+- [u](#ounce){#u}: ounce (uncia in Latin), half an egg, 2 tablespoons, a sixteenth of a pound or pint, 500 grains or drops, 32 SI grams or SI milliliters
 - [uto](#universaltimeoffset){#uto}: universal time offset, the offset in d🝰 that turns a Zone 0 to🝰 into Universal Time; a tzo is an integer uto
     - [sto](#solartimeoffset){#sto}: solar time offset, any offset added to a Zone 0 to🝰, can be combined with a to🝰 to make a to🝰&minus;sto Dec time; represents a single longitude, whereas a tzo is one of the ten single-digit offsets of the Dec time zones
 - [UTC](#coordinateduniversaltime){#utc}: [Coordinated Universal Time](https://en.wikipedia.org/wiki/Coordinated_Universal_Time#:~:text=the%20primary%20time%20standard%20globally%20used%20to%20regulate%20clocks%20and%20time)
@@ -230,8 +244,13 @@ also called the perbeat (p)
     - [Mv](#magnaomegar){#Mv}: magnavel, 10^3^ vel, *M*ωr, 1000 orth per day, 1 Mo per day, approximately 0.1544% of the speed of light
     - [mv](#milliomegar){#mv}: milivel, mωr, 1 mile per hour (m/🝮), 1.6 kilometers per hour, 0.[♂]{.tool data-bs-toggle="tooltip" data-bs-title="base9 digit 4"} meters per second, 1 zem per beat, approximately 0.136% of the speed of sound
 - [ʌ](#upsilonr){#ur}: tar, short for tarditās, Latin for slowness, the inverse of a vel, 1/v, 🝰/o, b/Mz, a unit of slowness; to remember it, tarditās (tar) is like "tardy", and moving across a tar pit is slow; vel and tar are three-letter Latin clippings that pair fast with slow; symbolized by an upside-down v (ʌ), because a tar turns a vel upside down; using the International Phonetic Alphabet, the English pronunciation of "[up](https://en.wiktionary.org/wiki/up#Pronunciation:~:29%3A%20/-,%CA%8Cp,-/%2C%20%5B%CA%8Cp%CC%9A%5D&text=%29%3A%20/-,%CA%8Cp,-/%2C%20%5B%CA%8C%CA%94p)" can be written as ʌp
+- [volt](#decvolt){#volt}: volt, a unit of voltage, 1 joule per coulomb, 1 watt per ampere, about 1.004 SI volts; it has no symbol, because V and v differ only in case and v is the vel
+    - [ampere](#decampere){#ampere}: ampere, a unit of electric current, 1 coulomb per second, 0.9 coulombs per beat, 25/24 SI amperes; an ampere-hour is 3600 coulombs, the same as an SI ampere-hour; it has no symbol, because A is the ayuta prefix
+    - [coulomb](#deccoulomb){#coulomb}: coulomb, a unit of electric charge, the charge of about 6.24 &times; 10^18^ electrons, the same as an SI coulomb; it has no symbol, because C is the cotta prefix
+    - [ohm](#decohm){#ohm}: ohm, a unit of electrical resistance, 1 volt per ampere, 1 watt per ampere squared, about 0.964 SI ohms; not to be confused with the om ([ॐ](#om){.mono}), a unit of length
 - [watt](#gravwatt){#watt}: watt, 1 J per second, 3.6 Gez per beat, 0.9 Jab, about 1.05 SI watts; an old 100 SI watt light bulb uses about 96 watts
-- [Jab](#jouleabeat){#Jab}: joule a beat, a unit of power, 1 J per beat, 4 Gez per beat, 10/9 watts, 73.2 e&middot;z^2^&middot;p^3^, about 1.16 SI watts; a person who eats 2000 Calories a day averages 80 Jab; "a beat" means per beat, as in "60 miles an hour"; to remember it, a jab is a quick burst of power
+- [Jab](#jouleabeat){#Jab}: joule a beat, a unit of power, 1 J per beat, 4 Gez per beat, 10/9 watts, 73.2 e&times;z^2^&times;p^3^, about 1.16 SI watts; a person who eats 2000 Calories a day averages 80 Jab; "a beat" means per beat, as in "60 miles an hour"; to remember it, a jab is a quick burst of power
+    - [horsepower]{#horsepower}: horsepower, a unit of power, 640 Jab, 160 calories per beat, 2560 Gez per beat, about 711 watts or 744 SI watts, 0.3% less than a US customary horsepower; the power needed to lift 160 liters of water 1 zem every beat
 - [W]{#week}: week, 7 days; uppercase like other groups of days
 - [w](#wei){#w}: wěi (纬), parallel, a full circle around the Earth moving East or West at the same latitude, a measure of longitude; short for 纬圈 (wěiquān), "latitude circle"; can be thought of as a measure of the **w**idth of a jīng on **E**arth; "w" is written from left to right, like a wěi running from **W**est to **E**ast across a map, starts the word "width," as in the width of a map, and is one of the widest letters in proportional fonts; on a loom, 纬 is the weft, the threads that run crosswise
     - [dw](#xiaowei){#xw}: deciwěi, 10^-1^ wěi (纬), a tenth of a parallel
@@ -267,8 +286,8 @@ also called the perbeat (p)
     - [z&sup2;](#squarezem){#z2}: square zem, 16 square decimeters, 1.[♅]{.tool data-bs-toggle="tooltip" data-bs-title="base9 digit 7"} square feet, 256 square inches
     - [cz&sup2;](#squarecentizem){#cz2}: square centizem, a ten-thousandth of a square zem, 16 square millimeters
     - [Dz&sup2;](#squarexiunzem){#Xz2}: square dekazem, 16 square meters, 19.75 square yards, 100 square zem
-    - [z&sup3;](#cubiczem){#z3}: cubic zem, 1 keg, the weight or volume of a cubic zem of water, 64 SI kilograms or liters, 1000 eggs, a million grains or drops, half a barrel
-        - [ton]{#ton}: ton, 16 kegs, 1000 quarts, 16 Hg, 1024 SI kilograms or liters
+    - [z&sup3;](#cubiczem){#z3}: cubic zem, 1 keg, the weight or volume of a cubic zem of water, 64 SI kilograms or SI liters, 62.5 liters, 1000 eggs, a million grains or drops, half a barrel
+        - [ton]{#ton}: ton, also called a tonne or metric ton, 16 kegs, 4 hogsheads, 1000 quarts or liters, 2000 pounds or pints, a million grams, 16 Hg, 1024 SI kilograms or SI liters
     - [dz&sup3;](#cubicxiaozem){#xz3}: cubic decizem, 1000 drops, 64 SI milliliters, 2 ounces, 1 egg
     - [cz&sup3;](#cubiccentizem){#cz3}: cubic centizem, 1 drop, 64 SI microliters
     - [dz](#xiaozem){#xz}: decizem, 10^-1^ zem, 4 centimeters
