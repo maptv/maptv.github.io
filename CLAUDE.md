@@ -282,7 +282,7 @@ updated as new preferences come up; don't let it grow into a changelog.
   to `#f`. The cubit (from elbow, 10/9 z) is the Egyptian hieroglyph 𓂣 (U+130A3,
   a forearm with the palm down; id `#ell`); it was the ell ℓ, and ℓ is now another way to
   write l (lili) that keeps it apart from 1 and I, just as ꊰ is for f. The cubit
-  is a unit, not a prefix, and stays out of tbl-sub and tbl-mul (1 𓂣/s = 1 mv; 1 𓂣/b ≈ 1 knot). The om (orthodrome meter, 10 z = 4 sim) is ॐ
+  is a unit, not a prefix, and stays out of tbl-sub and tbl-mul (1 𓂣/s = 1 mv; 1 𓂣/b = 1 knot, and a nautical mile is 4000 𓂣, 10/9 miles, so that 1 knot is 1 nautical mile per 🝮 and 1 arcminute (1/22500 turns, 1/900 of a 🝮 of rotation; `#arcminute`) of latitude is 1 nautical mile; `#knot`, `#nauticalmile`). The om (orthodrome meter, 10 z = 4 sim) is ॐ
   (`.mono`, `#om`). The pent (5 t; prefix penta, letter P, as in the
   pentaday) is Ᵽ (`#Pt`, first use `#pent`); it is only in the glossary, not in tbl-sub/tbl-mul or the /dec text (it
   will matter in dec/date). The pemp (ᵽ, 1/5 t) and its prefix pempti are retired: p is the perbeat. Min is ′̵ (1/1500 t), sec ꟍ (1/90000 t); ħ is 10^-6 t, not an hour.
@@ -294,10 +294,10 @@ updated as new preferences come up; don't let it grow into a changelog.
   prefix ㎆ comes from the Baekil subset (U+0335 bar by `stroke_binary_font.py`). An SI unit is
   `si` + its SI symbol (`sim`, `sikm`, `sicm³`, `sikm/h` per Dec hour, `sig`, `sikg`, `sil`,
   `siml`, `sis`, `siN`, `siJ`, `siW`; ids `#sikm`, `#sicm3`, `#siN`). Force, energy, and
-  power units are grav-based. Force: gravegg `Ge` (e&middot;🜃, the weight of an egg, 0.628 siN;
-  `#Ge`, first use `#gravegg`; mnemonic German Gewalt); there is no Dec newton, and 1 siN is
-  about 1.6 Ge. Jerk: grav a beat `Gab` (🜃/b; `#Gab`, first use `#gravabeat`; mnemonic "that
-  jerk sure has the gift of gab"). Energy: grav egg zem `Gez`, also written 🜃ez (Ge&middot;z,
+  power units are grav-based. Force: gravegg `Ge` (e&times;🜃, the weight of an egg, 0.628 siN;
+  `#Ge`, first use `#gravegg`; mnemonic German Gewalt); the newton is 1.6 Ge, the weight of
+  100 grams, 1.004 siN; `#newton`, glossary only, no symbol; Ge stays the main unit of force. Jerk: grav a beat `Gab` (🜃/b; `#Gab`, first use `#gravabeat`; mnemonic "that
+  jerk sure has the gift of gab"). Energy: grav egg zem `Gez`, also written 🜃ez (Ge&times;z,
   0.251 siJ; `#Gez`, first use `#graveggzem`; Gez is typable, 🜃ez stands out; mnemonic: Gez
   sounds like "gas", and stepping on the gas pedal spends energy); joule `J` (4 Gez, 1.004 siJ;
   `#J`, first use `#gravjoule`; J and j, the jīng, are unrelated like B and b); calorie (4 J,
@@ -310,21 +310,18 @@ updated as new preferences come up; don't let it grow into a changelog.
   read one way (MGez, not Mg + ez). "A"/"an" can replace "per" in Dec names, as in "60 miles
   an hour" (Jab, Gab); more names may follow this pattern. The ab in Jab and Gab is not the
   alpibeat, which can be written as a naniday instead. The coherent forms use e, z, and p
-  with exponents (Ge = 18.3 e&middot;z&middot;p², Gez = 18.3 e&middot;z²&middot;p², Jab = 73.2 e&middot;z²&middot;p³; 1 🜃 =
-  18.3 z&middot;p²), never letter strings like "zzepp", which read as prefixes (zz = zemizem).
-  Products of units take a middle dot (`&middot;` in prose, `\cdot` in LaTeX); × is only
-  for multiplying numbers (16&times;10^3^, 18.3 mv/b &times; 1 b). SI case is kept after `si`, and the plain SI column
+  with exponents (Ge = 18.3 e&times;z&times;p², Gez = 18.3 e&times;z²&times;p², Jab = 73.2 e&times;z²&times;p³; 1 🜃 =
+  18.3 z&times;p²), never letter strings like "zzepp", which read as prefixes (zz = zemizem).
+  Products of units take `&times;` in prose and `\times` in LaTeX, as products of numbers do
+  (e&times;🜃, 16&times;10^3^); the user dislikes the look of `&middot;`, so never use it. SI case is kept after `si`, and the plain SI column
   of `_kegtable.qmd` stays SI. µ (U+00B5) appears only in SI units (si&micro;l); the Greek
   μ (U+03BC) is the base24 digit 11.
 - Mass and volume: `g` is both the grain (granum) and the drop (gutta), and almost every
   Dec unit measures both mass and volume (the weight or volume of that much water). Only
   the pound (8000 g of mass) and the pint (8000 g of volume) split them. The quart (16000 g)
-  is also the hexayutagrain (hag) and the magnatad (1000 tads); like grain and drop, these
-  are synonyms. A hag is 64 tablespoons, 32 ounces, 16 eggs, 4 cups, or 2 pounds. Hag is an
-  acronym, so it is invariable ("2 hag"). The kebigram (binary prefix + grain) is retired.
-  Hexayuta = 16000 is modeled on hexadeca = 16 (hexadecagon, hexadecimal: six and ten, not
-  six times ten): hexa adds 6 of the next power down to the 1 of ayuta, so 1.6 × 10^4.
-  Sixteen ayuta (16 × 10^4) would be hexadecayuta. Don't flag the name as 10 times off. Ladder:
+  is also the liter and the magnatad (1000 tads); like grain and drop, these are synonyms.
+  A liter is 64 tablespoons, 32 ounces, 16 eggs, 4 cups, or 2 pounds. The hexayutagrain (hag),
+  its prefix hexayuta, and the kebigram are retired; use the liter instead. Ladder:
   smidgen 2, pinch 4, dash 8, tad 16, barspoon 32, teaspoon 64 (each half the next), then
   tablespoon 250, ounce `u` 500 (`#u`; never `℥`), egg `e` 1000 (dz³, Mg), cup 4000, pound or
   pint 8000, quart 16000, gallon 64000, keg 10^6 (z³, Hg), ton 16×10^6 g. There is no tun, dram,
@@ -336,6 +333,33 @@ updated as new preferences come up; don't let it grow into a changelog.
   and powers of two in the SI column (`2^10^`, `2^6^&times;10^3^`). The barspoon row reads
   bar🥄, like tea🥄 and table🥄. The speed table uses the unit symbols (inches/s, miles/🝮,
   sikm/🝮); a mile per hour is written m/🝮.
+- Liter and gram: Dec redefines both. A liter is exactly 1 quart (4 cups, 16 eggs, 16000 g,
+  1.024 sil) and a gram is exactly 1 tad (16 g, 1.024 sig); ids `#liter` and `#gram`, first
+  uses `#decliter` and `#decgram`. Neither has a symbol (l is lili, g the grain or drop). The
+  bare words "liter" and "gram" therefore mean the Dec units, so always write "SI liters",
+  "SI milliliters", and "SI grams" for the SI ones, repeating SI after "or". Quart, liter,
+  and magnatad are synonyms; there is no Dec kilogram.
+- The 1, 4, 16 pattern (`#sec-ofs`): 1 z = 4 sidm = 16 i; 1 mile = 4 Mz = 16 sihm;
+  1 calorie = 4 J = 16 Gez; 1 liter = 4 cups = 16 e; 1 z of water = 4 magnapascals = 16
+  inches of water. A calorie lifts a liter of water 1 z, a J a cup, a Gez an egg.
+- Pascal: Dec redefines it as 1 milijoule per liter (0.25 Ge/z&sup2;, about 0.98 siPa; `#pascal`,
+  first use `#decpascal`; no symbol, since P is the pent). 1000 pascals is a magnapascal (1 J
+  per liter, 0.25 z of water), not a kilopascal, since kilo is retired. It isn't 1 newton per
+  square SI meter, because a liter isn't a cubic SI decimeter.
+- Bar and atmosphere are synonyms (100 magnapascals, 25 z of water; `#bar`, first use
+  `#decbar`); "standard atmosphere" (1.033 bars) always keeps its full name. A psi is 8192
+  pascals. Pressure units are described in text (`#sec-pba`), not in a table. In general,
+  prefer one unit with synonyms over several units that differ by a small amount.
+- Gez measures both energy and torque; context tells them apart, e.g. "in terms of torque, a
+  foot-pound is exactly 6 Gez". Water has a density of 1 (g/cz³, e/dz³, keg/z³), flow rate is
+  in liters per beat, momentum in e&times;mv, and sunlight intensity in Jab per z².
+- Electrical units (`#sec-vao`): the coulomb is unchanged from SI; the ampere is 1 coulomb per
+  Dec second (25/24 siA), the volt 1 J per coulomb (1.004 siV), and the ohm 1 volt per ampere
+  (0.964 siΩ). They have no symbols, so spell them out; the SI ones are siA, siV, and siΩ
+  (`#siohm`). Volts barely change and ampere-hours are identical, which matters most in daily
+  life. Ohm and om (ॐ) are told apart by spelling and context. A coulomb per beat has no name.
+- Horsepower and tonne are only in the glossary (`#horsepower`, `#ton`; no symbols): a horsepower is 640 Jab (160 calories
+  per beat, 744 siW), and the tonne (metric ton) is the same unit as the ton (1000 liters).
 - Partly collapsed tables: `asset/collapse.js` (with CSS in `asset/style.css`) hides rows
   whose first cell has `.more` in a table div with `.collapsible`, behind a "Show all"
   button; a table partial loads it with a raw-HTML `<script>`. No table uses it now: the
@@ -347,13 +371,13 @@ updated as new preferences come up; don't let it grow into a changelog.
   second, and so on (1 mph, a mile per hour, = 1 mv). The conventional time units are
   heh, bem, and sis. Only when a non-Dec unit must be named, call it US customary, e.g.
   US customary mile (ucm). Exceptions: /dec keeps "16 Dec inches", "15625 Dec grains",
-  and "a Dec hexayutagrain", which contrast Dec units with SI ones (and the inches come
+  and "a Dec liter", which contrast Dec units with SI ones (and the inches come
   before the paragraphs on redefined units). The glossary describes speeds in Dec terms
   (1 Mv = 1000 orth per day, 1 Mo per day), never with SI-prefixed meters such as
   megameters per hour or gigameters per hour.
 - Clashes with other systems are intentional, not problems to flag: `Mg` is 1000 grains
-  (an egg), not the megagram, and Dec has no kilogram (a kilogram-sized unit is the hag,
-  16 Mg, also called a quart or magnatad); `o` is the orth (𝜏r, short for orthodrome, a full circle; anchor `#o`; never `c`),
+  (an egg), not the megagram, and Dec has no kilogram (the closest mass is that of
+  a liter of water, 16 Mg); `o` is the orth (𝜏r, short for orthodrome, a full circle; anchor `#o`; never `c`),
   and the c in E = mc² is a constant, not a unit (the speed of light is `sol`).
 - The mod operator is written as a minus joined to a left floor (x − y⌊x/y⌋): in LaTeX
   `\mathbin{-\mkern-3.5mu\raise{0.073em}{\scriptstyle\lfloor}}` (binary spacing on both
