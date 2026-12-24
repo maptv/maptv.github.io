@@ -1,0 +1,14 @@
+Type: Project
+Package: maptv.github.io
+Title: R Packages for Rendering maptv.github.io
+Version: 0.0.0
+Description: Not an R package. Lists the R packages the site needs, so they can
+    be installed with pak::local_install_deps() or remotes::install_deps().
+    See DEPENDENCIES.md.
+Imports:
+    knitr,
+    rmarkdown,
+    reticulate,
+    JuliaCall
+Suggests:
+    IRkernel

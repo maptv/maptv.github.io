@@ -1,4 +1,20 @@
+# Python packages for the Python that Quarto uses for Jupyter (`quarto check`
+# shows which one; set QUARTO_PYTHON to choose another). See DEPENDENCIES.md.
+# Install with: python3 -m pip install -r requirements.txt
+
+# Jupyter engine: embedded .ipynb notebooks, ml/prob, and `cache: true`
+jupyter
+jupyter-cache
+
+# ml/prob
+matplotlib
 pandas
 seaborn
 scikit-learn
-jupyter-cache
+
+# dec/date/convert.sh (regenerates the per-language notebooks)
+jupytext
+
+# .github/scripts/build_*_fonts.py and stroke_*_font.py (rebuild asset/*.woff2)
+fonttools
+brotli
