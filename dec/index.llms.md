@@ -404,6 +404,8 @@ Dec and [SI](#si) measurements of mass are based on volumes of water🌊. A [dz�
 
 Dec redefines both the [liter](#liter) and the [gram](#gram). A [liter](#liter) is exactly 1 quart, 4 cups, 16 [e](#e), or 16000 [g](#g), and a [gram](#gram), the weight of a thousandth of a [liter](#liter) of water, is exactly 1 tad or 16 [g](#g). Both are 1.024 times as large as their [SI](#si) counterparts, the [SI](#si) liter ([sil](#sil)) and the [sig](#sig), because a [sil](#sil) is only 15625 [g](#g).
 
+Three exact definitions connect Dec to [SI](#si): 1 [z](#z) is 0.4 [sim](#sim), 1 [e](#e) is 64 [sig](#sig), and 1 [🝰](#d) is 86400 [SI](#si) seconds ([sis](#sis)). Every other Dec unit of length, area, volume, mass, time, or speed has an exact [SI](#si) value that follows from these three. The mass of an [e](#e) needs an exact definition because the density of water changes slightly with temperature🌡️.
+
 | [US](#us) unit | [g](#g) | [sig](#sig) or [siml](#siml) |
 |----|----|----|
 | 0.9877 [grains](https://en.wikipedia.org/wiki/Grain_(unit)) | 1 | 0.064 |
@@ -443,23 +445,35 @@ A person whose [mass](https://en.wikipedia.org/wiki/Mass#:~:text=the%20strength%
 
 Dec bases a unit of force called a gravegg ([Ge](#Ge)) on the [weight](https://en.wikipedia.org/wiki/Weight) of an [e](#e). A [Ge](#Ge) is roughly 0.63 [SI](#si) newtons ([siN](#siN)). Lifting an [e](#e) 1 [z](#z) takes 1 [Ge](#Ge)×[z](#z) of [energy](https://en.wikipedia.org/wiki/Energy), which Dec calls a “grav egg zem” ([Gez](#Gez), also written 🜃ez), about 0.25 [SI](#si) joules ([siJ](#siJ)). Dec defines a joule ([J](#J)) as 4 [Gez](#Gez), about 1.004 [siJ](#siJ), and a [calorie](#calorie) as 4 [J](#J) or 16 [Gez](#Gez), about 4.02 [siJ](#siJ), which is the heat that warms 15 [g](#g) of water by 1 [°C](#degc) at about 17 [°C](#degc). A [Calorie](#calorie), the unit on food labels, is 1000 calories or 16000 [Gez](#Gez). For [power](https://en.wikipedia.org/wiki/Power_(physics)), Dec defines a [watt](#watt) as 1 [J](#J) per [s](#s), about 1.05 [SI](#si) watts ([siW](#siW)), and a joule a beat ([Jab](#Jab)) as 1 [J](#J) per [b](#b), 4 [Gez](#Gez) per [b](#b), or 10/9 watts. Averaged over a whole day, a person who eats 2000 [Calories](#calorie) uses 80 [Jab](#Jab) or about 89 watts, roughly the power of an old 100 [siW](#siW) [incandescent light bulb](https://en.wikipedia.org/wiki/Incandescent_light_bulb)💡, which uses about 96 watts. Since 1 [🜃](#grav) is 18.3 [z](#z)×[p](#per)², these units can also be written without the [🜃](#grav): 1 [Ge](#Ge) is 18.3 [e](#e)×[z](#z)×[p](#per)², 1 [Gez](#Gez) is 18.3 [e](#e)×[z](#z)²×[p](#per)², and 1 [Jab](#Jab) is 73.2 [e](#e)×[z](#z)²×[p](#per)³.
 
-#### 32 Volt ampere ohm
+#### 32 Temperature and heat
+
+Temperature🌡️is one quantity that Dec leaves alone. Dec measures temperature in [°C](#degc), so water freezes at 0 [°C](#degc) and boils at about 100 [°C](#degc) at sea level. A [kelvin](#kelvin) is the same size as a [°C](#degc), but the [kelvin](#kelvin) scale starts at [absolute zero](https://en.wikipedia.org/wiki/Absolute_zero), the lowest possible temperature, so 0 [°C](#degc) is 273.15 [kelvins](#kelvin).
+
+Heat is energy that flows from a warmer object to a cooler one. A [Calorie](#calorie) is the heat that warms about 15 [e](#e) of water by 1 [°C](#degc), so warming a [liter](#liter), which is 16 [e](#e), from 20 [°C](#degc) to 100 [°C](#degc) takes about 85 [Calories](#calorie) or 341000 [J](#J). A kettle🫖with a power of 1300 [Jab](#Jab) can do this in about 263 [b](#b), less than 3 [m🝰](#md).
+
+#### 33 Volt ampere ohm
 
 Electricity⚡️is the flow of [electric charge](https://en.wikipedia.org/wiki/Electric_charge), a property of [electrons](https://en.wikipedia.org/wiki/Electron) and other particles. Electricity in a wire is similar to water in a pipe🚰. Charge is like the amount of water, [current](https://en.wikipedia.org/wiki/Electric_current) is like the flow rate of the water, [voltage](https://en.wikipedia.org/wiki/Voltage) is like the pressure that pushes the water, and [resistance](https://en.wikipedia.org/wiki/Electrical_resistance_and_conductance) is like the narrowness of the pipe.
 
-Dec measures charge in [coulombs](#coulomb), which are the same in Dec and [SI](#si), but redefines the units of current, voltage, and resistance to match [J](#J) and [s](#s). A [coulomb](#coulomb) is the charge of about 6.24×10¹⁸ electrons. An [ampere](#ampere), the unit of current, is 1 [coulomb](#coulomb) per [s](#s), about 1.04 [SI](#si) amperes ([siA](#siA)). A [volt](#volt), the unit of voltage, is 1 [J](#J) per [coulomb](#coulomb), about 1.004 [SI](#si) volts ([siV](#siV)). In other words, voltage tells us how much energy each [coulomb](#coulomb) delivers. An [ohm](#ohm), the unit of resistance, is 1 [volt](#volt) per [ampere](#ampere), about 0.96 [SI](#si) ohms ([siΩ](#siohm)).
+Dec measures charge in [coulombs](#coulomb). The charge of exactly 10²⁰ electrons is 16 [coulombs](#coulomb), so a [coulomb](#coulomb) is the charge of 6.25×10¹⁸ electrons, about 1.001 [SI](#si) coulombs ([siC](#siC)). An [ampere](#ampere), the unit of current, is 1 [coulomb](#coulomb) per [s](#s), about 1.04 [SI](#si) amperes ([siA](#siA)). A [volt](#volt), the unit of voltage, is 1 [J](#J) per [coulomb](#coulomb), about 1.003 [SI](#si) volts ([siV](#siV)). In other words, voltage tells us how much energy each [coulomb](#coulomb) delivers. An [ohm](#ohm), the unit of resistance, is 1 [volt](#volt) per [ampere](#ampere), about 0.96 [SI](#si) ohms ([siΩ](#siohm)).
 
-Two equations connect these units. [Ohm’s law](https://en.wikipedia.org/wiki/Ohm%27s_law) states that voltage is current multiplied by resistance, so 1 [volt](#volt) pushes 1 [ampere](#ampere) through 1 [ohm](#ohm). [Electric power](https://en.wikipedia.org/wiki/Electric_power) is voltage multiplied by current, so 1 [volt](#volt) times 1 [ampere](#ampere) is 1 [watt](#watt) and 1 [volt](#volt) times 1 [coulomb](#coulomb) per [b](#b) is 1 [Jab](#Jab). A 120 [siV](#siV) electrical outlet🔌 supplies about 119.5 [volts](#volt), so an old 100 [siW](#siW) light bulb💡 draws about 0.8 [amperes](#ampere), uses about 96 [watts](#watt), and has a resistance of about 149 [ohms](#ohm) when it is lit.
+Two equations connect these units. [Ohm’s law](https://en.wikipedia.org/wiki/Ohm%27s_law) states that voltage is current multiplied by resistance, so 1 [volt](#volt) pushes 1 [ampere](#ampere) through 1 [ohm](#ohm). [Electric power](https://en.wikipedia.org/wiki/Electric_power) is voltage multiplied by current, so 1 [watt](#watt) is 1 [volt](#volt) × 1 [ampere](#ampere). To match [Jab](#Jab), which is based on [b](#b) instead of [s](#s), Dec also measures current in [coulombs](#coulomb) a [beat](#b) ([Cab](#Cab)). A [Cab](#Cab) is 1 [coulomb](#coulomb) per [b](#b) or 10/9 [amperes](#ampere), so 1 [Jab](#Jab) is 1 [volt](#volt) × 1 [Cab](#Cab). A 120 [siV](#siV) electrical outlet🔌 supplies about 119.7 [volts](#volt), so an old 100 [siW](#siW) light bulb💡 draws about 0.8 [amperes](#ampere), uses about 96 [watts](#watt), and has a resistance of about 150 [ohms](#ohm) when it is lit.
 
-The capacity of a battery🔋 is often given in [ampere-hours](https://en.wikipedia.org/wiki/Ampere-hour). A battery with a capacity of 5 ampere-hours can supply 1 [ampere](#ampere) for 5 [🝮](#h) or 5 [amperes](#ampere) for 1 [🝮](#h). An ampere-hour is the same amount of charge in Dec and [SI](#si), because there are 3600 seconds in an hour in both systems.
+The capacity of a battery🔋 is often given in [ampere-hours](https://en.wikipedia.org/wiki/Ampere-hour). A battery with a capacity of 5 ampere-hours can supply 1 [ampere](#ampere) for 5 [🝮](#h) or 5 [amperes](#ampere) for 1 [🝮](#h). An ampere-hour is 3600 coulombs in both Dec and [SI](#si), because there are 3600 seconds in an hour in both systems, so battery capacities differ by only about 0.14%.
 
-#### 33 Centizem centimeter inch
+#### 34 Cost of electricity
+
+Electric companies charge for energy, which is power multiplied by time. They usually measure it in thousands of [watt-hours](https://en.wikipedia.org/wiki/Kilowatt-hour). In Dec, 1000 watt-hours is 3.6 million [J](#J), about 0.4% more than in [SI](#si). An appliance that uses 1 [Jab](#Jab) for 1 [🝰](#d) uses 10⁵[J](#J), because there are 10⁵[b](#b) in a [🝰](#d), so 1000 watt-hours is exactly 36 [Jab](#Jab) for 1 [🝰](#d).
+
+This makes it easy to estimate the cost💰of running an appliance. If 1000 watt-hours cost 18 cents, 1 [Jab](#Jab) costs half a cent per [🝰](#d). At that price, a refrigerator that averages 36 [Jab](#Jab) costs 18 cents per [🝰](#d), an old 100 [siW](#siW) light bulb💡, which uses about 86 [Jab](#Jab), costs about 43 cents per [🝰](#d), and a 15 [siW](#siW) [LED](https://en.wikipedia.org/wiki/LED_lamp) bulb that is just as bright, at about 13 [Jab](#Jab), costs about 6 cents per [🝰](#d).
+
+#### 35 Centizem centimeter inch
 
 The length of the ruler📏depicted in the image below is 1 [dz](#xz), 1 [no](#no), 4 [SI](#si) centimeters ([sicm](#sicm)), or 8/5 inches ([i](#i)). The shortest length that the depicted ruler could measure is 1/2 [mz](#mz), 1/5 [SI](#si) millimeters, 1/125 [i](#i), or 1/127 [US](#us) customary inches. A [US](#us) customary inch is 127/2 [mz](#mz), 127/5 [SI](#si) millimeters, or 127/125 [i](#i). An inch is 5/2 [sicm](#sicm). A [sicm](#sicm) is 5/2 [cz](#cz). A [z](#z) is 4 [sidm](#sidm) or 16 [i](#i).
 
 [![](../asset/ruler1dz.svg)](../asset/ruler1dz.svg) [Wikimedia](https://commons.wikimedia.org/wiki/File:Ruler_illustration.svg)
 
-#### 34 One four sixteen
+#### 36 One four sixteen
 
 The numbers 1, 4, and 16 form a pattern that connects [US](#us) customary, Dec, and [SI](#si) units. In each row of [Table 9](#tbl-ofs) below⬇️, 1 of the first unit is equal to 4 of the second unit and 16 of the third unit. For example, 1 [z](#z) is 4 [sidm](#sidm) or 16 [i](#i), 1 mile is 4 [Mz](#Mz) or 16 [SI](#si) hectometers ([sihm](#sihm)), and 1 [calorie](#calorie) is 4 [J](#J) or 16 [Gez](#Gez).
 
@@ -478,7 +492,7 @@ The numbers 1, 4, and 16 form a pattern that connects [US](#us) customary, Dec, 
 | mass | pound | quarter pounds | [u](#u) |
 | energy | [calorie](#calorie) | [J](#J) | [Gez](#Gez) |
 | power | [calorie](#calorie)/[b](#b) | [Jab](#Jab) | [Gez](#Gez)/[b](#b) |
-| pressure | [z](#z) of water | magnapascals | [inches of water](https://en.wikipedia.org/wiki/Inch_of_water) |
+| pressure | [z](#z) of water | magna­pascals | [inches of water](https://en.wikipedia.org/wiki/Inch_of_water) |
 
 Table 9
 
@@ -488,21 +502,27 @@ The energy pattern follows from the volume pattern. [Liter](#liter) and [quart](
 
 The [pressure](https://en.wikipedia.org/wiki/Pressure) pattern follows from the length pattern, because pressure can be measured by the height of a column of water. A [pascal](#pascal) is 1 milijoule per [liter](#liter), about 0.98 [SI](#si) [pascals](https://en.wikipedia.org/wiki/Pascal_(unit)) ([siPa](#siPa)), and a magnapascal is the pressure of 1 [sidm](#sidm) or 4 [i](#i) of water.
 
-#### 35 Pascal bar atmosphere
+#### 37 Pascal bar atmosphere
 
 A [bar](#bar) is 100 magnapascals, the [pressure](https://en.wikipedia.org/wiki/Pressure) of 25 [z](#z) of water, and an [atmosphere](https://en.wikipedia.org/wiki/Atmosphere_(unit)) is another name for a [bar](#bar), just as a [liter](#liter) is another name for a quart. The [standard atmosphere](https://en.wikipedia.org/wiki/Standard_atmosphere_(unit)), which is close to the mean air pressure at sea level🌊, is about 1.033 [bars](#bar). A pound per square inch ([psi](#psi)) is 8192 (2¹³) [pascals](#pascal) or 2.048 [z](#z) of water, about 1.165 times as large as its [US](#us) customary counterpart, because the pound is heavier and the inch is shorter in Dec. A [bar](#bar) is therefore about 12.2 [psi](#psi). An [inch of mercury](https://en.wikipedia.org/wiki/Inch_of_mercury) is about 0.85 [z](#z) of water or 3.4 magnapascals, and an [SI](#si) [millimeter of mercury](https://en.wikipedia.org/wiki/Millimetre_of_mercury) ([mmHg](#mmHg)) is about 136 [pascals](#pascal). A [blood pressure](https://en.wikipedia.org/wiki/Blood_pressure) of 120/80 [mmHg](#mmHg) is about 16/11 magnapascals.
 
-#### 36 Density and flow
+#### 38 Density and flow
 
 [Density](https://en.wikipedia.org/wiki/Density) is mass divided by volume. Since Dec bases its units of mass on volumes of water, the density of water is 1 [g](#g)/[cz³](#cz3), 1 [e](#e)/[dz³](#xz3), or 1 keg/[z³](#z3). Things that are less dense than water, such as ice🧊 at about 0.92 [e](#e)/[dz³](#xz3), float in it, while things that are denser than water, such as gold🥇 at about 19.3 [e](#e)/[dz³](#xz3), sink. The air at sea level is roughly 800 times less dense than water, at about 1.2 [e](#e)/[z³](#z3).
 
 [Flow rate](https://en.wikipedia.org/wiki/Volumetric_flow_rate) is volume divided by time, which Dec measures in [liters](#liter) per [b](#b). A shower🚿 with a flow rate of 0.1 [liters](#liter) per [b](#b) uses 100 [liters](#liter) of water in 10 [m🝰](#md). A gallon per [′](#m) is 0.06 [liters](#liter) per [b](#b).
 
-#### 37 Miles per gallon
+#### 39 Mole and molarity
+
+A [mole](#mole) is a number of particles, just as a dozen is a number of eggs🥚. There are as many particles in a [mole](#mole) as there are [daltons](https://en.wikipedia.org/wiki/Dalton_(unit)), also called atomic mass units, in a [gram](#gram), about 6.167×10²³. This definition lets us weigh particles instead of counting them: a molecule of water has a mass of about 18.02 daltons, so a [mole](#mole) of water has a mass of about 18.02 [grams](#gram), and a [liter](#liter) of water contains about 55.5 [moles](#mole).
+
+A [mole](#mole), a [gram](#gram), and a [liter](#liter) are each exactly 1.024 times as large as their [SI](#si) counterparts, so the ratios between them do not change. Grams per mole, moles per liter, and [pH](https://en.wikipedia.org/wiki/PH), which is based on the [moles](#mole) of hydrogen ions in each [liter](#liter), all keep their familiar values in Dec. The atomic masses in the [periodic table](https://en.wikipedia.org/wiki/Periodic_table) work in Dec without any conversion.
+
+#### 40 Miles per gallon
 
 [Fuel economy](https://en.wikipedia.org/wiki/Fuel_economy_in_automobiles) is distance divided by the volume of fuel used to travel it. A mile per gallon is 62500 [z](#z) per keg. Grandpa Simpson’s car🚗 gets 40 rods to the hogshead, which is 500 [z](#z) per 4 kegs, 125 [z](#z) per keg, or 0.002 miles per gallon. If a car that gets 1 mile per gallon left its fuel⛽️ behind as a thread along the road, the thread would be 4 [mz](#mz) wide and 4 [mz](#mz) tall.
 
-#### 38 Momentum torque rotation
+#### 41 Momentum torque rotation
 
 [Momentum](https://en.wikipedia.org/wiki/Momentum) is mass multiplied by velocity. A person whose mass is 1000 [e](#e) and who walks🚶at 3 [mv](#mv) has a momentum of 3000 [e](#e)×[mv](#mv), twice as much as a 100 [e](#e) bowling ball🎳 that rolls at 15 [mv](#mv). A force of 1 [Ge](#Ge) changes the momentum of an object by 18.3 [e](#e)×[mv](#mv) every [b](#b).
 
@@ -510,11 +530,35 @@ A [bar](#bar) is 100 magnapascals, the [pressure](https://en.wikipedia.org/wiki/
 
 [Rotation speed](https://en.wikipedia.org/wiki/Rotational_speed) is the number of turns divided by time. The Earth🌍 makes about 1 turn per [🝰](#d) and a [long-playing record](https://en.wikipedia.org/wiki/LP_record) makes 48000 turns per [🝰](#d), 32 turns per [′](#m), or 0.48 turns per [b](#b).
 
-#### 39 Intensity of sunlight
+#### 42 Intensity of sunlight
 
 The [intensity](https://en.wikipedia.org/wiki/Solar_irradiance) of sunlight☀️ is power divided by area. Direct sunlight delivers about 187 [Jab](#Jab) to each [z²](#z2) above the atmosphere of the Earth and up to about 138 [Jab](#Jab) to each [z²](#z2) on the ground, which is more than the 80 [Jab](#Jab) used by a person who eats 2000 [Calories](#calorie) a day. A solar panel that converts a fifth of this sunlight into electricity would generate about 28 [Jab](#Jab) per [z²](#z2).
 
-#### 40 Claude Boniface Collignon
+#### 43 Candela lumen lux
+
+[Watts](#watt) and [Jab](#Jab) measure all light equally, but our eyes👀are most sensitive to green light and cannot see infrared or ultraviolet light at all. A [lumen](#lumen) measures light as it appears to the human eye. A [candela](#candela), which is roughly the brightness of a candle🕯️, is 1 [lumen](#lumen) per [steradian](https://en.wikipedia.org/wiki/Steradian). Dec does not redefine either unit, so the [lumens](#lumen) on a light bulb💡package are the same in Dec and [SI](#si). One [watt](#watt) of the green light that our eyes see best is about 714 [lumens](#lumen).
+
+[Illuminance](https://en.wikipedia.org/wiki/Illuminance) is the amount of visible light that lands on a surface, which Dec measures in [lumens](#lumen) per [z²](#z2). A [z²](#z2) is 0.16 square [SI](#si) meters, so 1 [lumen](#lumen) per [z²](#z2) is exactly 6.25 [SI](#si) [lux](https://en.wikipedia.org/wiki/Lux). An office lit at 500 [SI](#si) lux receives 80 [lumens](#lumen) per [z²](#z2).
+
+#### 44 SI base units
+
+The [SI](#si) is built on seven [base units](https://en.wikipedia.org/wiki/SI_base_unit). [Table 10](#tbl-sbu) below⬇️shows what Dec does with each one. Dec replaces two of them, redefines three, and keeps two. The last column lists the size of the Dec unit in terms of the [SI](#si) unit.
+
+| [SI](#si) unit | Dec unit            | change    |   size |
+|----------------|---------------------|-----------|-------:|
+| meter          | [z](#z)             | replaced  |    0.4 |
+| kilogram       | [e](#e)             | replaced  |  0.064 |
+| second         | [second](#s)        | redefined |   0.96 |
+| ampere         | [ampere](#ampere)   | redefined | ~1.043 |
+| mole           | [mole](#mole)       | redefined |  1.024 |
+| kelvin         | [kelvin](#kelvin)   | kept      |      1 |
+| candela        | [candela](#candela) | kept      |      1 |
+
+Table 10
+
+Three of the changes are linked. The [SI](#si) kilogram, which is 1000 [SI](#si) grams, has no Dec counterpart, but a Dec [gram](#gram) is 1.024 [SI](#si) grams, so the [mole](#mole) grows by the same amount. The [ampere](#ampere) changes because Dec redefines both the [second](#s) and the [coulomb](#coulomb).
+
+#### 45 Claude Boniface Collignon
 
 In 1788, [Claude Boniface Collignon](https://en.wikipedia.org/wiki/Claude_Boniface_Collignon#:~:text=a%20French%20attorney%20who%20contributed%20to%20scientific%20and%20social%20reforms%20in%20the%20time%20of%20the%20French%20Revolution) proposed measuring length in [dz](#xz) or [no](#no) and tracking time in dekadays ([D🝰](#Dd)), [d🝰](#xd), [m🝰](#md), [h🝰](#hd), and nanidays ([n🝰](#nd))[^3]. On 2025+039, while searching for units akin to [o](#o) and [z](#z), I noticed the definition of a zem, 1 [z](#z) = 10⁻⁸ [o](#o) = 40 [sicm](#sicm), in a table of [ten possible length units](https://www.roma1.infn.it/~dagos/history/sm/node12.html) from an [arXiv](https://arxiv.org/abs/physics/0412078) [article](https://www.roma1.infn.it/~dagos/history/sm/sm.html) entitled “Why does the meter beat the second?”[^4].
 
@@ -522,7 +566,9 @@ In 1788, [Claude Boniface Collignon](https://en.wikipedia.org/wiki/Claude_Bonifa
 
 This article introduces the Dec measurement system and describes how Dec uses the properties of the planet Earth to define units based on turns for geographic coordinates, compass directions, distances, speeds, accelerations, areas, volumes, weights, frequencies, wavelengths, and periods. The orth, vel, grav, day, and year come from the size, rotation, gravity, and orbit of the Earth. Dec units can be combined with unit prefixes to form multiples or submultiples. Each power of ten from 10⁻⁹ to 10⁹ has one letter, lowercase for the submultiple and uppercase for the multiple, and two names: a long name that serves as a prefix, such as mili or magna, and a short name that stands alone for a turn submultiple or multiple, such as mil or magn. Every unit has a multiplicative inverse: the quotidie ([q](#q)) is the inverse of the day, the perbeat ([p](#per)) is the inverse of the beat, and the tar ([ʌ](#ur)), a unit of slowness, is the inverse of the vel (v).
 
-Dec attempts to bridge the gap, improve interoperability, and facilitate conversion between the [US](#us) customary and [SI](#si) measurement systems by redefining units. In Dec, [s](#s) are 4% shorter than in [SI](#si), but there are 60 [s](#s) per [′](#m) and 60 [′](#m) per [🝮](#h) in both systems. Rather than combining [s](#s) with [′](#m) and [🝮](#h), it is simpler to pair [s](#s) with [m🝰](#md). By default, Dec uses [b](#b) instead of [s](#s). [Liters](#liter) and [grams](#gram) are 2.4% larger in Dec than in [SI](#si), so that a [liter](#liter) is exactly 4 cups or 16 [e](#e).
+Dec builds its units of force, energy, power, and pressure on the weight of an [e](#e) of water: a gravegg is the weight of an [e](#e), a [Gez](#Gez) lifts an [e](#e) 1 [z](#z), a [J](#J) lifts a [cup](#cup), and a [calorie](#calorie) lifts a [liter](#liter). The electrical units combine the [J](#J) with the [coulomb](#coulomb), which is redefined so that 16 [coulombs](#coulomb) are the charge of 10²⁰ electrons. The [kelvin](#kelvin), the [candela](#candela), and the [lumen](#lumen) are the same in Dec and [SI](#si). Many everyday units follow the pattern of 1, 4, and 16 in [Table 9](#tbl-ofs).
+
+Dec attempts to bridge the gap, improve interoperability, and facilitate conversion between the [US](#us) customary and [SI](#si) measurement systems by redefining units. In Dec, [s](#s) are 4% shorter than in [SI](#si), but there are 60 [s](#s) per [′](#m) and 60 [′](#m) per [🝮](#h) in both systems. Rather than combining [s](#s) with [′](#m) and [🝮](#h), it is simpler to pair [s](#s) with [m🝰](#md). By default, Dec uses [b](#b) instead of [s](#s). [Liters](#liter) and [grams](#gram) are 2.4% larger in Dec than in [SI](#si), so that a [liter](#liter) is exactly 4 cups or 16 [e](#e). [Moles](#mole) are larger by the same amount, which preserves familiar values such as grams per mole, moles per liter, and pH.
 
 Decolor labels can convey an impression of a value at a glance👀. Dechime labels allow us to estimate and compare values without even having to look at them🙈. Both types of labels can help avoid confusion when [decimal separators](https://en.wikipedia.org/wiki/Decimal_separator#:~:text=In%20English%2Dspeaking%20countries%2C%20the%20decimal%20point%20is%20usually%20a%20small%20dot%20%28.%29%20placed%20either%20on%20the%20baseline) appear, disappear, or move due to a measurement unit change such as the addition, removal, or replacement of a unit prefix.
 
@@ -619,6 +665,8 @@ In alphabetical order below, you will find a list of the [Observable](https://ob
 - [b24](#base24): base24, 24 digits written as the lowercase Greek letters α to ω; counts sid after a number of seconds or heh after a UTC offset
 - [b25](#base25): base25, pentavigesimal, 25 digits written as Ogham letters; zero-based digits run from the Ogham space mark ( ) for 0 through ᚁ (Beith) for 1 to ᚘ (Ifin) for 24, and one-based digits put ᚙ (Eamhancholl) for 25 in place of the space mark; counts hours
 - [calorie](#gravcalorie): calorie, 4 J, 16 Gez, the energy needed to lift a liter or quart (16 eggs) of water 1 zem, about 4.02 SI joules, the heat that warms 15 grains of water by 1 °C at about 17 °C; a Calorie, the unit on food labels, is 1000 calories or 16000 Gez; to remember it, 1 calorie is 4 J or 16 Gez, as 1 zem is 4 SI decimeters or 16 inches
+- [candela](#deccandela): candela, a unit of luminous intensity, the brightness of a light source in one direction, 1 lumen per steradian, the same as an SI candela, roughly the brightness of a candle; it has no symbol, because cd reads as two prefixes
+  - [lumen](#declumen): lumen, a unit of visible light, 1 candela times 1 steradian, the same as an SI lumen; 1 watt of green light with a frequency of 540 trillion SI hertz is about 714.4 lumens; 1 lumen per square zem is exactly 6.25 SI lux; it has no symbol, because l is lili and m is mili
 - [o](#taur): orth, short for orthodrome (o), 𝜏*r*, a full circle; to remember it, a lowercase o looks like a circle, and an orthodrome, from Greek ὀρθός (orthós, straight) and δρόμος (drómos, course), is the straightest course around the Earth, a great circle; 10⁵ Mz, 40000 kilometers, nearly the circumference of the Earth, roughly the product of 𝜏 and the radius of the Earth, approximately the dividend of the surface area and the diameter of the Earth
   - [No](#nonataur): nonaorth, 10⁹ orth
   - [Mo](#magnataur): magnaorth, 10³ orth, 10⁸ Mz
@@ -723,6 +771,7 @@ In alphabetical order below, you will find a list of the [Observable](https://ob
 - [j](#jing): jīng (经), a full circle around the Earth moving North or South through both Poles, a measure of latitude; short for 经圈 (jīngquān), “meridian circle,” to emphasize a full circle rather than a meridian, which can be a half circle; an uppercase “J” without a serif is a vertical line drawn from top to bottom, like a jīng running from the North Pole to the South Pole, with a curve at the bottom where the jīng turns to come back up the other side of the Earth; although not the same as the jīng in Běijīng (北京) and Nánjīng (南京), jīng (经) is related to North (Běi) and South (Nán); on a loom, 经 is the warp, the threads that run lengthwise
   - [dj](#xiaojing): decijīng, 10⁻¹ jīng (经)
   - [mj](#millijing): milijīng, a thousandth of a jīng (经)
+- [kelvin](#deckelvin): kelvin, a unit of temperature that starts at absolute zero, the same size as a degree Celsius, which Dec does not redefine; 0 °C is 273.15 kelvins; it has no symbol, because K is the keka prefix
 - [a](#alpaki): alpi, the 10⁻⁴ prefix, coined from अल्पक (alpaka), Sanskrit for minute, and alpaki, Polish for “of an alpaca”; a for alpi and arba (אַרְבַּע), Hebrew for four, for its four zeros; 10⁻⁴ day is an alpiday (a🝰), 10 beats; as a general turn, ⱥ (alp, short for alpiturn), 10⁻⁴ turn, a tenth of a mil; an alpizem, 10⁻⁴ zem, is about the width of a coarse alpaca hair; A, the 10⁴ prefix, is ayuta (अयुत), the Sanskrit myriad
 - [l](#lilliturn): lili, the 10⁻⁵ prefix, as in liliday (l🝰), the beat (b), and liliwěi (lw); also written ℓ to tell it apart from 1 and I; from Lilliputian, the Scandinavian lille and lilla (little), and 粒 (lì), Chinese for a grain or small particle; as a general turn, ł (lil, short for liliturn), 10⁻⁵ turn (as an angle, 0.0036 degrees, 13.5 arcseconds), a tenth of an alp; L, the 10⁵ prefix, is lakha, after the lakh (Sanskrit लक्ष, lakṣa), a hundred thousand
 - [ly](#lightyear): light year, the distance light travels in 365.25 days, 23651826181452 Mz, about 0.23652 No
@@ -738,6 +787,7 @@ In alphabetical order below, you will find a list of the [Observable](https://ob
   - [mmHg](#simillimeterofmercury): SI millimeter of mercury, a unit of pressure used for blood pressure, about 136 pascals; practically the same as a torr, 1/760 of a standard atmosphere
   - [lim](#liminalinterconnectingmargin): liminal interconnecting margin, the pair of days between two Pir, 🝰oP 4 and the following 🝰oP 0
 - [mip](#multiplicativeinversepair): multiplicative inverse pair, two units whose product is 1, such as b and p, 🝰 and q, or m🝰 and Mq, or v and ʌ
+- [mole](#decmole): mole, an amount of a substance, as many particles as there are daltons in a gram, 1.024 SI moles, about 6.167 × 10²³ particles; a mole of water has a mass of about 18.02 grams; redefined along with the gram and liter so that grams per mole, moles per liter, and pH keep their values; it has no symbol
 - 🝱: month, a Gregorian calendar month, 28 to 31 days; the alchemical symbol for month (U+1F771), because a month is not a fixed number of days
 - [NOAA](#nationaloceanicandatmosphericadministration): [National Oceanic and Atmospheric Administration](https://www.noaa.gov), source of the General Solar Position Calculations document
 - [ॐ](#orthodromemeter): om, orthodrome meter, Dz, 10 zem, 4 SI meters, a ten-millionth of an orth; the Devanagari om (U+0950); a ten-millionth of a turn is ꝁ (kauk)
@@ -780,9 +830,10 @@ In alphabetical order below, you will find a list of the [Observable](https://ob
   - [siPa](#sipascal): SI pascal, a unit of pressure, 1 SI newton per square SI meter, a thousandth of an SI joule per SI liter, about 1.02 pascals
 - [siJ](#sijoule): SI joule, 1 SI newton times 1 SI meter, about 3.98 Gez or 0.996 J
 - [siW](#siwatt): SI watt, 1 SI joule per SI second, about 0.96 watts or 0.86 Jab
-- [siV](#sivolt): SI volt, 1 SI joule per coulomb, about 0.996 volts
-- [siA](#siampere): SI ampere, 1 coulomb per SI second, 0.96 amperes
-- [siΩ](#sielectricalohm): SI ohm, 1 SI volt per SI ampere, about 1.037 ohms
+- [siC](#sicoulomb): SI coulomb, a unit of electric charge, the charge of about 6.24 × 10¹⁸ electrons, about 0.9986 coulombs
+- [siV](#sivolt): SI volt, 1 SI joule per SI coulomb, about 0.997 volts
+- [siA](#siampere): SI ampere, 1 SI coulomb per SI second, about 0.959 amperes
+- [siΩ](#sielectricalohm): SI ohm, 1 SI volt per SI ampere, about 1.040 ohms
 - [sol](#speedoflight): speed of light, 647551709.28 mv, 299792458 sim per sis
 - [sos](#speedofsound): speed of sound at 15 degrees Celsius, 735.048 milivel, 326.688 meters per second, 340.3 meters per SI second
 - [sda](#solardeclinationangle): solar declination angle, the latitude at which the Sun is directly overhead
@@ -848,10 +899,11 @@ In alphabetical order below, you will find a list of the [Observable](https://ob
   - [Mv](#magnaomegar): magnavel, 10³ vel, *M*ωr, 1000 orth per day, 1 Mo per day, approximately 0.1544% of the speed of light
   - [mv](#milliomegar): milivel, mωr, 1 mile per hour (m/🝮), 1.6 kilometers per hour, 0.♂ meters per second, 1 zem per beat, approximately 0.136% of the speed of sound
 - [ʌ](#upsilonr): tar, short for tarditās, Latin for slowness, the inverse of a vel, 1/v, 🝰/o, b/Mz, a unit of slowness; to remember it, tarditās (tar) is like “tardy”, and moving across a tar pit is slow; vel and tar are three-letter Latin clippings that pair fast with slow; symbolized by an upside-down v (ʌ), because a tar turns a vel upside down; using the International Phonetic Alphabet, the English pronunciation of “[up](https://en.wiktionary.org/wiki/up#Pronunciation:~:29%3A%20/-,%CA%8Cp,-/%2C%20%5B%CA%8Cp%CC%9A%5D&text=%29%3A%20/-,%CA%8Cp,-/%2C%20%5B%CA%8C%CA%94p)” can be written as ʌp
-- [volt](#decvolt): volt, a unit of voltage, 1 joule per coulomb, 1 watt per ampere, about 1.004 SI volts; it has no symbol, because V and v differ only in case and v is the vel
-  - [ampere](#decampere): ampere, a unit of electric current, 1 coulomb per second, 0.9 coulombs per beat, 25/24 SI amperes; an ampere-hour is 3600 coulombs, the same as an SI ampere-hour; it has no symbol, because A is the ayuta prefix
-  - [coulomb](#deccoulomb): coulomb, a unit of electric charge, the charge of about 6.24 × 10¹⁸ electrons, the same as an SI coulomb; it has no symbol, because C is the cotta prefix
-  - [ohm](#decohm): ohm, a unit of electrical resistance, 1 volt per ampere, 1 watt per ampere squared, about 0.964 SI ohms; not to be confused with the om ([ॐ](#om)), a unit of length
+- [volt](#decvolt): volt, a unit of voltage, 1 joule per coulomb, 1 watt per ampere, 1 Jab per Cab, about 1.003 SI volts; it has no symbol, because V and v differ only in case and v is the vel
+  - [ampere](#decampere): ampere, a unit of electric current, 1 coulomb per second, 0.9 Cab, about 1.043 SI amperes; an ampere-hour is 3600 coulombs, about 0.14% larger than an SI ampere-hour; it has no symbol, because A is the ayuta prefix
+  - [coulomb](#deccoulomb): coulomb, a unit of electric charge, the charge of exactly 6.25 × 10¹⁸ electrons, about 1.0014 SI coulombs; to remember it, 16 coulombs are the charge of 10²⁰ electrons; it has no symbol, because C is the cotta prefix
+  - [Cab](#coulombabeat): coulomb a beat, a unit of electric current, 1 coulomb per beat, 10/9 amperes, 6.25 × 10¹⁸ electrons per beat, about 1.16 SI amperes; a volt times a Cab is a Jab, as a volt times an ampere is a watt; to remember it, a cab carries passengers and charges them
+  - [ohm](#decohm): ohm, a unit of electrical resistance, 1 volt per ampere, 1 watt per ampere squared, about 0.961 SI ohms; not to be confused with the om ([ॐ](#om)), a unit of length
 - [watt](#gravwatt): watt, 1 J per second, 3.6 Gez per beat, 0.9 Jab, about 1.05 SI watts; an old 100 SI watt light bulb uses about 96 watts
 - [Jab](#jouleabeat): joule a beat, a unit of power, 1 J per beat, 4 Gez per beat, 10/9 watts, 73.2 e×z²×p³, about 1.16 SI watts; a person who eats 2000 Calories a day averages 80 Jab; “a beat” means per beat, as in “60 miles an hour”; to remember it, a jab is a quick burst of power
   - horsepower: horsepower, a unit of power, 640 Jab, 160 calories per beat, 2560 Gez per beat, about 711 watts or 744 SI watts, 0.3% less than a US customary horsepower; the power needed to lift 160 liters of water 1 zem every beat
