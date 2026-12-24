@@ -341,7 +341,9 @@ updated as new preferences come up; don't let it grow into a changelog.
   and magnatad are synonyms; there is no Dec kilogram.
 - The 1, 4, 16 pattern (`#sec-ofs`): 1 z = 4 sidm = 16 i; 1 mile = 4 Mz = 16 sihm;
   1 calorie = 4 J = 16 Gez; 1 liter = 4 cups = 16 e; 1 z of water = 4 magnapascals = 16
-  inches of water. A calorie lifts a liter of water 1 z, a J a cup, a Gez an egg.
+  inches of water. A calorie lifts a liter or quart of water 1 z, a J a cup, a Gez an egg.
+  `dec/_ofstable.qmd` (`#tbl-ofs`) lists every example; only exact chains of units that people
+  already use belong in it (4 teaspoons are 256 g, not a 250 g tablespoon, so that chain is out).
 - Pascal: Dec redefines it as 1 milijoule per liter (0.25 Ge/z&sup2;, about 0.98 siPa; `#pascal`,
   first use `#decpascal`; no symbol, since P is the pent). 1000 pascals is a magnapascal (1 J
   per liter, 0.25 z of water), not a kilopascal, since kilo is retired. It isn't 1 newton per

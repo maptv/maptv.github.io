@@ -1,0 +1,18 @@
+::: {#tbl-ofs .unittable}
+| quantity | 1 | 4 | 16 |
+|---|---|---|---|
+| length | [z](#z){.tool data-bs-toggle="tooltip" data-bs-title="zem"} | [sidm](#sidm){.tool data-bs-toggle="tooltip" data-bs-title="SI decimeters"} | [i](#i){.tool data-bs-toggle="tooltip" data-bs-title="inches"} |
+| distance | mile | [Mz](#Mz){.tool data-bs-toggle="tooltip" data-bs-title="magnazem"} | [sihm](#sihm){.tool data-bs-toggle="tooltip" data-bs-title="SI hectometers"} |
+| speed | mile/[🝮](#h){.tool data-bs-toggle="tooltip" data-bs-title="hour"} | [Mz](#Mz){.tool data-bs-toggle="tooltip" data-bs-title="magnazem"}/[🝮](#h){.tool data-bs-toggle="tooltip" data-bs-title="hour"} | [sihm](#sihm){.tool data-bs-toggle="tooltip" data-bs-title="SI hectometers"}/[🝮](#h){.tool data-bs-toggle="tooltip" data-bs-title="hour"} |
+| area | sq. mile | [quarter sections](https://en.wikipedia.org/wiki/Section_(United_States_land_surveying)) | [Mz&sup2;](#Mz2){.tool data-bs-toggle="tooltip" data-bs-title="square magnazem"} |
+| volume | gallon | [liters](#liter){.tool data-bs-toggle="tooltip" data-bs-title="16 eggs each"} | [cups](#cup){.tool data-bs-toggle="tooltip" data-bs-title="4 eggs each"} |
+| volume | [liter](#liter){.tool data-bs-toggle="tooltip" data-bs-title="16 eggs"} | [cups](#cup){.tool data-bs-toggle="tooltip" data-bs-title="4 eggs each"} | [e](#e){.tool data-bs-toggle="tooltip" data-bs-title="eggs"} |
+| volume | [cup](#cup){.tool data-bs-toggle="tooltip" data-bs-title="4 eggs"} | [e](#e){.tool data-bs-toggle="tooltip" data-bs-title="eggs"} | table🥄 |
+| volume | tea🥄 | tads | pinches |
+| volume | bar🥄 | dashes | smidgens |
+| mass | ton | hogsheads | kegs |
+| mass | pound | quarter pounds | [u](#u){.tool data-bs-toggle="tooltip" data-bs-title="ounces"} |
+| energy | [calorie](#calorie){.tool data-bs-toggle="tooltip" data-bs-title="a unit of energy"} | [J](#J){.tool data-bs-toggle="tooltip" data-bs-title="joules"} | [Gez](#Gez){.tool data-bs-toggle="tooltip" data-bs-title="grav egg zem"} |
+| power | [calorie](#calorie){.tool data-bs-toggle="tooltip" data-bs-title="a unit of energy"}/[b](#b){.tool data-bs-toggle="tooltip" data-bs-title="beat"} | [Jab](#Jab){.tool data-bs-toggle="tooltip" data-bs-title="joule a beat"} | [Gez](#Gez){.tool data-bs-toggle="tooltip" data-bs-title="grav egg zem"}/[b](#b){.tool data-bs-toggle="tooltip" data-bs-title="beat"} |
+| pressure | [z](#z){.tool data-bs-toggle="tooltip" data-bs-title="zem"} of water | [magna&shy;pascals]{.tool data-bs-toggle="tooltip" data-bs-title="thousands of pascals"} | [inches of water](https://en.wikipedia.org/wiki/Inch_of_water) |
+:::

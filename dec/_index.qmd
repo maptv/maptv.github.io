@@ -3549,6 +3549,15 @@ img#zModu {
 #tbl-massvolume td, #tbl-speed td {
   white-space: nowrap;
 }
+/* Four columns fit a 360px viewport only with narrow gaps between them. */
+#tbl-ofs th, #tbl-ofs td {
+  padding-left: 0;
+  padding-right: 8px;
+}
+#tbl-ofs td, #tbl-ofs td a {
+  overflow-wrap: normal;
+  word-break: normal;
+}
 #tbl-map {
   margin-bottom: 0px;
 }
