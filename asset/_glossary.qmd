@@ -14,6 +14,8 @@
 - [b24](#base24){#b24}: base24, 24 digits written as the lowercase Greek letters α to ω; counts sid after a number of seconds or heh after a UTC offset
 - [b25](#base25){#b25}: base25, pentavigesimal, 25 digits written as Ogham letters; zero-based digits run from the Ogham space mark ([&#x1680;]{.ogham}) for 0 through ᚁ (Beith) for 1 to ᚘ (Ifin) for 24, and one-based digits put ᚙ (Eamhancholl) for 25 in place of the space mark; counts hours
 - [calorie](#gravcalorie){#calorie}: calorie, 4 J, 16 Gez, the energy needed to lift a liter or quart (16 eggs) of water 1 zem, about 4.02 SI joules, the heat that warms 15 grains of water by 1 °C at about 17 °C; a Calorie, the unit on food labels, is 1000 calories or 16000 Gez; to remember it, 1 calorie is 4 J or 16 Gez, as 1 zem is 4 SI decimeters or 16 inches
+- [candela](#deccandela){#candela}: candela, a unit of luminous intensity, the brightness of a light source in one direction, 1 lumen per steradian, the same as an SI candela, roughly the brightness of a candle; it has no symbol, because cd reads as two prefixes
+    - [lumen](#declumen){#lumen}: lumen, a unit of visible light, 1 candela times 1 steradian, the same as an SI lumen; 1 watt of green light with a frequency of 540 trillion SI hertz is about 714.4 lumens; 1 lumen per square zem is exactly 6.25 SI lux; it has no symbol, because l is lili and m is mili
 - [o](#taur){#o}: orth, short for orthodrome (o), 𝜏*r*, a full circle; to remember it, a lowercase o looks like a circle, and an orthodrome, from Greek ὀρθός (orthós, straight) and δρόμος (drómos, course), is the straightest course around the Earth, a great circle; 10^5^ Mz, 40000 kilometers, nearly the circumference of the Earth, roughly the product of 𝜏 and the radius of the Earth, approximately the dividend of the surface area and the diameter of the Earth
     - [No](#nonataur){#No}: nonaorth, 10^9^ orth
     - [Mo](#magnataur){#Mo}: magnaorth, 10^3^ orth, 10^8^ Mz
@@ -118,6 +120,7 @@
 - [j](#jing){#j}: jīng (经), a full circle around the Earth moving North or South through both Poles, a measure of latitude; short for 经圈 (jīngquān), "meridian circle," to emphasize a full circle rather than a meridian, which can be a half circle; an uppercase "J" without a serif is a vertical line drawn from top to bottom, like a jīng running from the North Pole to the South Pole, with a curve at the bottom where the jīng turns to come back up the other side of the Earth; although not the same as the jīng in Běijīng (北京) and Nánjīng (南京), jīng (经) is related to North (Běi) and South (Nán); on a loom, 经 is the warp, the threads that run lengthwise
     - [dj](#xiaojing){#xj}: decijīng, 10^-1^ jīng (经)
     - [mj](#millijing){#mj}: milijīng, a thousandth of a jīng (经)
+- [kelvin](#deckelvin){#kelvin}: kelvin, a unit of temperature that starts at absolute zero, the same size as a degree Celsius, which Dec does not redefine; 0 °C is 273.15 kelvins; it has no symbol, because K is the keka prefix
 - [a](#alpaki){#a}: alpi, the 10^-4^ prefix, coined from अल्पक (alpaka), Sanskrit for minute, and alpaki, Polish for "of an alpaca"; a for alpi and arba (אַרְבַּע), Hebrew for four, for its four zeros; 10^-4^ day is an alpiday (a🝰), 10 beats; as a general turn, ⱥ (alp, short for alpiturn), 10^-4^ turn, a tenth of a mil; an alpizem, 10^-4^ zem, is about the width of a coarse alpaca hair; A, the 10^4^ prefix, is ayuta (अयुत), the Sanskrit myriad
 - [l](#lilliturn){#l}: lili, the 10^-5^ prefix, as in liliday (l🝰), the beat (b), and liliwěi (lw); also written ℓ to tell it apart from 1 and I; from Lilliputian, the Scandinavian lille and lilla (little), and 粒 (lì), Chinese for a grain or small particle; as a general turn, ł (lil, short for liliturn), 10^-5^ turn (as an angle, 0.0036 degrees, 13.5 arcseconds), a tenth of an alp; L, the 10^5^ prefix, is lakha, after the lakh (Sanskrit लक्ष, lakṣa), a hundred thousand
 - [ly](#lightyear){#ly}: light year, the distance light travels in 365.25 days, 23651826181452 Mz, about 0.23652 No
@@ -133,6 +136,7 @@
     - [mmHg](#simillimeterofmercury){#mmHg}: SI millimeter of mercury, a unit of pressure used for blood pressure, about 136 pascals; practically the same as a torr, 1/760 of a standard atmosphere
     - [lim](#liminalinterconnectingmargin){#lim}: liminal interconnecting margin, the pair of days between two Pir, 🝰oP 4 and the following 🝰oP 0
 - [mip](#multiplicativeinversepair){#mip}: multiplicative inverse pair, two units whose product is 1, such as b and p, 🝰 and q, or m🝰 and Mq, or v and ʌ
+- [mole](#decmole){#mole}: mole, an amount of a substance, as many particles as there are daltons in a gram, 1.024 SI moles, about 6.167 &times; 10^23^ particles; a mole of water has a mass of about 18.02 grams; redefined along with the gram and liter so that grams per mole, moles per liter, and pH keep their values; it has no symbol
 - [🝱]{#month}: month, a Gregorian calendar month, 28 to 31 days; the alchemical symbol for month (U+1F771), because a month is not a fixed number of days
 - [NOAA](#nationaloceanicandatmosphericadministration){#noaa}: [National Oceanic and Atmospheric Administration](https://www.noaa.gov), source of the General Solar Position Calculations document
 - [ॐ](#orthodromemeter){#om .mono}: om, orthodrome meter, Dz, 10 zem, 4 SI meters, a ten-millionth of an orth; the Devanagari om (U+0950); a ten-millionth of a turn is ꝁ (kauk)
@@ -176,9 +180,10 @@ also called the perbeat (p)
     - [siPa](#sipascal){#siPa}: SI pascal, a unit of pressure, 1 SI newton per square SI meter, a thousandth of an SI joule per SI liter, about 1.02 pascals
 - [siJ](#sijoule){#siJ}: SI joule, 1 SI newton times 1 SI meter, about 3.98 Gez or 0.996 J
 - [siW](#siwatt){#siW}: SI watt, 1 SI joule per SI second, about 0.96 watts or 0.86 Jab
-- [siV](#sivolt){#siV}: SI volt, 1 SI joule per coulomb, about 0.996 volts
-- [siA](#siampere){#siA}: SI ampere, 1 coulomb per SI second, 0.96 amperes
-- [siΩ](#sielectricalohm){#siohm}: SI ohm, 1 SI volt per SI ampere, about 1.037 ohms
+- [siC](#sicoulomb){#siC}: SI coulomb, a unit of electric charge, the charge of about 6.24 &times; 10^18^ electrons, about 0.9986 coulombs
+- [siV](#sivolt){#siV}: SI volt, 1 SI joule per SI coulomb, about 0.997 volts
+- [siA](#siampere){#siA}: SI ampere, 1 SI coulomb per SI second, about 0.959 amperes
+- [siΩ](#sielectricalohm){#siohm}: SI ohm, 1 SI volt per SI ampere, about 1.040 ohms
 - [sol](#speedoflight){#sol}: speed of light, 647551709.28 mv, 299792458 sim per sis
 - [sos](#speedofsound){#sos}: speed of sound at 15 degrees Celsius, 735.048 milivel, 326.688 meters per second, 340.3 meters per SI second
 - [sda](#solardeclinationangle){#sda}: solar declination angle, the latitude at which the Sun is directly overhead
@@ -244,10 +249,11 @@ also called the perbeat (p)
     - [Mv](#magnaomegar){#Mv}: magnavel, 10^3^ vel, *M*ωr, 1000 orth per day, 1 Mo per day, approximately 0.1544% of the speed of light
     - [mv](#milliomegar){#mv}: milivel, mωr, 1 mile per hour (m/🝮), 1.6 kilometers per hour, 0.[♂]{.tool data-bs-toggle="tooltip" data-bs-title="base9 digit 4"} meters per second, 1 zem per beat, approximately 0.136% of the speed of sound
 - [ʌ](#upsilonr){#ur}: tar, short for tarditās, Latin for slowness, the inverse of a vel, 1/v, 🝰/o, b/Mz, a unit of slowness; to remember it, tarditās (tar) is like "tardy", and moving across a tar pit is slow; vel and tar are three-letter Latin clippings that pair fast with slow; symbolized by an upside-down v (ʌ), because a tar turns a vel upside down; using the International Phonetic Alphabet, the English pronunciation of "[up](https://en.wiktionary.org/wiki/up#Pronunciation:~:29%3A%20/-,%CA%8Cp,-/%2C%20%5B%CA%8Cp%CC%9A%5D&text=%29%3A%20/-,%CA%8Cp,-/%2C%20%5B%CA%8C%CA%94p)" can be written as ʌp
-- [volt](#decvolt){#volt}: volt, a unit of voltage, 1 joule per coulomb, 1 watt per ampere, about 1.004 SI volts; it has no symbol, because V and v differ only in case and v is the vel
-    - [ampere](#decampere){#ampere}: ampere, a unit of electric current, 1 coulomb per second, 0.9 coulombs per beat, 25/24 SI amperes; an ampere-hour is 3600 coulombs, the same as an SI ampere-hour; it has no symbol, because A is the ayuta prefix
-    - [coulomb](#deccoulomb){#coulomb}: coulomb, a unit of electric charge, the charge of about 6.24 &times; 10^18^ electrons, the same as an SI coulomb; it has no symbol, because C is the cotta prefix
-    - [ohm](#decohm){#ohm}: ohm, a unit of electrical resistance, 1 volt per ampere, 1 watt per ampere squared, about 0.964 SI ohms; not to be confused with the om ([ॐ](#om){.mono}), a unit of length
+- [volt](#decvolt){#volt}: volt, a unit of voltage, 1 joule per coulomb, 1 watt per ampere, 1 Jab per Cab, about 1.003 SI volts; it has no symbol, because V and v differ only in case and v is the vel
+    - [ampere](#decampere){#ampere}: ampere, a unit of electric current, 1 coulomb per second, 0.9 Cab, about 1.043 SI amperes; an ampere-hour is 3600 coulombs, about 0.14% larger than an SI ampere-hour; it has no symbol, because A is the ayuta prefix
+    - [coulomb](#deccoulomb){#coulomb}: coulomb, a unit of electric charge, the charge of exactly 6.25 &times; 10^18^ electrons, about 1.0014 SI coulombs; to remember it, 16 coulombs are the charge of 10^20^ electrons; it has no symbol, because C is the cotta prefix
+    - [Cab](#coulombabeat){#Cab}: coulomb a beat, a unit of electric current, 1 coulomb per beat, 10/9 amperes, 6.25 &times; 10^18^ electrons per beat, about 1.16 SI amperes; a volt times a Cab is a Jab, as a volt times an ampere is a watt; to remember it, a cab carries passengers and charges them
+    - [ohm](#decohm){#ohm}: ohm, a unit of electrical resistance, 1 volt per ampere, 1 watt per ampere squared, about 0.961 SI ohms; not to be confused with the om ([ॐ](#om){.mono}), a unit of length
 - [watt](#gravwatt){#watt}: watt, 1 J per second, 3.6 Gez per beat, 0.9 Jab, about 1.05 SI watts; an old 100 SI watt light bulb uses about 96 watts
 - [Jab](#jouleabeat){#Jab}: joule a beat, a unit of power, 1 J per beat, 4 Gez per beat, 10/9 watts, 73.2 e&times;z^2^&times;p^3^, about 1.16 SI watts; a person who eats 2000 Calories a day averages 80 Jab; "a beat" means per beat, as in "60 miles an hour"; to remember it, a jab is a quick burst of power
     - [horsepower]{#horsepower}: horsepower, a unit of power, 640 Jab, 160 calories per beat, 2560 Gez per beat, about 711 watts or 744 SI watts, 0.3% less than a US customary horsepower; the power needed to lift 160 liters of water 1 zem every beat

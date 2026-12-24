@@ -152,14 +152,14 @@ updated as new preferences come up; don't let it grow into a changelog.
   hauh, kek, kauk, zen, nona, non, deka, deci, heha, hauhi, keka, kauki, zena, zemi, nani, pent, penta, and the rest ("4 cent", never "cents"). Season is an English
   word, so it pluralizes ("2 seasons"), but its symbol S does not. Naturalized English words with Latin or Greek roots
   (turn, beat, degree) pluralize normally.
-- Acronym length: Dec aims for three-letter name acronyms (doy, tod, Gez, Jab, Gab) and two-letter
+- Acronym length: Dec aims for three-letter name acronyms (doy, tod, Gez, Jab, Gab, Cab) and two-letter
   unit symbols (a prefix letter plus a unit letter: Mz, dz, Hg); the single-letter prefixes
   never need to combine (no centimilli), so two letters suffice. The letters of a name
   acronym stand for words, not unit symbols (the o in 🝰oy and doy is "of", not the orth),
   but a name that can take a prefix must not start with a Dec unit letter: Mgez would
   read as Mg (egg) + ez and Hgez as Hg (keg) + ez, hence Gez with a capital G.
-- Acronym case: acronyms Dec coins are all lowercase (🝰oy, to🝰, tzo), except Gez, Gab, and
-  Jab, whose G is the grav and J the joule; external acronyms
+- Acronym case: acronyms Dec coins are all lowercase (🝰oy, to🝰, tzo), except Gez, Gab,
+  Jab, and Cab, whose G is the grav, J the joule, and C the coulomb; external acronyms
   keep their standard form (UTC, HSL, HSV, RGB, ISO, JDN, BMI). This applies to link text
   and tooltips, not to anchors like `#utc`. Case can tell them apart: Dec's bpm (beats
   per miliday) vs. the external BPM (beats per bem). Beats per minute (the Dec minute)
@@ -308,7 +308,7 @@ updated as new preferences come up; don't let it grow into a changelog.
   a 2000-Calorie day averages 80 Jab). Patterns: 1 calorie = 4 J = 16 Gez (like 1 z = 4 sidm
   = 16 i). Gez, Gab, and Jab are capitalized (G is the grav, J the joule) so prefixed forms
   read one way (MGez, not Mg + ez). "A"/"an" can replace "per" in Dec names, as in "60 miles
-  an hour" (Jab, Gab); more names may follow this pattern. The ab in Jab and Gab is not the
+  an hour" (Jab, Gab, Cab); more names may follow this pattern. The ab in these names is not the
   alpibeat, which can be written as a naniday instead. The coherent forms use e, z, and p
   with exponents (Ge = 18.3 e&times;z&times;p², Gez = 18.3 e&times;z²&times;p², Jab = 73.2 e&times;z²&times;p³; 1 🜃 =
   18.3 z&times;p²), never letter strings like "zzepp", which read as prefixes (zz = zemizem).
@@ -355,11 +355,29 @@ updated as new preferences come up; don't let it grow into a changelog.
 - Gez measures both energy and torque; context tells them apart, e.g. "in terms of torque, a
   foot-pound is exactly 6 Gez". Water has a density of 1 (g/cz³, e/dz³, keg/z³), flow rate is
   in liters per beat, momentum in e&times;mv, and sunlight intensity in Jab per z².
-- Electrical units (`#sec-vao`): the coulomb is unchanged from SI; the ampere is 1 coulomb per
-  Dec second (25/24 siA), the volt 1 J per coulomb (1.004 siV), and the ohm 1 volt per ampere
-  (0.964 siΩ). They have no symbols, so spell them out; the SI ones are siA, siV, and siΩ
-  (`#siohm`). Volts barely change and ampere-hours are identical, which matters most in daily
-  life. Ohm and om (ॐ) are told apart by spelling and context. A coulomb per beat has no name.
+- Electrical units (`#sec-vao`): Dec redefines the coulomb so that 16 coulombs are the charge of
+  exactly 10^20 electrons (6.25 × 10^18 each, 1.0014 siC). The ampere is 1 coulomb per Dec
+  second (1.043 siA), the volt 1 J per coulomb (1.003 siV), and the ohm 1 volt per ampere
+  (0.961 siΩ). They have no symbols (C is cotta, A ayuta, and V differs from v, the vel, only in
+  case), so spell them out; never write `Cb`, which reads as a cottabeat. The SI ones are siC,
+  siA, siV, and siΩ (`#siohm`). A coulomb a beat is a `Cab` (10/9 ampere, 1.159 siA; `#Cab`,
+  first use `#coulombabeat`; mnemonic: a cab carries passengers and charges them), and
+  Jab = volt × Cab, as watt = volt × ampere. Cab can't be misread as prefixes, because Dec never
+  stacks them. An ampere-hour is 3600 coulombs in both systems, so it differs from SI by only
+  0.14%. An ampere per beat has no name. Ohm and om (ॐ) are told apart by spelling and context.
+- Exact definitions (`#sec-gek`): 1 z = 0.4 sim, 1 e = 64 sig, and 1 🝰 = 86400 sis.
+- Mole (`#sec-mam`; `#mole`, first use `#decmole`; no symbol): as many particles as there are
+  daltons in a Dec gram, 1.024 SI moles, about 6.167 × 10^23, not a round 6 × 10^23
+  or the 6.161 × 10^23 that would make a mole of water exactly 18 grams. The mole,
+  gram, and liter all grow by 1.024, so grams per mole, moles per liter, and pH keep their
+  familiar values (a mole of water is 18.02 Dec grams).
+- Candela and lumen (`#sec-cll`; `#candela`, `#lumen`; no symbols) are unchanged from SI; a Dec
+  watt of green light is 714.4 lumens instead of 683. Illuminance is in lumens per z²
+  (exactly 6.25 SI lux). The kelvin (`#kelvin`; no symbol, since K is keka)
+  and °C (`#sec-tah`) are also unchanged. `#sec-sbu` (`_basetable.qmd`) lists what Dec does with
+  each SI base unit.
+- Energy bills (`#sec-coe`): spell out "1000 watt-hours" (3.6 million J, exactly 36 Jab for 1 day);
+  never "kilowatt-hour", since kilo is retired.
 - Horsepower and tonne are only in the glossary (`#horsepower`, `#ton`; no symbols): a horsepower is 640 Jab (160 calories
   per beat, 744 siW), and the tonne (metric ton) is the same unit as the ton (1000 liters).
 - Partly collapsed tables: `asset/collapse.js` (with CSS in `asset/style.css`) hides rows

@@ -1,0 +1,11 @@
+::: {#tbl-sbu .unittable}
+| [SI](#si){.tool data-bs-toggle="tooltip" data-bs-title="International System of Units"} unit | Dec unit | change | size |
+|---|---|---|---:|
+| meter | [z](#z){.tool data-bs-toggle="tooltip" data-bs-title="zem"} | replaced | 0.4 |
+| kilogram | [e](#e){.tool data-bs-toggle="tooltip" data-bs-title="egg"} | replaced | 0.064 |
+| second | [second](#s){.tool data-bs-toggle="tooltip" data-bs-title="1/90 milidays"} | redefined | 0.96 |
+| ampere | [ampere](#ampere){.tool data-bs-toggle="tooltip" data-bs-title="1 coulomb per second"} | redefined | ~1.043 |
+| mole | [mole](#mole){.tool data-bs-toggle="tooltip" data-bs-title="1.024 SI moles"} | redefined | 1.024 |
+| kelvin | [kelvin](#kelvin){.tool data-bs-toggle="tooltip" data-bs-title="a unit of temperature"} | kept | 1 |
+| candela | [candela](#candela){.tool data-bs-toggle="tooltip" data-bs-title="1 lumen per steradian"} | kept | 1 |
+:::
