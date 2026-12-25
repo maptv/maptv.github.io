@@ -181,7 +181,7 @@ updated as new preferences come up; don't let it grow into a changelog.
   (`doh~♀~`, `doq~♀~`, `boq~♀~`, `q~♀~oh~♀~`); those that clash with an Earth one link to a
   `…venus` glossary id (`#dohvenus`). The era stays open-ended (`doe`, `yoe`, `boe` count from
   the Dec epoch and never restart); 10^4 years is `Ay`, and the digits of a year number are
-  AMCXy (10^4 years, millennium `My`, century `Cy`, decade `Xy`, year).
+  AMCDy (10^4 years, millennium `My`, century `Cy`, decade `Dy`, year).
 - Prefix ladder: each power of ten has one letter, uppercase for the multiple and
   lowercase for the submultiple; the stroked forms are general turns and the plain
   letters are prefixes and day units:
@@ -228,7 +228,7 @@ updated as new preferences come up; don't let it grow into a changelog.
   milliarcbeat `ma` (a lil of a circle is ł; of a wěi, lw), line `l`/`ł` (now lili), ayut and akari (now
   alpi), bulk `Ƀ`/`ƀ` (now lakha Ł and lil ł), the ell ℓ (now cubit 𓂣),
   `ꝑ` (the perbeat is a plain p), the pemp `ᵽ` and its prefix pempti (p is the perbeat), mic `µ̸`, ॐ̵ (now ꝁ), the turn 🝮 for heh, ↂ̵, Ø, Ǥ, ‰, K and H as kilo and
-  hecto. The year digits are AMCXy (Ay 10^4 y, My, Cy, Xy, y). Beyond 10^±9 the
+  hecto. The year digits are AMCDy (Ay 10^4 y, My, Cy, Dy, y). Beyond 10^±9 the
   glossary keeps only multiples whose symbols clash with nothing: ter `Ŧ` (the one in
   tbl-mul; heha, nona, and ter recall 6, 9, and 12 zeros), exa `Ɇ`, yot `Ɏ` (not yotta, to match rot; id `#yotta`, since `#yot` is the
   year of tricennium, whose acronym is yoﾵ), and rot `Ɍ`. There are no submultiples below
@@ -282,7 +282,7 @@ updated as new preferences come up; don't let it grow into a changelog.
   to `#f`. The cubit (from elbow, 10/9 z) is the Egyptian hieroglyph 𓂣 (U+130A3,
   a forearm with the palm down; id `#ell`); it was the ell ℓ, and ℓ is now another way to
   write l (lili) that keeps it apart from 1 and I, just as ꊰ is for f. The cubit
-  is a unit, not a prefix, and stays out of tbl-sub and tbl-mul (1 𓂣/s = 1 mv; 1 𓂣/b = 1 knot, and a nautical mile is 4000 𓂣, 10/9 miles, so that 1 knot is 1 nautical mile per 🝮 and 1 arcminute (1/22500 turns, 1/900 of a 🝮 of rotation; `#arcminute`) of latitude is 1 nautical mile; `#knot`, `#nauticalmile`). The om (orthodrome meter, 10 z = 4 sim) is ॐ
+  is a unit, not a prefix, and stays out of tbl-sub and tbl-mul (1 𓂣/s = 1 mv; 1 𓂣/b = 1 knot, and a nautical mile is 4000 𓂣, 10/9 miles, so that 1 knot is 1 nautical mile per 🝮; the arcminute is retired, since 1/22500 turn would make 60 arcminutes 0.96°; `#knot`, `#nauticalmile`). The om (orthodrome meter, 10 z = 4 sim) is ॐ
   (`.mono`, `#om`). The pent (5 t; prefix penta, letter P, as in the
   pentaday) is Ᵽ (`#Pt`, first use `#pent`); it is only in the glossary, not in tbl-sub/tbl-mul or the /dec text (it
   will matter in dec/date). The pemp (ᵽ, 1/5 t) and its prefix pempti are retired: p is the perbeat. Min is ′̵ (1/1500 t), sec ꟍ (1/90000 t); ħ is 10^-6 t, not an hour.
@@ -305,7 +305,10 @@ updated as new preferences come up; don't let it grow into a changelog.
   calories; `#calorie`, first use `#gravcalorie`; no symbol, since "cal" reads as prefixes).
   Power: watt (1 J per Dec second, 3.6 Gez/b, 1.046 siW; `#watt`, first use `#gravwatt`) and
   joule a beat `Jab` (1 J/b, 4 Gez/b, 10/9 watt, 1.162 siW; `#Jab`, first use `#jouleabeat`;
-  a 2000-Calorie day averages 80 Jab). Patterns: 1 calorie = 4 J = 16 Gez (like 1 z = 4 sidm
+  a 2000-Calorie day averages 80 Jab). Jab and Cab are the defaults (both based on b); the watt and
+  ampere are redefined alternatives (based on s), and the ohm is 1 volt per ampere, so Ohm's law takes
+  amperes. #sec-fep explains the 18.3 tradeoff: weight and lifting need no factor, but kinetic energy in
+  Gez is m×v²/36.6 (e, mv); the coherent e×z²×p² units fit mv but mean giving up Ge and Gez. Patterns: 1 calorie = 4 J = 16 Gez (like 1 z = 4 sidm
   = 16 i). Gez, Gab, and Jab are capitalized (G is the grav, J the joule) so prefixed forms
   read one way (MGez, not Mg + ez). "A"/"an" can replace "per" in Dec names, as in "60 miles
   an hour" (Jab, Gab, Cab); more names may follow this pattern. The ab in these names is not the
@@ -438,6 +441,16 @@ updated as new preferences come up; don't let it grow into a changelog.
   defined in the paragraph right after a table may appear in that table first;
   approximate ranges may round (A0 is 7.5 dꭓ, written 8); the dz³ list keeps its wine
   glass link.
+- /dec opens with a short list of core units (🝰, b, o, z, v, e, and the prefixes deci to lili and
+  deka to lakha); everything else is optional. There is no typable day symbol yet: x is rejected
+  (X is 10 days, so x reads as a tenth of a day), as are t, j, d, ð, ﾾ, and д.
+- dec/date conventions: the eoy is both a moment (the midnight after the last day) and the number
+  365 or 366, equal to the syl, and an out-of-bounds 🝰oy refers to an adjacent year (2026+365 =
+  2027+000). Countdown dates may be typed with a hyphen, but computers display a true minus
+  (2027&minus;066), store the countup form (2026+299), and encode + as %2B in URLs. Positive and
+  negative seasons overlap on purpose (S2 and S-1 share 35 or 34 days; @eq-season picks S-1); the
+  pros and cons follow eq-season. Dec accents (ní, n̋i, mì) are optional and live in `#sec-acc`
+  after the seasons, so tbl-vincommon shows only pi🝰, ni🝰, and mi🝰.
 - When a request quotes broken markdown syntax verbatim (e.g. a link written as
   `"text" (url)` instead of `[text](url)`), fix the escaped/underlying issue in the source
   qmd rather than treating the quote as literal prose to preserve.
