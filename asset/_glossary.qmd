@@ -59,7 +59,7 @@
     - [boy](#beginningofyear){#boy}: beginning of year, midnight at the start of Day 0
     - [boe](#beginningofera){#boe}: beginning of era, midnight at the start of Day 0 of Year 0
     - [boh](#beginningofhexadecimester){#boh}: beginning of hexadecimester, the start of 🝰oh~♀~ 0 and of the first ante in a Decyther hexadecimester
-    - [eoy](#endofyear){#eoy}: end of year, midnight at the end of Day 364 or 365
+    - [eoy](#endofyear){#eoy}: end of year, midnight at the end of Day 364 or 365; counting from the boy, also the number 365 or 366, the same as the syl
     - [JDN](#Juliandaynumber){#jdn}: Julian day number, days since the start of the Julian period; increments at noon UTC
     - [lid](#lunarintercalationdifference){#lid}: lunar intercalation difference, a lunar ni🝰 that only resets after lunar leap years, -1063 to -1
     - [ved](#venusianextracalationdifference){#ved}: Venusian extracalation difference, days until the end of 🝰oh~♀~ 349, the last day of the one-day-shorter Q~♀~oh~♀~ 2, Bimester 5, and 🝱oh~♀~ 11, (🝰oh~♀~ + 117) [&LeftFloor;]{.hyphen} 467 &minus; 467, -467 to -1
@@ -222,7 +222,7 @@ also called the perbeat (p)
         - [nobi]{#nobi}: nona binary, 1024 hebi, 2^30^ or 1073741824 turns; no symbol yet
     - [Ƶ](#zenturn){#Zt .mono}: zen, short for zena, 10^8^ turns, an ayuta of ayuta; Z for zena, after zenzizenzizenzic, the word Robert Recorde coined in 1557 for the eighth power, and for the zem, 10^-8^ orth
     - [Ꝁ](#kekturn){#Kt .mono}: kek, short for keka, 10^7^ turns; K for Kek, the Egyptian god of primordial darkness, and for koṭi (कोटि), the Sanskrit crore
-    - [Ħ](#hehturn){#Ht .mono}: heh, short for heha, 10^6^ turns; H for Heh (Ḥeḥ, also Huh), the Egyptian god whose kneeling figure was the hieroglyph for a million, and for hexa (six zeros)
+    - [Ħ](#hehturn){#Ht .mono}: heh, short for heha, 10^6^ turns; H for Heh (Ḥeḥ, also Huh), the Egyptian god whose kneeling figure was the hieroglyph for a million, and for hexa (six zeros); h is also for half a dozen, 6, and for hanza, the word that the Witcher books by Andrzej Sapkowski most often use for a group of six: Geralt, Dandelion, Milva, Cahir, Regis, and Angoulême
         - [hebi]{#hebi}: heha binary, 1024 mabi, 2^20^ or 1048576 turns; no symbol yet
     - [Ł](#laksaturn){#Lt .mono}: lakh, short for lakha, 10^5^ turns, named after the lakh, a hundred thousand in Indian English, the inverse of ł; L for the lakh (Sanskrit लक्ष, lakṣa), a hundred thousand
     - [Ⱥ](#ayutaturn){#At .mono}: ayut, short for ayuta, 10^4^ turns, the inverse of ⱥ; A for ayuta (अयुत), the Sanskrit myriad, and for arba (אַרְבַּע), Hebrew for four, for its four zeros
@@ -234,7 +234,7 @@ also called the perbeat (p)
     - [đ](#deciturn){#dt .mono}: dec, short for deciturn, 10^-1^ turn, 36 degrees, 𝜏/10 or 𝜋/5 radians; d with a stroke (U+0111), d for deci
     - [ȼ](#centiturn){#ct .mono}: cent, centiturn, a hundredth of a turn, 3.6 degrees, 𝜏/100 or 𝜋/50 radians
     - [₥](#milliturn){#mt .mono}: mil, militurn, a thousandth of a turn, 0.36 degrees, 𝜏/1000 or 𝜋/500 radians
-    - [ħ](#hauturn){#ht .mono}: hauh, short for hauhi, 10^-6^ turn; hauh is the first four letters of Hauhet, as kauk is of Kauket; h for Hauhet, the consort of Heh and an Egyptian goddess of infinity
+    - [ħ](#hauturn){#ht .mono}: hauh, short for hauhi, 10^-6^ turn; hauh is the first four letters of Hauhet, as kauk is of Kauket; h for Hauhet, the consort of Heh and an Egyptian goddess of infinity; h is also for half a dozen, 6, and for hanza, the word that the Witcher books by Andrzej Sapkowski most often use for a group of six: Geralt, Dandelion, Milva, Cahir, Regis, and Angoulême
     - [ꝁ]{#kt .mono}: kauk, short for kauki, 10^-7^ turn; kauk is the first four letters of Kauket; k for Kauket, the consort of Kek and an Egyptian goddess of darkness, and for koṭi (कोटि), the Sanskrit crore
     - [ꞥ](#nanoturn){#nt .mono}: nan, short for nani, 10^-9^ turn; n for nani, from nano, Greek for dwarf, and nine
 - [tzo](#timezoneoffset){#tzo}: time zone offset
@@ -251,10 +251,10 @@ also called the perbeat (p)
 - [volt](#decvolt){#volt}: volt, a unit of voltage, 1 joule per coulomb, 1 watt per ampere, 1 Jab per Cab, about 1.003 SI volts; it has no symbol, because V and v differ only in case and v is the vel
     - [ampere](#decampere){#ampere}: ampere, a unit of electric current, 1 coulomb per second, 0.9 Cab, about 1.043 SI amperes; an ampere-hour is 3600 coulombs, about 0.14% larger than an SI ampere-hour; it has no symbol, because A is the ayuta prefix
     - [coulomb](#deccoulomb){#coulomb}: coulomb, a unit of electric charge, the charge of exactly 6.25 &times; 10^18^ electrons, about 1.0014 SI coulombs; to remember it, 16 coulombs are the charge of 10^20^ electrons; it has no symbol, because C is the cotta prefix
-    - [Cab](#coulombabeat){#Cab}: coulomb a beat, a unit of electric current, 1 coulomb per beat, 10/9 amperes, 6.25 &times; 10^18^ electrons per beat, about 1.16 SI amperes; a volt times a Cab is a Jab, as a volt times an ampere is a watt; to remember it, a cab carries passengers and charges them
+    - [Cab](#coulombabeat){#Cab}: coulomb a beat, the default unit of electric current, 1 coulomb per beat, 10/9 amperes, 6.25 &times; 10^18^ electrons per beat, about 1.16 SI amperes; a volt times a Cab is a Jab, as a volt times an ampere is a watt; to remember it, a cab carries passengers and charges them
     - [ohm](#decohm){#ohm}: ohm, a unit of electrical resistance, 1 volt per ampere, 1 watt per ampere squared, about 0.961 SI ohms; not to be confused with the om ([ॐ](#om){.mono}), a unit of length
 - [watt](#gravwatt){#watt}: watt, 1 J per second, 3.6 Gez per beat, 0.9 Jab, about 1.05 SI watts; an old 100 SI watt light bulb uses about 96 watts
-- [Jab](#jouleabeat){#Jab}: joule a beat, a unit of power, 1 J per beat, 4 Gez per beat, 10/9 watts, 73.2 e&times;z^2^&times;p^3^, about 1.16 SI watts; a person who eats 2000 Calories a day averages 80 Jab; "a beat" means per beat, as in "60 miles an hour"; to remember it, a jab is a quick burst of power
+- [Jab](#jouleabeat){#Jab}: joule a beat, the default unit of power, 1 J per beat, 4 Gez per beat, 10/9 watts, 73.2 e&times;z^2^&times;p^3^, about 1.16 SI watts; a person who eats 2000 Calories a day averages 80 Jab; "a beat" means per beat, as in "60 miles an hour"; to remember it, a jab is a quick burst of power
     - [horsepower]{#horsepower}: horsepower, a unit of power, 640 Jab, 160 calories per beat, 2560 Gez per beat, about 711 watts or 744 SI watts, 0.3% less than a US customary horsepower; the power needed to lift 160 liters of water 1 zem every beat
 - [W]{#week}: week, 7 days; uppercase like other groups of days
 - [w](#wei){#w}: wěi (纬), parallel, a full circle around the Earth moving East or West at the same latitude, a measure of longitude; short for 纬圈 (wěiquān), "latitude circle"; can be thought of as a measure of the **w**idth of a jīng on **E**arth; "w" is written from left to right, like a wěi running from **W**est to **E**ast across a map, starts the word "width," as in the width of a map, and is one of the widest letters in proportional fonts; on a loom, 纬 is the weft, the threads that run crosswise

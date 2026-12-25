@@ -193,7 +193,7 @@ updated as new preferences come up; don't let it grow into a changelog.
   | 10^±3 | M̸ | ₥ | M | m | magna (magn) | mili (mil) | Latin great and mille; Roman M |
   | 10^±4 | Ⱥ | ⱥ | A | a | ayuta (ayut) | alpi (alp) | Sanskrit myriad; Hebrew arba (אַרְבַּע), four, for four zeros; Sanskrit अल्पक (alpaka), minute, and Polish alpaki, of an alpaca (an alpizem, 10^-4 z, is about a coarse alpaca hair) |
   | 10^±5 | Ł | ł | L | l (also ℓ) | lakha (lakh) | lili (lil) | Sanskrit लक्ष, lakh; Lilliputian, Scandinavian lille/lilla (little), 粒 (lì) grain |
-  | 10^±6 | Ħ | ħ | H | h | heha (heh) | hauhi (hauh) | Heh and his consort Hauhet (Egyptian Ogdoad; Heh's figure was the hieroglyph for a million); hexa, six zeros |
+  | 10^±6 | Ħ | ħ | H | h | heha (heh) | hauhi (hauh) | Heh and his consort Hauhet (Egyptian Ogdoad; Heh's figure was the hieroglyph for a million); hexa, six zeros; half a dozen; hanza, the Witcher's group of six |
   | 10^±7 | Ꝁ | ꝁ | K | k | keka (kek) | kauki (kauk) | Kek and his consort Kauket (Egyptian Ogdoad, darkness); also koṭi (Sanskrit crore) |
   | 10^±8 | Ƶ | ƶ | Z | z | zena (zen) | zemi (zem) | zenzizenzizenzic (Recorde's eighth power); zem = 10^-8 o, so zo = z |
   | 10^±9 | Ꞥ | ꞥ | N | n | nona (non) | nani (nan) | Latin ninth (nine zeros); nani from Greek nano, dwarf |
@@ -444,6 +444,9 @@ updated as new preferences come up; don't let it grow into a changelog.
 - /dec opens with a short list of core units (🝰, b, o, z, v, e, and the prefixes deci to lili and
   deka to lakha); everything else is optional. There is no typable day symbol yet: x is rejected
   (X is 10 days, so x reads as a tenth of a day), as are t, j, d, ð, ﾾ, and д.
+- Dechime labels are the auditory counterpart of Decolor labels (the same Dec notes; named after
+  chiming clocks) and deserve equal recognition, though they are rarely used; /dec describes them in
+  `#sec-cas`, with drivers as the example of eyes-busy use.
 - dec/date conventions: the eoy is both a moment (the midnight after the last day) and the number
   365 or 366, equal to the syl, and an out-of-bounds 🝰oy refers to an adjacent year (2026+365 =
   2027+000). Countdown dates may be typed with a hyphen, but computers display a true minus
