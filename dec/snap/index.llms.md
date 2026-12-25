@@ -10,11 +10,11 @@ Author
 
 Published
 
-1797458111
+1798139208
 
 Modified
 
-2026+290
+2026+298
 
 ``` mermaid
 %%{init: {'theme': 'default', 'themeVariables': { 'fontSize': '32px'}}}%%
@@ -58,7 +58,7 @@ BibTeX citation:
 @online{laptev2026,
   author = {Laptev, Martin},
   title = {Dec Snap},
-  date = {2026-12-16},
+  date = {2026-12-24},
   url = {https://maptv.github.io/dec/snap},
   langid = {en}
 }
@@ -66,4 +66,4 @@ BibTeX citation:
 
 For attribution, please cite this work as:
 
-Laptev, Martin. 2026. “Dec Snap.” December 16. <https://maptv.github.io/dec/snap>.
+Laptev, Martin. 2026. “Dec Snap.” December 24. <https://maptv.github.io/dec/snap>.

@@ -2,29 +2,29 @@
 
 ##### Dec Measurement System
 
-58 min
+60 min
 
 Introducing Dec, a measurement system that combines prefixes inspired by the metric system with units based on turns instead of radians or degrees.
 
 |            |              |
 |------------|--------------|
-| Word Count | 11,541 words |
+| Word Count | 11,996 words |
 
-1798120846
+1798163656
 
 ![](../asset/cal16.svg)
 
 ##### Decalendar
 
-270 min
+256 min
 
 Introducing Decalendar, a solar calendar which measures time in years and days without the need for months or weeks.
 
 |            |              |
 |------------|--------------|
-| Word Count | 53,828 words |
+| Word Count | 51,146 words |
 
-1797782533
+1798163608
 
 ![](../asset/daywide.svg)
 
@@ -38,7 +38,7 @@ Introducing Declock, a timekeeping system that displays time in decimal days and
 |------------|--------------|
 | Word Count | 10,893 words |
 
-1797782564
+1798139208
 
 ![](../asset/1939ww2europe.svg)
 
@@ -50,7 +50,7 @@ Introducing Declock, a timekeeping system that displays time in decimal days and
 |------------|-----------|
 | Word Count | 409 words |
 
-1725860445
+1798139208
 
 ![](../asset/horst_git-hug.png)
 
@@ -64,7 +64,7 @@ Get started with Git version control, the RStudio integrated development environ
 |------------|-------------|
 | Word Count | 3,317 words |
 
-1776874460
+1798139208
 
 ![](../quarto/horst_many-qmd-to-output.png)
 
@@ -76,7 +76,7 @@ Get started with Git version control, the RStudio integrated development environ
 |------------|-------------|
 | Word Count | 3,763 words |
 
-1738643333
+1798139208
 
 ![](../asset/positron.svg)
 
@@ -88,7 +88,7 @@ Get started with Git version control, the RStudio integrated development environ
 |------------|-------------|
 | Word Count | 2,627 words |
 
-1746560774
+1798139208
 
 ![](../observable/horst_many-lang-qmd-to-output.png)
 
@@ -100,7 +100,7 @@ Get started with Git version control, the RStudio integrated development environ
 |------------|-------------|
 | Word Count | 8,966 words |
 
-1738642623
+1798139208
 
 ![](../jupyter/horst_jupyter.png)
 
@@ -112,7 +112,7 @@ Get started with Git version control, the RStudio integrated development environ
 |------------|----------|
 | Word Count | 79 words |
 
-1738642636
+1798139208
 
 ![](../knitr/horst_knitr.png)
 
@@ -124,7 +124,7 @@ Get started with Git version control, the RStudio integrated development environ
 |------------|----------|
 | Word Count | 77 words |
 
-1738642605
+1798139208
 
 ![](../ml/prob/horst_hist-samples.png)
 
@@ -136,7 +136,7 @@ Get started with Git version control, the RStudio integrated development environ
 |------------|-----------|
 | Word Count | 911 words |
 
-1787929874
+1798139208
 
 ![](../ml/llm/dalle_llm-guru.jpg)
 
@@ -148,7 +148,7 @@ Get started with Git version control, the RStudio integrated development environ
 |------------|----------|
 | Word Count | 21 words |
 
-1725581207
+1798139208
 
 Back to top
 

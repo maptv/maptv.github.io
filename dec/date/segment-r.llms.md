@@ -1,16 +1,12 @@
 # Temperature versus day of year
 
-Author
-
-[Martin Laptev](https://maptv.github.io)
-
 Published
 
 2026+200
 
 Modified
 
-2026+284
+2026+298
 
 This notebook fits the [segmented linear regression](https://en.wikipedia.org/wiki/Segmented_regression) model described in the Dec seasons section of the [Decalendar](../../dec/date/index.llms.md) article. The model predicts daily global mean temperature from the day of year alone, so that we can check how well the 4 Dec seasons capture the annual temperature cycle.
 

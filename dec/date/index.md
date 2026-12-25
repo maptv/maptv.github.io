@@ -3524,7 +3524,7 @@ overall.
 <div id="residualsversusfitted" class="baserplot">
 
 <div class="quarto-embed-nb-cell"
-data-notebook="/Users/martinlaptev/maptv/maptv.github.io/dec/date/segment-r.ipynb"
+data-notebook="/Users/maptv/maptv/maptv.github.io/dec/date/segment-r.ipynb"
 data-notebook-title="Temperature versus day of year"
 data-notebook-cellId="cell-segme">
 

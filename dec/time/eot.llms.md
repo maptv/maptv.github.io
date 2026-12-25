@@ -1,16 +1,12 @@
 # Bonus examples
 
-Author
-
-[Martin Laptev](https://maptv.github.io)
-
 Published
 
-1792470415
+1798139208
 
 Modified
 
-2026+233
+2026+298
 
     In [1]:
 

@@ -3340,7 +3340,7 @@ data-bs-title="annual day aggregates">ada</a>, and sorts by
 data-bs-title="annual day aggregate">ada</a>.
 
 <div class="quarto-embed-nb-cell"
-data-notebook="/Users/martinlaptev/maptv/maptv.github.io/dec/time/eot.ipynb"
+data-notebook="/Users/maptv/maptv/maptv.github.io/dec/time/eot.ipynb"
 data-notebook-title="Bonus examples"
 data-notebook-cellId="cell-eotcoef">
 

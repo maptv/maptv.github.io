@@ -78,7 +78,6 @@
     - [g°](#greenwichdegrees){#gdeg}: Greenwich degree, a longitude in degrees East (positive) or West (negative) of the Greenwich meridian, -180 to 180
     - [h°](#huedegree){#hdeg}: hue degree
     - [°C](#degreecelsius){#degc}: degree Celsius, the unit of temperature on the Celsius scale, which Dec does not redefine
-    - [arcminute](#decarcminute){#arcminute}: arcminute, 1/22500 turns, 60 arcseconds, the angle that the Earth rotates in 4 seconds; an hour of rotation is 900 arcminutes, just as a heh of rotation is 900 of the original arcminutes, which are 1/21600 turns; 1 arcminute of latitude is 1 nautical mile
 - [e](#egg){#e}: egg, the weight or volume of 1 dz&sup3; of water, 1000 grains or drops, 2 ounces, 64 SI grams or SI milliliters, a sixteenth of a quart
     - [tablespoon]{#tablespoon}: tablespoon, half an ounce, 250 grains or drops, 16 SI grams or SI milliliters
     - [cup]{#cup}: cup, 4 eggs, 8 ounces, 4000 grains or drops, 256 SI grams or SI milliliters
@@ -108,7 +107,7 @@
     - [niS](#negativeintegercot){#nicot}: negative integer season, &LeftFloor;ni🝰 / 100&RightFloor;, -4 to -1
 - [𓂣](#cubit){#ell}: cubit, 10/9 zem; the Egyptian hieroglyph of a forearm with the palm down (U+130A3), the length from elbow to fingertip that a cubit measures, and cubit comes from Latin cubitum, elbow; formerly the ell (ℓ), a symbol that now tells the lili (l) apart from 1 and I
     - [knot](#decknot){#knot}: knot, a unit of speed, 1 cubit per beat, 1 nautical mile per hour, 10/9 miles per hour, within 0.01% of the original knot
-    - [nautical mile](#decnauticalmile){#nauticalmile}: nautical mile, 4000 cubits, 10/9 miles, 1/22500 orth, 1 arcminute of latitude, about 1778 SI meters, the distance traveled in an hour at 1 knot; 4% shorter than the original nautical mile, because an hour is 4% shorter than a heh
+    - [nautical mile](#decnauticalmile){#nauticalmile}: nautical mile, 4000 cubits, 10/9 miles, 1/22500 orth, about 1778 SI meters, the distance traveled in an hour at 1 knot; 4% shorter than the original nautical mile, because an hour is 4% shorter than a heh
 - [🝮](#dechour){#h}: hour, the alchemical symbol for hour (U+1F76E), a twenty-fifth of a day, 40 milidays, 60 minutes, 3600 seconds, 0.96 heh, 57.6 bem; written as one b25 digit; as a general turn, 🝮̵, a twenty-fifth of a turn, 4 cent, 40 mil
     - [heh](#hehour){#heh}: Hipparchian equinoctial hour, a twenty-fourth of a day, 41.[♄]{.tool data-bs-toggle="tooltip" data-bs-title="base9 digit 6"} milidays, 25/24 hours, 60 bem, 3600 SI seconds; as a turn, a twenty-fourth of a turn, 15 degrees
 - [hex](#hexadecimal){#hex}: hexadecimal, base 16
@@ -270,7 +269,7 @@ also called the perbeat (p)
     - [miX](#mixedintegerxiun){#mix}: mixed integer xún, the first two digits of an niS mi🝰: a negative niS digit under a vinculum followed by the xún elapsed in that season, which together equal an niX, e.g. 2̄3 = -20 + 3 = -17
     - [Xir](#xiuninterdecilerange){#xir}: xún interdecile range, 🝰oX 1 to 8, the days between 🝰oX 0 and 9
 - [y](#year){#y}: year
-    - [Ay]{#Ay}: an ayuta of years, 10^4^ years; the digits of a year number count 10^4^ years (Ay), millennia (My), centuries (Cy), decades (Xy), and years (y): AMCXy
+    - [Ay]{#Ay}: an ayuta of years, 10^4^ years; the digits of a year number count 10^4^ years (Ay), millennia (My), centuries (Cy), decades (Dy), and years (y): AMCDy
     - [my](#milliyear){#my}: miliyear, a thousandth of a year
     - [yoe](#yearofera){#yoe}: year of era, integer years since the Dec epoch
     - [eya](#epochalyearaggregate){#eya}: epochal year aggregate, yoe + toy, years since the Dec epoch including the fraction of the current year
