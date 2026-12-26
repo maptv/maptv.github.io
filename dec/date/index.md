@@ -279,27 +279,27 @@ data-bs-toggle="tooltip" data-bs-title="hundreds of days">cop</span>
 data-bs-title="groups of one hundred days">C</a>), short for copia, and
 groups of 10 called
 [xún](https://en.wikipedia.org/wiki/Chinese_calendar#:~:text=into%20nine%2D%20or-,ten%2Dday%20weeks,-known%20as%20x%C3%BAn)
-(<a href="#x" id="xiun" class="tool" data-bs-toggle="tooltip"
+(<a href="#X" id="xun" class="tool" data-bs-toggle="tooltip"
 data-bs-title="groups of ten days">X</a>), after the Chinese ten-day
 week. Dec defines [meteorological
 seasons](https://en.wikipedia.org/wiki/Season#Meteorological:~:text=reckoned%20by%20temperature)
 in terms of <a href="#cop" class="tool" data-bs-toggle="tooltip"
 data-bs-title="groups of one hundred days">C</a> and uses
-<a href="#x" class="tool" data-bs-toggle="tooltip"
+<a href="#X" class="tool" data-bs-toggle="tooltip"
 data-bs-title="groups of ten days">X</a> in place of Gregorian calendar
 months and weeks.
 
 The “Plot layout” radio input pivots the calendar plots by a quarter
 [turn](https://en.wikipedia.org/wiki/Turn_%28angle%29#:~:text=the%20Greek%20letter,to%20one%20turn),
 interchanging the horizontal (↔) and vertical (↕) axes. The axis labels
-indicate that <a href="#x" class="tool" data-bs-toggle="tooltip"
+indicate that <a href="#X" class="tool" data-bs-toggle="tooltip"
 data-bs-title="groups of ten days">X</a> and “days of xún”
-(<a href="#dox" id="dayofxiun" class="tool" data-bs-toggle="tooltip"
+(<a href="#dox" id="dayofxun" class="tool" data-bs-toggle="tooltip"
 data-bs-title="days of xún">🝰oX</a>) are analogous to weeks and “days of
 week”
 (<a href="#dow" id="dayofweek" class="tool" data-bs-toggle="tooltip"
 data-bs-title="day of week">🝰oW</a>). If we multiply an
-<a href="#x" class="tool" data-bs-toggle="tooltip"
+<a href="#X" class="tool" data-bs-toggle="tooltip"
 data-bs-title="group of ten days">X</a> ${layoInput ? “↔” : “↕”} axis
 label by ten and add it to a
 <a href="#dox" class="tool" data-bs-toggle="tooltip"
@@ -825,7 +825,7 @@ Inputs.bind(Inputs.range([-365 - leapInput, -1], {step: 1, label: "Day of year"}
 
 Every <a href="#doy" class="tool" data-bs-toggle="tooltip"
 data-bs-title="day of year">🝰oy</a>,
-<a href="#x" class="tool" data-bs-toggle="tooltip"
+<a href="#X" class="tool" data-bs-toggle="tooltip"
 data-bs-title="group of ten days">X</a>, and
 <a href="#dox" class="tool" data-bs-toggle="tooltip"
 data-bs-title="day of xún">🝰oX</a> has an associated Decolor that can be
@@ -844,7 +844,7 @@ data-bs-title="red green blue">RGB</a>) triplet. Use the “Day of year”
 range inputs above to choose from the ${nDaysInput}
 <a href="#doy" class="tool" data-bs-toggle="tooltip"
 data-bs-title="days of year">🝰oy</a>, 37
-<a href="#x" class="tool" data-bs-toggle="tooltip"
+<a href="#X" class="tool" data-bs-toggle="tooltip"
 data-bs-title="groups of ten days">X</a>, and 10
 <a href="#dox" class="tool" data-bs-toggle="tooltip"
 data-bs-title="days of xún">🝰oX</a> that can be displayed in
@@ -893,7 +893,7 @@ data-bs-title="day of year">🝰oy</a></td>
 <td>${dotyInputColor6}</td>
 </tr>
 <tr>
-<td><a href="#x" class="tool" data-bs-toggle="tooltip"
+<td><a href="#X" class="tool" data-bs-toggle="tooltip"
 data-bs-title="groups of ten days">X</a></td>
 <td>${dotyInputDekColor1}</td>
 <td>${dotyInputDekColor2}</td>
@@ -952,7 +952,7 @@ data-bs-title="day of month">🝰o🝱</a>. Except for
 <a href="#d" class="tool" data-bs-toggle="tooltip"
 data-bs-title="day">🝰</a><span class="color365by366">365</span> in leap
 years, every year has the same
-<a href="#x" class="tool" data-bs-toggle="tooltip"
+<a href="#X" class="tool" data-bs-toggle="tooltip"
 data-bs-title="groups of ten days">X</a>,
 <a href="#cop" class="tool" data-bs-toggle="tooltip"
 data-bs-title="groups of one hundred days">C</a>, and months, but not
@@ -1001,21 +1001,21 @@ that can be reused♻️every year.
 # Day of xún (🝰oX)
 
 As opposed to a week, an
-<a href="#x" class="tool" data-bs-toggle="tooltip"
+<a href="#X" class="tool" data-bs-toggle="tooltip"
 data-bs-title="group of ten days">X</a> can be split evenly into either
 5 pairs of days or 2 equal halves called “pentadays of xún”
-(<a href="#pox" id="pentadayofxiun" class="tool" data-bs-toggle="tooltip"
+(<a href="#pox" id="pentadayofxun" class="tool" data-bs-toggle="tooltip"
 data-bs-title="pentadays of xún">PoX</a>). Likewise, a common year can
 be divided evenly into 73 groups of 5 days called “pentadays”
-(<a href="#p" id="pentaday" class="tool" data-bs-toggle="tooltip"
+(<a href="#P" id="pentaday" class="tool" data-bs-toggle="tooltip"
 data-bs-title="pentadays">⬠</a>):
-<a href="#p" class="tool" data-bs-toggle="tooltip"
+<a href="#P" class="tool" data-bs-toggle="tooltip"
 data-bs-title="pentadays">⬠</a><span class="color0">0</span> to
-<a href="#p" class="tool" data-bs-toggle="tooltip"
+<a href="#P" class="tool" data-bs-toggle="tooltip"
 data-bs-title="pentaday">⬠</a><span class="color360by365">72</span>. The
-last <a href="#p" class="tool" data-bs-toggle="tooltip"
+last <a href="#P" class="tool" data-bs-toggle="tooltip"
 data-bs-title="pentaday">⬠</a> of a leap year,
-<a href="#p" class="tool" data-bs-toggle="tooltip"
+<a href="#P" class="tool" data-bs-toggle="tooltip"
 data-bs-title="pentaday">⬠</a><span class="color365by366">73</span>,
 consists of the final day of the leap year,
 <a href="#d" class="tool" data-bs-toggle="tooltip"
@@ -1027,12 +1027,12 @@ data-bs-title="day">🝰</a><span class="color0">0</span> to
 data-bs-title="day">🝰</a><span class="color003">3</span>.
 
 In the context of a common year,
-<a href="#p" class="tool" data-bs-toggle="tooltip"
+<a href="#P" class="tool" data-bs-toggle="tooltip"
 data-bs-title="pentaday">⬠</a><span class="color0">73</span> is
-synonymous with <a href="#p" class="tool" data-bs-toggle="tooltip"
+synonymous with <a href="#P" class="tool" data-bs-toggle="tooltip"
 data-bs-title="pentaday">⬠</a><span class="color0">0</span> of the
 succeeding year. To obtain the current
-<a href="#p" class="tool" data-bs-toggle="tooltip"
+<a href="#P" class="tool" data-bs-toggle="tooltip"
 data-bs-title="pentaday">⬠</a>, we divide the current
 <a href="#pid" class="tool" data-bs-toggle="tooltip"
 data-bs-title="positive integer day of year">pi🝰</a> by 5 and then use
@@ -1082,7 +1082,7 @@ data-bs-title="day of xún">🝰oX</a>.
 Schedule <span class="color14by32 tool" data-bs-toggle="tooltip"
 data-bs-title="duotrigesimal L is decimal 14 or binary 01110">L</span>,
 a Dec schedule that plans for exactly 219 work days per year, which is
-about an <a href="#x" class="tool" data-bs-toggle="tooltip"
+about an <a href="#X" class="tool" data-bs-toggle="tooltip"
 data-bs-title="group of ten days">X</a> more than the 208 to 210 work
 days per year provisioned by a [four-day
 workweek](https://en.wikipedia.org/wiki/Four-day_workweek#:~:text=an%20arrangement%20where%20a%20workplace%20or%20place%20of%20education%20has%20its%20employees%20or%20students%20work%20or%20attend%20school%2C%20college%20or%20university%20over%20the%20course%20of%20four%20days%20per%20week).
@@ -1124,7 +1124,7 @@ Similarly, the days betwixt
 <a href="#dox" class="tool" data-bs-toggle="tooltip"
 data-bs-title="days of xún">🝰oX</a> <span class="color0">0</span> and
 <span class="color9">9</span> are “xún interdecile ranges”
-(<a href="#xir" id="xiuninterdecilerange" class="tool"
+(<a href="#xir" id="xuninterdecilerange" class="tool"
 data-bs-toggle="tooltip" data-bs-title="xún interdecile ranges">Xir</a>).
 The names for <a href="#pir" class="tool" data-bs-toggle="tooltip"
 data-bs-title="pentaday interquintile range">Pir</a> and
@@ -1140,9 +1140,9 @@ data-bs-title="duotrigesimal L is decimal 14 or binary 01110">L</span>,
 a <a href="#pir" class="tool" data-bs-toggle="tooltip"
 data-bs-title="pentaday interquintile range">Pir</a> is to a
 [workweek](https://en.wikipedia.org/wiki/Workweek_and_weekend#:~:text=the%20part%20of%20the%20seven%2Dday%20week%20devoted%20to%20working)
-as a <a href="#p" class="tool" data-bs-toggle="tooltip"
+as a <a href="#P" class="tool" data-bs-toggle="tooltip"
 data-bs-title="pentaday">⬠</a> is to a week and as an
-<a href="#x" class="tool" data-bs-toggle="tooltip"
+<a href="#X" class="tool" data-bs-toggle="tooltip"
 data-bs-title="group of ten days">X</a> is to a
 [fortnight](https://en.wikipedia.org/wiki/Fortnight#:~:text=a%20unit%20of%20time%20equal%20to%2014%20days).
 
@@ -1224,8 +1224,8 @@ data-bs-title="liminal interconnecting margin">Lim</a>
 
 <div class="centered">
 
-### Schedule <span class="color14by32 tool" data-bs-toggle="tooltip" data-bs-title="duotrigesimal L is decimal 14 or binary 01110">L</span> (<a href="#p" class="tool" data-bs-toggle="tooltip"
-data-bs-title="pentaday">⬠</a><span class="color360by365">72</span> and <a href="#p" class="tool" data-bs-toggle="tooltip"
+### Schedule <span class="color14by32 tool" data-bs-toggle="tooltip" data-bs-title="duotrigesimal L is decimal 14 or binary 01110">L</span> (<a href="#P" class="tool" data-bs-toggle="tooltip"
+data-bs-title="pentaday">⬠</a><span class="color360by365">72</span> and <a href="#P" class="tool" data-bs-toggle="tooltip"
 data-bs-title="pentaday">⬠</a><span class="color0">0</span>)
 
 </div>
@@ -1332,7 +1332,7 @@ data-bs-title="duotrigesimal X is decimal 28 or binary 11100">X</span>.
 Schedule <span class="color28by32 tool" data-bs-toggle="tooltip"
 data-bs-title="duotrigesimal X is decimal 28 or binary 11100">X</span>
 groups rest days at the end of each
-<a href="#p" class="tool" data-bs-toggle="tooltip"
+<a href="#P" class="tool" data-bs-toggle="tooltip"
 data-bs-title="pentaday">⬠</a>.
 
 <div class="centered">
@@ -2887,18 +2887,18 @@ Dec ten-bit (<span class="tool" data-bs-toggle="tooltip"
 data-bs-title="ten-bit">10b</span>) schedule by following Schedule
 <span class="color14by32 tool" data-bs-toggle="tooltip"
 data-bs-title="duotrigesimal L is decimal 14 or binary 01110">L</span>
-on even-numbered <a href="#p" class="tool" data-bs-toggle="tooltip"
+on even-numbered <a href="#P" class="tool" data-bs-toggle="tooltip"
 data-bs-title="pentadays">⬠</a> and Schedule
 <span class="color15by32 tool" data-bs-toggle="tooltip"
 data-bs-title="duotrigesimal M is decimal 15 or binary 01111">M</span>
-on odd-numbered <a href="#p" class="tool" data-bs-toggle="tooltip"
+on odd-numbered <a href="#P" class="tool" data-bs-toggle="tooltip"
 data-bs-title="pentadays">⬠</a>. Schedule <span class="color14by32 tool"
 data-bs-toggle="tooltip"
 data-bs-title="duotrigesimal L is decimal 14 or binary 01110">L</span><span class="color15by32 tool"
 data-bs-toggle="tooltip"
 data-bs-title="duotrigesimal M is decimal 15 or binary 01111">M</span>
 provides 1 extra work day per
-<a href="#x" class="tool" data-bs-toggle="tooltip"
+<a href="#X" class="tool" data-bs-toggle="tooltip"
 data-bs-title="group of ten days">X</a> and 36 additional work days per
 year without modifying the yearly transition shown in Diagrams
 <a href="#fig-zerocomm" class="quarto-xref">2</a> and
@@ -2966,7 +2966,7 @@ data-bs-title="years">y</a>, 20871 weeks, or 146097
 data-bs-title="days">🝰</a>, a five-day workweek provides an average of
 260.8875 work days per year. If we round 260.8875 to 261 and then
 subtract the 11 US Federal holidays, we get an annual total of 250 work
-days, which is 1 <a href="#p" class="tool" data-bs-toggle="tooltip"
+days, which is 1 <a href="#P" class="tool" data-bs-toggle="tooltip"
 data-bs-title="pentaday">⬠</a> less than the total work days provided
 annually by Schedule <span class="color14by32 tool"
 data-bs-toggle="tooltip"
@@ -3046,13 +3046,13 @@ duration. The length of a meteorological season is 2 months in the
 [Hindu
 calendar](https://en.wikipedia.org/wiki/Hindu_calendar#Solar_months_and_seasons:~:text=approximate%20correspondence%20to-,Hindu%20seasons,-%28%E1%B9%9Atu%29%20and),
 3 months in the Gregorian calendar, 3 months, 9
-<a href="#x" class="tool" data-bs-toggle="tooltip"
+<a href="#X" class="tool" data-bs-toggle="tooltip"
 data-bs-title="groups of ten days">X</a>, or 90
 <a href="#d" class="tool" data-bs-toggle="tooltip"
 data-bs-title="days">🝰</a> in the [French
 Revolutionary](https://en.wikipedia.org/wiki/French_Republican_calendar#Design:~:text=There%20were%20twelve%20months%2C%20each%20divided%20into%20three%2010%2Dday%20weeks%20called%20d%C3%A9cades)
 calendar, 4 months, 12
-<a href="#x" class="tool" data-bs-toggle="tooltip"
+<a href="#X" class="tool" data-bs-toggle="tooltip"
 data-bs-title="groups of ten days">X</a>, or 120
 <a href="#d" class="tool" data-bs-toggle="tooltip"
 data-bs-title="days">🝰</a> in the
@@ -3063,9 +3063,9 @@ data-bs-title="days">🝰</a> in the [World Season
 Calendar](https://en.wikipedia.org/wiki/Isaac_Asimov#Calendar:~:text=divides%20the%20year%20into%20four%20seasons%20%28named%20A%E2%80%93D%29%20of%2013%20weeks%20%2891%20days%29%20each),
 and 1 <a href="#cop" class="tool" data-bs-toggle="tooltip"
 data-bs-title="group of one hundred days">C</a>, 10
-<a href="#x" class="tool" data-bs-toggle="tooltip"
+<a href="#X" class="tool" data-bs-toggle="tooltip"
 data-bs-title="groups of ten days">X</a>, 20
-<a href="#p" class="tool" data-bs-toggle="tooltip"
+<a href="#P" class="tool" data-bs-toggle="tooltip"
 data-bs-title="pentadays">⬠</a>, or 100
 <a href="#d" class="tool" data-bs-toggle="tooltip"
 data-bs-title="days">🝰</a> in Decalendar.
@@ -3087,10 +3087,10 @@ data-bs-title="day of year">🝰oy</a> is simultaneously a member of a
 data-bs-title="positive integer cop">piC</a>,
 <a href="#nicop" class="tool" data-bs-toggle="tooltip"
 data-bs-title="negative integer cop">niC</a>, “positive integer xún”
-(<a href="#pix" id="positiveintegerxiun" class="tool"
+(<a href="#pix" id="positiveintegerxun" class="tool"
 data-bs-toggle="tooltip" data-bs-title="positive integer xún">piX</a>),
 and “negative integer xún”
-(<a href="#nix" id="negativeintegerxiun" class="tool"
+(<a href="#nix" id="negativeintegerxun" class="tool"
 data-bs-toggle="tooltip" data-bs-title="negative integer xún">niX</a>).
 
 <div id="equationgroup04" class="equationgroup">
@@ -3110,44 +3110,44 @@ $$\textsf{niX} = \left\lfloor\dfrac{\textsf{ni🝰}}{10}\right\rfloor \qquad(15)
 Day <span class="color0">0</span> is in
 <a href="#cop" class="tool" data-bs-toggle="tooltip"
 data-bs-title="group of one hundred days">C</a><span class="color0">0</span>,
-<a href="#x" class="tool" data-bs-toggle="tooltip"
+<a href="#X" class="tool" data-bs-toggle="tooltip"
 data-bs-title="group of ten days">X</a><span class="color0">0</span>,
 <a href="#cop" class="tool" data-bs-toggle="tooltip"
 data-bs-title="group of one hundred days">C</a><span class="color330by365"><span class="overline">4̅</span></span>,
-and <a href="#x" class="tool" data-bs-toggle="tooltip"
+and <a href="#X" class="tool" data-bs-toggle="tooltip"
 data-bs-title="group of ten days">X</a><span class="color360by365"><span class="overline">3̅7̅</span></span>.
 Days <span class="color364by365">364</span> and
 <span class="color365by366">365</span> are in
 <a href="#cop" class="tool" data-bs-toggle="tooltip"
 data-bs-title="group of one hundred days">C</a><span class="color300by365">3</span>,
-<a href="#x" class="tool" data-bs-toggle="tooltip"
+<a href="#X" class="tool" data-bs-toggle="tooltip"
 data-bs-title="group of ten days">X</a><span class="color360by365">36</span>,
 <a href="#cop" class="tool" data-bs-toggle="tooltip"
 data-bs-title="group of one hundred days">C</a><span class="color265by365"><span class="overline">1̅</span></span>,
-and <a href="#x" class="tool" data-bs-toggle="tooltip"
+and <a href="#X" class="tool" data-bs-toggle="tooltip"
 data-bs-title="group of ten days">X</a><span class="color355by365"><span class="overline">1̅</span></span>.
 While <a href="#cop" class="tool" data-bs-toggle="tooltip"
 data-bs-title="group of one hundred days">C</a><span class="color0">0</span>
-and <a href="#x" class="tool" data-bs-toggle="tooltip"
+and <a href="#X" class="tool" data-bs-toggle="tooltip"
 data-bs-title="group of ten days">X</a><span class="color0">0</span>
 start at the “beginning of year”
 (<a href="#boy" id="beginningofyear" class="tool"
 data-bs-toggle="tooltip" data-bs-title="beginning of year">boy</a>),
 both <a href="#cop" class="tool" data-bs-toggle="tooltip"
 data-bs-title="group of one hundred days">C</a><span class="color300by365">3</span>
-and <a href="#x" class="tool" data-bs-toggle="tooltip"
+and <a href="#X" class="tool" data-bs-toggle="tooltip"
 data-bs-title="group of ten days">X</a><span class="color360by365">36</span>
 extend beyond the <a href="#eoy" class="tool" data-bs-toggle="tooltip"
 data-bs-title="end of year">eoy</a>. In contrast,
 <a href="#cop" class="tool" data-bs-toggle="tooltip"
 data-bs-title="group of one hundred days">C</a><span class="color330by365"><span class="overline">4̅</span></span>
-and <a href="#x" class="tool" data-bs-toggle="tooltip"
+and <a href="#X" class="tool" data-bs-toggle="tooltip"
 data-bs-title="group of ten days">X</a><span class="color360by365"><span class="overline">3̅7̅</span></span>
 begin before the <a href="#boy" class="tool" data-bs-toggle="tooltip"
 data-bs-title="beginning of year">boy</a> but
 <a href="#cop" class="tool" data-bs-toggle="tooltip"
 data-bs-title="group of one hundred days">C</a><span class="color265by365"><span class="overline">1̅</span></span>
-and <a href="#x" class="tool" data-bs-toggle="tooltip"
+and <a href="#X" class="tool" data-bs-toggle="tooltip"
 data-bs-title="group of ten days">X</a><span class="color355by365"><span class="overline">1̅</span></span>
 do not continue past the
 <a href="#eoy" class="tool" data-bs-toggle="tooltip"
@@ -3158,7 +3158,7 @@ data-bs-title="day of year">🝰oy</a>, regardless of its length.
 
 For example, <a href="#cop" class="tool" data-bs-toggle="tooltip"
 data-bs-title="group of one hundred days">C</a><span class="color200by365">2</span>,
-<a href="#x" class="tool" data-bs-toggle="tooltip"
+<a href="#X" class="tool" data-bs-toggle="tooltip"
 data-bs-title="group of ten days">X</a><span class="color200by365">20</span>,
 and <a href="#d" class="tool" data-bs-toggle="tooltip"
 data-bs-title="day">🝰</a><span class="color200by365">200</span> all have
@@ -3660,13 +3660,13 @@ $$\text{🝰oC} = \text{🝰oy} \href{https://en.wikipedia.org/wiki/Modulo#:~:te
 
 Similarly, a <a href="#dox" class="tool" data-bs-toggle="tooltip"
 data-bs-title="day of xún">🝰oX</a> is the number of days in an
-<a href="#x" class="tool" data-bs-toggle="tooltip"
+<a href="#X" class="tool" data-bs-toggle="tooltip"
 data-bs-title="group of ten days">X</a> that have passed and the radix
 complement of a <a href="#dox" class="tool" data-bs-toggle="tooltip"
 data-bs-title="day of xún">🝰oX</a>
 (10−<a href="#dox" class="tool" data-bs-toggle="tooltip"
 data-bs-title="day of xún">🝰oX</a>) is the number of days in the
-<a href="#x" class="tool" data-bs-toggle="tooltip"
+<a href="#X" class="tool" data-bs-toggle="tooltip"
 data-bs-title="group of ten days">X</a> that remain. The
 <a href="#doy" class="tool" data-bs-toggle="tooltip"
 data-bs-title="day of year">🝰oy</a> in a year+day Dec date is [zero
@@ -3729,7 +3729,7 @@ data-bs-title="day of cop">🝰oC</a> with its final two digits:
 ${decDohNidMidPadColor()}, an
 <a href="#nicop" class="tool" data-bs-toggle="tooltip"
 data-bs-title="negative integer cop">niC</a> “mixed integer xún”
-(<a href="#mix" id="mixedintegerxiun" class="tool"
+(<a href="#mix" id="mixedintegerxun" class="tool"
 data-bs-toggle="tooltip" data-bs-title="mixed integer xún">miX</a>) with
 its first two digits:
 <span class="overline">${decNihAbsColor()}</span>${decDohNidMidFirstColor()},
@@ -3846,7 +3846,7 @@ $$\text{🝰oX} = \text{🝰oC} \href{https://en.wikipedia.org/wiki/Modulo#:~:te
 
 Any kind of <a href="#doy" class="tool" data-bs-toggle="tooltip"
 data-bs-title="day of year">🝰oy</a> can be split into either an
-<a href="#x" class="tool" data-bs-toggle="tooltip"
+<a href="#X" class="tool" data-bs-toggle="tooltip"
 data-bs-title="group of ten days">X</a> and
 <a href="#dox" class="tool" data-bs-toggle="tooltip"
 data-bs-title="day of xún">🝰oX</a> or a
@@ -4457,7 +4457,7 @@ data-bs-title="end of year">eoy</a>.
 # Day of week (🝰oW)
 
 Even though Decalendar functions best with
-<a href="#x" class="tool" data-bs-toggle="tooltip"
+<a href="#X" class="tool" data-bs-toggle="tooltip"
 data-bs-title="groups of ten days">X</a>, Dec dates can display
 <a href="#dow" class="tool" data-bs-toggle="tooltip"
 data-bs-title="days of week">🝰oW</a> by expanding a
@@ -5113,7 +5113,7 @@ data-bs-title="tridecimal">b13</span> sign. The result is similar to a
 <a href="#pid" class="tool" data-bs-toggle="tooltip"
 data-bs-title="positive integer day of year">pi🝰</a> in that the first
 of its three digits represents a season, its second digit tallies weeks
-instead of <a href="#x" class="tool" data-bs-toggle="tooltip"
+instead of <a href="#X" class="tool" data-bs-toggle="tooltip"
 data-bs-title="groups of ten days">X</a>, and its final digit counts
 days.
 
@@ -5235,7 +5235,7 @@ or [mental
 calculations](https://en.wikipedia.org/wiki/Mental_calculation#:~:text=arithmetical%20calculations%20made%20by%20the%20mind%2C%20within%20the%20brain%2C%20with%20no%20help%20from%20any%20supplies)
 to use <a href="#cop" class="tool" data-bs-toggle="tooltip"
 data-bs-title="groups of one hundred days">C</a> or
-<a href="#x" class="tool" data-bs-toggle="tooltip"
+<a href="#X" class="tool" data-bs-toggle="tooltip"
 data-bs-title="groups of ten days">X</a>, because all of the required
 information is plainly visible in the
 <a href="#pid" class="tool" data-bs-toggle="tooltip"
@@ -5790,7 +5790,7 @@ data-bs-title="days in month">di🝱</span> of 28, months would align with
 weeks and would be very close to aligning with a year: 364 = 13 × 28. A
 <span class="tool" data-bs-toggle="tooltip"
 data-bs-title="days in month">di🝱</span> of 35 would align months with
-both weeks and <a href="#p" class="tool" data-bs-toggle="tooltip"
+both weeks and <a href="#P" class="tool" data-bs-toggle="tooltip"
 data-bs-title="pentadays">⬠</a>: 35 = 7 × 5. Sadly, the Gregorian
 calendar avoids all aligned alternatives, slams shut the perennial
 paradise pearly gates, and condemns its users to
@@ -6639,7 +6639,7 @@ pattern if the “Solar” layout used
 data-bs-title="days of xún">🝰oX</a> instead of
 <a href="#dow" class="tool" data-bs-toggle="tooltip"
 data-bs-title="days of week">🝰oW</a> and
-<a href="#x" class="tool" data-bs-toggle="tooltip"
+<a href="#X" class="tool" data-bs-toggle="tooltip"
 data-bs-title="groups of ten days">X</a> instead of Gregorian calendar
 months. All solar calendar units are entirely out of step with the lunar
 phases.
@@ -6661,7 +6661,7 @@ the seasons using <a href="#docop" class="tool" data-bs-toggle="tooltip"
 data-bs-title="days of cop">🝰oC</a>, or classify days as work or rest
 days using <a href="#dox" class="tool" data-bs-toggle="tooltip"
 data-bs-title="days of xún">🝰oX</a>. Just as we can split a solar common
-year into 73 <a href="#p" class="tool" data-bs-toggle="tooltip"
+year into 73 <a href="#P" class="tool" data-bs-toggle="tooltip"
 data-bs-title="pentadays">⬠</a>, we can also divide a bimester into 12
 “pentadays of bimester”
 (<a href="#pob" id="pentadayofbimester" class="tool"
@@ -6713,7 +6713,7 @@ data-bs-title="pentadays of bimester">PoB</a>
 years, lunar long months, and <span class="tool"
 data-bs-toggle="tooltip" data-bs-title="groups of ten days">X</span> can
 be divided evenly into
-<a href="#p" class="tool" data-bs-toggle="tooltip"
+<a href="#P" class="tool" data-bs-toggle="tooltip"
 data-bs-title="pentadays">⬠</a>. Solar leap years, lunar common years,
 lunar short months, and common bimesters are all only 1 day off from
 being evenly divisible by 5.
@@ -7140,7 +7140,7 @@ data-bs-title="seconds">s</a>.
 
 To put these numbers in context, the speed of light is around 7.195
 [taur](https://en.wikipedia.org/wiki/Turn_(angle)#Tau_proposals:~:text=%E2%81%A0%20turn-,Circumference%20of%20a%20circle,-%F0%9D%90%B6)
-(<a href="#o" id="taur" class="tool" data-bs-toggle="tooltip"
+(<a href="#o" id="orth" class="tool" data-bs-toggle="tooltip"
 data-bs-title="taur">o</a>) per
 <a href="#s" class="tool" data-bs-toggle="tooltip"
 data-bs-title="second">s</a>, the
@@ -7836,7 +7836,7 @@ additional files or configuration. A Quarto output file can have both a
   10<sup>-5</sup> prefix is l (lilli), and 10<sup>-5</sup> turn is ł
   (lil)
 
-  - <a href="#millibeat" id="mb">mb</a>: millibeat, a thousandth of a
+  - <a href="#milibeat" id="mb">mb</a>: millibeat, a thousandth of a
     beat, 10<sup>-8</sup> day, 864 SI microseconds
 
 - <a href="#beatpercentiday" id="bpc">bpc</a>: a musical or heart beat
@@ -7844,7 +7844,7 @@ additional files or configuration. A Quarto output file can have both a
   data-bs-toggle="tooltip" data-bs-title="base9 digit 6">♄</span> beats
   per minute (bp′), 100 beats per day
 
-- <a href="#beatpermilliday" id="bpm">bpm</a>: a musical or heart beat
+- <a href="#beatpermiliday" id="bpm">bpm</a>: a musical or heart beat
   per milliday, ten beats per centiday, 0.<span class="tool"
   data-bs-toggle="tooltip" data-bs-title="base9 digit 6">♄</span> beats
   per minute (bp′), 1000 beats per day
@@ -7879,24 +7879,24 @@ additional files or configuration. A Quarto output file can have both a
   (Ifin) for 24, and one-based digits put ᚙ (Eamhancholl) for 25 in
   place of the space mark; counts hours
 
-- <a href="#taur" id="o">o</a>: taur, 𝜏*r*, o for orthodrome, a full
+- <a href="#orth" id="o">o</a>: taur, 𝜏*r*, o for orthodrome, a full
   circle; 10<sup>5</sup> Mz, 40000 kilometers, nearly the circumference
   of the Earth, roughly the product of 𝜏 and the radius of the Earth,
   approximately the dividend of the surface area and the diameter of the
   Earth
 
-  - <a href="#nonataur" id="No">No</a>: nonataur, 10<sup>9</sup> taur
-  - <a href="#magnataur" id="Mo">Mo</a>: magnataur, 10<sup>3</sup> taur,
+  - <a href="#nonaorth" id="No">No</a>: nonataur, 10<sup>9</sup> taur
+  - <a href="#magnaorth" id="Mo">Mo</a>: magnataur, 10<sup>3</sup> taur,
     10<sup>8</sup> Mz
-  - <a href="#millitaur" id="mo">mo</a>: millitaur, *m*𝜏*r*, a
-    thousandth of a taur, 100 Mz, 40 kilometers
-  - <a href="#squaremillitaur" id="mo2">mo²</a>: square millitaur, 10000
+  - <a href="#miliorth" id="mo">mo</a>: millitaur, *m*𝜏*r*, a thousandth
+    of a taur, 100 Mz, 40 kilometers
+  - <a href="#squaremiliorth" id="mo2">mo²</a>: square millitaur, 10000
     square Mz, 625 square miles, 1600 square SI kilometers
-  - <a href="#hautaur" id="ho">ho</a>: hauhitaur, 10<sup>-6</sup> taur,
-    *h*𝜏*r*, 100 zem, 40 meters
-  - <a href="#nanotaur" id="no">no</a>: nanitaur, 10<sup>-9</sup> taur,
+  - <a href="#hauhiorth" id="ho">ho</a>: hauhitaur, 10<sup>-6</sup>
+    taur, *h*𝜏*r*, 100 zem, 40 meters
+  - <a href="#naniorth" id="no">no</a>: nanitaur, 10<sup>-9</sup> taur,
     *n*𝜏*r*, 100 mz, 1 dz, 4 centimeters
-  - <a href="#cubicnanotaur" id="no3">no³</a>: cubic nanitaur, *n*𝜏*r*³,
+  - <a href="#cubicnaniorth" id="no3">no³</a>: cubic nanitaur, *n*𝜏*r*³,
     1 dz³
 
 - <a href="#day" id="d">🝰</a>: day, a tenth of a xún, a seventh of a
@@ -7905,7 +7905,7 @@ additional files or configuration. A Quarto output file can have both a
   SI seconds, 90000 seconds, 10<sup>5</sup> beats; 🝰 is the alchemical
   symbol for day-night (U+1F770)
 
-  - <a href="#dayofxiun" id="dox">🝰oX</a>: day of xún
+  - <a href="#dayofxun" id="dox">🝰oX</a>: day of xún
   - <a href="#dayofpentaday" id="dop">🝰oP</a>: day of pentaday
   - <a href="#dayofmonth" id="dom">🝰o🝱</a>: day of month
   - 🝰o🝱<sub>♀</sub>: Decyther day of month, 0 to 28 in Venusian short
@@ -7998,21 +7998,21 @@ additional files or configuration. A Quarto output file can have both a
     -467 to -1
   - <a href="#misalignedunitdifference" id="mud">mud</a>: misaligned
     unit difference, pi🝰 − 🝰o🝱 − 🝰oW
-  - <a href="#decaday" id="Dd">D🝰</a>: decaday, dek for short, 10 days
+  - <a href="#dekaday" id="Dd">D🝰</a>: decaday, dek for short, 10 days
     as a duration; the xún (X) is a group of ten days in the calendar
-  - <a href="#xiaoday" id="xd">d🝰</a>: deciday, 10<sup>-1</sup> day, a
+  - <a href="#deciday" id="dd">d🝰</a>: deciday, 10<sup>-1</sup> day, a
     tenth of a day, 2.4 heh, 2.5 hours, 144 bem, 150 minutes
   - <a href="#centiday" id="cd">c🝰</a>: centiday, a hundredth of a day,
     0.24 heh, 0.25 hours, 14.4 bem, 15 minutes
-  - <a href="#milliday" id="md">m🝰</a>: milliday, a thousandth of a day,
+  - <a href="#miliday" id="md">m🝰</a>: milliday, a thousandth of a day,
     1.44 bem, 1.5 minutes, 90 seconds
-  - <a href="#alpakiday" id="ad">a🝰</a>: alpaki, 10<sup>-4</sup> day, 10
+  - <a href="#alpiday" id="ad">a🝰</a>: alpaki, 10<sup>-4</sup> day, 10
     beats, 8640 SI milliseconds
-  - <a href="#lilliday" id="ld">l🝰</a>: lilliday, 10<sup>-5</sup> day, a
+  - <a href="#liliday" id="ld">l🝰</a>: lilliday, 10<sup>-5</sup> day, a
     beat (b), 864 SI milliseconds
-  - <a href="#hauday" id="hd">h🝰</a>: hauhiday, 10<sup>-6</sup> day,
+  - <a href="#hauhiday" id="hd">h🝰</a>: hauhiday, 10<sup>-6</sup> day,
     86.4 SI milliseconds
-  - <a href="#nanoday" id="nd">n🝰</a>: naniday, 10<sup>-9</sup> day,
+  - <a href="#naniday" id="nd">n🝰</a>: naniday, 10<sup>-9</sup> day,
     86.4 SI microseconds
 
 - <a href="#decmeasurementsystem" id="dec">Dec</a>: Dec measurement
@@ -8078,7 +8078,7 @@ additional files or configuration. A Quarto output file can have both a
   - <a href="#magnagrain" id="Mg">Mg</a>: magnagrain or magnadrop,
     10<sup>3</sup> grains or drops, 1 egg, 64 SI grams or 64 SI
     milliliters
-  - <a href="#hehgrain" id="Hg">Hg</a>: hehagrain or hehadrop,
+  - <a href="#hehagrain" id="Hg">Hg</a>: hehagrain or hehadrop,
     10<sup>6</sup> grains or drops, 1 keg, 64 SI kilograms or 64 SI
     liters
 
@@ -8106,8 +8106,8 @@ additional files or configuration. A Quarto output file can have both a
   seconds, 0.96 heh, 57.6 bem; written as one b25 digit; as a general
   turn, 🝮̵, a twenty-fifth of a turn, 4 cent, 40 mil
 
-  - <a href="#hehour" id="heh">heh</a>: Hipparchian equinoctial hour, a
-    twenty-fourth of a day, 41.<span class="tool"
+  - <a href="#hehour" id="semuncia">heh</a>: Hipparchian equinoctial
+    hour, a twenty-fourth of a day, 41.<span class="tool"
     data-bs-toggle="tooltip" data-bs-title="base9 digit 6">♄</span>
     millidays, 25/24 hours, 60 bem, 3600 SI seconds; as a turn, a
     twenty-fourth of a turn, 15 degrees
@@ -8140,12 +8140,12 @@ additional files or configuration. A Quarto output file can have both a
   South (Nán); on a loom, 经 is the warp, the threads that run
   lengthwise
 
-  - <a href="#xiaojing" id="xj">dj</a>: decijīng, 10<sup>-1</sup> jīng
+  - <a href="#decijing" id="dj">dj</a>: decijīng, 10<sup>-1</sup> jīng
     (经)
-  - <a href="#millijing" id="mj">mj</a>: millijīng, a thousandth of a
+  - <a href="#milijing" id="mj">mj</a>: millijīng, a thousandth of a
     jīng (经)
 
-- <a href="#alpaki" id="a">a</a>: alpaki, coined from अल्पक (alpaka),
+- <a href="#alpi" id="a">a</a>: alpaki, coined from अल्पक (alpaka),
   Sanskrit for minute, and alpaki, Polish for “of an alpaca”;
   10<sup>-4</sup> day (a🝰), 10 beats; as a general turn, ⱥ (alpak),
   10<sup>-4</sup> turn, a tenth of a mil; an alpakizem, 10<sup>-4</sup>
@@ -8153,13 +8153,13 @@ additional files or configuration. A Quarto output file can have both a
   10<sup>-4</sup> prefix, and A, the 10<sup>4</sup> prefix, is ayuta
   (अयुत), the Sanskrit myriad
 
-- <a href="#lilliturn" id="l">l</a>: lilli, the 10<sup>-5</sup> prefix,
-  as in lilliday (l🝰), the beat (b), and lilliwěi (lw); also written ℓ
-  to tell it apart from 1 and I; from Lilliputian, the Scandinavian
-  lille and lilla (little), and 粒 (lì), Chinese for a grain or small
-  particle; as a general turn, ł (lil, short for lilli), 10<sup>-5</sup>
-  turn (as an angle, 0.0036 degrees, 12.96 arcseconds), a tenth of an
-  alpak; L, the 10<sup>5</sup> prefix, is laksa (लक्ष), the Sanskrit lakh
+- <a href="#lili" id="l">l</a>: lilli, the 10<sup>-5</sup> prefix, as in
+  lilliday (l🝰), the beat (b), and lilliwěi (lw); also written ℓ to tell
+  it apart from 1 and I; from Lilliputian, the Scandinavian lille and
+  lilla (little), and 粒 (lì), Chinese for a grain or small particle; as
+  a general turn, ł (lil, short for lilli), 10<sup>-5</sup> turn (as an
+  angle, 0.0036 degrees, 12.96 arcseconds), a tenth of an alpak; L, the
+  10<sup>5</sup> prefix, is laksa (लक्ष), the Sanskrit lakh
 
 - <a href="#lightyear" id="ly">ly</a>: light year, the distance light
   travels in 365.25 days, 23651826181452 Mz, about 0.23652 No
@@ -8179,12 +8179,12 @@ additional files or configuration. A Quarto output file can have both a
     data-bs-toggle="tooltip" data-bs-title="base24 digit 6">η</span>
     millidays, 25/24 minutes, 60 SI seconds
 
-- <a href="#pentaday" id="p">⬠</a>: pentaday, a group of five days, half
+- <a href="#pentaday" id="P">⬠</a>: pentaday, a group of five days, half
   a xún, a pent of days; symbolized by a pentagon (⬠), which has five
   sides; its letter in acronyms is P, which is Ᵽ, five turns in general,
   without its stroke
 
-  - <a href="#pentadayofxiun" id="pox">PoX</a>: pentaday of xún, 0 for
+  - <a href="#pentadayofxun" id="pox">PoX</a>: pentaday of xún, 0 for
     🝰oX 0 to 4 and 1 for 🝰oX 5 to 9
   - <a href="#pentadayofbimester" id="pob">PoB</a>: pentaday of
     bimester, ⌊🝰oB / 5⌋, 0 to 11
@@ -8238,7 +8238,7 @@ additional files or configuration. A Quarto output file can have both a
   - <a href="#solarazimuthangle" id="saa">saa</a>: solar azimuth angle,
     the direction of the Sun along the horizon measured clockwise from
     North
-  - <a href="#millirose" id="mr">mr</a>: compass millirose, a thousandth
+  - <a href="#milirose" id="mr">mr</a>: compass millirose, a thousandth
     of a **r**otation along the horizon, 0.36 compass degrees
 
 - <a href="#radian" id="rad">rad</a>: radian, 1/𝜏 turns, 360/𝜏 degrees,
@@ -8250,9 +8250,9 @@ additional files or configuration. A Quarto output file can have both a
   millidays, 10/9 beats, 1 second = 0.96 SI seconds; as a general turn,
   sec, ꟍ, a ninety-thousandth of a turn
 
-  - <a href="#xiunsecond" id="Xs">Ds</a>: decasecond, 10 seconds, 1/9
+  - <a href="#dekasecond" id="Ds">Ds</a>: decasecond, 10 seconds, 1/9
     millidays, 9.6 SI seconds
-  - <a href="#xiaosecond" id="xs">ds</a>: decisecond, 10<sup>-1</sup>
+  - <a href="#decisecond" id="ds">ds</a>: decisecond, 10<sup>-1</sup>
     second, 1/900 millidays, 1/9 beats, 96 SI milliseconds
   - <a href="#secondintervaldifference" id="sid">sid</a>: second
     interval difference, 1 SI second − 1 second, 1/24 second, 1/25 SI
@@ -8291,26 +8291,26 @@ additional files or configuration. A Quarto output file can have both a
 - <a href="#simeter" id="sim">sim</a>: SI meter, the base unit of length
   in the International System of Units, 2.5 zem, 10 decimeters
 
-  - <a href="#kilometer" id="sikm">sikm</a>: SI kilometer, 1000 SI
+  - <a href="#sikilometer" id="sikm">sikm</a>: SI kilometer, 1000 SI
     meters, 2500 zem, 2.5 Mz
-  - <a href="#decimeter" id="sidm">sidm</a>: SI decimeter, a tenth of an
-    SI meter, 25 centizem, a quarter zem, 4 inches
-  - <a href="#centimeter" id="sicm">sicm</a>: SI centimeter, a hundredth
-    of an SI meter, 2.5 centizem, 0.4 inches
+  - <a href="#sidecimeter" id="sidm">sidm</a>: SI decimeter, a tenth of
+    an SI meter, 25 centizem, a quarter zem, 4 inches
+  - <a href="#sicentimeter" id="sicm">sicm</a>: SI centimeter, a
+    hundredth of an SI meter, 2.5 centizem, 0.4 inches
 
-- <a href="#kilometersperhour" id="kmph">sikm/h</a>: SI kilometers per
+- <a href="#sikilometersperhour" id="kmph">sikm/h</a>: SI kilometers per
   hour, 1 sikm/h = 0.625 mv
 
-- <a href="#squaremeter" id="sim2">sim²</a>: square SI meter, 6.25
+- <a href="#squaresimeter" id="sim2">sim²</a>: square SI meter, 6.25
   square zem
 
-  - <a href="#squarecentimeter" id="sicm2">sicm²</a>: square SI
+  - <a href="#squaresicentimeter" id="sicm2">sicm²</a>: square SI
     centimeter, 6.25 square centizem
   - <a href="#squaredecimeter" id="sidm2">sidm²</a>: square SI
     decimeter, 6.25 dz²
-  - <a href="#squarekilometer" id="sikm2">sikm²</a>: square SI
+  - <a href="#squaresikilometer" id="sikm2">sikm²</a>: square SI
     kilometer, 6.25 Mz²
-  - <a href="#cubiccentimeter" id="sicm3">sicm³</a>: cubic SI
+  - <a href="#cubicsicentimeter" id="sicm3">sicm³</a>: cubic SI
     centimeter, 1 SI milliliter, a thousandth of an SI liter, 15.625
     drops
 
@@ -8361,16 +8361,16 @@ additional files or configuration. A Quarto output file can have both a
     ⌊hsisa / 60⌋, 0 to 59
   - <a href="#sisecondofminute" id="sisom">sisom</a>: SI second of
     minute, ⌊hsisa <span class="hyphen">−⌊</span> 60⌋, 0 to 59
-  - <a href="#millidayofday" id="mod">mod</a>: milliday of day, ⌊to🝰 ×
+  - <a href="#milidayofday" id="mod">mod</a>: milliday of day, ⌊to🝰 ×
     1000⌋, 0 to 999
-  - <a href="#timeofmilliday" id="tom">tom</a>: time of milliday, the
+  - <a href="#timeofmiliday" id="tom">tom</a>: time of milliday, the
     part of a to🝰 left after its mod, to🝰 × 1000
     <span class="hyphen">−⌊</span> 1 millidays, 0 to under 100 beats
   - <a href="#timeintegerlength" id="til">til</a>: time integer length,
     the digit count of a to🝰 or offset written without a decimal
     separator, including leading zeros; its unit is 10<sup>-til</sup>
     days
-  - <a href="#secondofmilliday" id="som">som</a>: second of milliday, 0
+  - <a href="#secondofmiliday" id="som">som</a>: second of milliday, 0
     to 89
   - <a href="#meansolartime" id="mst">mst</a>: mean solar time, solar
     time based only on longitude and the Zone 0 to🝰
@@ -8438,7 +8438,7 @@ additional files or configuration. A Quarto output file can have both a
   - <span id="exa" class="mono">Ɇ</span>: exa, exaturn, 10<sup>18</sup>
     turns
 
-  - <a href="#ter" id="T" class="mono">Ŧ</a>: ter, 10<sup>12</sup>
+  - <a href="#ter" id="Tt" class="mono">Ŧ</a>: ter, 10<sup>12</sup>
     turns, a trillion turns
 
   - <a href="#nonaturn" id="Nt" class="mono">Ꞥ</a>: non, short for nona,
@@ -8448,16 +8448,16 @@ additional files or configuration. A Quarto output file can have both a
     - <span id="nobi">nobi</span>: nona binary, 1024 hebi,
       2<sup>30</sup> or 1073741824 turns; no symbol yet
 
-  - <a href="#zenturn" id="Zt" class="mono">Ƶ</a>: zen, short for zena,
+  - <a href="#zenaturn" id="Zt" class="mono">Ƶ</a>: zen, short for zena,
     10<sup>8</sup> turns, an ayuta of ayuta; Z for zena, after
     zenzizenzizenzic, the word Robert Recorde coined in 1557 for the
     eighth power, and for the zem, 10<sup>-8</sup> taur
 
-  - <a href="#kekturn" id="Kt" class="mono">Ꝁ</a>: kek, short for keka,
+  - <a href="#kekaturn" id="Kt" class="mono">Ꝁ</a>: kek, short for keka,
     10<sup>7</sup> turns; K for Kek, the Egyptian god of primordial
     darkness, and for koṭi (कोटि), the Sanskrit crore
 
-  - <a href="#hehturn" id="Ht" class="mono">Ħ</a>: heh, short for heha,
+  - <a href="#hehaturn" id="Ht" class="mono">Ħ</a>: heh, short for heha,
     10<sup>6</sup> turns; H for Heh (Ḥeḥ, also Huh), the Egyptian god
     whose kneeling figure was the hieroglyph for a million, and for hexa
     (six zeros)
@@ -8465,7 +8465,7 @@ additional files or configuration. A Quarto output file can have both a
     - <span id="hebi">hebi</span>: heha binary, 1024 mabi,
       2<sup>20</sup> or 1048576 turns; no symbol yet
 
-  - <a href="#laksaturn" id="Lt" class="mono">Ł</a>: lak, short for
+  - <a href="#lakhaturn" id="Lt" class="mono">Ł</a>: lak, short for
     laksa, 10<sup>5</sup> turns, the inverse of ł; L for laksa (लक्ष),
     the Sanskrit lakh
 
@@ -8486,13 +8486,13 @@ additional files or configuration. A Quarto output file can have both a
     copious, and the Roman numeral C (centum); a Ȼ of days is a cop,
     [C](#cop)
 
-  - <a href="#decaturn" id="Dt" class="mono">Đ</a>: dek, short for
+  - <a href="#dekaturn" id="Dt" class="mono">Đ</a>: dek, short for
     decaturn, 10 turns; D with a stroke (U+0110), D for deca; a Đ of
     days is a dek, a decaday, [D🝰](#Dd)
 
   - <a href="#pent" id="Pt" class="mono">Ᵽ</a>: pent, short for penta, a
     pentaturn, five turns, the inverse of ᵽ; P with a stroke (U+2C63), P
-    for penta, Greek for five; a pent of days is a pentaday, [⬠](#p)
+    for penta, Greek for five; a pent of days is a pentaday, [⬠](#P)
 
   - <a href="#pemptiturn" id="pt" class="mono">ᵽ</a>: pemp, short for
     pempti, a fifth of a turn, 2 deciturns, 72 degrees, 𝜏/5 or 2𝜋/5
@@ -8506,11 +8506,11 @@ additional files or configuration. A Quarto output file can have both a
   - <a href="#centiturn" id="ct" class="mono">ȼ</a>: cent, centiturn, a
     hundredth of a turn, 3.6 degrees, 𝜏/100 or 𝜋/50 radians
 
-  - <a href="#milliturn" id="mt" class="mono">₥</a>: mil, milliturn, a
+  - <a href="#militurn" id="mt" class="mono">₥</a>: mil, milliturn, a
     thousandth of a turn, 0.36 degrees, 𝜏/1000 or 𝜋/500 radians
 
-  - <a href="#hauturn" id="ht" class="mono">ħ</a>: hau, short for hauhi,
-    10<sup>-6</sup> turn; h for Hauhet, the consort of Heh and an
+  - <a href="#hauhiturn" id="ht" class="mono">ħ</a>: hau, short for
+    hauhi, 10<sup>-6</sup> turn; h for Hauhet, the consort of Heh and an
     Egyptian goddess of infinity
 
   - <span id="kt" class="mono">ꝁ</span>: kau, short for kauki,
@@ -8518,7 +8518,7 @@ additional files or configuration. A Quarto output file can have both a
     Egyptian goddess of darkness, and for koṭi (कोटि), the Sanskrit
     crore
 
-  - <a href="#nanoturn" id="nt" class="mono">ꞥ</a>: nan, short for nani,
+  - <a href="#naniturn" id="nt" class="mono">ꞥ</a>: nan, short for nani,
     10<sup>-9</sup> turn; n for nani, from nano, Greek for dwarf, and
     nine
 
@@ -8548,26 +8548,26 @@ additional files or configuration. A Quarto output file can have both a
   Time](https://en.wikipedia.org/wiki/Universal_Time#:~:text=a%20time%20standard%20based%20on%20Earth%27s%20rotation),
   a time standard based on the rotation of the Earth
 
-- <a href="#omegar" id="v">v</a>: omegar, ωr, 1000 mph, 1000 miles per
-  hour, 1.6 megameters per hour, 0.<span class="tool"
+- <a href="#velocitas" id="v">v</a>: omegar, ωr, 1000 mph, 1000 miles
+  per hour, 1.6 megameters per hour, 0.<span class="tool"
   data-bs-toggle="tooltip" data-bs-title="base9 digit 4">♂</span>
   kilometers per second, roughly 1.36 times the speed of sound
 
-  - <a href="#magnaomegar" id="Mv">Mv</a>: magnaomegar, 10<sup>3</sup>
+  - <a href="#magnavel" id="Mv">Mv</a>: magnaomegar, 10<sup>3</sup>
     omegar, *M*ωr, 1.<span class="tool" data-bs-toggle="tooltip"
     data-bs-title="base9 digit 6">♄</span> gigameters per hour,
     0.4<span class="tool" data-bs-toggle="tooltip"
     data-bs-title="base9 digits 5 and 6">♃♄</span> megameters per
     second, approximately 0.1544% of the speed of light
-  - <a href="#milliomegar" id="mv">mv</a>: milliomegar, mωr, 1 mph, 1
-    mile per hour, 1.6 kilometers per hour, 0.<span class="tool"
+  - <a href="#milivel" id="mv">mv</a>: milliomegar, mωr, 1 mph, 1 mile
+    per hour, 1.6 kilometers per hour, 0.<span class="tool"
     data-bs-toggle="tooltip" data-bs-title="base9 digit 4">♂</span>
     meters per second, 1 zem per beat, approximately 0.136% of the speed
     of sound
 
-- <a href="#upsilonr" id="ur">ʌ</a>: upsilonr, the inverse of an omegar,
-  1/v, d/o, b/Mz, a unit of slowness; **upsi**lonr is symbolized by an
-  **upsi**de-down v (ʌ); the letter ʊ is called [Latin
+- <a href="#tarditas" id="tar">ʌ</a>: upsilonr, the inverse of an
+  omegar, 1/v, d/o, b/Mz, a unit of slowness; **upsi**lonr is symbolized
+  by an **upsi**de-down v (ʌ); the letter ʊ is called [Latin
   upsilon](https://en.wikipedia.org/wiki/Latin_upsilon#:~:text=called%20Latin%20upsilon%20or%20sometimes%20inverted%20omega)
   or [**upsi**de-down
   omega](https://en.wiktionary.org/wiki/%E2%84%A7#:~:text=An-,upside%2Ddown%20omega,-or%20ohm%20sign);
@@ -8588,11 +8588,11 @@ additional files or configuration. A Quarto output file can have both a
   map, and is one of the widest letters in proportional fonts; on a
   loom, 纬 is the weft, the threads that run crosswise
 
-  - <a href="#xiaowei" id="xw">dw</a>: deciwěi, 10<sup>-1</sup> wěi
+  - <a href="#deciwei" id="dw">dw</a>: deciwěi, 10<sup>-1</sup> wěi
     (纬), a tenth of a parallel
-  - <a href="#milliwei" id="mw">mw</a>: milliwěi, a thousandth of a wěi
+  - <a href="#miliwei" id="mw">mw</a>: milliwěi, a thousandth of a wěi
     (纬), a thousandth of a parallel
-  - <a href="#hauwei" id="hw">hw</a>: hauhiwěi, 10<sup>-6</sup> wěi
+  - <a href="#hauhiwei" id="hw">hw</a>: hauhiwěi, 10<sup>-6</sup> wěi
     (纬), a millionth of a parallel
 
 - <a href="#octave" id="chroma">ꭓ</a>: octave, a twofold change in
@@ -8601,21 +8601,21 @@ additional files or configuration. A Quarto output file can have both a
   U+AB53) looks like the multiplication sign and like chi (χ), the first
   letter in chroma
 
-  - <a href="#xiaooctave" id="xchroma">dꭓ</a>: decioctave,
+  - <a href="#decioctave" id="dchroma">dꭓ</a>: decioctave,
     10<sup>-1</sup> octave
 
-- <a href="#xiun" id="x">X</a>: xún (旬), the Chinese ten-day week, a
+- <a href="#xun" id="X">X</a>: xún (旬), the Chinese ten-day week, a
   group of ten days, 2 pentadays; also the Roman numeral X
 
-  - <a href="#positiveintegerxiun" id="pix">piX</a>: positive integer
+  - <a href="#positiveintegerxun" id="pix">piX</a>: positive integer
     xún, ⌊pi🝰 / 10⌋, 0 to 36
-  - <a href="#negativeintegerxiun" id="nix">niX</a>: negative integer
+  - <a href="#negativeintegerxun" id="nix">niX</a>: negative integer
     xún, ⌊ni🝰 / 10⌋, -37 to -1
-  - <a href="#mixedintegerxiun" id="mix">miX</a>: mixed integer xún, the
+  - <a href="#mixedintegerxun" id="mix">miX</a>: mixed integer xún, the
     first two digits of an niC mi🝰: a negative niC digit under a
     vinculum followed by the xún elapsed in that cop, which together
     equal an niX, e.g. 2̄3 = -20 + 3 = -17
-  - <a href="#xiuninterdecilerange" id="xir">Xir</a>: xún interdecile
+  - <a href="#xuninterdecilerange" id="xir">Xir</a>: xún interdecile
     range, 🝰oX 1 to 8, the days between 🝰oX 0 and 9
 
 - <a href="#year" id="y">y</a>: year
@@ -8623,7 +8623,7 @@ additional files or configuration. A Quarto output file can have both a
   - <span id="Ay">Ay</span>: an ayuta of years, 10<sup>4</sup> years;
     the digits of a year number count 10<sup>4</sup> years (Ay),
     millennia (My), centuries (Cy), decades (Xy), and years (y): AMCXy
-  - <a href="#milliyear" id="my">my</a>: milliyear, a thousandth of a
+  - <a href="#miliyear" id="my">my</a>: milliyear, a thousandth of a
     year
   - <a href="#yearofera" id="yoe">yoe</a>: year of era, integer years
     since the Dec epoch
@@ -8674,22 +8674,22 @@ additional files or configuration. A Quarto output file can have both a
     inches
   - <a href="#squarecentizem" id="cz2">cz²</a>: square centizem, a
     ten-thousandth of a square zem, 16 square millimeters
-  - <a href="#squarexiunzem" id="Xz2">Dz²</a>: square decazem, 16 square
+  - <a href="#squaredekazem" id="Dz2">Dz²</a>: square decazem, 16 square
     meters, 19.75 square yards, 100 square zem
   - <a href="#cubiczem" id="z3">z³</a>: cubic zem, 1 keg, the weight or
     volume of a cubic zem of water, 64 SI kilograms or liters, 1000
     eggs, a million grains or drops, half a barrel
     - <span id="ton">ton</span>: ton, 16 kegs, 1000 quarts, 16 Hg, 1024
       SI kilograms or liters
-  - <a href="#cubicxiaozem" id="xz3">dz³</a>: cubic decizem, 1000 drops,
+  - <a href="#cubicdecizem" id="dz3">dz³</a>: cubic decizem, 1000 drops,
     64 SI milliliters, 2 ounces, 1 egg
   - <a href="#cubiccentizem" id="cz3">cz³</a>: cubic centizem, 1 drop,
     64 SI microliters
-  - <a href="#xiaozem" id="xz">dz</a>: decizem, 10<sup>-1</sup> zem, 4
+  - <a href="#decizem" id="dz">dz</a>: decizem, 10<sup>-1</sup> zem, 4
     centimeters
   - <a href="#centizem" id="cz">cz</a>: centizem, a hundredth of a zem,
     4 millimeters
-  - <a href="#millizem" id="mz">mz</a>: millizem, a thousandth of a zem,
+  - <a href="#milizem" id="mz">mz</a>: millizem, a thousandth of a zem,
     0.4 millimeters
 
 </div>
