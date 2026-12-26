@@ -146,7 +146,7 @@ updated as new preferences come up; don't let it grow into a changelog.
   "milivels". They replace the retired names taur, omegar, and upsilonr. Transliterated foreign
   words are also invariable: jīng, wěi, and xún never take an "s". The perbeat (p) is a
   rate, like "per beat" or "hertz", so it is invariable too ("380 perbeat", never
-  "perbeats"), as are quotidie and its prefixed forms (lakhaquotidie, magnaquotidie). The short names of turn
+  "perbeats"), as are quotidie and its prefixed forms (lakhaquotidie, magnaquotidie) and the semuncia ("24 semuncia"). The short names of turn
   multiples and submultiples are like abbreviations, so they are invariable too:
   cott, dek, dec, cent, mil, sec, nan, xún, cotta, magna, magn, ayuta, ayut, alpi, alp, lakha, lakh, lili, lil, heh,
   hauh, kek, kauk, zen, nona, non, deka, deci, heha, hauhi, keka, kauki, zena, zemi, nani, pent, penta, and the rest ("4 cent", never "cents"). Season is an English
@@ -158,6 +158,9 @@ updated as new preferences come up; don't let it grow into a changelog.
   acronym stand for words, not unit symbols (the o in 🝰oy and doy is "of", not the orth),
   but a name that can take a prefix must not start with a Dec unit letter: Mgez would
   read as Mg (egg) + ez and Hgez as Hg (keg) + ez, hence Gez with a capital G.
+  Two letters are a prefix and a unit (dz, Mg); three are usually an acronym (doy, tod,
+  tzo) whose letters need not be prefix and unit symbols. This is why doy and tod can be
+  the typable forms of 🝰oy and to🝰.
 - Acronym case: acronyms Dec coins are all lowercase (🝰oy, to🝰, tzo), except Gez, Gab,
   Jab, and Cab, whose G is the grav, J the joule, and C the coulomb; external acronyms
   keep their standard form (UTC, HSL, HSV, RGB, ISO, JDN, BMI). This applies to link text
@@ -174,7 +177,7 @@ updated as new preferences come up; don't let it grow into a changelog.
   is fine for the ten half-circle lines that separate the Dec time zones (ten full circles
   would make only five lines), so don't swap it for "meridian", which can mean a half or a
   full circle; days in the year is `syl`, not `n` (`n` is the 10^-9 prefix); the inverse of a beat is
-  the perbeat `p` (glossary `#per`, first use `#perbeat`; b flipped top to bottom), also written `Lq` (lakhaquotidie, 10^5 q), not `þ` or `iob`; the 400-year period
+  the perbeat `p` (glossary `#p`, first use `#perbeat`; `#Lq` is its own entry, first use `#lakhaquotidie`; b flipped top to bottom), also written `Lq` (lakhaquotidie, 10^5 q), not `þ` or `iob`; the 400-year period
   is a quadricentennial (`Qoe`, `yoQ`, `doQ`), not a cycle (`coe`, `yoc`, `doc`), because
   Hinnant calls it an era; the 467-day Decyther period is a hexadecimester (`doh♀`, `q♀oh♀`,
   `🝱oh♀`, `boh`), not a cycle. Every Venusian period acronym is written with a ♀ subscript
@@ -205,7 +208,7 @@ updated as new preferences come up; don't let it grow into a changelog.
   prefix spelling everywhere in Dec (miliday, liliday, lakhaquotidie, dekaday), but SI
   units keep SI spelling (millimeter, milliliter, SI milliseconds). Tables tbl-sub and
   tbl-mul have name, prefix, symbol, and value columns. Their general turns are the dekaturn Đ (dek for short) and
-  deciturn đ (dec for short) (`#Dt`, `#dt`; first uses `#decaturn`, `#deciturn`), and as prefixes they make D🝰
+  deciturn đ (dec for short) (`#Dt`, `#dt`; first uses `#dekaturn`, `#deciturn`), and as prefixes they make D🝰
   (dekaday, dek for short), d🝰, Ds, ds, Dz², dz, dj, dw, dꭓ. A lone d is the deci prefix, never
   the day, which is 🝰 (q, the quotidie, is an upside-down d). Xiǎo (ӿ) and the turn Ӿ are
   retired; xún is only X, the ten-day calendar group (🝰oX, PoX, Xir), never a prefix or a
@@ -219,15 +222,15 @@ updated as new preferences come up; don't let it grow into a changelog.
   the bimester and b the beat, and p (the perbeat, also Lq) is the inverse of b; P and p are likewise unrelated (pent and perbeat). S and s are unrelated in the same way: S is the season (100 days) and s the second, even though a season is 9 million seconds, as a bimester is 5.9 or 6 million beats. The /dec code examples name the Lq function `lakhaq`. Short turn names, used in tbl-sub and tbl-mul (the text uses the long names as prefixes): dec (đ), cent (ȼ), mil (₥), alp
   (ⱥ), lil (ł), hauh (ħ), kauk (ꝁ), zem (ƶ), nan (ꞥ); dek (Đ), cott (Ȼ), magn (M̸), ayut (Ⱥ),
   lakh (Ł), heh (Ħ), kek (Ꝁ), zen (Ƶ), non (Ꞥ), pent (Ᵽ). Xún (旬) uses the standard pinyin spelling;
-  the former spelling xiún is retired (anchors such as `#xiun` keep it). Other kept names: hour, minute, second, om, the day groups xún (X) and season (S), and parhau (parallax hauhet; also Welsh for "to
+  the former spelling xiún is retired, and anchors spell it xun (`#X`, first use `#xun`; `#dayofxun`). Other kept names: hour, minute, second, om, the day groups xún (X) and season (S), and parhau (parallax hauhet; also Welsh for "to
   endure"). Days take explicit prefixes:
-  d🝰, c🝰, m🝰, a🝰, l🝰, h🝰, n🝰, and D🝰 (anchors `#Dd`, `#xd`, `#cd`, `#md`, `#ad`, `#ld`, `#hd`, `#nd`).
+  d🝰, c🝰, m🝰, a🝰, l🝰, h🝰, n🝰, and D🝰 (anchors `#Dd`, `#dd`, `#cd`, `#md`, `#ad`, `#ld`, `#hd`, `#nd`).
   Prefixed units: Dz², Ds, Cz, Mz, Mg (1000 g, an egg), Mo, Mv, Mq, Hg (10^6 g, a keg), No;
-  dz, dj, dw, ds, dꭓ, lw, l🝰, ho, hw, h🝰, no. Retired names: copia and cop (now cotta and cott); cot (C) for the 100-day group (now the season, S; anchors such as `#cot`, `#docot`, `#picot`, `#nicot` keep the old name); the short names hau, kau, cot, mag, lak, and alpak (now hauh, kauk, cott, magn, lakh, and alp); alpaki, laksa, lilli, milli, and deca as prefixes. Retired symbols: Đ for Dec (now the dekaturn; write "Dec"), xiǎo ӿ and the
+  dz, dj, dw, ds, dꭓ, lw, l🝰, ho, hw, h🝰, no. Retired names: copia and cop (now cotta and cott); cot (C) for the 100-day group (now the season, S: `#S`, first use `#season`; `#dos`, `#pis`, `#nis`); the short names hau, kau, cot, mag, lak, and alpak (now hauh, kauk, cott, magn, lakh, and alp); alpaki, laksa, lilli, milli, and deca as prefixes. Retired symbols: Đ for Dec (now the dekaturn; write "Dec"), xiǎo ӿ and the
   ten-turn Ӿ (now đ and Đ), arcbeat `a` and
   milliarcbeat `ma` (a lil of a circle is ł; of a wěi, lw), line `l`/`ł` (now lili), ayut and akari (now
   alpi), bulk `Ƀ`/`ƀ` (now lakha Ł and lil ł), the ell ℓ (now cubit 𓂣),
-  `ꝑ` (the perbeat is a plain p), the pemp `ᵽ` and its prefix pempti (p is the perbeat), mic `µ̸`, ॐ̵ (now ꝁ), the turn 🝮 for heh, ↂ̵, Ø, Ǥ, ‰, K and H as kilo and
+  `ꝑ` (the perbeat is a plain p), the pemp `ᵽ` and its prefix pempti (p is the perbeat), mic `µ̸`, ॐ̵ (now ꝁ), the turn 🝮 for heh, heh as the 24-per-day hour (now the semuncia 𐆒; heh is only the short name of heha, Ħ), ↂ̵, Ø, Ǥ, ‰, K and H as kilo and
   hecto. The year digits are AMCDy (Ay 10^4 y, My, Cy, Dy, y). Beyond 10^±9 the
   glossary keeps only multiples whose symbols clash with nothing: ter `Ŧ` (the one in
   tbl-mul; heha, nona, and ter recall 6, 9, and 12 zeros), exa `Ɇ`, yot `Ɏ` (not yotta, to match rot; id `#yotta`, since `#yot` is the
@@ -237,12 +240,16 @@ updated as new preferences come up; don't let it grow into a changelog.
   z̸/ƶ, Z̸/Ƶ, Ꝗ/Q). Ᵽ is now the pent; it has no stroked inverse. The glossary also keeps the binary mabi `㎆̵`
   (magna binary, 2^10 t; the megabyte symbol), hebi (heha binary, 2^20), and nobi (nona
   binary, 2^30); hebi and nobi have no symbols and stay out of tbl-mul. Anchors follow
-  the names: a glossary entry's id is its symbol in ASCII (`#Mz`, `#ho`,
-  `#xd`, `#cot`, `#parhau`), a turn multiple or submultiple is its letter + `t` (`#xt`,
+  the current names, with no leftovers from retired ones (xiao, xiun, taur, omegar,
+  upsilonr, milli, lilli, alpaki, laksa, cot): a glossary entry's id is its symbol in ASCII
+  (`#Mz`, `#ho`, `#dd`, `#dz3`, `#Dz2`, `#S`, `#X`, `#P` for the pentaday ⬠, `#p` for the
+  perbeat, `#tar` for ʌ, `#parhau`) or, for a unit with no ASCII symbol, its name
+  (`#liter`, `#semuncia`); a turn multiple or submultiple is its letter + `t` (`#dt`,
   `#ct`, `#mt`, `#ht`, `#kt`, `#nt`, `#Xt`, `#Ct`, `#Mt`, `#At`, `#Lt`, `#Ht`, `#Kt`,
-  `#Zt`, `#Nt`), and the first use in the text carries the spelled-out name
-  (`#magnazem`, `#cotta`, `#parallaxhauhet`, `#ayutaturn`; ids made before the -a/-i long
-  names keep their spelling: `#hautaur`, `#xiaoday`, `#xiaooctave`). The stroke may be dropped when the bare letter is the same unit applied
+  `#Zt`, `#Nt`, `#Tt`), and the first use in the text carries the spelled-out name
+  (`#magnazem`, `#season`, `#parallaxhauhet`, `#ayutaturn`, `#hauhiorth`, `#deciday`,
+  `#decioctave`, `#velocitas`, `#tarditas`; SI units take si: `#sikilometer`). Renaming an
+  anchor means updating every link to it, the glossary backlink, and the frozen markdown. The stroke may be dropped when the bare letter is the same unit applied
   to days (M̸→M, a magna of days; submultiples of a day take explicit
   prefixes, so đ and ł become d🝰 and l🝰, not d and l), or is not a Dec unit. A stroke alone is too easy to miss, so no stroked symbol may share
   its letter with an unrelated Dec unit; such a symbol is retired, not kept with its stroke.
@@ -256,7 +263,7 @@ updated as new preferences come up; don't let it grow into a changelog.
   invariable like vel and tar; also written G, its typable form, as f is for ꊰ and l for ℓ),
   z zem,
   y year, w wěi, j jīng, u ounce, g grain or drop, r rose, s second, e egg, i inch, ꭓ octave
-  (Latin chi U+AB53, `#chroma`; decioctave dꭓ, `#xchroma`), 🝮 hour (1/25 🝰, U+1F76E; as a
+  (Latin chi U+AB53, `#chroma`; decioctave dꭓ, `#dchroma`), 🝮 hour (1/25 🝰, U+1F76E; as a
   turn 🝮̵), ′ minute, 🝱 month, ⬠ pentaday. A day and a year are each one turn of
   the Earth, so they stay lowercase; groups of days or years are uppercase or symbols:
   pentaday ⬠ (acronyms use P: PoX, PoB, Pir, 🝰oP), week W, xún X, month 🝱, bimester B,
@@ -266,15 +273,13 @@ updated as new preferences come up; don't let it grow into a changelog.
   the same at the start of a phrase: "🝰oW 0", "🝰o🝱 1", "🝰oX 3"; the night arc acronyms are 🝯aw and 🝯ah (🝯, U+1F76F, the alchemical night);
   to🝰 (time of day) ends
   with it too, as do pi🝰, ni🝰, and mi🝰 (positive, negative, and mixed integer 🝰oy); other
-  acronyms whose d is not the day keep it). In acronyms d is the deciday and 🝰 the day: doy
-  is the deciday of year and tod the time of deciday, beside 🝰oy (day of year) and to🝰
-  (time of day). dec/time uses doy, to🝰, and tod; /dec uses only 🝰oy. `#doy` and `#tod`
-  already belong to 🝰oy and to🝰, so the deciday ones use `#ddoy` and `#todd` (first uses `#decidayofyear`,
-  `#timeofdeciday`). The day needs its own symbol 🝰 so that D and d stay free for deka
+  acronyms whose d is not the day keep it). doy and tod are the typable forms of 🝰oy (day of year) and
+  to🝰 (time of day), with their usual meanings and the anchors `#doy` and `#tod`; the
+  deciday versions, rarely needed, are d🝰oy (deciday of year) and tod🝰 (time of deciday). The day needs its own symbol 🝰 so that D and d stay free for deka
   and deci, the pair whose pattern every other prefix pair continues. Anchors, equation
   and section ids, OJS identifiers, CSS classes, and code keep the old lowercase names
   (`#dow`, `#eq-moy`, `#eq-pih`, `dob`, `decDoxGrave`). "days in month" is di🝱
-  (a tooltip). The 24-per-day hour, minute, and second are heh, bem, and sis (1/86400 🝰);
+  (a tooltip). The 24-per-day hour, minute, and second are the semuncia 𐆒 (`#semuncia`, first use `#semunciahour`), bem, and sis (1/86400 🝰);
   s is the Dec second (1/90000 🝰). Don't use bes; hms, hod, moh mean the conventional triplet.
 - The day 🝰 and the cubit 𓂣 are bold: `asset/style.css` bolds their links (`#d`, `#ell`,
   and every `[🝰]{.lower}` inside a prefixed-day link), and equations write `\mathbf{🝰}`.
@@ -290,7 +295,9 @@ updated as new preferences come up; don't let it grow into a changelog.
   `.github/scripts/build_turn_fonts.py`, which also draws ꟍ and ꞙ) must cover every stroked
   letter in the ladder; `.github/scripts/build_symbol_fonts.py` builds the ﾵ subset (Baekil
   family), the `Alchemy` subset (🝱, 🝮, 🝯, 🝰, 🜃, Noto Sans Symbols), and the cubit 𓂣
-  (Noto Sans Egyptian Hieroglyphs, in the Alchemy family, narrowed into the 0.6 em cell); FreeMonoSym has ⬠; the binary
+  (Noto Sans Egyptian Hieroglyphs, in the Alchemy family, narrowed into the 0.6 em cell); the
+  Alchemy subset also holds the scales ⚖ (U+2696, text glyph for VS15), and the semuncia 𐆒
+  (U+10192) is a Noto Sans Symbols 2 subset in the Alchemy family, scaled like 🝰; FreeMonoSym has ⬠; the binary
   prefix ㎆ comes from the Baekil subset (U+0335 bar by `stroke_binary_font.py`). An SI unit is
   `si` + its SI symbol (`sim`, `sikm`, `sicm³`, `sikm/h` per Dec hour, `sig`, `sikg`, `sil`,
   `siml`, `sis`, `siN`, `siJ`, `siW`; ids `#sikm`, `#sicm3`, `#siN`). Force, energy, and
@@ -321,7 +328,11 @@ updated as new preferences come up; don't let it grow into a changelog.
   μ (U+03BC) is the base24 digit 11.
 - Mass and volume: `g` is both the grain (granum) and the drop (gutta), and almost every
   Dec unit measures both mass and volume (the weight or volume of that much water). Only
-  the pound (8000 g of mass) and the pint (8000 g of volume) split them. The quart (16000 g)
+  the pound (8000 g of mass) and the pint (8000 g of volume) split them. Where a number of
+  grains or drops could be either, write a volume in cubic centizem (500 cz³) and mark a
+  mass with the scales ⚖︎ (U+2696 + VS15; `#scales`, first use `#massscales`):
+  "⚖︎: 500 g". There is no volume symbol: W is the week, V is avoided because it differs
+  from v (the vel) only in case, and the cube 🟷 lacks font support. The quart (16000 g)
   is also the liter and the magnatad (1000 tads); like grain and drop, these are synonyms.
   A liter is 64 tablespoons, 32 ounces, 16 eggs, 4 cups, or 2 pounds. The hexayutagrain (hag),
   its prefix hexayuta, and the kebigram are retired; use the liter instead. Ladder:
@@ -392,7 +403,7 @@ updated as new preferences come up; don't let it grow into a changelog.
   them the system they already use (no conversion cheat sheets). Redefined units take
   their plain names without "Dec": mile, inch, pound, ounce, grain, hour, minute,
   second, and so on (1 mph, a mile per hour, = 1 mv). The conventional time units are
-  heh, bem, and sis. Only when a non-Dec unit must be named, call it US customary, e.g.
+  the semuncia (𐆒), bem, and sis. Only when a non-Dec unit must be named, call it US customary, e.g.
   US customary mile (ucm). Exceptions: /dec keeps "16 Dec inches", "15625 Dec grains",
   and "a Dec liter", which contrast Dec units with SI ones (and the inches come
   before the paragraphs on redefined units). The glossary describes speeds in Dec terms
@@ -476,14 +487,14 @@ updated as new preferences come up; don't let it grow into a changelog.
 - Ticking to🝰 (a live clock) uses the fixed sequence 10, 10, 10, 9, 10, 24: d🝰, c🝰, m🝰, a
   b9 digit (tens of Dec s), a Dec-second digit, and a sid digit (1/24 Dec s). Durations,
   offsets, and static to🝰 may put b9, b10, or b24 glyphs in any slot; the fixed sequence
-  is one case of the same value rule. In these, β d🝰 (1 heh), β00 m🝰, and similar are fine.
+  is one case of the same value rule. In these, β d🝰 (1 𐆒), β00 m🝰, and similar are fine.
 - Units: a numeral is in the unit of its last glyph's slot, and dots are optional (the user
   prefers none). Slots step by 10: 1 d🝰, 2 c🝰, 3 m🝰, 4 a🝰 (alpi), 5 l🝰 (liliday, or beat b),
   6 h🝰. An offset starts in the d🝰 slot, so its glyph count sets its unit, and leading
-  zeros matter: to🝰−δ = to🝰−125 (3 heh); a 1-bem offset is to🝰−000♄η (5 glyphs, l🝰).
+  zeros matter: to🝰−δ = to🝰−125 (3 𐆒); a 1-bem offset is to🝰−000♄η (5 glyphs, l🝰).
   The kind of glyph shows the radix, so a 🝰oy plus a tom needs only one dot:
   227.375♀7 = 227.37530. This convention is intentional; don't push back on it.
-- Examples: 1 heh = β d🝰 = 41♄ a🝰 = 41.♄ m🝰; 3 heh = δ d🝰 = 125 m🝰; 1 bem = ♄η l🝰
+- Examples: 1 𐆒 = β d🝰 = 41♄ a🝰 = 41.♄ m🝰; 3 𐆒 = δ d🝰 = 125 m🝰; 1 bem = ♄η l🝰
   (as a fixed to🝰: 000♄2ν); 1 Dec s = ☿ l🝰; 1 SI s = ☿β h🝰.
 - Shortcut: a glyph right after a decimal digit is worth glyph × 10 / radix of its slot's
   unit (19υ ds = 190 + 19 ÷ 2.4 = 19 SI s; 41♄ a🝰 = 410 + 6 × 10/9). After another

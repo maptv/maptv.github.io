@@ -1,16 +1,20 @@
 # Rebuild asset/NotoSansKR-FFB5.woff2, asset/NotoSansSymbols-alchemy.woff2 (with the 🝮̵ stroke),
-# and asset/NotoSansEgyptianHieroglyphs-cubit.woff2.
+# asset/NotoSansEgyptianHieroglyphs-cubit.woff2, and asset/NotoSansSymbols2-semuncia.woff2.
 # Usage: python3 build_symbol_fonts.py NotoSansKR[wght].ttf NotoSansSymbols[wght].ttf asset \
-#            [NotoSansEgyptianHieroglyphs-Regular.ttf]
-#   (needs fonttools + brotli; all three fonts are SIL OFL 1.1, from github.com/google/fonts;
+#            [NotoSansEgyptianHieroglyphs-Regular.ttf] [NotoSansSymbols2-Regular.ttf]
+#   (needs fonttools + brotli; all four fonts are SIL OFL 1.1, from github.com/google/fonts;
 #   macOS also ships the hieroglyph font in /System/Library/Fonts/Supplemental). Pass - for
-#   either of the first two fonts to skip that subset.
+#   any of the fonts to skip that subset.
 # ﾵ (U+FFB5, halfwidth Hangul sios) is the tricennium symbol. Like the ﾲ subset
 # (NotoSansKR-FFB2.woff2), it is Noto Sans KR at weight 400, narrowed (to 85%, ﾲ to 90%) and
 # centered in a 0.6 em cell, so it is monospaced wherever it appears.
 # 🝮 🝯 🝰 🝱 🝲 🝳 (U+1F76E-1F773, the alchemical symbols for hour, night, day-night,
 # month, half dram, and half ounce) come from Noto Sans Symbols at weight 400, unchanged.
 # 🝮 is the Dec hour (1/25 day); 🝰 is the day; 🝯 is the night (naw, nah).
+# ⚖ (U+2696, scales) marks a mass, as in "⚖︎: 500 g"; it comes from Noto Sans Symbols,
+# unchanged, so that VS15 (U+FE0E) gets a text glyph instead of the emoji.
+# 𐆒 (U+10192, the Roman semuncia sign, 1/24) is the semuncia, the 24-per-day hour; it comes
+# from Noto Sans Symbols 2 and is scaled into the cell like 🝰.
 # 🜃 (U+1F703, the alchemical symbol for earth) is the grav, the Earth-based unit of
 # acceleration (18.3 mv per beat); it is scaled into the cell like 🝰.
 # 𓂣 (U+130A3, a forearm with the palm down) is the cubit. Its glyph is 1.4 em wide, so it
@@ -25,7 +29,8 @@ from fontTools.pens.boundsPen import BoundsPen
 from fontTools import subset
 
 KR, SYM, OUT = sys.argv[1], sys.argv[2], sys.argv[3]
-EGY = sys.argv[4] if len(sys.argv) > 4 else None
+EGY = sys.argv[4] if len(sys.argv) > 4 and sys.argv[4] != "-" else None
+SYM2 = sys.argv[5] if len(sys.argv) > 5 and sys.argv[5] != "-" else None
 CELL = 600   # 0.6 em at 1000 units per em, as in the other Baekil subsets
 
 
@@ -62,7 +67,7 @@ if SYM != "-":
     # 🝮, 🝯, 🝰, and 🜃 are monospaced like ॐ: each is scaled evenly (a squeeze in width alone would
     # distort their loops) to fit the 0.6 em cell with side bearings, centered in it, and
     # centered vertically on MID, the middle of the cap height. 🝱 🝲 🝳 stay as they are.
-    f = cut(SYM, "🜃🝮🝯🝰🝱🝲🝳")
+    f = cut(SYM, "⚖🜃🝮🝯🝰🝱🝲🝳")
     gs = f.getGlyphSet(); G = f["glyf"]; MID, FILL = 357, 560
     for cp in (0x1F703, 0x1F76E, 0x1F76F, 0x1F770):
         name = f.getBestCmap()[cp]
@@ -107,3 +112,19 @@ if EGY:
     f["hmtx"][name] = (CELL, G[name].xMin)
     f["hmtx"][f.getBestCmap()[0x20]] = (CELL, 0)
     save(f, OUT + "/NotoSansEgyptianHieroglyphs-cubit.woff2")
+
+# 𐆒: scaled evenly to fit the cell (560 wide, at most 640 tall), centered on MID like 🝰
+if SYM2:
+    MID = 357
+    f = cut(SYM2, " \U00010192")
+    gs = f.getGlyphSet(); G = f["glyf"]
+    name = f.getBestCmap()[0x10192]
+    bp = BoundsPen(gs); gs[name].draw(bp); x0, y0, x1, y1 = bp.bounds
+    k = min(560 / (x1 - x0), 640 / (y1 - y0))
+    dx = CELL / 2 - (x0 + x1) / 2 * k
+    dy = MID - (y0 + y1) / 2 * k
+    pen = TTGlyphPen(gs); gs[name].draw(TransformPen(pen, (k, 0, 0, k, dx, dy)))
+    G[name] = pen.glyph(); G[name].recalcBounds(G)
+    f["hmtx"][name] = (CELL, G[name].xMin)
+    f["hmtx"][f.getBestCmap()[0x20]] = (CELL, 0)
+    save(f, OUT + "/NotoSansSymbols2-semuncia.woff2")

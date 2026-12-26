@@ -173,7 +173,16 @@ code span.er {
 @font-face {
   font-family: "Alchemy";
   src: url("NotoSansSymbols-alchemy.woff2") format("woff2");
-  unicode-range: U+1F703, U+1F76E-1F773, U+0335;
+  unicode-range: U+1F703, U+1F76E-1F773, U+0335, U+2696;
+}
+/* The semuncia 𐆒 (U+10192, the Roman sign for 1/24), the 24-per-day hour, also joins
+   the Alchemy family. The subset of Noto Sans Symbols 2 (OFL 1.1) is built by the same
+   script, which scales it into the 0.6 em cell like 🝰. The scales ⚖ (U+2696), which mark
+   a mass (⚖︎: 500 g), are in the Alchemy subset above, so VS15 gets a text glyph. */
+@font-face {
+  font-family: "Alchemy";
+  src: url("NotoSansSymbols2-semuncia.woff2") format("woff2");
+  unicode-range: U+10192;
 }
 /* The cubit 𓂣 (U+130A3, a forearm with the palm down) joins the Alchemy family, so
    every font stack that lists Alchemy draws it. The subset of Noto Sans Egyptian
