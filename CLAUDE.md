@@ -55,7 +55,7 @@ updated as new preferences come up; don't let it grow into a changelog.
 - In a terminal session on the user's computer (neither `CLAUDE_CODE_REMOTE`
   nor `CODESPACES` set, and not Remote Control), edit the working tree only.
   The user handles rendering, staging, committing, pushing, and publishing:
-  `quarto preview` is already running (port 4200) and re-renders on save,
+  `quarto preview` is already running (port 4444) and re-renders on save,
   and a zsh alias does the publish together with the git work. Don't run
   `quarto render`, `quarto preview`, or `quarto publish`, and don't run
   `git add`, `commit`, or `push`, unless asked in that turn. Reading the
