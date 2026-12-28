@@ -1,5 +1,6 @@
 # Rebuild asset/NotoSansKR-FFB5.woff2, asset/NotoSansSymbols-alchemy.woff2 (with the 🝮̵ stroke),
 # asset/NotoSansEgyptianHieroglyphs-cubit.woff2, and asset/NotoSansSymbols2-semuncia.woff2.
+# It also draws asset/AlchemyCube.woff2, which needs no source font.
 # Usage: python3 build_symbol_fonts.py NotoSansKR[wght].ttf NotoSansSymbols[wght].ttf asset \
 #            [NotoSansEgyptianHieroglyphs-Regular.ttf] [NotoSansSymbols2-Regular.ttf]
 #   (needs fonttools + brotli; all four fonts are SIL OFL 1.1, from github.com/google/fonts;
@@ -13,6 +14,8 @@
 # 🝮 is the Dec hour (1/25 day); 🝰 is the day; 🝯 is the night (naw, nah).
 # ⚖ (U+2696, scales) marks a mass, as in "⚖︎: 500 g"; it comes from Noto Sans Symbols,
 # unchanged, so that VS15 (U+FE0E) gets a text glyph instead of the emoji.
+# 🟶 (U+1F7F6, transparent cube, Unicode 18) marks a volume, as in "🟶: 500 g". No Noto font
+# has it yet, so it is drawn here: two squares joined at their corners, sized like 🝰.
 # 𐆒 (U+10192, the Roman semuncia sign, 1/24) is the semuncia, the 24-per-day hour; it comes
 # from Noto Sans Symbols 2 and is scaled into the cell like 🝰.
 # 🜃 (U+1F703, the alchemical symbol for earth) is the grav, the Earth-based unit of
@@ -26,6 +29,7 @@ from fontTools.varLib import instancer
 from fontTools.pens.ttGlyphPen import TTGlyphPen
 from fontTools.pens.transformPen import TransformPen
 from fontTools.pens.boundsPen import BoundsPen
+from fontTools.fontBuilder import FontBuilder
 from fontTools import subset
 
 KR, SYM, OUT = sys.argv[1], sys.argv[2], sys.argv[3]
@@ -128,3 +132,41 @@ if SYM2:
     f["hmtx"][name] = (CELL, G[name].xMin)
     f["hmtx"][f.getBestCmap()[0x20]] = (CELL, 0)
     save(f, OUT + "/NotoSansSymbols2-semuncia.woff2")
+
+# 🟶: a front square (lower left) and a back square (upper right) joined at their corners,
+# FILL units wide and tall, centered in the cell and on MID
+MID, FILL, SIDE, HALF = 357, 560, 380, 21   # HALF is half the stroke
+x0, y0, D = (CELL - FILL) / 2 + HALF, MID - FILL / 2 + HALF, FILL - SIDE
+SPAN = SIDE - 2 * HALF
+pen = TTGlyphPen(None)
+
+
+def poly(points):
+    pen.moveTo(points[0])
+    for p in points[1:]: pen.lineTo(p)
+    pen.closePath()
+
+
+def box(l, b, r, t):
+    return [(l, b), (l, t), (r, t), (r, b)]
+
+
+for d in (0, D):
+    l, b, r, t = x0 + d, y0 + d, x0 + d + SPAN, y0 + d + SPAN
+    poly(box(l - HALF, b - HALF, r + HALF, t + HALF))
+    poly(box(l + HALF, b + HALF, r - HALF, t - HALF)[::-1])   # the hole
+h = HALF / 2 ** 0.5
+for cx, cy in box(x0, y0, x0 + SPAN, y0 + SPAN):
+    poly([(cx - h, cy + h), (cx + D - h, cy + D + h), (cx + D + h, cy + D - h), (cx + h, cy - h)])
+fb = FontBuilder(1000, isTTF=True)
+fb.setupGlyphOrder([".notdef", "space", "u1F7F6"])
+fb.setupCharacterMap({0x20: "space", 0x1F7F6: "u1F7F6"})
+blank = TTGlyphPen(None).glyph
+fb.setupGlyf({".notdef": blank(), "space": blank(), "u1F7F6": pen.glyph()})
+G = fb.font["glyf"]
+fb.setupHorizontalMetrics({n: (CELL, getattr(G[n], "xMin", 0)) for n in fb.font.getGlyphOrder()})
+fb.setupHorizontalHeader(ascent=1069, descent=-293)
+fb.setupNameTable({"familyName": "Alchemy Cube", "styleName": "Regular"})
+fb.setupOS2(sTypoAscender=1069, sTypoDescender=-293, usWinAscent=1069, usWinDescent=293)
+fb.setupPost()
+save(fb.font, OUT + "/AlchemyCube.woff2")

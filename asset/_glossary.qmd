@@ -72,6 +72,7 @@
     - [l🝰](#liliday){#ld}: liliday, 10^-5^ day, a beat (b), 864 SI milliseconds
     - [h🝰](#hauhiday){#hd}: hauhiday, 10^-6^ day, 86.4 SI milliseconds
     - [n🝰](#naniday){#nd}: naniday, 10^-9^ day, 86.4 SI microseconds
+- [decibel](#tenthbel){#decibel}: decibel, a tenth of a bel, a ratio of 10^0.1^ or about 1.26 between two intensities, the same in Dec and SI; the loudness of a sound is described in decibels above the faintest sound that people can hear; it has no symbol, because B is the bimester and dB would read as a tenth of a bimester
 - [Dec](#decmeasurementsystem){#dec}: Dec measurement system, named after its eponymous prefix, dec; pronounced det͡s in IPA, or дэц in Cyrillic, like dec, the deciturn (đ); Dec is always capitalized when it names the measurement system, and dec is always lowercase when it names a deciturn: "Dec is a measurement system." but "A dec is a deciturn."; portmanteaus such as Decalendar and Decolor keep the letters Dec
 - [°](#degree){#deg}: degree, 1/360 turns, 𝜋/180 or 𝜏/360 radians
     - [c°](#compassdegree){#cdeg}: compass degree
@@ -88,7 +89,8 @@
     - [gallon]{#gallon}: gallon, 4 quarts, 64 eggs, 64000 grains or drops, 4096 SI grams or SI milliliters
 - [eot](#equationoftime){#eot}: equation of time, ast &minus; mst as a function of toy, about -9.8 to 11.4 milidays
 - [g](#gutta){#g}: drop (gutta in Latin) or grain (granum in Latin), 64 SI microliters or 64 SI milligrams
-    - [⚖︎](#massscales){#scales}: scales (U+2696, followed by VS15 for text presentation), a mark for mass where a number of grains could also be read as a volume, as in ⚖︎: 500 g; where a volume is meant, cz&sup3; is unambiguous, as in 500 cz&sup3;
+    - [⚖︎](#massscales){#scales}: scales (U+2696, followed by VS15 for text presentation), a mark for mass where a number of grains could also be read as a volume, as in ⚖︎: 500 g; the counterpart of the cube 🟶, which marks a volume
+    - [🟶](#volumecube){#cube}: cube (U+1F7F6, transparent cube, new in Unicode 18), a mark for volume where a number of drops could also be read as a mass, as in 🟶: 500 g; the counterpart of the scales ⚖︎, which mark a mass; dividing ⚖︎ by 🟶 gives the density; a volume can also be written in cz&sup3;, as in 500 cz&sup3;
     - [smidgen]{#smidgen}: smidgen, 2 grains or drops, a thirty-second of a teaspoon, 0.128 SI grams or SI milliliters
     - [pinch]{#pinch}: pinch, 4 grains or drops, a sixteenth of a teaspoon, 0.256 SI grams or SI milliliters
     - [dash]{#dash}: dash, 8 grains or drops, an eighth of a teaspoon, 0.512 SI grams or SI milliliters
@@ -157,6 +159,7 @@ also called the perbeat (p)
     - [ds](#decisecond){#ds}: decisecond, 10^-1^ second, 1/900 milidays, 1/9 beats, 96 SI milliseconds
     - [sid](#secondintervaldifference){#sid}: second interval difference, 1 SI second &minus; 1 second, 1/24 second, 1/25 SI second, 40 SI milliseconds
     - [sis](#sisecond){#sis}: SI second, a sixtieth of a bem, 25/24 seconds, 1/86.4 milidays, 1/86400 days
+- [sphere](#decsphere){#sphere}: sphere, a unit of solid angle, every direction around a point, 2𝜏 or 4𝜋 steradians, about 12.57 steradians; the solid counterpart of the turn; a steradian is about 0.0796 spheres; it has no symbol
 - [soi](#spinorbitinterval){#soi}: spin orbit interval, a lunar day, 1.03505 days
     - [soy](#soiofyear){#soy}: soi of year
     - [soB](#soiofbimester){#sob}: soi of bimester
