@@ -399,6 +399,9 @@ updated as new preferences come up; don't let it grow into a changelog.
   the usual 10^-12 siW per square SI meter, and 120 decibels is about 0.14 Jab per z².
 - Energy bills (`#sec-coe`): spell out "1000 watt-hours" (3.6 million J, exactly 36 Jab for 1 day);
   never "kilowatt-hour", since kilo is retired.
+- Farad and henry are only in the glossary (`#farad`, `#henry`; no symbols: f is the inverse turn and H
+  is heha): a farad is 1 coulomb per volt (0.999 siF) and a henry 1 volt second per ampere
+  (0.923 siH), both based on the ampere and s, like the ohm.
 - Horsepower and tonne are only in the glossary (`#horsepower`, `#ton`; no symbols): a horsepower is 640 Jab (160 calories
   per beat, 744 siW), and the tonne (metric ton) is the same unit as the ton (1000 liters).
 - Partly collapsed tables: `asset/collapse.js` (with CSS in `asset/style.css`) hides rows
