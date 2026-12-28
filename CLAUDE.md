@@ -329,10 +329,12 @@ updated as new preferences come up; don't let it grow into a changelog.
 - Mass and volume: `g` is both the grain (granum) and the drop (gutta), and almost every
   Dec unit measures both mass and volume (the weight or volume of that much water). Only
   the pound (8000 g of mass) and the pint (8000 g of volume) split them. Where a number of
-  grains or drops could be either, write a volume in cubic centizem (500 cz³) and mark a
-  mass with the scales ⚖︎ (U+2696 + VS15; `#scales`, first use `#massscales`):
-  "⚖︎: 500 g". There is no volume symbol: W is the week, V is avoided because it differs
-  from v (the vel) only in case, and the cube 🟷 lacks font support. The quart (16000 g)
+  grains or drops could be either, mark a volume with the cube 🟶 (U+1F7F6, transparent cube, Unicode
+  18; `#cube`, first use `#volumecube`) and a mass with the scales ⚖︎ (U+2696 + VS15;
+  `#scales`, first use `#massscales`): "🟶: 4000 g" and "⚖︎: 2100 g" for a cup of flour. A
+  volume can also be written in cubic centizem (500 cz³). 🟶 is drawn by
+  `.github/scripts/build_symbol_fonts.py` (`AlchemyCube.woff2`), since Noto lacks it. No letter
+  marks a volume: W is the week, and V differs from v (the vel) only in case. The quart (16000 g)
   is also the liter and the magnatad (1000 tads); like grain and drop, these are synonyms.
   A liter is 64 tablespoons, 32 ounces, 16 eggs, 4 cups, or 2 pounds. The hexayutagrain (hag),
   its prefix hexayuta, and the kebigram are retired; use the liter instead. Ladder:
@@ -390,6 +392,11 @@ updated as new preferences come up; don't let it grow into a changelog.
   (exactly 6.25 SI lux). The kelvin (`#kelvin`; no symbol, since K is keka)
   and °C (`#sec-tah`) are also unchanged. `#sec-sbu` (`_basetable.qmd`) lists what Dec does with
   each SI base unit.
+- Solid angle (`#sec-tss`; `#sphere`, first use `#decsphere`; no symbol): the unit is the sphere,
+  2𝜏 = 4𝜋 steradians, the solid counterpart of the turn. The candela stays 1 lumen per steradian.
+- Loudness (`#sec-dal`; `#decibel`, first use `#tenthbel`): the decibel is unchanged, since it is a
+  ratio. Spell it out: B is the bimester, so dB would be a tenth of a bimester. 0 decibels is
+  the usual 10^-12 siW per square SI meter, and 120 decibels is about 0.14 Jab per z².
 - Energy bills (`#sec-coe`): spell out "1000 watt-hours" (3.6 million J, exactly 36 Jab for 1 day);
   never "kilowatt-hour", since kilo is retired.
 - Horsepower and tonne are only in the glossary (`#horsepower`, `#ton`; no symbols): a horsepower is 640 Jab (160 calories
