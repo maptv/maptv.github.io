@@ -184,6 +184,13 @@ code span.er {
   src: url("NotoSansSymbols2-semuncia.woff2") format("woff2");
   unicode-range: U+10192;
 }
+/* The cube 🟶 (U+1F7F6, new in Unicode 18), which marks a volume (🟶: 500 g) as ⚖︎ marks a
+   mass, is not in Noto yet, so the same script draws it as a wireframe in the 0.6 em cell. */
+@font-face {
+  font-family: "Alchemy";
+  src: url("AlchemyCube.woff2") format("woff2");
+  unicode-range: U+1F7F6;
+}
 /* The cubit 𓂣 (U+130A3, a forearm with the palm down) joins the Alchemy family, so
    every font stack that lists Alchemy draws it. The subset of Noto Sans Egyptian
    Hieroglyphs (OFL 1.1) is built by the same script, which narrows the 1.4 em glyph
