@@ -299,7 +299,7 @@ also called the perbeat (p)
     - [z&sup2;](#squarezem){#z2}: square zem, 16 square decimeters, 1.[♅]{.tool data-bs-toggle="tooltip" data-bs-title="base9 digit 7"} square feet, 256 square inches
     - [cz&sup2;](#squarecentizem){#cz2}: square centizem, a ten-thousandth of a square zem, 16 square millimeters
     - [Dz&sup2;](#squaredekazem){#Dz2}: square dekazem, 16 square meters, 19.75 square yards, 100 square zem
-    - [z&sup3;](#cubiczem){#z3}: cubic zem, 1 keg, the weight or volume of a cubic zem of water, 64 SI kilograms or SI liters, 62.5 liters, 1000 eggs, a million grains or drops, half a barrel
+    - [z&sup3;](#cubiczem){#z3}: cubic zem, 1 keg (mnemonic device: kiloegg), 1000 eggs, the weight or volume of a cubic zem of water, 64 SI kilograms or SI liters, 62.5 liters, a million grains or drops, half a barrel
         - [ton]{#ton}: ton, also called a tonne or metric ton, 16 kegs, 4 hogsheads, 1000 quarts or liters, 2000 pounds or pints, a million grams, 16 Hg, 1024 SI kilograms or SI liters
     - [dz&sup3;](#cubicdecizem){#dz3}: cubic decizem, 1000 drops, 64 SI milliliters, 2 ounces, 1 egg
     - [cz&sup3;](#cubiccentizem){#cz3}: cubic centizem, 1 drop, 64 SI microliters
